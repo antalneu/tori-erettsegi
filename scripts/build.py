@@ -32,6 +32,17 @@ def fonts_css():
                 b64 = base64.b64encode(f.read_bytes()).decode()
                 out.append(f"@font-face{{font-family:'{fam}';font-style:{style};font-display:swap;font-weight:200 900;"
                            f"src:url(data:font/woff2;base64,{b64}) format('woff2');unicode-range:{rng}}}")
+    def face(fam, fname, style, weight, rng, extra=''):
+        f = SRC / 'fonts' / fname
+        if f.exists():
+            b64 = base64.b64encode(f.read_bytes()).decode()
+            out.append(f"@font-face{{font-family:'{fam}';font-style:{style};font-display:swap;font-weight:{weight};{extra}"
+                       f"src:url(data:font/woff2;base64,{b64}) format('woff2');unicode-range:{rng}}}")
+    for sub, rng in (('latin', LATIN), ('latin-ext', LATIN_EXT)):
+        face('Archivo', f'archivo-{sub}-standard-normal.woff2', 'normal', '100 900', rng, 'font-stretch:62% 125%;')
+        face('Geist Mono', f'geist-mono-{sub}-wght-normal.woff2', 'normal', '100 900', rng)
+        for st in ('normal', 'italic'):
+            face('Instrument Serif', f'instrument-serif-{sub}-400-{st}.woff2', st, '400', rng)
     return '\n'.join(out)
 
 

@@ -129,7 +129,7 @@ def main():
         # útválasztó szélső esetek: horgony, prototípus-kulcs, rossz kódolás
         for r in ('#main', '#/constructor', '#/erettsegi/constructor', '#/tananyag/__proto__', '#/terkepek/toString', '#/%E0%A4%A', '#/erettsegi?allapot=%%'):
             page.evaluate(f'location.hash = {json.dumps(r)}'); page.wait_for_timeout(120)
-            if r in ('#/constructor', '#/erettsegi/constructor', '#/tananyag/__proto__', '#/terkepek/toString', '#/%E0%A4%A') and 'nem található' not in page.inner_text('main h1'):
+            if r in ('#/constructor', '#/erettsegi/constructor', '#/tananyag/__proto__', '#/terkepek/toString', '#/%E0%A4%A') and 'nem található' not in page.inner_text('main h1').lower():
                 fail(f'router: {r} nem „nem található”')
             if r == '#main' and 'nem található' in page.inner_text('main'): fail('router: #main horgony hibaoldalt adott')
         # skip link: Tab -> Enter, nem vált útvonalat, fókusz a main-en
