@@ -82,6 +82,40 @@ A truffle.net/at stíluslapjának márkaszínei: krém `#f2ebe2`, köd `#e9ebed`
 - **acél:** következmény, kapcsolódás, szerkezeti lépések;
 - **meleg fekete:** elsődleges gomb, kiemelt korszak, a főhős csomópontja.
 
+## Felületi réteg (UI) – Truffle-alapú finomítás
+Forrás: a truffle.net/at oldal böngészőben megnyitva, a stíluslapjából kiolvasott tokenekkel. Másodlagos minták: Linear (halványuló menü, éles 1 px keret), Fey (törtfehér oldal), Onepond (hajszálvonalas pirulagombok).
+
+**Központi tokenek** (a `/* UI-BEGIN */` … `/* UI-END */` blokk betűre azonos a két `styles.css`-ben):
+- **Gombok:** `--btn` (fekete 84% → 100%), `--btn2` (fekete 6% → 11%), `--ghost-hover`. Átlátszóságra épülnek, ezért színes háttéren is jók.
+- **Vonalak és kitöltések:** `--u-line*`, `--u-fill-1…3`.
+- **Árnyékok:** `--u-shadow-1`, `--u-shadow-2`, `--u-shadow-pop`.
+- **Mozgás:** `--u-ease-in` (be: 250 ms, cubic-bezier(.16,1,.3,1)), `--u-ease-out` (ki: 300 ms, cubic-bezier(.22,1,.36,1)).
+- **Sötét mód:** mindegyik tokennek van saját értéke.
+
+A `/* UI-SUBJ-BEGIN */` sor adja a tantárgyi árnyalatot:
+- **Oldalháttér:** törtfehér.
+- **Derengés a lap tetején:** `--u-page-glow`.
+- **Színmező a kiemelt panel mögött:** `--u-field`, irodalomban barack-rózsa, történelemben ködös acélkék.
+- **A sötét sáv derengése:** `--u-band-glow`.
+
+**Hátterek.** A Haladás blokk (`.band`) sötét szakasz, amelyben a szín-tokenek helyben vannak újradefiniálva. A „vizsga” blokk (`.band.tint`) tantárgyi színmezőt kap.
+
+**Komponensek.**
+- **Gombok:** egységes 8 px sarok, finom árnyék az elsődleges gombon, hajszálvonalas szellemgomb, lenyomáskor 0,97-es kicsinyítés.
+- **Fenti sáv:** az aktív pont narancs pötty és kitöltött pirula; rámutatáskor a többi menüpont elhalványul; az ikongombokon súgócímke jelenik meg.
+- **Alsó menü:** az aktív elem fehér pirulát és narancs ikont kap.
+- **Kártyák:** fehérek, hajszálvonallal, rámutatáskor 2 px-et emelkednek.
+- **Listasorok:** rámutatáskor kitöltés áttűnik be, a nyíl elmozdul.
+- **Haladássáv:** 3 px, narancs, növekvő animációval.
+- **Mezők:** rámutatáskor sötétedő keret, fókuszkor gyűrű.
+- **Lenyílók:** csak nyitáskor animálnak, a tartalom azonnal fókuszálható.
+- **Felugró elemek:** a párbeszédablak elmosott háttérrel és felugró animációval jelenik meg; az értesítés és a fogalom-magyarázat sötét, Truffle-szerű panel.
+
+**Akadálymentesség.**
+- **Fókusz:** jól látható fókuszkeret mindenhol.
+- **Kontraszt:** az ellenőrzött tokenek hexa értékek maradtak.
+- **Mozgáscsökkentés:** a `prefers-reduced-motion` minden animációt és áttűnést kikapcsol.
+
 ## Mozgás
 Truffle-görbék: `cubic-bezier(.22,1,.36,1)` és `(.16,1,.3,1)`. Rövid beúszás oldalváltáskor, görgetésre előtűnő szakaszok, finom hover-átmenetek, haladássáv-növekedés. `prefers-reduced-motion` mindent kikapcsol; alapállapotban minden látszik.
 
