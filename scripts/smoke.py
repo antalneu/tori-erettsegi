@@ -41,7 +41,7 @@ CHECK_JS = r"""
     document.querySelectorAll('body *').forEach(el => { const r = el.getBoundingClientRect(); if (r.right > de.clientWidth + 1 && r.width > 0 && getComputedStyle(el).position !== 'fixed') offenders.push(el.tagName + '.' + el.className + ' ' + Math.round(r.right)); });
   }
   const small = [];
-  document.querySelectorAll('main button:not(.gl), main .btn, main select, main input:not([type=checkbox]):not([type=radio]):not([type=file]), main summary, .topbar a, .topbar button, .nav-list a, .steps a').forEach(el => {
+  document.querySelectorAll('main button:not(.gl), main .btn, main select, main input:not([type=checkbox]):not([type=radio]):not([type=file]), main summary, .topbar a, .topbar button, .nav-list a, .steps a, .lx-mt').forEach(el => {
     const r = el.getBoundingClientRect(); if (r.width === 0 || r.height === 0) return;
     if (r.height < 43.5 && !el.classList.contains('small')) small.push((el.textContent || el.getAttribute('aria-label') || el.tagName).trim().slice(0, 40) + ' ' + Math.round(r.height));
   });
@@ -94,11 +94,25 @@ def main():
         # ---- működési tesztek
         ctx = br.new_context(viewport={'width': 390, 'height': 800}); page = ctx.new_page(); errs = []
         page.on('pageerror', lambda e: errs.append(str(e)))
-        page.goto(base + f'#/tananyag/{l0}/attekintes'); page.wait_for_selector('#step-next')
-        page.click('#step-next'); page.wait_for_timeout(150)
-        if 'fogalmak' not in page.url: fail('lecke: a „tovább” nem lépett')
-        st = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.lessons')||'{}')")
-        if 0 not in st.get(l0, {}).get('steps', []): fail('lecke: a lépés nem mentődött')
+        # egyoldalas lecke: fejezetek végigolvasása → fejezet- és lépésmentés; fejezettérkép; „Lecke kész”
+        page.goto(base + f'#/tananyag/{l0}/attekintes'); page.wait_for_selector('#sec-attekintes')
+        for sid in page.evaluate("[...document.querySelectorAll('.lxc[data-step=\"0\"]')].map(s => s.dataset.sec)"):
+            page.evaluate("id => document.querySelector('#sec-' + id + ' .lxc-end').scrollIntoView({block: 'center'})", sid); page.wait_for_timeout(160)
+        st = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.lessons')||'{}')").get(l0, {})
+        if 0 not in st.get('steps', []): fail('lecke: a 0. lépés nem mentődött a fejezetek végigolvasása után')
+        if 'attekintes' not in (st.get('ch') or []): fail('lecke: a fejezet-haladás nem mentődött')
+        if 1 in st.get('steps', []): fail('lecke: olvasatlan lépés is késznek jelölődött')
+        if not page.query_selector('.lx-ml a[data-sec="attekintes"].seen'): fail('lecke: a fejezettérképen nincs pipa')
+        page.evaluate("window.scrollTo(0, 0)"); page.click('.lx-mt'); page.wait_for_timeout(80)
+        if not page.query_selector('.lx-map.open'): fail('lecke: a fejezettérkép nem nyílt ki')
+        page.click('.lx-ml a[data-sec="fogalmak"]'); page.wait_for_timeout(200)
+        if page.query_selector('.lx-map.open'): fail('lecke: a fejezettérkép nem csukódott be ugrás után')
+        if page.evaluate("Math.abs(document.querySelector('#sec-fogalmak').getBoundingClientRect().top) > 200"): fail('lecke: a fejezetre ugrás nem működik')
+        page.click('#lesson-done'); page.wait_for_timeout(100)
+        if len(page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.lessons')||'{}')").get(l0, {}).get('steps', [])) != 7: fail('lecke: a „Lecke kész” nem jelölte késznek')
+        page.goto(base + f'#/tananyag/{l0}/felidezes'); page.wait_for_selector('#sec-felidezes [data-flip]')
+        page.click('#sec-felidezes [data-flip] >> nth=0'); page.click('#sec-felidezes [data-quick="ok"] >> nth=0'); page.wait_for_timeout(80)
+        if 'ok' not in page.evaluate("Object.values(JSON.parse(localStorage.getItem('tortkozep.v1.quick')||'{}'))"): fail('felidézés: a „Tudtam” nem mentődött')
         page.goto(base + f'#/erettsegi/{t0}'); page.wait_for_selector('[data-st="bad"]'); page.click('[data-st="bad"]'); page.wait_for_timeout(100)
         if not page.query_selector('#diagbox input'): fail('feladat: hibadiagnózis nem jelent meg')
         page.reload(); page.wait_for_selector('main h1')

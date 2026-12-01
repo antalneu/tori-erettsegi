@@ -39,6 +39,39 @@ Visszajelzés-színek (helyes / hibás / figyelmeztetés) csak visszajelzésre.
 ## Komponensek
 Dokk-fejléc (`.capsule`), teljes képernyős fehér menü, világos áttetsző alsó sáv szegmentált aktív elemmel, `.btn` (elsődleges / másodlagos / ghost), `.rows` / `.row`, `.spec`, `.faq`, `.chapter` (fejezet címke-oszloppal), `.dots`, `.switch`, `.progress` (2 px).
 
+## Tanulási rendszer (leckeoldal, mindkét tantárgy)
+Egy platform, két szakosodott tanulási élmény. A váz közös, a fejezetek tartalma tantárgyanként eltér.
+
+**Közös váz.** Egy lecke egyetlen oldal, három szakaszban:
+- **I. Megértés:** bevezetés, a tantárgyi fejezetek, fogalmak.
+- **II. Alkalmazás:** módszer, kidolgozott példák, gyakori hibák.
+- **III. Ismétlés:** összefoglalás (kulcsgondolatok), felidézés (aktív ismétlés kártyákkal), önellenőrzés.
+
+Minden fejezet felépítése: sorszám, cím, egymondatos cél (`.lxc-h`), tartalom, a végén az ahhoz a lépéshez tartozó „Ellenőrizd magad” kérdések. A fejezettérkép (`.lx-map`) asztali nézetben bal oldalon áll, mobilon a fejléc alatt kinyitható sáv; a fejezet végére érve pipa kerül mellé. A fejlécben a haladássáv mutatja, hány fejezet van kész.
+
+**Irodalom.**
+- **Fejezetek:** kor és irányzat (korszakjelölő, kontextus) → szerző (szerzői adatlap, életút-idősáv és időrendi lista; több szerzőnél élettartam-sáv) → művek (művenként keletkezés, műfaj, téma, szerkezet és kompozíció, értelmezési kulcsok; összesítő cím–műfaj–év táblázat) → a művek szövege → témák és motívumok → értelmezés (vezérszavas szempontkártyák, memoriter-idézetek) → fogalmak és eszközök.
+- **Alkalmazás és ismétlés:** elemzés lépésről lépésre, kapcsolódások és összevetés.
+- **Nem irodalmi leckék:** nyelvtan és szövegalkotás ugyanezt a vázat kapja, tantárgyi fejezetek nélkül.
+
+**Történelem.**
+- **Fejezetek:** idővonal (korszakjelölő, arányos idősáv, időrendi lista, kulcsévszám kiemelve) → a korszak röviden → okok és következmények (ok → következmény lánc, hosszú távú következmények) → ábrákon (szerkezet, folyamat, összevetés) → térkép és atlasz → magyar és egyetemes összefüggések → szereplők → fogalmak.
+
+**Haladás.**
+- **Mentett lépések:** a 7 mentett lépés (0–6) változatlan. Egy lépés akkor teljesül, ha a hozzá tartozó utolsó fejezet végére értél.
+- **Lecke kész:** irodalomban a „Kész” állapotgombbal, történelemben a „Lecke kész” gombbal.
+- **Fejezetenkénti haladás:** irodalomban `mner1:learn` → `ch`, történelemben `tortkozep.v1.lessons` → `ch`.
+- **Régi linkek:** a régi lépéslinkek (`#/tananyag/<lecke>/<lépés>`) a megfelelő fejezetre ugranak.
+
+**Közös CSS.** A `/* LX-BEGIN */` … `/* LX-END */` blokk a két `styles.css`-ben betűre azonos. Előtte egy-egy sor `--lx-*` álnév köti az oldal saját tokenjeihez.
+
+Komponensek:
+- **Szerkezet:** `.lx-phase`, `.lxc`, `.lx-take`, `.lx-recall`/`.lx-rc`.
+- **Idő:** `.lx-tl`, `.lx-axis`, `.lx-era`, `.lx-life`.
+- **Kapcsolatok:** `.lx-flow`, `.lx-long`, `.lx-cmp`.
+- **Szereplők és művek:** `.lx-people`, `.lx-works`/`.lx-work`, `.lx-wt`, `.lx-themes`.
+- **Szövegszerkezet:** `.lx-leads`, `.lx-steps`, `.lx-defs`, `.lx-box`, `.lx-end`.
+
 ## Mozgás
 Truffle-görbék: `cubic-bezier(.22,1,.36,1)` és `(.16,1,.3,1)`. Rövid beúszás oldalváltáskor, görgetésre előtűnő szakaszok, finom hover-átmenetek, haladássáv-növekedés. `prefers-reduced-motion` mindent kikapcsol; alapállapotban minden látszik.
 
