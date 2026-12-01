@@ -1,44 +1,46 @@
-# Tervezési rendszer – érettségi (6. változat)
+# Tervezési rendszer – érettségi (7. változat, Truffle-ihletésű)
 
-Egy márka, két hangulat. A magyar és a töri oldal ugyanazt a vázat, mozgásnyelvet és komponenskészletet használja, de mindegyiknek saját palettája, címbetűje és légköre van. Ha egy közös elemen változtatsz, vezesd át a másik oldalon is.
+Elsődleges referencia: truffle.net/at. A tokenek a referencia valódi CSS-éből (Tailwind-témaváltozók) származnak; a márkát, a logót és a tartalmat nem vettük át. A magyar és a töri oldal ugyanazt a rendszert használja, csak a tantárgyi árnyalat különbözik.
 
-## Közös váz
-- **Lebegő kapszula-menü**: sötét, áttetsző, elmosott pirula a lap tetején (márkajel + fő menüpontok + keresés + téma + teljes képernyős menü). Mobilon alul lebegő fülsáv.
-- **Teljes képernyős menü**: mélyszínű háttér, nagy címbetűs menüpontok, beúszó animációval; alján link a másik tantárgyra.
-- **Márkajel**: kerek jel dőlt „é”-vel, mellette dőlt *érettségi* (Instrument Serif) és mono tantárgycímke.
-- **Mono mikrocímkék** (Geist Mono, verzál, 0,12em ritkítás): rovatcímek, metaadatok, számok.
-- **Gömbök**: lassan sodródó, elmosott színes körök a nyitóképek mögött; görgetéskor parallaxszal halványulnak (`animation-timeline: scroll()`, ahol támogatott).
-- **Koncentrikus gyűrűk**: a haladás ábrája, egy gyűrű = egy terület / korszak (magyar: 3, töri: 7).
-- **Papírtextúra**: finom zajréteg az egész oldalon.
-- **Szerkesztőségi szerkezet**: konténerek helyett vastag felső vonal + hajszálvonalas sorok; mutatók (01, 02 …) csak valódi sorrendnél.
-- **Mozgás**: oldalváltáskor beúszás, görgetésre előtűnő szakaszok (`.rv`), futó szalag, gyűrűk felrajzolódása. `prefers-reduced-motion` mindent kikapcsol; alapállapotban minden látszik.
+## Színek
+A paletta a fekete átlátszósági skálájára épül, fehér alapon (a fehérre számolt tömör értékekkel):
 
-## Irodalom – „Folyóirat”
-| Szerep | Világos | Sötét |
-|---|---|---|
-| Papír | `#f4eee4` | `#14110e` |
-| Szöveg | `#1e1a16` | `#f1e9dd` |
-| Gránát (kiemelés) | `#8b2335` | `#ec9aa5` |
-| Okker / zsálya | `#a8701c` / `#5f6e55` | `#e0ad5a` / `#a9b898` |
-| Mélyszín (sávok) | `#2a1519` | `#241114` |
+| Szerep | Truffle-token | Érték (világos) | Érték (sötét) |
+|---|---|---|---|
+| Háttér | `--color-bg` | `#ffffff` | `#000000` |
+| Elsődleges szöveg | `--color-primary` | `#000000` | `#ffffff` |
+| Másodlagos szöveg | `black-60` | `#666666` | `#999999` |
+| Felület / szürke sáv | `grey-95`, `black-05` | `#f2f2f2` | `#1a1a1a` |
+| Halvány felület | `black-03` | `#f7f7f7` | `#0d0d0d` |
+| Hajszálvonal | `black-10` | `#e6e6e6` | `#262626` |
+| Lista- és táblavonal | `black-30` | `#b3b3b3` | `#4d4d4d` |
+| Elsődleges gomb | `black-80` → hover `black` | `#333333` → `#000000` | `#cccccc` → `#ffffff` |
+| Másodlagos gomb | `black-07` → hover `black-15` | `#ededed` → `#d9d9d9` | `#202020` → `#404040` |
+| Dokk (fejléc) | `button-bg-primary` | `rgba(0,0,0,.8)` + elmosás | `rgba(26,26,26,.86)` |
 
-Címbetű: **Instrument Serif** (nagy, dőlt kiemelésekkel). Olvasószöveg: **Literata**. Felület: **Inter**.
-Jellegzetes elemek: címlap napi memoriter-idézettel, futó szerzőszalag, római számos mai terv, tartalomjegyzék, iniciálé, sötét szerzőkártya.
+Tantárgyi árnyalat (csak felületen és apró jelzésen):
+- **Irodalom**: krém felület `#f2ebe2` (Truffle `brand-cream`), narancs jel `#fc4c02` (Truffle `brand-orange`).
+- **Történelem**: köd/acélkék felület `#e4ebef` (Truffle `brand-fog` és a halványkék termékpanel), palakék jel `#46708a`.
 
-## Történelem – „Archívum”
-| Szerep | Világos | Sötét |
-|---|---|---|
-| Kő | `#ece8df` | `#0c1311` |
-| Szöveg | `#121917` | `#ece6d8` |
-| Múzeumzöld (kiemelés) | `#1d5a4c` | `#7fc8b0` |
-| Borostyán / rozsda | `#c18a2c` / `#93402a` | `#e0ae5c` / `#d27a5f` |
-| Mélyszín (nyitókép) | `#0f1d19` | `#08110e` |
+Visszajelzés-színek (helyes / hibás / figyelmeztetés) csak visszajelzésre.
 
-Címbetű: **Archivo** keskeny (font-stretch 62–70%), verzál. Kiemelés: dőlt Instrument Serif. Dátumok: Geist Mono.
-Jellegzetes elemek: sötét, filmes nyitókép rácsvonalakkal, évszám-szalag, hét korszak tárlatcímkékként, körvonalas évszámok a fejezetek élén, napló-számok.
+## Betűk
+- **Geist** (SIL OFL) – a Truffle ABC Diatype-jának legközelebbi szabad megfelelője; minden felületi és olvasószöveg, 400-as súly (kiemelés 500).
+- **Literata** – kizárólag versek és irodalmi idézetek.
+- Skála: oldalcím 28–36 px / 400 / −0,02em; szakaszcím 18 px (Truffle `body-1`); olvasószöveg 17 px / 1,65; törzs 16 px / 1,5; metaadat 13 px / 1,4 / +0,01em (Truffle `body-3`); gombcímke 12 px nagybetű, +0,07em (Truffle `button-label`).
+
+## Elrendezés
+- Margó 24 px, rácsköz 24 px, legnagyobb szélesség 1440 px; olvasóoszlop 680 px (Truffle `container-text`), általános oldalak 880 px.
+- **Címke | tartalom szakasz** (`.split`): bal oldalt 18 px-es cím és rövid leírás, jobb oldalt hajszálvonalas sorok vagy specifikáció-lista – mint a Truffle „Tech specs” és „FAQ” részei. Váltakozó szürke sáv (`.band`).
+- **Bevezető** (`.intro`): középre zárt, kis cím, tantárgyválasztó szegmentált kapcsoló.
+- **Színpad** (`.stage`): halvány tantárgyi árnyalatú panel, benne a „folytasd” kártya lépés-pöttyökkel.
+- Sarkok: gomb 4 px, panel 8–12 px, kapcsoló kerek.
+
+## Komponensek
+Dokk-fejléc (`.capsule`), teljes képernyős fehér menü, világos áttetsző alsó sáv szegmentált aktív elemmel, `.btn` (elsődleges / másodlagos / ghost), `.rows` / `.row`, `.spec`, `.faq`, `.chapter` (fejezet címke-oszloppal), `.dots`, `.switch`, `.progress` (2 px).
+
+## Mozgás
+Truffle-görbék: `cubic-bezier(.22,1,.36,1)` és `(.16,1,.3,1)`. Rövid beúszás oldalváltáskor, görgetésre előtűnő szakaszok, finom hover-átmenetek, haladássáv-növekedés. `prefers-reduced-motion` mindent kikapcsol; alapállapotban minden látszik.
 
 ## Szabályok
-- Minden szövegpár legalább 4,5:1 kontrasztú (a füsttesztek ellenőrzik).
-- Érintési célpont ≥ 44 px; nincs vízszintes görgetés.
-- Az olvasószöveg legfeljebb ~66–68 karakter széles.
-- Betűk: mind SIL Open Font License, beágyazva (internet nélkül is működik).
+Kontraszt ≥ 4,5:1, érintési célpont ≥ 44 px, nincs vízszintes görgetés – a füsttesztek ellenőrzik.

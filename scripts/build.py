@@ -25,24 +25,17 @@ def jload(name, default=None):
 
 def fonts_css():
     out = []
-    for fam, stem in (('Literata', 'literata'), ('Inter', 'inter')):
-        for style in ('normal', 'italic'):
-            for sub, rng in (('latin', LATIN), ('latin-ext', LATIN_EXT)):
-                f = SRC / 'fonts' / f'{stem}-{sub}-wght-{style}.woff2'
-                b64 = base64.b64encode(f.read_bytes()).decode()
-                out.append(f"@font-face{{font-family:'{fam}';font-style:{style};font-display:swap;font-weight:200 900;"
-                           f"src:url(data:font/woff2;base64,{b64}) format('woff2');unicode-range:{rng}}}")
-    def face(fam, fname, style, weight, rng, extra=''):
+    def face(fam, fname, style, weight, rng):
         f = SRC / 'fonts' / fname
         if f.exists():
             b64 = base64.b64encode(f.read_bytes()).decode()
-            out.append(f"@font-face{{font-family:'{fam}';font-style:{style};font-display:swap;font-weight:{weight};{extra}"
+            out.append(f"@font-face{{font-family:'{fam}';font-style:{style};font-display:swap;font-weight:{weight};"
                        f"src:url(data:font/woff2;base64,{b64}) format('woff2');unicode-range:{rng}}}")
     for sub, rng in (('latin', LATIN), ('latin-ext', LATIN_EXT)):
-        face('Archivo', f'archivo-{sub}-standard-normal.woff2', 'normal', '100 900', rng, 'font-stretch:62% 125%;')
+        face('Geist', f'geist-{sub}-wght-normal.woff2', 'normal', '100 900', rng)
         face('Geist Mono', f'geist-mono-{sub}-wght-normal.woff2', 'normal', '100 900', rng)
         for st in ('normal', 'italic'):
-            face('Instrument Serif', f'instrument-serif-{sub}-400-{st}.woff2', st, '400', rng)
+            face('Literata', f'literata-{sub}-wght-{st}.woff2', st, '200 900', rng)
     return '\n'.join(out)
 
 

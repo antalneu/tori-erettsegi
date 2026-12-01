@@ -16,7 +16,7 @@ Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet n�
 | `src/data/` | leckék, kvízek, ábrák, fogalomtár, idővonal, feladatok és megoldások (JSON) |
 | `src/maps/` | a térképek SVG-ben |
 | `src/img/feladat/` | a hivatalos feladatlapok feladatonkénti kivágásai |
-| `src/fonts/` | Archivo (címek), Instrument Serif (kiemelés), Inter (felület), Geist Mono (dátumok), Literata – SIL Open Font License |
+| `src/fonts/` | Geist (felület és olvasószöveg), Geist Mono, Literata (forrásszövegek) – SIL Open Font License |
 | `pdf/` | a hivatalos feladatlapok és javítási-értékelési útmutatók (Oktatási Hivatal) |
 | `scripts/build.py` | összeállítja az oldalt: `dist/site/` (képek külön fájlban) és `dist/offline/` (egyetlen fájl) |
 | `scripts/validate.py` | adatellenőrzés (lefedettség, évszámok, pontszámok, sémák) |
