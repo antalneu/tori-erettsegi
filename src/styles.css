@@ -986,3 +986,13 @@ body.lesson-mode #step-body{max-width:none}
 body.lesson-mode .standfirst{max-width:none}
 a[hidden],.dr-x[hidden]{display:none!important}
 .dr-home{background:var(--bg-2);margin-bottom:-28px}
+/* egységes ikonok a magyar oldallal */
+.tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border:0;background:none;border-radius:var(--radius-s);color:var(--muted);font:400 .6875rem/1.1 var(--f-sans);letter-spacing:.01em;cursor:pointer;padding:6px 2px 4px;transition:background .25s var(--ease),color .2s}
+.tabbar button .i{width:20px;height:20px}
+.tabbar button[aria-current="page"]{background:var(--seg-on);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+a.cardlink .card h3{display:flex;align-items:center;gap:10px}
+a.cardlink .card h3 .i{width:18px;height:18px;color:var(--ink-2);flex:none}
+.lesson-meta .lm-time{display:inline-flex;align-items:center;gap:6px}
+.lesson-meta .lm-time .i{width:14px;height:14px}
+.notice .nb{display:flex;align-items:center;gap:8px;margin-bottom:4px;font-weight:500}
+.notice .nb .i{width:16px;height:16px;color:var(--ink-2)}

@@ -87,7 +87,8 @@ var SVGP = {
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   chev: '<path d="m9 6 6 6-6 6"/>',
   tick: '<path d="m5.5 12.5 4.2 4.2 8.8-9.4"/>',
-  cross: '<path d="M7 7l10 10M17 7 7 17"/>'
+  cross: '<path d="M7 7l10 10M17 7 7 17"/>',
+  image: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4.5 18 5-5 3.5 3.5 2.5-2.5 4 4"/>'
 };
 function SV(name, cls) { return SVGP[name] ? '<svg class="i' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + SVGP[name] + '</svg>' : ''; }
 function toast(msg) {
@@ -236,6 +237,7 @@ function render() {
   const top = '#/' + name;
   $$('.nav-list a, .topnav a').forEach(a => a.getAttribute('href') === top || (name === '' && a.getAttribute('href') === '#/') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   $$('.tabbar a').forEach(a => { const h = a.getAttribute('href'); (h === top || (name === '' && h === '#/')) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
+  const tm = $('#tab-more'); if (tm) { if (['', 'tananyag', 'gyakorlas', 'erettsegi'].includes(name)) tm.removeAttribute('aria-current'); else tm.setAttribute('aria-current', 'page'); }
   try { todayBar(main); } catch (e) { console.error(e); }
   closeDrawer();
   // fókusz: szűrőváltásnál ugyanaz a mező, különben (az első betöltést kivéve) a tartalom, ha a nézet nem tett fókuszt a saját mezőjére
@@ -363,9 +365,8 @@ const stepDots = (id, cur) => { const st = lessonState(id).steps; return `<ol cl
 const stageCard = (nx, label) => `<div class="stage-card"><span class="label">${esc(label)}</span><a class="stage-t" href="#/tananyag/${nx.l.id}/${STEP_SLUGS[nx.step]}">${esc(nx.l.cim)}</a><p class="stage-m">${esc(tkName(nx.l.temakor))} · ${nx.step + 1}/7 lépés: ${STEP_NAMES[nx.step]} · kb. ${lessonMinutesLeft(nx.l)} perc</p><div class="stage-f">${stepDots(nx.l.id, nx.step)}<a class="btn primary" href="#/tananyag/${nx.l.id}/${STEP_SLUGS[nx.step]}">${lessonState(nx.l.id).steps.length ? 'Folytatás' : 'Megnyitás'}</a></div></div>`;
 const row = (href, k, t, sub, m) => `<li><a class="row" href="${esc(href)}"><span class="row-k">${k}</span><span class="row-t">${t}${sub ? `<small>${sub}</small>` : ''}</span><span class="row-m">${m || ''}<span class="row-a" aria-hidden="true">→</span></span></a></li>`;
 function viewHome(main) {
-  setTitle('Ma');
+  setTitle('Kezdőlap');
   const left = Math.max(0, daysBetween(today(), examDate()));
-  if (!S.settings.onboarded) return onboarding(main);
   const items = buildToday(); const tot = items.reduce((a, i) => a + i.perc, 0);
   const t = todayState(); const nx = nextLessonStep();
   const days = new Set(studyDays()); const wk = []; const d0 = today(); const dow = (d0.getDay() + 6) % 7; d0.setDate(d0.getDate() - dow);
@@ -391,31 +392,13 @@ function viewHome(main) {
   <section class="split wide rv" aria-labelledby="tk-h"><div class="split-l"><h2 id="tk-h">Korszakok</h2><p>${LESSONS.length} lecke hét korszakban, a követelmény minden pontjához.</p><a class="btn" href="#/tananyag">Minden lecke</a></div>
     <div class="split-r"><ol class="rows">${eras.map(e => row(`#/tananyag#tk-${e.tk.id}`, esc(tkYears(e.tk.id)), esc(e.tk.cim), `${e.d}/${e.ls.length} kész · ${e.lab[0]}`, `${Math.round(e.m * 100)}%`)).join('')}</ol></div></section>
   ${upcoming.length ? `<section class="split wide rv" aria-labelledby="up-h"><div class="split-l"><h2 id="up-h">Soron következő</h2><p>Az ajánlott sorrend szerinti következő leckék.</p></div><div class="split-r"><ol class="rows">${upcoming.map(l => row(`#/tananyag/${l.id}`, `kb. ${lessonMinutesLeft(l)} perc`, esc(l.cim), esc(tkName(l.temakor)), '')).join('')}</ol></div></section>` : ''}
-  <section class="split wide rv" aria-labelledby="ql-h"><div class="split-l"><h2 id="ql-h">Gyűjtemény</h2><p>Gyakorlás, vizsgaszimuláció és háttéranyagok.</p></div><div class="split-r"><ol class="rows">${QL.map(([h, tt, sub], i) => row(h, String(i + 1).padStart(2, '0'), tt, esc(sub), '')).join('')}</ol>
-    <p class="small" style="margin-top:18px"><button class="btn small ghost" id="ma-settings">Napi időkeret és nehéz témakör módosítása</button></p></div></section>
+  <section class="split wide rv" aria-labelledby="ql-h"><div class="split-l"><h2 id="ql-h">Gyűjtemény</h2><p>Gyakorlás, vizsgaszimuláció és háttéranyagok.</p></div><div class="split-r"><ol class="rows">${QL.map(([h, tt, sub], i) => row(h, String(i + 1).padStart(2, '0'), tt, esc(sub), '')).join('')}</ol></div></section>
   <section class="split wide rv" aria-labelledby="fq-h"><div class="split-l"><h2 id="fq-h">Gyakori kérdések</h2></div><div class="split-r faq">
-    <details class="box"><summary>Hogyan működik a Mai terv?</summary><div class="inner">Minden nap kapsz egy kb. ${S.settings.dailyMin || 30} perces tervet: egy leckerészt, ismétlőkártyákat és egy hivatalos feladatot. A „Kezdés” gomb végigvezet; minden oldal tetején ott a következő lépés.</div></details>
+    <details class="box"><summary>Hogyan működik a Mai terv?</summary><div class="inner">Minden nap kapsz egy kb. ${S.settings.dailyMin || 30} perces tervet: egy leckerészt, ismétlőkártyákat és egy hivatalos feladatot. A „Kezdés” gomb végigvezet; minden oldal tetején ott a következő lépés. A napi időkeretet a <a href="#/terv">Tanulási terv</a> oldalon módosíthatod.</div></details>
     <details class="box"><summary>Hogyan épül fel egy lecke?</summary><div class="inner">Hét rövid lépés (áttekintés, fogalmak, módszer, kidolgozott példák, gyakori hibák, összefoglalás, önellenőrzés), mindegyik után 1–2 visszakérdezéssel. Amit nem tudtál, azt később újra megkérdezzük.</div></details>
     <details class="box"><summary>Hol tárolódik a haladásom?</summary><div class="inner">Csak ebben a böngészőben. A <a href="#/haladas">Haladás</a> oldalon kóddal mentheted és visszatöltheted.</div></details>
     <details class="box"><summary>Honnan valók a hivatalos feladatok?</summary><div class="inner">Az Oktatási Hivatal legutóbbi hat írásbeli feladatsora, eredeti feladatlapokkal és javítási útmutatókkal; a megoldások saját megfogalmazásúak.</div></details></div></section>`;
   $('#ma-start').onclick = () => { if (t && !t.done && t.idx > 0) location.hash = t.items[t.idx].href; else startToday(items); };
-  $('#ma-settings').onclick = () => { save('settings', Object.assign({}, S.settings, { onboarded: false })); render(); };
-}
-function onboarding(main) {
-  let step = 0; const ans = { dailyMin: S.settings.dailyMin || 30, weakTk: S.settings.weakTk || '' };
-  const draw = () => {
-    const qs = [
-      () => `<h2>Mennyi időd van naponta tanulni?</h2><div class="choice">${[15, 30, 60].map(m => `<button class="opt ${ans.dailyMin === m ? 'right' : ''}" aria-pressed="${ans.dailyMin === m}" data-v="${m}">${m} perc</button>`).join('')}</div><p class="small muted">Ebből állítjuk össze a napi tervet. Bármikor módosíthatod.</p>`,
-      () => `<h2>Melyik témakör a legnehezebb neked?</h2><div class="choice">${D.tematika.temakorok.map(tk => `<button class="opt ${ans.weakTk === tk.id ? 'right' : ''}" aria-pressed="${ans.weakTk === tk.id}" data-v="${tk.id}"><span class="era-dot" style="background:${ERA(tk.id)}"></span>${tk.sorszam}. ${esc(tk.cim)}</button>`).join('')}<button class="opt ${ans.weakTk === '' ? 'right' : ''}" aria-pressed="${ans.weakTk === ''}" data-v="">Nem tudom még</button></div>`,
-      () => `<h2>Így működik</h2><ol class="howto"><li><b>Ma</b>: minden nap kapsz egy kb. ${ans.dailyMin} perces tervet – csak a „Kezdés” gombot kell megnyomnod.</li><li><b>Leckék</b>: rövid lépések, mindegyik után 1–2 visszakérdezéssel. Amit nem tudtál, azt később újra megkérdezzük.</li><li><b>Haladás</b>: témakörönként látod, hol tartasz (Kezdő → Halad → Biztos).</li></ol>`,
-    ];
-    main.innerHTML = `<h1>Szia! Készüljünk az érettségire</h1><p class="lead">Három gyors kérdés, és összeállítjuk a napi tervedet. (${step + 1}/3)</p><div class="card onb">${qs[step]()}</div>
-    <div class="row" style="justify-content:space-between;margin-top:12px">${step > 0 ? '<button class="btn" id="ob-back">← Vissza</button>' : '<span></span>'}<button class="btn primary" id="ob-next">${step < 2 ? 'Tovább →' : 'Kezdjük!'}</button></div>`;
-    $$('.onb .opt', main).forEach(b => b.onclick = () => { if (step === 0) ans.dailyMin = +b.dataset.v; else ans.weakTk = b.dataset.v; draw(); $(`.onb .opt[data-v="${b.dataset.v}"]`, main).focus(); });
-    const back = $('#ob-back', main); if (back) back.onclick = () => { step--; draw(); };
-    $('#ob-next', main).onclick = () => { if (step < 2) { step++; draw(); $('#ob-next', main).focus(); } else { save('settings', Object.assign({}, S.settings, { onboarded: true, dailyMin: ans.dailyMin, weakTk: ans.weakTk })); render(); } };
-  };
-  draw();
 }
 
 /* ============ Tananyag ============ */
@@ -453,10 +436,10 @@ function viewLesson(main, id, stepSlug) {
   const left = lessonMinutesLeft(l);
   document.body.classList.add('lesson-mode');
   main.innerHTML = `
-  <nav class="crumbs" aria-label="Morzsamenü"><a href="#/">Ma</a> › <a href="#/tananyag">Tananyag</a> › <a href="#/tananyag#tk-${l.temakor}">${esc(tk ? tk.sorszam + '. ' + tk.cim : '')}</a></nav>
+  <nav class="crumbs" aria-label="Morzsamenü"><a href="#/">Kezdőlap</a> › <a href="#/tananyag">Tananyag</a> › <a href="#/tananyag#tk-${l.temakor}">${esc(tk ? tk.sorszam + '. ' + tk.cim : '')}</a></nav>
   <p class="kicker"><span>${esc(tk ? tk.sorszam + '. korszak' : '')}</span><span>${esc(tkYears(l.temakor))}</span><span>${l.sorrend}. lecke</span></p>
   <h1 class="lesson-h1">${esc(l.cim)}</h1>${l.rovid ? `<p class="standfirst">${esc(l.rovid)}</p>` : ''}
-  <p class="lesson-meta small"><span class="lm-step">${step + 1}/7 · ${STEP_NAMES[step]}</span><span>${left ? `kb. ${left} perc van hátra` : 'A lecke kész'}</span>${frequent(l) ? '<span class="chip acc">Gyakran jön az érettségin</span>' : ''}</p>
+  <p class="lesson-meta small"><span class="lm-step">${step + 1}/7 · ${STEP_NAMES[step]}</span><span class="lm-time">${SV('clock')}${left ? `kb. ${left} perc van hátra` : 'A lecke kész'}</span>${frequent(l) ? '<span class="chip acc">Gyakran jön az érettségin</span>' : ''}</p>
   <ol class="steps" aria-label="A lecke lépései">${STEP_NAMES.map((n, i) => `<li><a href="#/tananyag/${id}/${STEP_SLUGS[i]}" class="${st.steps.includes(i) ? 'done' : ''}" ${i === step ? 'aria-current="step"' : ''}><span class="n" aria-hidden="true">${st.steps.includes(i) ? SV('tick') : i + 1}</span><span class="lbl">${n}</span>${st.steps.includes(i) ? '<span class="sr-only"> (kész)</span>' : ''}</a></li>`).join('')}</ol>
   <h2 class="sr-only">${step + 1}. lépés: ${STEP_NAMES[step]}</h2>
   <div id="step-body">${body}${abrakHTML(l, step)}</div>
@@ -496,7 +479,7 @@ function lessonTop(l) {
   const quick = (l.osszefoglalas || []).slice(0, 4);
   const ev = (l.evszamok || []).map(e => ({ y: yearOf(e.ev), e })).filter(x => x.y != null).sort((a, b) => a.y - b.y);
   const lx = lessonLexika(l);
-  return `${quick.length ? `<div class="notice ok"><b>Röviden (1 perc)</b>${list(quick)}<a href="#/tananyag/${l.id}/onellenorzes">Tudom már – ugrás az önellenőrzésre →</a></div>` : ''}
+  return `${quick.length ? `<div class="notice ok"><b class="nb">${SV('timer')}Röviden (1 perc)</b>${list(quick)}<a href="#/tananyag/${l.id}/onellenorzes">Tudom már – ugrás az önellenőrzésre →</a></div>` : ''}
   ${ev.length > 1 ? `<div class="tl-strip" role="list" aria-label="A lecke évszámai időrendben">${ev.map(x => `<div class="tls" role="listitem"><span class="tls-y">${esc(x.e.ev)}</span><span class="tls-t small">${inline(x.e.esemeny)}</span></div>`).join('')}</div>` : ''}
   ${Object.keys(lx).length ? `<details class="box must" open><summary>Az érettségin ezt kell tudni</summary><div class="inner">${Object.entries(lx).map(([lab, arr]) => `<p class="small" style="margin:.4em 0"><b>${lab}:</b> ${arr.map(x => `<span class="chip">${esc(x)}</span>`).join(' ')}</p>`).join('')}<p class="small muted">A kerettanterv szerint középszinten számon kérhető elemek, amelyek ebben a leckében szerepelnek.</p></div></details>` : ''}`;
 }
@@ -966,7 +949,7 @@ function viewGyakorlas(main, parts, query) {
     <a class="cardlink" href="#/felmeres"><div class="card"><h3>${SV('target')}Témakör-felmérés</h3><div class="small muted">10 vegyes kérdés egy témakörből – megmutatja, mennyire állsz</div></div></a>
     <a class="cardlink" href="#/proba"><div class="card"><h3>${SV('timer')}Próbaérettségi</h3><div class="small muted">Teljes feladatsor 180 percben, pontozással és témakörönkénti eredménnyel</div></div></a>
   </div>
-  <h2>Feladattípusok</h2><div class="grid">${tip.map(t => `<a class="cardlink" href="#/gyakorlas/${t.id}"><div class="card"><h3>${esc(t.cim)}</h3><div class="small muted">${esc(t.rovid || '')}</div>${(() => { const n = officialOfType(t).length; return n ? `<div class="small" style="margin-top:6px">${n} hivatalos feladat ehhez a típushoz</div>` : ''; })()}</div></a>`).join('')}</div>
+  <h2>Feladattípusok</h2><div class="grid">${tip.map(t => `<a class="cardlink" href="#/gyakorlas/${t.id}"><div class="card"><h3>${SV({ forras: 'file', terkep: 'map', tablazat: 'chart', kep: 'image', rovid: 'type', kifejtos: 'pencil' }[t.id] || 'exam')}${esc(t.cim)}</h3><div class="small muted">${esc(t.rovid || '')}</div>${(() => { const n = officialOfType(t).length; return n ? `<div class="small" style="margin-top:6px">${n} hivatalos feladat ehhez a típushoz</div>` : ''; })()}</div></a>`).join('')}</div>
   <h2>Ismétlés</h2><div class="grid">
     <a class="cardlink" href="#/gyakorlas/kartyak"><div class="card"><h3>${SV('layers')}Kártyaismétlés (Leitner)</h3><div class="small muted">Fogalmak, személyek, évszámok – ${dueCards().length} esedékes</div></div></a>
     <a class="cardlink" href="#/gyakorlas/evszam"><div class="card"><h3>${SV('cal')}Évszám-gyakorló</h3><div class="small muted">Eseményhez évszám és fordítva</div></div></a>
@@ -1610,6 +1593,7 @@ function viewKereses(main, parts, query) {
 function openDrawer() { const d = $('#drawer'); d.classList.add('open'); $('#menu-btn').setAttribute('aria-expanded', 'true'); const f = $('a', d); if (f) f.focus(); }
 function closeDrawer() { const d = $('#drawer'); if (!d.classList.contains('open')) return; d.classList.remove('open'); $('#menu-btn').setAttribute('aria-expanded', 'false'); }
 $('#menu-btn').onclick = openDrawer;
+if ($('#tab-more')) $('#tab-more').onclick = openDrawer;
 $('#drawer .scrim').onclick = () => { closeDrawer(); $('#menu-btn').focus(); };
 $('.skip').onclick = (e) => { e.preventDefault(); $('#main').focus(); };
 $('#drawer-close').onclick = () => { closeDrawer(); $('#menu-btn').focus(); };

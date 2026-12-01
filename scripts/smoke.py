@@ -188,10 +188,12 @@ def main():
         q = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.quick')||'{}')"); tk = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.tasks')||'{}')")
         if q.get('vilaghaboruk-trianon#g1') != 'ok' or 'vilaghaboruk-trianon:0' in q: fail(f'migráció: gyors kérdés kulcsa nem állt át ({q})')
         if not (tk.get('vilaghaboruk-trianon#f3') or {}).get('solved'): fail(f'migráció: saját feladat kulcsa nem állt át ({tk})')
-        # bevezető → Ma → napi terv
-        page.evaluate("localStorage.clear()"); page.reload(); page.wait_for_selector('.onb')
-        page.click('.onb .opt[data-v="15"]'); page.click('#ob-next'); page.click('#ob-next'); page.click('#ob-next'); page.wait_for_selector('#ma-start')
-        if page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.settings')).dailyMin") != 15: fail('bevezető: a napi időkeret nem mentődött')
+        # első látogatás: nincs kérdéssor, a kezdőlap rögtön a mai tervvel nyílik; a napi időkeret a Tanulási terv oldalon állítható
+        page.evaluate("localStorage.clear()"); page.reload(); page.wait_for_selector('#ma-start')
+        if page.query_selector('.onb'): fail('kezdőlap: kérdéssor jelent meg (nem kellene)')
+        page.evaluate("location.hash = '#/terv'"); page.wait_for_selector('[data-min="15"]'); page.click('[data-min="15"]'); page.wait_for_timeout(100)
+        if (page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.settings') || '{}')") or {}).get('dailyMin') != 15: fail('tanulási terv: a napi időkeret nem mentődött')
+        page.evaluate("location.hash = '#/'"); page.wait_for_selector('#ma-start')
         page.click('#ma-start'); page.wait_for_selector('#today-next')
         if '#/tananyag/' not in page.url: fail('napi terv: a Kezdés nem a leckére vitt')
         page.click('#today-next'); page.wait_for_timeout(200)
