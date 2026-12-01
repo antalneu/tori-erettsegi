@@ -1278,6 +1278,154 @@ main:has(.lx){max-width:1080px}
 .dots li{width:5px;height:5px}
 .dots li.cur{width:14px;height:5px}
 .stage-f .dots{flex:0 1 auto}
+
+/* =====================================================================
+   PALETTA – a Truffle márkaszínei (krém #f2ebe2, köd #e9ebed, narancs
+   #fc4c02, meleg fekete #262420) és termékfotóinak tónusai (homok, dió,
+   mályva, acél, égkék, rózsa). Minden szín jelentést hordoz, mindkét
+   tantárgyban ugyanazt:
+   narancs = érettségin ez kell / kulcsévszám / haladás · homok = jegyezd meg
+   mályva = felidézés, önellenőrzés, idézet · égkék = tipp · rózsa = hiba
+   acél = kapcsolódás, következmény · meleg fekete = gomb, kiemelt korszak
+   ===================================================================== */
+:root{
+  --p-ink:#262420; --p-orange:#fc4c02; --p-orange-ink:#a63300; --p-cream:#f2ebe2;
+  --p-sand:#e8dccb; --p-sand-soft:#f5eee4; --p-walnut:#5b4136;
+  --p-fog:#e9ebed; --p-steel-soft:#e7eef1; --p-steel:#3e5a68; --p-steel-line:#abbec4;
+  --p-sky-soft:#e6f4f8; --p-sky:#2b6a7b; --p-sky-line:#98d7e7;
+  --p-lilac-soft:#f1ecf4; --p-mauve:#6d5776; --p-mauve-line:#bdaec0;
+  --p-blush:#faeff1; --p-rose:#9b3b55; --p-rose-line:#e8cad8;
+}
+:root[data-theme="dark"]{
+  --p-ink:#f2ebe2; --p-orange:#ff6a2b; --p-orange-ink:#ff9a6b; --p-cream:#1f1b16;
+  --p-sand:#3a3026; --p-sand-soft:#1d1914; --p-walnut:#dcc3a6;
+  --p-fog:#16191b; --p-steel-soft:#121a1e; --p-steel:#a9c3d1; --p-steel-line:#4d6570;
+  --p-sky-soft:#0e1f25; --p-sky:#8fd3e3; --p-sky-line:#2f6b7a;
+  --p-lilac-soft:#1c1720; --p-mauve:#cdb8d6; --p-mauve-line:#5c4d63;
+  --p-blush:#25161a; --p-rose:#f0a3b8; --p-rose-line:#6b3746;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --p-ink:#f2ebe2; --p-orange:#ff6a2b; --p-orange-ink:#ff9a6b; --p-cream:#1f1b16;
+  --p-sand:#3a3026; --p-sand-soft:#1d1914; --p-walnut:#dcc3a6;
+  --p-fog:#16191b; --p-steel-soft:#121a1e; --p-steel:#a9c3d1; --p-steel-line:#4d6570;
+  --p-sky-soft:#0e1f25; --p-sky:#8fd3e3; --p-sky-line:#2f6b7a;
+  --p-lilac-soft:#1c1720; --p-mauve:#cdb8d6; --p-mauve-line:#5c4d63;
+  --p-blush:#25161a; --p-rose:#f0a3b8; --p-rose-line:#6b3746;
+}}
+/* gomb: meleg fekete (világos módban) */
+:root:not([data-theme="dark"]){--btn:#262420}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--btn:#cccccc}}
+
+/* kiemelések – irodalom (callout) és történelem (notice, box) ugyanazzal a jelentéssel */
+.callout.erettsegi,.box.must{background:var(--p-cream);border-color:transparent}
+.callout.erettsegi .ci,.callout.erettsegi .ct small{color:var(--p-orange-ink)}
+.box.must>summary{color:var(--p-orange-ink)}
+.callout.jegyezd{background:var(--p-sand-soft)}
+.callout.jegyezd .ci,.callout.jegyezd .ct small{color:var(--p-walnut)}
+.callout.tipp,.notice.tip{background:var(--p-sky-soft);border-color:transparent}
+.callout.tipp .ci,.callout.tipp .ct small,.notice.tip .nb{color:var(--p-sky)}
+.callout.hiba{background:var(--p-blush);border-color:transparent}
+.callout.hiba .ci,.callout.hiba .ct small{color:var(--p-rose)}
+.callout.kapcsolodik{background:var(--p-steel-soft);border-color:transparent}
+.callout.kapcsolodik .ci,.callout.kapcsolodik .ct small{color:var(--p-steel)}
+.callout.memoriter{border-left-color:var(--p-mauve-line)}
+.callout.memoriter .ct small{color:var(--p-mauve)}
+/* felidézés és önellenőrzés: mályva */
+.sq,.quiz-sec{background:var(--p-lilac-soft);border-color:transparent}
+.sq h3,.quiz-sec>h3,.quiz-sec>h2{color:var(--ink)}
+.lx-rc{background:var(--p-lilac-soft)}
+.lx-rc .lx-lbl{color:var(--p-mauve)}
+.lx-rc.open{background:var(--card);border-color:var(--p-mauve-line)}
+/* ok → következmény */
+.lx-c{background:var(--p-sand-soft)}
+.lx-c .lx-lbl{color:var(--p-walnut)}
+.lx-e{border-color:var(--p-steel-line)}
+.lx-e .lx-lbl{color:var(--p-steel)}
+.lx-ar::before{background:var(--p-walnut)}
+.lx-ar::after{border-color:var(--p-walnut)}
+.lx-long{background:var(--p-steel-soft);border-left-color:var(--p-steel)}
+.lx-long li::before{color:var(--p-steel)}
+/* kulcsadat, haladás, kiemelt korszak */
+.lx-tl li.key::before,.lx-axis .dot.key{background:var(--p-orange);border-color:var(--p-orange);fill:var(--p-orange);stroke:var(--p-orange)}
+.lx-bar>span{background:var(--p-orange)}
+.lx-era li.on{background:var(--p-ink);color:var(--bg)}
+.lx-era li.on::after{background:var(--p-orange)}
+.lx-take li::before{color:var(--p-orange-ink)}
+.lx-ml a[aria-current="true"] .lx-n{color:var(--p-orange-ink)}
+.lx-phase{border-top-color:var(--p-ink)}
+/* művek, motívumok, összevetés */
+.lx-chips li{background:var(--p-fog)}
+.lx-chips.big li{background:var(--p-cream)}
+.lx-work{border-color:var(--line)}
+.lx-work .lx-lbl{color:var(--p-mauve)}
+.lx-leads>li{background:var(--p-sand-soft)}
+.lx-leads.rows>li{background:none}
+.lx-cmp>div:first-child{background:var(--p-cream)}
+.lx-cmp>div:last-child{background:var(--p-steel-soft);border-color:transparent}
+.lx-life .lx-lt i{background:var(--p-walnut)}
+.lx-life .lx-lt i.q{background:var(--p-sand)}
+
+/* --- szereplők és kapcsolataik (irodalom) --- */
+.lx-pick{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.lx-pk{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:.875rem;cursor:pointer;transition:background .2s,border-color .2s}
+.lx-pk:hover{border-color:var(--lx-line2)}
+.lx-pk[aria-pressed="true"]{background:var(--p-ink);border-color:var(--p-ink);color:var(--bg)}
+.lx-net{margin:6px 0 0;padding:18px 18px 16px;border:1px solid var(--line);border-radius:var(--lx-r);background:var(--card)}
+.lx-net[hidden]{display:none}
+.lx-net figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 6px}
+.lx-net figcaption b{font-weight:400;font-size:1.125rem;letter-spacing:-.02em}
+.lx-net figcaption b a{color:var(--ink)}
+.lx-net figcaption span{font-size:.8125rem;color:var(--muted)}
+.lx-net svg{display:block;width:100%;height:auto;overflow:visible}
+.lx-net .nt-m{display:none}
+@media (max-width:560px){.lx-net .nt-d{display:none}.lx-net .nt-m{display:block}.lx-net{padding:14px 12px}}
+.lx-net line,.lx-legend line,.lx-rel line{stroke-width:1.8;fill:none}
+.e-csalad{stroke:var(--p-walnut)}
+.e-szerelem{stroke:var(--p-rose)}
+.e-konfliktus{stroke:var(--p-orange);stroke-dasharray:6 4}
+.e-szovetseg{stroke:var(--p-steel)}
+.e-hatalom{stroke:var(--p-mauve);stroke-dasharray:1.5 3.5;stroke-linecap:round}
+.e-egyeb{stroke:var(--lx-line2)}
+.lx-net .nd rect{fill:var(--p-sand-soft);stroke:var(--p-sand)}
+.lx-net .nd text{font:500 12px var(--lx-sans);fill:var(--ink)}
+.lx-net .nd.hero rect{fill:var(--p-ink);stroke:var(--p-ink)}
+.lx-net .nd.hero text{fill:var(--bg)}
+.lx-net .el{font:400 10.5px var(--lx-sans);fill:var(--lx-ink2);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.lx-legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0 0;padding:0;font-size:.75rem;color:var(--muted)}
+.lx-legend li{display:inline-flex;align-items:center;gap:6px}
+.lx-legend svg{width:28px;height:8px}
+.lx-net-b{display:grid;grid-template-columns:1fr;gap:6px 24px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+@media (min-width:700px){.lx-net-b{grid-template-columns:1fr 1fr}}
+.lx-cast{margin:4px 0 0}
+.lx-cast>div{padding:6px 0;border-bottom:1px solid var(--line);font-size:.875rem;line-height:1.4}
+.lx-cast dt{color:var(--ink)}
+.lx-cast dd{margin:0;color:var(--muted)}
+.lx-cast>div.hero dt{font-weight:500}
+.lx-rel{list-style:none;margin:4px 0 0;padding:0}
+.lx-rel li{display:grid;grid-template-columns:20px 1fr;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);font-size:.875rem;line-height:1.45;color:var(--lx-ink2)}
+.lx-rel li svg{width:20px;height:8px}
+.lx-rel b{font-weight:500;color:var(--ink)}
+
+/* --- szerkezet ábrán (mű) --- */
+.lx-sfp{display:block;font-size:.8125rem;color:var(--muted);margin:0 0 6px}
+.lx-sflow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:stretch;gap:6px 22px}
+.lx-sflow li{position:relative;display:flex;gap:8px;align-items:flex-start;padding:8px 12px;border-radius:var(--lx-rs);background:var(--p-steel-soft);font-size:.875rem;line-height:1.4;color:var(--ink);max-width:100%}
+.lx-sflow li .n{flex:none;font-family:var(--lx-mono);font-size:.6875rem;color:var(--p-steel);padding-top:2px}
+.lx-sflow li+li::before{content:"→";position:absolute;left:-17px;top:50%;transform:translateY(-50%);color:var(--p-steel);font-size:.875rem}
+
+/* --- vers mellett: elemzési vázlat --- */
+.lx-pa{margin:16px 0 4px;padding:16px 18px;border-radius:var(--lx-r);background:var(--p-sand-soft)}
+.lx-pa>.lx-lbl:first-child{color:var(--p-walnut)}
+.lx-pa dl{margin:6px 0 0}
+.lx-pa dl>div{display:grid;grid-template-columns:6.5rem 1fr;gap:4px 14px;padding:7px 0;border-bottom:1px solid var(--p-sand);font-size:.9063rem;line-height:1.5}
+.lx-pa dt{color:var(--muted);font-size:.8125rem;padding-top:2px}
+.lx-pa dd{margin:0;color:var(--ink)}
+.lx-pa .lx-sflow li{background:var(--card)}
+@media (max-width:520px){.lx-pa dl>div{grid-template-columns:1fr;gap:0}}
+@media print{.lx-pick{display:none!important}.lx-net[hidden]{display:block!important}.lx-net .nt-m{display:none!important}.lx-net .nt-d{display:block!important}}
+
+/* gyakorlás (aktív ismétlés) csempéi: mályva ikon mindkét oldalon */
+.tile strong .i,a.cardlink .card h3 .i{color:var(--p-mauve)}
 /* LX-END */
 /* nyomtatás: a fogalom-gomb szövege maradjon a mondatban (a többi gomb rejtve) */
 @media print{button.gl{display:inline!important;border:0}.site-foot{display:none!important}}

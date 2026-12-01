@@ -72,6 +72,16 @@ Komponensek:
 - **Szereplők és művek:** `.lx-people`, `.lx-works`/`.lx-work`, `.lx-wt`, `.lx-themes`.
 - **Szövegszerkezet:** `.lx-leads`, `.lx-steps`, `.lx-defs`, `.lx-box`, `.lx-end`.
 
+## Paletta (Truffle márka- és termékszínek)
+A truffle.net/at stíluslapjának márkaszínei: krém `#f2ebe2`, köd `#e9ebed`, narancs `#fc4c02`, meleg fekete `#262420`. A termékfotók tónusai: homok, dió, mályva, acél, égkék és rózsa. Minden szín jelentést hordoz, mindkét tantárgyban ugyanazt (a `--p-*` tokenek a közös LX-blokkban vannak, világos és sötét változattal):
+- **narancs:** érettségin ez kell, kulcsévszám, haladássáv, aktuális fejezet;
+- **homok, dió:** jegyezd meg, okok, elemzési vázlat, szereplők csomópontjai;
+- **mályva:** felidézés, önellenőrzés, idézet, gyakorlás;
+- **égkék:** tipp;
+- **rózsa:** gyakori hiba, valamint szerelem a kapcsolati ábrán;
+- **acél:** következmény, kapcsolódás, szerkezeti lépések;
+- **meleg fekete:** elsődleges gomb, kiemelt korszak, a főhős csomópontja.
+
 ## Mozgás
 Truffle-görbék: `cubic-bezier(.22,1,.36,1)` és `(.16,1,.3,1)`. Rövid beúszás oldalváltáskor, görgetésre előtűnő szakaszok, finom hover-átmenetek, haladássáv-növekedés. `prefers-reduced-motion` mindent kikapcsol; alapállapotban minden látszik.
 

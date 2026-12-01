@@ -788,9 +788,9 @@ function glossify(root) {
       used.add(ent.t); count++; changed = true;
       const start = m.index + m[1].length;
       frag.appendChild(document.createTextNode(txt.slice(last, start)));
-      const b = document.createElement('button'); b.type = 'button'; b.className = 'gl'; b.textContent = word; b.setAttribute('aria-expanded', 'false');
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'gl'; const tl = isAbbr ? '' : tail; b.textContent = word + tl; b.setAttribute('aria-expanded', 'false');
       b.dataset.d = ent.d; if (ent.href) b.dataset.h = ent.href;
-      frag.appendChild(b); last = start + word.length;
+      frag.appendChild(b); last = start + word.length + tl.length;
     }
     if (changed) { frag.appendChild(document.createTextNode(txt.slice(last))); n.parentNode.replaceChild(frag, n); }
   }
