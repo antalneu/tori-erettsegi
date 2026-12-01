@@ -984,3 +984,5 @@ main>.lead,main>.steps,main>.table-wrap,main>.card,main>.notice{max-width:880px}
 body.lesson-mode main>*:not(.wide){max-width:var(--text)!important}
 body.lesson-mode #step-body{max-width:none}
 body.lesson-mode .standfirst{max-width:none}
+a[hidden],.dr-x[hidden]{display:none!important}
+.dr-home{background:var(--bg-2);margin-bottom:-28px}

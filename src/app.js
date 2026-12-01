@@ -347,9 +347,18 @@ function todayBar(main) {
 /* ============ Ma (kezdőlap) ============ */
 function greet() { const hr = new Date().getHours(); return hr >= 5 && hr < 10 ? 'Jó reggelt' : hr >= 10 && hr < 18 ? 'Szép napot' : hr >= 18 && hr < 23 ? 'Jó estét' : 'Szia'; }
 const tkYears = (tkId) => { const yrs = (D.idovonal || []).filter(e => e.temakor === tkId && e.kulcs).map(e => e.ev); return yrs.length ? fmtY(Math.min(...yrs)) + '–' + fmtY(Math.max(...yrs)) : ''; };
-const SIBLING = { url: 'https://claude.ai/artifact/S4AbdkHpxUq9HyJiTwNy1j', title: 'Irodalom' };
+/* Közös oldal (mindkét tantárgy egy címen): a build window.__SITE__-ot ad át; önállóan a másik tantárgy külön linken van */
+const SITE = (window.__SITE__ && typeof window.__SITE__ === 'object') ? window.__SITE__ : null;
+const SIBLING = { url: SITE && SITE.sibling ? SITE.sibling : 'https://claude.ai/artifact/S4AbdkHpxUq9HyJiTwNy1j', title: 'Irodalom', attrs: SITE ? '' : ' target="_blank" rel="noopener"' };
+if (SITE) {
+  $$('a[data-sib]').forEach(a => { a.setAttribute('href', SIBLING.url); a.removeAttribute('target'); a.removeAttribute('rel'); a.innerHTML = a.innerHTML.replace(' ↗', ''); });
+  if (SITE.home) {
+    const b = $('.topbar .brand'); if (b) { b.setAttribute('href', SITE.home); b.setAttribute('aria-label', 'érettségi – minden tantárgy'); }
+    $$('[data-home]').forEach(el => { el.hidden = false; el.setAttribute('href', SITE.home); });
+  }
+}
 function eraStats(tk) { const ls = LESSONS.filter(l => l.temakor === tk.id); const d = ls.filter(l => lessonDone(l.id)).length; const m = tkMastery(tk.id); const started = ls.some(l => lessonState(l.id).steps.length); return { ls, d, m, started, lab: masteryLabel(m, started) }; }
-const subjectSwitch = () => `<nav class="switch" aria-label="Tantárgy"><a href="${SIBLING.url}" target="_blank" rel="noopener"><i class="sd alt" aria-hidden="true"></i>Irodalom</a><span aria-current="page"><i class="sd" aria-hidden="true"></i>Történelem</span></nav>`;
+const subjectSwitch = () => `<nav class="switch" aria-label="Tantárgy"><a href="${SIBLING.url}"${SIBLING.attrs}><i class="sd alt" aria-hidden="true"></i>Irodalom</a><span aria-current="page"><i class="sd" aria-hidden="true"></i>Történelem</span></nav>`;
 const stepDots = (id, cur) => { const st = lessonState(id).steps; return `<ol class="dots" aria-label="${st.length} / 7 lépés kész">${STEP_NAMES.map((n, i) => `<li class="${i === cur ? 'cur' : st.includes(i) ? 'on' : ''}" title="${esc(n)}"></li>`).join('')}</ol>`; };
 const stageCard = (nx, label) => `<div class="stage-card"><span class="label">${esc(label)}</span><a class="stage-t" href="#/tananyag/${nx.l.id}/${STEP_SLUGS[nx.step]}">${esc(nx.l.cim)}</a><p class="stage-m">${esc(tkName(nx.l.temakor))} · ${nx.step + 1}/7 lépés: ${STEP_NAMES[nx.step]} · kb. ${lessonMinutesLeft(nx.l)} perc</p><div class="stage-f">${stepDots(nx.l.id, nx.step)}<a class="btn primary" href="#/tananyag/${nx.l.id}/${STEP_SLUGS[nx.step]}">${lessonState(nx.l.id).steps.length ? 'Folytatás' : 'Megnyitás'}</a></div></div>`;
 const row = (href, k, t, sub, m) => `<li><a class="row" href="${esc(href)}"><span class="row-k">${k}</span><span class="row-t">${t}${sub ? `<small>${sub}</small>` : ''}</span><span class="row-m">${m || ''}<span class="row-a" aria-hidden="true">→</span></span></a></li>`;

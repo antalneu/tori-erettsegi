@@ -35,6 +35,10 @@ A térképek újrarajzolásához (`python3 scripts/maps/specs.py [térkép-id]`)
 valamint a Natural Earth GeoJSON-fájljai kellenek a `/home/claude/ne` mappában
 (forrás: https://github.com/nvkelso/natural-earth-vector, `geojson/` mappa).
 
+## Közös oldal
+
+A magyar tanulóoldallal közös, egy címen elérhető változatot a magyar tároló `scripts/build-combined.mjs` szkriptje állítja össze ennek a tárolónak a `dist/site` mappájából (ilyenkor a tantárgyváltó ugyanazon a címen a magyar oldalra visz).
+
 ## Források és jogok
 
 - A hivatalos feladatlapok és útmutatók az Oktatási Hivatal nyilvános dokumentumai, változatlan formában, hivatkozással.
