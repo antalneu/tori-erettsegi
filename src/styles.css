@@ -1028,7 +1028,7 @@ main:has(.lx){max-width:1080px}
 .lx-pl b{font-weight:500;color:var(--ink)}
 
 /* --- fejezettérkép --- */
-.lx-map{position:sticky;top:var(--top);z-index:30;margin:22px -20px 0;padding:0 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.lx-map{position:sticky;top:calc(var(--top) - 12px);z-index:30;margin:22px -20px 0;padding:0 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
 .lx-mt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:0;border:0;background:none;color:var(--ink);font:inherit;font-size:.9375rem;text-align:left;cursor:pointer}
 .lx-mt-n{font-family:var(--lx-mono);font-size:.75rem;color:var(--muted);flex:none;min-width:22px}
 .lx-mt-t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1113,8 +1113,8 @@ main:has(.lx){max-width:1080px}
 .lx-axis figcaption{font-size:.8125rem;color:var(--muted);margin-top:4px}
 
 /* --- hol vagyunk a korszakok sorában? --- */
-.lx-era{list-style:none;margin:6px 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:4px}
-.lx-era li{position:relative;padding:12px 10px 10px;background:var(--lx-bg2);border-radius:var(--r-s);font-size:.75rem;line-height:1.3;color:var(--muted);min-height:58px}
+.lx-era{list-style:none;margin:6px 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:4px}
+.lx-era li{position:relative;padding:12px 10px 10px;background:var(--lx-bg2);border-radius:var(--r-s);font-size:.75rem;line-height:1.3;color:var(--muted);min-height:58px;overflow-wrap:normal;word-break:normal;-webkit-hyphens:auto;hyphens:auto}
 .lx-era li b{display:block;font-family:var(--lx-mono);font-weight:400;font-size:.6875rem;margin-bottom:3px}
 .lx-era li a{color:inherit}
 .lx-era li.on{background:var(--ink);color:var(--bg)}
@@ -1122,7 +1122,7 @@ main:has(.lx){max-width:1080px}
 .lx-era li.on::after{content:"";position:absolute;left:10px;top:6px;width:14px;height:2px;background:var(--mark)}
 @media (max-width:639px){.lx-era{grid-template-columns:repeat(3,minmax(0,1fr))}.lx-era li.far{display:none}.lx-era li{min-height:0}}
 .lx-era-n{font-size:.75rem;color:var(--muted);margin:-10px 0 18px}
-@media (min-width:640px){.lx-era-n{display:none}}
+@media (min-width:640px){.lx-era-n{display:none}.lx-era.fit{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
 
 /* --- ok → következmény --- */
 .lx-flow{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
@@ -1267,10 +1267,17 @@ main:has(.lx){max-width:1080px}
   .lx-main{grid-column:2;grid-row:2}
   .lxc{scroll-margin-top:8px}
 }
-@media print{.lx-map,.lx-prog{display:none!important}.lx{display:block}.lxc{break-inside:auto}.lx-rc-b[hidden]{display:block!important}}
+@media print{.lx-map,.lx-prog,.lx-head .lstat,.endnav .lstat,.lx-print{display:none!important}.lx{display:block}.lxc{break-inside:auto}.lx-rc-b[hidden]{display:block!important}}
 @media (prefers-reduced-motion:reduce){.lx-bar>span,.lx-rc,.lx-ck{transition:none}}
 .lx-tlh{margin:26px 0 0}
 .lx-cprose{margin:18px 0 0}
 .lx-cprose p>strong:first-child{font-weight:500}
 .lx-tl-y.nm{font-family:var(--lx-sans);font-size:.875rem}
+.lx-axis .dot.sm{stroke-width:1.2}
+.dots{flex-wrap:wrap;gap:4px;min-width:0;align-items:center}
+.dots li{width:5px;height:5px}
+.dots li.cur{width:14px;height:5px}
+.stage-f .dots{flex:0 1 auto}
 /* LX-END */
+/* nyomtatás: a fogalom-gomb szövege maradjon a mondatban (a többi gomb rejtve) */
+@media print{button.gl{display:inline!important;border:0}.site-foot{display:none!important}}
