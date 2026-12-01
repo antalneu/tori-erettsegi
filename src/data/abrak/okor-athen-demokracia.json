@@ -1,0 +1,52 @@
+{
+  "lecke": "okor-athen-demokracia",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Ki dönt Athénban? Az államszervezet a virágkorban",
+      "lepes": 1,
+      "magyarazat": "A hatalom forrása a polgárok közössége: a népgyűlésen személyesen döntenek. A tisztségek többségét sorsolták, csak a hadvezéreket választották.",
+      "kerdes": "Miért éppen a sztratégosz lett a legbefolyásosabb tisztség, és miért nem sorsolták?",
+      "forras": "OH-TOR09TB, 17–20. o. (PDF-oldal)",
+      "szintek": [
+        {
+          "elemek": [
+            { "nev": "Athéni férfi polgárok", "leiras": "csak ők gyakorolhatnak politikai jogot; nők, idegenek, rabszolgák kimaradnak" }
+          ]
+        },
+        {
+          "elemek": [
+            { "nev": "Népgyűlés (ekklészia)", "leiras": "törvényt hoz, dönt háborúról és békéről, cserépszavazást tart", "kiemel": true }
+          ]
+        },
+        {
+          "elemek": [
+            { "nev": "Ötszázak tanácsa (bulé)", "leiras": "phülénként 50 sorsolt tag; intézi a folyó ügyeket, előkészíti a döntéseket" },
+            { "nev": "Sztratégoszok (10 fő)", "leiras": "választott hadvezérek, újraválaszthatók – ők Athén tényleges vezetői" },
+            { "nev": "Esküdtbíróság", "leiras": "sorsolt polgárok ítélkeznek; Periklész korától napidíjat kapnak" }
+          ]
+        }
+      ],
+      "kotok": [
+        { "felirat": "személyesen részt vesznek, szavaznak", "irany": "le" },
+        { "felirat": "sorsolással vagy választással töltik be, ellenőrzik", "irany": "le" }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "Az arisztokráciától a demokráciáig – Athén útja",
+      "lepes": 1,
+      "magyarazat": "Minden lépés szélesebb körnek adott beleszólást: előbb a vagyon váltotta fel a származást, majd a lakóhely szerinti beosztás minden polgárt egyenlővé tett.",
+      "kerdes": "Melyik lépés törte meg végleg az arisztokrata nemzetségek hatalmát, és hogyan?",
+      "forras": "OH-TOR09TB, 16–20. o. (PDF-oldal)",
+      "lepesek": [
+        { "ev": "Kr. e. 594", "nev": "Szolón reformjai", "leiras": "eltörli az adósrabszolgaságot; a politikai jogok a vagyonhoz igazodnak" },
+        { "ev": "Kr. e. 6. sz. közepe", "nev": "Peiszisztratosz zsarnoksága", "leiras": "fegyverrel szerzett egyeduralom, a szegényebb rétegekre támaszkodik" },
+        { "ev": "Kr. e. 508", "nev": "Kleiszthenész reformjai", "leiras": "területi alapú phülék, ötszázak tanácsa, cserépszavazás – a demokrácia kezdete" },
+        { "ev": "Kr. e. 5. sz. közepe", "nev": "Periklész kora – a virágkor", "leiras": "napidíj, hogy a szegények is részt vehessenek a közéletben" }
+      ]
+    }
+  ]
+}

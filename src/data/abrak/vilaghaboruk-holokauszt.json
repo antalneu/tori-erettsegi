@@ -1,0 +1,37 @@
+{
+  "lecke": "vilaghaboruk-holokauszt",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "A három magyar zsidótörvény",
+      "lepes": 2,
+      "magyarazat": "A törvények egyre szigorodtak: a vallási alapú megkülönböztetést faji alapú váltotta fel, és a korlátozások a gazdasági élettől a magánéletig terjedtek.",
+      "kerdes": "Miért jelentett minőségi változást, hogy a második törvény már faji alapon határozta meg, ki számít zsidónak?",
+      "forras": "OH-TOR11TB, 205., 243–244. o. (PDF-oldal)",
+      "oszlopok": ["Első (1938)", "Második (1939)", "Harmadik (1941)"],
+      "sorok": [
+        {"szempont": "Ki számít zsidónak?", "ertekek": ["az izraelita vallásúak (vallási alap)", "akinek két nagyszülője izraelita vallású (faji alap)", "faji alapon minősítettek"]},
+        {"szempont": "Fő korlátozás", "ertekek": ["értelmiségi pályákon legfeljebb 20%", "értelmiségi pályákon 6%-ra csökkenti az arányt", "megtiltja a zsidók és nem zsidók házasságát"]},
+        {"szempont": "Háttér", "ertekek": ["német befolyás, erősödő antiszemitizmus; Imrédy idején fogadták el", "Imrédy készítette elő, Teleki fogadtatta el", "a németek és a nyilasok követelésére"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "adat",
+      "cim": "Izraelita vallásúak Magyarországon 1941-ben, területenként",
+      "lepes": 1,
+      "magyarazat": "A visszacsatolt területekkel együtt több mint 725 ezer izraelita vallású élt az országban; a faji törvények ennél is több embert minősítettek zsidónak.",
+      "kerdes": "Hogyan változtatták meg a területi revíziók a magyarországi zsidóság létszámát?",
+      "forras": "OH-TOR11TB, 245. o. (PDF-oldal)",
+      "egyseg": "fő",
+      "adatok": [
+        {"nev": "Trianoni Magyarország", "ertek": 400980},
+        {"nev": "Észak-Erdély", "ertek": 151125},
+        {"nev": "Kárpátalja", "ertek": 80960},
+        {"nev": "Felvidék", "ertek": 77700},
+        {"nev": "Délvidék", "ertek": 14242}
+      ]
+    }
+  ]
+}

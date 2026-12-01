@@ -1,0 +1,22 @@
+{
+  "lecke": "kozepkor-epiteszeti-stilusok",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Román, gótikus vagy reneszánsz? Így ismerd fel!",
+      "lepes": 3,
+      "magyarazat": "Először az íveket nézd meg: félköríves, csúcsíves vagy kupolás? Utána a falakat és az ablakokat. Két biztos ismertetőjegy már elég a döntéshez.",
+      "kerdes": "Miért tudtak a gótikus templomokon sokkal nagyobb ablakokat nyitni, mint a románokon?",
+      "forras": "OH-TOR09TB, 97–98., 115. o. (PDF-oldal)",
+      "oszlopok": ["Román", "Gótikus", "Reneszánsz"],
+      "sorok": [
+        { "szempont": "Mikor?", "ertekek": ["11–12. század", "a román után, a középkor végéig", "a középkor végén indul Itáliából"] },
+        { "szempont": "Ív, boltozat", "ertekek": ["félköríves dongaboltozat", "csúcsíves boltozat", "kupola"] },
+        { "szempont": "Falak", "ertekek": ["vaskos falak hordják a terhet", "a terhet pillérek és támpillérek tartják", "vízszintes tagolás, görög oszlopok"] },
+        { "szempont": "Ablakok", "ertekek": ["kicsik, lőrésszerűek – sötét belső tér", "hatalmasak, színes ólomüveggel – fényes tér", "nem ez a fő ismertetőjegye"] },
+        { "szempont": "Minta, szellem", "ertekek": ["a római hagyomány követése", "ég felé törő, könnyed, díszes épületek", "az ókor újjáélesztése, az ember a középpontban"] }
+      ]
+    }
+  ]
+}

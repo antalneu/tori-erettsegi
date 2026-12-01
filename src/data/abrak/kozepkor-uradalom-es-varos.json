@@ -1,0 +1,82 @@
+{
+  "lecke": "kozepkor-uradalom-es-varos",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Földesúr és jobbágy – mit ad és mit kap a jobbágy?",
+      "lepes": 1,
+      "magyarazat": "A jobbágy nem tulajdonosa, csak használója a földnek, ezért szolgáltatásokkal tartozik. A szolgáltatások formája a pénzgazdálkodás terjedésével változott.",
+      "kerdes": "Miért alakult át a robot és a terményjáradék idővel pénzjáradékká?",
+      "forras": "OH-TOR09TB, 84–85. o. (PDF-oldal)",
+      "szintek": [
+        {
+          "elemek": [
+            {
+              "nev": "Földesúr",
+              "leiras": "a föld tulajdonosa; bíráskodik a jobbágy felett",
+              "kiemel": true
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Robot (munkajáradék)",
+              "leiras": "főleg a majorság megművelése, a jobbágy saját eszközeivel, állataival"
+            },
+            {
+              "nev": "Terményjáradék",
+              "leiras": "a jobbágytelken megtermeltek egy része"
+            },
+            {
+              "nev": "Pénzjáradék",
+              "leiras": "a pénzgazdálkodás kibontakozásával váltja fel a terményt"
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Jobbágy",
+              "leiras": "birtokolja a jobbágytelket (ház, kert, szántó), örökítheti, szabadon költözhet"
+            }
+          ]
+        }
+      ],
+      "kotok": [
+        {
+          "felirat": "a földhasználatért járó szolgáltatások",
+          "irany": "fel"
+        },
+        {
+          "felirat": "a telke nagysága szerint teljesíti",
+          "irany": "fel"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "piramis",
+      "cim": "A középkori város társadalma",
+      "lepes": 1,
+      "magyarazat": "A polgár nem volt sem nemes, sem jobbágy. A városon belül is nagy különbségek voltak abban, ki szólhat bele a város irányításába.",
+      "kerdes": "Hogyan változott a 13. századra, hogy kik ülhettek a városi tanácsban?",
+      "forras": "OH-TOR09TB, 110. o. (PDF-oldal)",
+      "retegek": [
+        {
+          "nev": "Patríciusok",
+          "leiras": "a leggazdagabb kereskedők; kezdetben csak ők ültek a városi tanácsban"
+        },
+        {
+          "nev": "Iparosmesterek",
+          "leiras": "házzal, műhellyel bírnak, céhekbe tömörülnek; a 13. századra beleszólnak a vezetésbe"
+        },
+        {
+          "nev": "Plebs",
+          "leiras": "alkalmi munkából élő szegények, a városi politikából kizárva"
+        }
+      ]
+    }
+  ]
+}

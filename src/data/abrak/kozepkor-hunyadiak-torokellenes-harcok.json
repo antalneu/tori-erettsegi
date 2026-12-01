@@ -1,0 +1,37 @@
+{
+  "lecke": "kozepkor-hunyadiak-torokellenes-harcok",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Három út a török ellen: Zsigmond, Hunyadi János, Mátyás",
+      "lepes": 1,
+      "magyarazat": "Zsigmond a nikápolyi vereség után védekezésre rendezkedett be, Hunyadi János támadott, Mátyás délen ismét védekezett, és erejét nyugatra fordította.",
+      "kerdes": "Miért nem kockáztatott meg Mátyás nagy támadó hadjáratot a török ellen?",
+      "forras": "OH-TOR09TB, 159–170. o. (PDF-oldal)",
+      "oszlopok": ["Luxemburgi Zsigmond", "Hunyadi János", "Hunyadi Mátyás"],
+      "sorok": [
+        { "szempont": "Stratégia", "ertekek": ["Nikápoly (1396) után védekezés", "támadás: a harc az ellenség földjén", "délen védekezés, nyugaton hódítás"] },
+        { "szempont": "Eszközök", "ertekek": ["déli végvárak, ütközőállamok a határ előtt", "zsoldosok, szekérvár, könnyűlovasság", "fekete sereg, megerősített végvárak"] },
+        { "szempont": "Fontos esemény", "ertekek": ["Nándorfehérvár magyar kézre kerül", "hosszú hadjárat (1443–1444), Várna (1444)", "Jajca (1463), Szabács (1476)"] },
+        { "szempont": "Eredmény", "ertekek": ["a végvári vonal 1521-ig megvédi az országot", "a nándorfehérvári diadal (1456)", "a végvárak kitartanak, Bécs is magyar kézre kerül"] }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "adat",
+      "cim": "Mátyás éves jövedelme más uralkodókéhoz mérve",
+      "lepes": 2,
+      "magyarazat": "Mátyás jövedelme Zsigmond korához képest két és félszeresére nőtt, főleg a parasztok adóinak emelésével. Az Oszmán Birodalom uralkodójáé így is jóval nagyobb maradt.",
+      "kerdes": "Mit árul el a diagram arról, miért nem bocsátkozott Mátyás nagy háborúba a török ellen?",
+      "forras": "OH-TOR09TB, 167. o. (PDF-oldal)",
+      "egyseg": "ezer forint / év",
+      "adatok": [
+        { "nev": "Zsigmond kora", "ertek": 200 },
+        { "nev": "Mátyás", "ertek": 500 },
+        { "nev": "Mátyás (kétszer szedett hadiadóval)", "ertek": 750 },
+        { "nev": "Az oszmán szultán (15. század)", "ertek": 1800 }
+      ]
+    }
+  ]
+}

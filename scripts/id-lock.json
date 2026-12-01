@@ -1,0 +1,618 @@
+{
+ "hideghaboru-ketpolusu-vilag": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "hideghaboru-rakosi-diktatura": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "hideghaboru-1956": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "hideghaboru-kadar-korszak": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "hideghaboru-ketpolusu-vilag-felbomlasa": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "hideghaboru-rendszervaltoztatas": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "jelenkor-alaptorveny-europai-unio": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "jelenkor-nepesseg-nepmozgasok": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "jelenkor-hataron-tuli-magyarok-nemzetisegek": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "koraujkor-felfedezesek-korai-kapitalizmus": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "koraujkor-reformacio-katolikus-megujulas": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "koraujkor-mohacs-harom-reszre-szakadas": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "koraujkor-erdely": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "koraujkor-rakoczi-ujranepesules": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "koraujkor-alkotmanyos-allamok-felvilagosodas": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "koraujkor-maria-terezia-ii-jozsef": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "okor-athen-demokracia": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "okor-gorog-romai-epiteszet": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "okor-zsido-vallas-keresztenyseg": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-iszlam-arab-hoditas": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-uradalom-es-varos": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-egyhaz-szerzetesseg": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-epiteszeti-stilusok": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-honfoglalas-kalandozasok": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-allamalapitas": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-aranybulla-tatarjaras": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-anjou-karoly": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "kozepkor-hunyadiak-torokellenes-harcok": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "ujkor-uj-eszmek": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "ujkor-ipari-forradalom": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "ujkor-reformkor": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "ujkor-1848-forradalom-aprilisi-torvenyek": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "ujkor-szabadsagharc": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "ujkor-polgari-nemzetallam-marxizmus": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "ujkor-kiegyezes-dualista-allam": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "ujkor-dualizmus-gazdasag-tarsadalom": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "vilaghaboruk-elso-vilaghaboru": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "vilaghaboruk-forradalmak-1918-1920": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "vilaghaboruk-trianon": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "vilaghaboruk-totalis-diktaturak": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "vilaghaboruk-konszolidacio-kulturpolitika": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "vilaghaboruk-masodik-vilaghaboru": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "vilaghaboruk-magyarorszag-haboruban": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ },
+ "vilaghaboruk-holokauszt": {
+  "gyors": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ],
+  "feladatok": [
+   "f1",
+   "f2",
+   "f3"
+  ]
+ }
+}

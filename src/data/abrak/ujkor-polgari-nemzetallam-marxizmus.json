@@ -1,0 +1,39 @@
+{
+  "lecke": "ujkor-polgari-nemzetallam-marxizmus",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Két nemzeti egység felülről: Olaszország és Németország",
+      "lepes": 1,
+      "magyarazat": "Mindkét nemzetállamot egy erős vezető állam hozta létre diplomáciával és háborúkkal. Figyeld meg, hogy a két folyamat össze is kapcsolódott: a porosz győzelmek az olasz egységet is befejezték.",
+      "kerdes": "Miért volt Ausztria mindkét egységfolyamat fő akadálya?",
+      "forras": "OH-TOR11TB, 7–11. o. (PDF-oldal)",
+      "oszlopok": ["Olasz egység", "Német egység"],
+      "sorok": [
+        {"szempont": "Vezető állam", "ertekek": ["Szárd Királyság (Piemont), 1849 után is alkotmányos", "Poroszország; kancellárja 1862-től Otto von Bismarck"]},
+        {"szempont": "Elképzelés", "ertekek": ["egész Itália egy királyságban", "kisnémet egység: Németország Ausztria nélkül"]},
+        {"szempont": "Módszer", "ertekek": ["francia szövetség (Savoya és Nizza átengedése) + népmozgalmak", "ügyes diplomácia és a porosz hadsereg ereje"]},
+        {"szempont": "Fő lépések", "ertekek": ["Lombardia; 1860 a közép-itáliai államok csatlakoznak; 1861 olasz királyság", "Königgrätz (1866), Északnémet Szövetség, győzelem Franciaország felett"]},
+        {"szempont": "Befejezés", "ertekek": ["Velence (1866), majd Róma (1870) is csatlakozik", "1871 januárja: a Német Császárság kikiáltása Versailles-ban"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "A történelem menete Marx szerint",
+      "lepes": 2,
+      "magyarazat": "Marx a történelmet az osztályharcok történetének tekintette. Jövőképe – az osztály nélküli kommunizmus – utópisztikus volt, mert feltételezte, hogy az emberi tulajdonságok megváltoznak.",
+      "kerdes": "Miben tértek el ettől a revizionista szociáldemokraták (pl. Bernstein)?",
+      "forras": "OH-TOR11TB, 18–19. és 21. o. (PDF-oldal)",
+      "lepesek": [
+        {"nev": "Ősközösség", "leiras": "nincs magántulajdon, ezért nincsenek osztályok"},
+        {"nev": "Osztálytársadalmak", "leiras": "a magántulajdonnal ellentétes osztályok jönnek létre; harcuk viszi előre a fejlődést"},
+        {"nev": "Kapitalizmus", "leiras": "a tulajdonos burzsoázia és a nincstelen proletariátus harca egyre élesedik"},
+        {"nev": "Proletárforradalom", "leiras": "erőszakos úton, a legfejlettebb országokban tör ki, majd az egész világon győz"},
+        {"nev": "Proletárdiktatúra", "leiras": "a munkásság a magántulajdon megszüntetésével felszámolja a többi osztályt"},
+        {"nev": "Kommunizmus", "leiras": "nincs magántulajdon és osztály; mindenki képessége szerint dolgozik, szükséglete szerint részesül"}
+      ]
+    }
+  ]
+}

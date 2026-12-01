@@ -1,0 +1,164 @@
+{
+ "lecke": "koraujkor-mohacs-harom-reszre-szakadas",
+ "kerdesek": [
+  {
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik évben esett el Nándorfehérvár, a déli végvárrendszer kulcsa?",
+   "opciok": [
+    "1514",
+    "1521",
+    "1526",
+    "1541"
+   ],
+   "helyes": 1,
+   "magyarazat": "1521-ben. Ezzel megnyílt az út az oszmánok előtt; Mohács 1526, Buda eleste 1541.",
+   "id": "q1"
+  },
+  {
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A mohácsi csatában a magyar sereg számbeli fölényben volt a török fősereggel szemben.",
+   "helyes": false,
+   "magyarazat": "Hamis. A magyar sereg jóval kisebb volt, Szapolyai erdélyi serege pedig nem érkezett meg.",
+   "id": "q2"
+  },
+  {
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a személyeket a szerepükkel!",
+   "parok": [
+    [
+     "II. Lajos",
+     "Mohács után a Csele-patakba fulladt"
+    ],
+    [
+     "Tomori Pál",
+     "a magyar sereg fővezére Mohácsnál"
+    ],
+    [
+     "Szapolyai János",
+     "Székesfehérvárott koronázták királlyá"
+    ],
+    [
+     "I. Ferdinánd",
+     "Pozsonyban választották királlyá"
+    ]
+   ],
+   "magyarazat": "Lajos menekülés közben halt meg; Tomori vezette a sereget; Szapolyait Székesfehérvárott, Ferdinándot Pozsonyban választották királlyá 1526-ban.",
+   "id": "q3"
+  },
+  {
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az 1505-ös ___ kimondta, hogy utód híján csak magyar embert lehet királlyá választani.",
+   "opciok": [
+    "rákosi végzés",
+    "váradi béke",
+    "drinápolyi béke",
+    "Hármaskönyv"
+   ],
+   "helyes": 0,
+   "magyarazat": "A rákosi végzést a köznemesség szorgalmazta. A váradi béke 1538-ban Szapolyai és Ferdinánd egyezsége volt, a Hármaskönyv Werbőczy jogi műve.",
+   "id": "q4"
+  },
+  {
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Nándorfehérvár eleste",
+     "ev": "1521"
+    },
+    {
+     "t": "Mohácsi csata",
+     "ev": "1526"
+    },
+    {
+     "t": "Buda eleste, az ország három részre szakad",
+     "ev": "1541"
+    },
+    {
+     "t": "Eger sikeres védelme",
+     "ev": "1552"
+    },
+    {
+     "t": "Szigetvár eleste",
+     "ev": "1566"
+    }
+   ],
+   "magyarazat": "1521 → 1526 → 1541 → 1552 → 1566.",
+   "id": "q5"
+  },
+  {
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Melyik NEM tartozik a mohácsi vereség okai közé?",
+   "opciok": [
+    "a főúri pártharcok és az üres kincstár",
+    "Nándorfehérvár elvesztése",
+    "a külföldi segítség elmaradása",
+    "a magyar sereg számbeli fölénye"
+   ],
+   "helyes": 3,
+   "magyarazat": "A magyar sereg jóval kisebb volt a töröknél, ezért ez nem ok, hanem a vereség egyik feltétele. A másik három valódi ok.",
+   "id": "q6"
+  },
+  {
+   "lepes": 3,
+   "tipus": "parosit",
+   "k": "Párosítsd a várakat a védőikkel!",
+   "parok": [
+    [
+     "Kőszeg (1532)",
+     "Jurisics Miklós"
+    ],
+    [
+     "Eger (1552)",
+     "Dobó István"
+    ],
+    [
+     "Szigetvár (1566)",
+     "Zrínyi Miklós"
+    ],
+    [
+     "Drégely (1552)",
+     "Szondi György"
+    ]
+   ],
+   "magyarazat": "Kőszeget Jurisics, Egert Dobó, Szigetvárat Zrínyi, Drégelyt Szondi György védte.",
+   "id": "q7"
+  },
+  {
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A Habsburgok a Magyar Királyságban a rendek mellőzésével, abszolutista módon kormányoztak.",
+   "helyes": false,
+   "magyarazat": "Hamis. A királyi Magyarországon rendi dualizmus működött: a király és a rendek együtt kormányoztak, a magyar nemesség katonai ereje miatt.",
+   "id": "q8"
+  },
+  {
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Szigetvár 1566-ban sikeresen kitartott, ugyanúgy, mint Eger 1552-ben.",
+   "helyes": false,
+   "magyarazat": "Hamis. Szigetvár elesett, de az ostrom alatt meghalt Szulejmán, és a hadjárat Bécs felé megrekedt. Eger 1552-ben kitartott.",
+   "id": "q9"
+  },
+  {
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Melyik országrész maradt 1541 után a Habsburgok uralma alatt?",
+   "opciok": [
+    "a királyi Magyarország",
+    "az Erdélyi Fejedelemség",
+    "a török hódoltság",
+    "a Moldvai Fejedelemség"
+   ],
+   "helyes": 0,
+   "magyarazat": "A nyugati és északi rész, a királyi Magyarország. Az Erdélyi Fejedelemség török fennhatóság alatt állt, a hódoltság közvetlen török uralom alatt.",
+   "id": "q10"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "Szolidaritás megalakulása",
+     "ev": "1980"
+    },
+    {
+     "t": "A berlini fal megnyitása",
+     "ev": "1989. november 9."
+    },
+    {
+     "t": "Németország újraegyesítése",
+     "ev": "1990. október 3."
+    },
+    {
+     "t": "A Szovjetunió felbomlása",
+     "ev": "1991. december"
+    }
+   ],
+   "magyarazat": "1980 Szolidaritás → 1989. nov. 9. fal → 1990. okt. 3. egyesítés → 1991. dec. a Szovjetunió megszűnése."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mit jelent a peresztrojka?",
+   "opciok": [
+    "átalakítás",
+    "nyilvánosság",
+    "feltartóztatás",
+    "enyhülés"
+   ],
+   "helyes": 0,
+   "magyarazat": "A peresztrojka átalakítást, a glasznoszty nyilvánosságot jelent; mindkettő Gorbacsov reformpolitikájához tartozik."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd az eseményt az évvel!",
+   "parok": [
+    [
+     "prágai tavasz leverése",
+     "1968"
+    ],
+    [
+     "helsinki záróokmány",
+     "1975"
+    ],
+    [
+     "szovjet bevonulás Afganisztánba",
+     "1979"
+    ],
+    [
+     "páneurópai piknik",
+     "1989"
+    ]
+   ],
+   "magyarazat": "1968 Prága, 1975 Helsinki, 1979 Afganisztán, 1989 Sopron mellett a páneurópai piknik."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A volt szovjet köztársaságok 1991-ben létrehozott laza szövetsége a ___.",
+   "opciok": [
+    "FÁK",
+    "KGST",
+    "NATO",
+    "Varsói Szerződés"
+   ],
+   "helyes": 0,
+   "magyarazat": "A Független Államok Közössége (FÁK) 1991. december 8-án jött létre; a KGST gazdasági, a Varsói Szerződés katonai szervezet volt."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Mi volt a páneurópai piknik jelentősége?",
+   "opciok": [
+    "Mintegy hatszáz keletnémet átszökött Sopron mellett Ausztriába",
+    "Kikiáltották a köztársaságot",
+    "Megnyílt a berlini fal",
+    "Aláírták a Varsói Szerződést"
+   ],
+   "helyes": 0,
+   "magyarazat": "1989. augusztus 19-én a keletnémet menekülthullám egyik fordulópontja volt; a fal november 9-én nyílt meg."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik államok csapatai vettek részt Csehszlovákia 1968-as megszállásában?",
+   "opciok": [
+    "Szovjetunió, Bulgária, Lengyelország és Magyarország",
+    "csak a Szovjetunió",
+    "Szovjetunió és az NDK",
+    "NATO-államok"
+   ],
+   "helyes": 0,
+   "magyarazat": "A megszállásban magyar csapatok is részt vettek; a megszálló erő nem NATO-, hanem Varsói Szerződéses volt."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A helsinki záróokmányt 1975-ben 35 állam írta alá.",
+   "helyes": true,
+   "magyarazat": "Igaz. Az okmány az emberi jogok és a határok sérthetetlensége mellett jogilag nem volt kötelező."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az összes közép-európai rendszerváltás békés volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. Romániában véres felkelés volt, Ceaușescut kivégezték; Jugoszláviában háború tört ki."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mikor szűnt meg a Szovjetunió?",
+   "opciok": [
+    "1991 decemberében",
+    "1985-ben",
+    "1989-ben",
+    "1993-ban"
+   ],
+   "helyes": 0,
+   "magyarazat": "1991. december 26-án oszlott fel; 1989-re datálni gyakori hiba."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Hogyan zárult a boszniai háború?",
+   "opciok": [
+    "Az 1995-ös daytoni békeszerződéssel",
+    "1991-ben a Szlovéniával kötött békével",
+    "A NATO 1999-es bombázásával",
+    "A Szovjetunió felbomlásával"
+   ],
+   "helyes": 0,
+   "magyarazat": "A boszniai háború (1992–1995) 1995. december 14-én a daytoni békével ért véget; a NATO 1999-es bombázása a koszovói háborúhoz kötődik."
+  }
+ ]
+}

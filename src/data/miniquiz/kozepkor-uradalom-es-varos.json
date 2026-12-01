@@ -1,0 +1,155 @@
+{
+ "lecke": "kozepkor-uradalom-es-varos",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Az uradalom melyik része volt a földesúr saját kezelésű földje?",
+   "opciok": [
+    "majorság",
+    "jobbágytelek",
+    "közös legelő",
+    "ugar"
+   ],
+   "helyes": 0,
+   "magyarazat": "A majorságot (allódiumot) a jobbágyok robottal művelték; a jobbágytelken ők maguk gazdálkodtak."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A jobbágy a földesúr rabszolgája volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. Volt saját gazdasága és eszköze, földhasználati jogát örökíthette; a rabszolgát adni-venni lehetett."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a szolgáltatást a címzettel!",
+   "parok": [
+    [
+     "tized",
+     "egyház"
+    ],
+    [
+     "robot",
+     "földesúr"
+    ],
+    [
+     "kilenced",
+     "földesúr (Magyarország)"
+    ],
+    [
+     "kapuadó",
+     "király"
+    ]
+   ],
+   "magyarazat": "A tized az egyházé, a robot és a kilenced a földesúré, a kapuadó a királyé."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az azonos mesterséget űző kézművesek érdekvédelmi szervezete: ___.",
+   "opciok": [
+    "céh",
+    "gilde",
+    "kommuna",
+    "hanza"
+   ],
+   "helyes": 0,
+   "magyarazat": "A céh a kézművesek szervezete. A gilde a távolsági kereskedők védelmi közössége."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Az ábrán a föld kétharmada be van vetve, egyharmada ugar. Milyen gazdálkodásra utal?",
+   "opciok": [
+    "háromnyomásos",
+    "kétnyomásos",
+    "talajváltó",
+    "önellátó"
+   ],
+   "helyes": 0,
+   "magyarazat": "Ez a háromnyomásos gazdálkodás. Kétnyomásosnál a föld fele pihent."
+  },
+  {
+   "id": "q6",
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "A háromnyomásos gazdálkodás elterjedése",
+     "ev": "9–11. sz."
+    },
+    {
+     "t": "A városok újjáéledése, céhek kialakulása",
+     "ev": "11–13. sz."
+    },
+    {
+     "t": "A nagy pestisjárvány kitörése",
+     "ev": "1347"
+    },
+    {
+     "t": "I. Lajos kilenced-törvénye",
+     "ev": "1351"
+    }
+   ],
+   "magyarazat": "9–11. sz., 11–13. sz., 1347, 1351."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Egy céhszabályzat szerint egy mester legfeljebb két legényt tarthat. Mit szolgált ez?",
+   "opciok": [
+    "a verseny korlátozását",
+    "a szabad kereskedelmet",
+    "az önellátást",
+    "a jobbágyok védelmét"
+   ],
+   "helyes": 0,
+   "magyarazat": "A létszámkorlát a verseny kizárását és a mesterek megélhetését szolgálta."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A kora középkori uradalom elsősorban a piacra termelt.",
+   "helyes": false,
+   "magyarazat": "Hamis. Önellátó volt; a piacra termelés a késő középkorra (12–15. sz.) jellemző."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mi igaz a tizedre és a kilencedre?",
+   "opciok": [
+    "a tized az egyháznak, a kilenced a földesúrnak járt",
+    "mindkettő a királynak járt",
+    "a tized a földesúrnak, a kilenced az egyháznak járt",
+    "mindkettő a városnak járt"
+   ],
+   "helyes": 0,
+   "magyarazat": "A tized egyházi, a kilenced földesúri járadék; gyakori tévedés a kettő összekeverése."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "Az északi távolsági kereskedelmi hálózat központja Lübeck volt, neve: ___.",
+   "opciok": [
+    "Hanza",
+    "levantei",
+    "gilde",
+    "kommuna"
+   ],
+   "helyes": 0,
+   "magyarazat": "A Hanza az északi városok kereskedőszövetsége; a levantei hálózat a Földközi-tengeren működött."
+  }
+ ]
+}

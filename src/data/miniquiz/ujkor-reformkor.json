@@ -1,0 +1,141 @@
+{
+ "lecke": "ujkor-reformkor",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mikor tartott a reformkor?",
+   "opciok": [
+    "1830–1848",
+    "1790–1815",
+    "1848–1849",
+    "1867–1914"
+   ],
+   "helyes": 0,
+   "magyarazat": "A reformkor 1830-tól (Széchenyi Hitel című műve) 1848-ig tartott."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "hianyzo",
+   "k": "A magyar rendi országgyűlés a reformkorban ___ ülésezett.",
+   "opciok": [
+    "Pozsonyban",
+    "Pesten",
+    "Bécsben",
+    "Debrecenben"
+   ],
+   "helyes": 0,
+   "magyarazat": "A rendi országgyűlés Pozsonyban volt; Pest fejlődött, de az országgyűlés oda 1848-ban költözött."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a politikust a programjával vagy tevékenységével!",
+   "parok": [
+    [
+     "Széchenyi István",
+     "Hitel, MTA, Lánchíd"
+    ],
+    [
+     "Wesselényi Miklós",
+     "örökváltság, szabadságjogok, a rendi ellenállás vállalása"
+    ],
+    [
+     "Kossuth Lajos",
+     "Pesti Hírlap, kötelező örökváltság"
+    ],
+    [
+     "Deák Ferenc",
+     "az Ellenzéki nyilatkozat megfogalmazója"
+    ]
+   ],
+   "magyarazat": "Széchenyi gazdasági reformer volt, Wesselényi a jobbágyfelszabadítást és a rendi ellenállást vállalta, Kossuth a Pesti Hírlapban népszerűsítette a reformokat, Deák az ellenzék mérsékelt vezetője volt."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Széchenyi Hitel című műve",
+     "ev": "1830"
+    },
+    {
+     "t": "Kossuth a Pesti Hírlap szerkesztője",
+     "ev": "1841"
+    },
+    {
+     "t": "A magyar nyelv államnyelv lesz",
+     "ev": "1844"
+    },
+    {
+     "t": "Az Ellenzéki nyilatkozat",
+     "ev": "1847"
+    }
+   ],
+   "magyarazat": "1830 Hitel, 1841 Pesti Hírlap, 1844 államnyelv, 1847 Ellenzéki nyilatkozat."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy forrás szerint „a nemesség is fizessen adót”. Melyik fogalomról van szó?",
+   "opciok": [
+    "közteherviselés",
+    "érdekegyesítés",
+    "örökváltság",
+    "ősiség"
+   ],
+   "helyes": 0,
+   "magyarazat": "A nemesség adófizetése a közteherviselés. Az érdekegyesítés a nemesség és a nép közös érdekeire utal, az örökváltság a jobbágyi szolgáltatások megváltása."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik párt jött létre 1846 novemberében?",
+   "opciok": [
+    "Konzervatív Párt",
+    "Ellenzéki Kör",
+    "Fiatal Magyarország",
+    "Szabadelvű Párt"
+   ],
+   "helyes": 0,
+   "magyarazat": "A Konzervatív Pártot 1846 novemberében alapították; az Ellenzéki Kör (Ellenzéki Párt) 1847-ben alakult."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A reformkorban megvalósult a jobbágyfelszabadítás.",
+   "helyes": false,
+   "magyarazat": "Hamis. Az önkéntes örökváltságot elfogadták (1839–40), de szinte senki nem élt vele; a jobbágyfelszabadítás 1848 áprilisában történt."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Dessewffy Aurél vezette az 1846-os Konzervatív Pártot.",
+   "helyes": false,
+   "magyarazat": "Hamis. Dessewffy Aurél 1842-ben meghalt; a párt vezetője az öccse, Emil Dessewffy volt."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi volt Széchenyi és Kossuth fő különbsége?",
+   "opciok": [
+    "Széchenyi óvatosabb volt és jó viszonyt akart a Habsburgokkal",
+    "Széchenyi a köztársaságot követelte",
+    "Kossuth az abszolutizmust támogatta",
+    "Kossuth nem akarta a jobbágyfelszabadítást"
+   ],
+   "helyes": 0,
+   "magyarazat": "Céljuk közös volt, módszerük nem: Széchenyi lassabb, óvatosabb reformot akart, Kossuth gyorsabbat, a középnemességre támaszkodva."
+  }
+ ]
+}

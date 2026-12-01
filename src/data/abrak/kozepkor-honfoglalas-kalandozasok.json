@@ -1,0 +1,82 @@
+{
+  "lecke": "kozepkor-honfoglalas-kalandozasok",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "A honfoglalás menete – a megismeréstől a pozsonyi győzelemig",
+      "lepes": 1,
+      "magyarazat": "A magyarok nem ismeretlen földre jöttek: korábbi hadjárataikból tudták, hogy a Kárpát-medencében nincs erős állam. A pozsonyi győzelem tette véglegessé a letelepedést.",
+      "kerdes": "Miért nem tudta egyetlen helyi hatalom sem megakadályozni a magyarok beköltözését?",
+      "forras": "OH-TOR09TB, 122–124. o. (PDF-oldal)",
+      "lepesek": [
+        {
+          "ev": "862-től",
+          "nev": "A terület megismerése",
+          "leiras": "magyar seregek frank uralom alatti területeket támadnak a Kárpát-medencében"
+        },
+        {
+          "nev": "Megosztott Kárpát-medence",
+          "leiras": "az avar hatalom bukása után frankok, bolgárok és szlávok osztoznak rajta"
+        },
+        {
+          "ev": "895",
+          "nev": "Bejövetel",
+          "leiras": "a hagyomány szerint a Vereckei-hágón át, Álmos és Árpád vezetésével"
+        },
+        {
+          "nev": "Berendezkedés",
+          "leiras": "megszállják az Alföldet a Garam–Duna vonaláig; csak a bolgárok állnak ellen"
+        },
+        {
+          "ev": "907",
+          "nev": "Pozsonyi csata",
+          "leiras": "a keleti frank sereg teljes veresége – a honfoglalás végleges lett"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Kalandozások: miért győztek eleinte, és miért buktak el?",
+      "lepes": 1,
+      "magyarazat": "A siker a nyugati országok széttagoltságán és a szokatlan harcmodoron múlt. Amikor a nyugatiak összefogtak és páncélos sereget állítottak, a magyarok vereséget szenvedtek.",
+      "kerdes": "Hogyan használta ki Madarász Henrik a magyaroknak fizetett adóval vásárolt békét?",
+      "forras": "OH-TOR09TB, 124–125. o. (PDF-oldal)",
+      "oszlopok": [
+        "A sikerek idején",
+        "A kudarcok idején"
+      ],
+      "sorok": [
+        {
+          "szempont": "Az ellenfél",
+          "ertekek": [
+            "széttagolt hűbéri országok",
+            "a támadások miatt összefogó nyugatiak"
+          ]
+        },
+        {
+          "szempont": "Harcmodor",
+          "ertekek": [
+            "szokatlan lovas-íjász taktika, színlelt menekülés",
+            "a páncélos sereg megfutamítja a magyarokat"
+          ]
+        },
+        {
+          "szempont": "Fontos csaták",
+          "ertekek": [
+            "Brenta (899), Augsburg (910): győzelem",
+            "Merseburg (933), Augsburg (955): vereség"
+          ]
+        },
+        {
+          "szempont": "Eredmény",
+          "ertekek": [
+            "zsákmány, és évtizedekig távol tartják az ellenséget",
+            "955: vége a nyugati, 970: a bizánci hadjáratoknak"
+          ]
+        }
+      ]
+    }
+  ]
+}

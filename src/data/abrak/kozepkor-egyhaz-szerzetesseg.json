@@ -1,0 +1,102 @@
+{
+  "lecke": "kozepkor-egyhaz-szerzetesseg",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "A katolikus egyház felépítése (hierarchia)",
+      "lepes": 2,
+      "magyarazat": "Az egyház területi alapon épült fel: minél magasabb a tisztség, annál nagyobb terület tartozik hozzá. Egyes kiváltságos apátságok közvetlenül a pápa alá tartoztak.",
+      "kerdes": "Miért volt fontos, hogy István önálló érsekséget alapított Esztergomban?",
+      "forras": "OH-TOR09TB, 62., 91., 110., 130. o. (PDF-oldal)",
+      "szintek": [
+        {
+          "elemek": [
+            {
+              "nev": "Pápa",
+              "leiras": "Róma püspöke, a katolikus egyház feje, a Pápai Állam ura",
+              "kiemel": true
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Érsek",
+              "leiras": "egyháztartomány élén; Magyarországon Esztergom és Kalocsa"
+            },
+            {
+              "nev": "Kiváltságos apátság",
+              "leiras": "pl. Pannonhalma (996): kivették a püspök joghatósága alól"
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Püspök",
+              "leiras": "egy egyházmegye (püspökség) vezetője"
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Plébános",
+              "leiras": "egy falu vagy városrész híveinek papja"
+            }
+          ]
+        }
+      ],
+      "kotok": [
+        {
+          "felirat": "a pápa irányítása alatt",
+          "irany": "le"
+        },
+        {
+          "felirat": "több egyházmegye alkot egy érsekséget",
+          "irany": "le"
+        },
+        {
+          "felirat": "az egyházmegye plébániákra oszlik",
+          "irany": "le"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "Elvonulástól a városi prédikációig – a szerzetesség útja",
+      "lepes": 1,
+      "magyarazat": "A szerzetesség újra és újra megújult, valahányszor az egyház túlságosan elvilágiasodott. Az utolsó lépésben a szerzetesek a kolostorból a városokba mentek.",
+      "kerdes": "Miben különbözött a kolduló rendek életmódja a bencésekétől?",
+      "forras": "OH-TOR09TB, 92–95. o. (PDF-oldal)",
+      "lepesek": [
+        {
+          "ev": "529",
+          "nev": "Bencés rend (Monte Cassino)",
+          "leiras": "regula, imádság és munka: földművelés, kódexmásolás, térítés"
+        },
+        {
+          "ev": "10. sz.",
+          "nev": "Az egyház elvilágiasodása",
+          "leiras": "a császár nevezi ki a püspököket, terjed a méltóságok megvásárlása"
+        },
+        {
+          "nev": "Clunyi reform",
+          "leiras": "fegyelem a kolostorokban, a szimónia elvetése, a cölibátus követelése"
+        },
+        {
+          "ev": "1098",
+          "nev": "Ciszterciták",
+          "leiras": "Szent Benedek reguláját megújító új rend"
+        },
+        {
+          "ev": "13. sz. eleje",
+          "nev": "Kolduló rendek",
+          "leiras": "ferencesek és domonkosok a városokban prédikálnak, adományokból élnek"
+        }
+      ]
+    }
+  ]
+}

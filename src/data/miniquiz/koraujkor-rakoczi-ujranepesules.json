@@ -1,0 +1,170 @@
+{
+ "lecke": "koraujkor-rakoczi-ujranepesules",
+ "kerdesek": [
+  {
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik évben mentették fel Bécset a török ostrom alól Sobieski János lengyel király vezetésével?",
+   "opciok": [
+    "1526",
+    "1529",
+    "1683",
+    "1699"
+   ],
+   "helyes": 2,
+   "magyarazat": "1683-ban. Az 1529-es ostrom is sikertelen volt, de azt még I. Szulejmán vezette; a Szent Liga csak Bécs felmentése után, 1684-ben alakult meg.",
+   "id": "q1"
+  },
+  {
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A Rákóczi-szabadságharc a török uralom ellen folyt.",
+   "helyes": false,
+   "magyarazat": "Hamis. A szabadságharc (1703–1711) a Habsburgok ellen irányult, a török kiűzése után.",
+   "id": "q2"
+  },
+  {
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmakat a jelentésükkel!",
+   "parok": [
+    [
+     "kuruc",
+     "Habsburg-ellenes felkelő"
+    ],
+    [
+     "labanc",
+     "Habsburg-párti"
+    ],
+    [
+     "betelepítés",
+     "az udvar vagy a földesurak által szervezett telepítés"
+    ],
+    [
+     "belső vándorlás",
+     "az országon belüli népmozgás a ritkán lakott vidékekre"
+    ]
+   ],
+   "magyarazat": "A kurucok a Habsburgok ellen, a labancok mellettük álltak; a betelepítés szervezett, a belső vándorlás az országon belüli költözés.",
+   "id": "q3"
+  },
+  {
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az 1707-es ónodi országgyűlés kimondta a Habsburg-ház ___.",
+   "opciok": [
+    "trónfosztását",
+    "amnesztiáját",
+    "hűségesküjét",
+    "örökösödési jogát"
+   ],
+   "helyes": 0,
+   "magyarazat": "Ónodon a trónfosztást mondták ki. Az amnesztia a szatmári béke (1711) eleme volt.",
+   "id": "q4"
+  },
+  {
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Bécs sikertelen török ostroma",
+     "ev": "1683"
+    },
+    {
+     "t": "Buda visszafoglalása",
+     "ev": "1686"
+    },
+    {
+     "t": "Karlócai béke",
+     "ev": "1699"
+    },
+    {
+     "t": "Szécsényi országgyűlés",
+     "ev": "1705"
+    },
+    {
+     "t": "Szatmári béke",
+     "ev": "1711"
+    }
+   ],
+   "magyarazat": "1683 → 1686 → 1699 → 1705 → 1711.",
+   "id": "q5"
+  },
+  {
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "A 18. században a magyarság száma nőtt, aránya mégis csökkent. Mi a magyarázat?",
+   "opciok": [
+    "A nemzetiségek és a bevándorlók gyorsabban gyarapodtak.",
+    "A magyarok tömegesen kivándoroltak.",
+    "A magyarok száma is csökkent.",
+    "A bevándorlók magyarrá váltak."
+   ],
+   "helyes": 0,
+   "magyarazat": "A betelepítés, a bevándorlás és a nemzetiségek természetes szaporodása gyorsabb volt. Vigyázz: a szám és az arány két különböző adat.",
+   "id": "q6"
+  },
+  {
+   "lepes": 3,
+   "tipus": "parosit",
+   "k": "Párosítsd a személyeket a szerepükkel!",
+   "parok": [
+    [
+     "Savoyai Jenő",
+     "a zentai győzelem hadvezére (1697)"
+    ],
+    [
+     "Károlyi Sándor",
+     "a szatmári béke megkötője"
+    ],
+    [
+     "Bercsényi Miklós",
+     "Rákóczi legközelebbi szövetségese"
+    ],
+    [
+     "XIV. Lajos",
+     "pénzzel támogatta a kurucokat, szövetséget nem kötött"
+    ]
+   ],
+   "magyarazat": "Jenő Zentánál győzött; Károlyi kötötte a szatmári békét; Bercsényi Rákóczi hadvezére volt; XIV. Lajos csak pénzt adott.",
+   "id": "q7"
+  },
+  {
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik NEM volt az udvar célja a betelepítéssel?",
+   "opciok": [
+    "több munkaerő és adófizető",
+    "a katolikus vallás erősítése",
+    "a magyar nemesség politikai jogainak bővítése",
+    "újoncok szerzése"
+   ],
+   "helyes": 2,
+   "magyarazat": "Az udvar munkaerőt, adóalapot, katonákat és katolikus hívőket akart. A nemesi jogok bővítése nem szerepelt a céljai között.",
+   "id": "q8"
+  },
+  {
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A szatmári béke Rákóczi győzelmét jelentette.",
+   "helyes": false,
+   "magyarazat": "Hamis. Kompromisszum volt: amnesztia és a rendi alkotmány megőrzése. Rákóczi nem fogadta el, és száműzetésbe ment.",
+   "id": "q9"
+  },
+  {
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Hogyan változott Magyarország népessége a 18. század során?",
+   "opciok": [
+    "kb. a kétszeresére nőtt, megközelítette a 10 milliót",
+    "megfeleződött",
+    "nem változott",
+    "húsz millióra nőtt"
+   ],
+   "helyes": 0,
+   "magyarazat": "A betelepítés, a bevándorlás és a természetes szaporodás miatt a népesség a század végére kb. a kétszeresére nőtt (3,5–4 millióról közel 10 millióra).",
+   "id": "q10"
+  }
+ ]
+}

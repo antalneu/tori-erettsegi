@@ -1,0 +1,49 @@
+{
+  "lecke": "kozepkor-anjou-karoly",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "I. Károly útja a trónig és a tartományurak felett",
+      "lepes": 1,
+      "magyarazat": "Károly lépésről lépésre építette fel hatalmát: előbb a törvényes királyságot szerezte meg, aztán egyenként leszámolt a tartományurakkal, végül hű bárói réteget teremtett.",
+      "kerdes": "Miért volt szükség a harmadik, székesfehérvári koronázásra 1310-ben?",
+      "forras": "OH-TOR09TB, 146–147. o. (PDF-oldal)",
+      "lepesek": [
+        { "ev": "1301", "nev": "Az Árpád-ház kihalása", "leiras": "trónharcok kezdődnek; az országrészeket tartományurak uralják" },
+        { "ev": "1308", "nev": "Királyválasztás Pesten", "leiras": "a pápa nyomására egyre több tartományúr elfogadja Károlyt" },
+        { "ev": "1310", "nev": "Koronázás a Szent Koronával", "leiras": "Székesfehérváron, az esztergomi érsek kezéből – így már elismert király" },
+        { "ev": "1312", "nev": "Rozgonyi csata", "leiras": "Kassa polgáraival összefogva legyőzi az Abákat" },
+        { "ev": "1321", "nev": "Csák Máté halála", "leiras": "a legerősebb tartományúr területe is a király kezébe kerül" },
+        { "nev": "Új, hűséges bárói réteg", "leiras": "a bárók jövedelme a király adta méltóságoktól és honorbirtokoktól függ" }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "Honnan származott I. Károly pénze? – a királyi jövedelmek",
+      "lepes": 2,
+      "magyarazat": "A király már nem a földbirtokból, hanem főleg a regálékból és az adóból élt. A bányászat fellendülése tette lehetővé az értékálló aranyforint verését.",
+      "kerdes": "Miért kellett bevezetni a kapuadót, amikor megszűnt az évenkénti pénzbeváltás?",
+      "forras": "OH-TOR09TB, 148–150. o. (PDF-oldal)",
+      "szintek": [
+        {
+          "elemek": [
+            { "nev": "Királyi kincstár", "leiras": "értékálló aranyforintot verhet; Magyarország Európa fő aranytermelője", "kiemel": true }
+          ]
+        },
+        {
+          "elemek": [
+            { "nev": "Bányabér (urbura)", "leiras": "a kitermelt fém tizede; kétharmada a királyé, harmada a földesúré" },
+            { "nev": "Nemesfém-monopólium", "leiras": "a nyers aranyat, ezüstöt a kamarákba kell beszolgáltatni vert pénzért" },
+            { "nev": "Kapuadó (1336)", "leiras": "a jobbágyok portánként 18 dénárt fizetnek – a kamara haszna helyett" },
+            { "nev": "Harmincad", "leiras": "a távolsági kereskedelmet megadóztató vám" }
+          ]
+        }
+      ],
+      "kotok": [
+        { "felirat": "a regálékból és az adóból folyik be", "irany": "fel" }
+      ]
+    }
+  ]
+}

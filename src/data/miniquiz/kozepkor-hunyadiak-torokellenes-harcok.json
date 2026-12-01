@@ -1,0 +1,163 @@
+{
+ "lecke": "kozepkor-hunyadiak-torokellenes-harcok",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Nikápolyi csata",
+     "ev": "1396"
+    },
+    {
+     "t": "Hosszú hadjárat",
+     "ev": "1443"
+    },
+    {
+     "t": "Várnai csata",
+     "ev": "1444"
+    },
+    {
+     "t": "Konstantinápoly eleste",
+     "ev": "1453"
+    },
+    {
+     "t": "Nándorfehérvári diadal",
+     "ev": "1456"
+    },
+    {
+     "t": "Mátyás uralkodásának kezdete",
+     "ev": "1458"
+    }
+   ],
+   "magyarazat": "1396 Nikápoly → 1443–1444 hosszú hadjárat → 1444 Várna → 1453 Konstantinápoly → 1456 Nándorfehérvár → 1458 Mátyás megválasztása."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mi volt Luxemburgi Zsigmond politikája Nikápoly után?",
+   "opciok": [
+    "védekezés: végvárrendszer, szerb ütközőállam",
+    "újabb nagy támadás Drinápoly ellen",
+    "szövetség a szultánnal",
+    "a délvidék feladása"
+   ],
+   "helyes": 0,
+   "magyarazat": "Nikápoly után Zsigmond védekezésre rendezkedett be: déli végvárrendszert és szerb ütközőállamot épített, kulcsa Nándorfehérvár volt."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "szekérvár",
+     "láncolt szekerekből épített mozgó erőd"
+    ],
+    [
+     "fekete sereg",
+     "Mátyás állandó zsoldos hadserege"
+    ],
+    [
+     "füstpénz",
+     "háztartásonként fizetett királyi adó"
+    ],
+    [
+     "janicsár",
+     "az oszmán szultán fizetett gyalogsága"
+    ]
+   ],
+   "magyarazat": "A szekérvár huszita eredetű, a fekete sereg Mátyás zsoldosai, a füstpénz a kapuadó helyére lépett, a janicsárok pedig a szultán gyalogosai voltak."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Hunyadi János 1446-tól V. László kiskorúsága idején ___ volt.",
+   "opciok": [
+    "kormányzó",
+    "nádor",
+    "király",
+    "bán"
+   ],
+   "helyes": 0,
+   "magyarazat": "A rendek kormányzóvá választották, mert V. László kiskorú volt. Királlyá nem lett, a királyi címet fia, Mátyás szerezte meg."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy térképvázlaton a magyar sereg a Duna és a Száva találkozásánál lévő várnál győz 1456-ban. Melyik várról van szó?",
+   "opciok": [
+    "Nándorfehérvár",
+    "Nikápoly",
+    "Várna",
+    "Szabács"
+   ],
+   "helyes": 0,
+   "magyarazat": "Nándorfehérvár a Duna és a Száva összefolyásánál fekszik, a déli végvárrendszer szíve. Nikápoly és Várna vereség helyszíne volt, Szabács 1476-os ostrom."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik állítás igaz Mátyás külpolitikájára?",
+   "opciok": [
+    "délen védekezett, nyugaton terjeszkedett",
+    "délen támadott, nyugaton védekezett",
+    "mindenhol védekezett",
+    "a törökkel szövetkezett"
+   ],
+   "helyes": 0,
+   "magyarazat": "Mátyás délen védekező politikát folytatott (Jajca, Szabács, Kenyérmező), a cseh és osztrák tartományok megszerzésével nyugaton terjeszkedett (Bécs 1485)."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "Mátyás jövedelmeinek jelentős részét a nemesség adójából szedte.",
+   "helyes": false,
+   "magyarazat": "Hamis. A nemesség adómentes volt; a rendkívüli hadiadót és a kincstári adót elsősorban a jobbágyok fizették."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Mátyást Prágában választották királlyá 1458-ban.",
+   "helyes": false,
+   "magyarazat": "Hamis. A rendek Pesten, a befagyott Dunán választották meg; Prágában Podjebrád György fogva tartotta."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Ki esett el a várnai csatában?",
+   "opciok": [
+    "I. Ulászló király",
+    "Hunyadi János",
+    "Hunyadi Mátyás",
+    "Luxemburgi Zsigmond"
+   ],
+   "helyes": 0,
+   "magyarazat": "Várnánál I. Ulászló esett el 1444-ben. Hunyadi János 1456-ban, pestisben halt meg Nándorfehérvár után."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi lett Mátyás halála (1490) után a központosítás sorsa?",
+   "opciok": [
+    "az eredmények nagyrészt elvesztek, a fekete sereget feloszlatták",
+    "a központosítás tovább erősödött",
+    "a fekete sereg még nagyobb lett",
+    "Corvin János azonnal király lett"
+   ],
+   "helyes": 0,
+   "magyarazat": "A bárók gyenge királyt választottak, a fekete sereget 1492-ben feloszlatták, a központosítás eredményei elvesztek."
+  }
+ ]
+}

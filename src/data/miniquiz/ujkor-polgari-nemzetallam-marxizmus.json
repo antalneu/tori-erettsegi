@@ -1,0 +1,141 @@
+{
+ "lecke": "ujkor-polgari-nemzetallam-marxizmus",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Solferino",
+     "ev": "1859"
+    },
+    {
+     "t": "Königgrätz",
+     "ev": "1866"
+    },
+    {
+     "t": "Sedan",
+     "ev": "1870"
+    },
+    {
+     "t": "A Német Császárság kikiáltása Versailles-ban",
+     "ev": "1871. január 18."
+    }
+   ],
+   "magyarazat": "1859 Solferino, 1866 Königgrätz, 1870 Sedan, 1871. január 18. a császárság kikiáltása."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik terv valósult meg a német egység során?",
+   "opciok": [
+    "kisnémet egység (Ausztria nélkül)",
+    "nagynémet egység (Ausztriával)",
+    "Habsburg-vezetés",
+    "Francia protektorátus"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kisnémet megoldás valósult meg, mert Poroszország 1866-ban legyőzte Ausztriát."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a személyt a szerepével!",
+   "parok": [
+    [
+     "Bismarck",
+     "porosz kancellár, a német egyesítés irányítója"
+    ],
+    [
+     "Cavour",
+     "piemonti miniszterelnök"
+    ],
+    [
+     "Garibaldi",
+     "vörösingesek vezére, Dél-Itália csatlakoztatása"
+    ],
+    [
+     "III. Napóleon",
+     "francia császár 1852–1870"
+    ]
+   ],
+   "magyarazat": "Bismarck vezette Poroszország politikáját, Cavour Piemontét, Garibaldi vörösingeseivel Dél-Itáliát csatlakoztatta, III. Napóleon Franciaország császára volt."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Elzász és Lotaringia elvesztése miatt a franciák ___ politikát folytattak Németországgal szemben.",
+   "opciok": [
+    "revans",
+    "semlegességi",
+    "gyarmatosító",
+    "protekcionista"
+   ],
+   "helyes": 0,
+   "magyarazat": "A revans visszavágást jelent; a vereség és a területvesztés táplálta."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Mi jellemzi a bonapartizmust?",
+   "opciok": [
+    "a hadseregre támaszkodó egyeduralom",
+    "a hatalmi ágak szétválasztása",
+    "a népképviseleti parlament uralma",
+    "az egyház politikai uralma"
+   ],
+   "helyes": 0,
+   "magyarazat": "III. Napóleon rendszere a hadseregre támaszkodva, demagóg ígéretekkel építette az egyeduralmat."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A polgári állam gondoskodó államként társadalombiztosítást, egészségügyi és infrastruktúra-fejlesztést is vállalt.",
+   "helyes": true,
+   "magyarazat": "Igaz. A gondoskodó állam jellemzői közé tartozik a társadalombiztosítás (Bismarck 1883–1889), az egészségügy és a csatornázás."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az Olasz Királyságot 1861-ben Firenzében kiáltották ki.",
+   "helyes": false,
+   "magyarazat": "Hamis. Torinóban hirdették ki; Firenze 1865-től, Róma 1871-től főváros."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mi a különbség a szociáldemokrácia és a kommunizmus között?",
+   "opciok": [
+    "a szociáldemokraták békés, parlamenti úton akarnak reformot, a kommunisták forradalmat",
+    "nincs különbség",
+    "a szociáldemokraták az állam eltörlését akarják",
+    "a kommunisták elfogadják a magántulajdont"
+   ],
+   "helyes": 0,
+   "magyarazat": "A revizionista szociáldemokraták reformokat akartak parlamenti úton, a marxisták a proletárforradalmat és a magántulajdon megszüntetését."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mikor és hol alakult meg a II. Internacionálé?",
+   "opciok": [
+    "1889, Párizs",
+    "1848, London",
+    "1871, Versailles",
+    "1898, Oroszország"
+   ],
+   "helyes": 0,
+   "magyarazat": "A II. Internacionálé 1889-ben alakult Párizsban; 1848-ban jelent meg a Kommunista kiáltvány."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+# Töri érettségi – középszint
+
+Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet nélkül is működő HTML-oldal.
+
+- 44 lecke a követelmény minden pontjához (7 lépéses felépítés, mini-kvízek, ok–okozati láncok, 87 saját vázlatábra)
+- „Ma” oldal napi tervvel, sorozattal, heti céllal, Leitner-kártyákkal és tanulási tervvel
+- a legutóbbi 6 hivatalos írásbeli feladatsor (eredeti feladatlapok és útmutatók), saját szavas megoldásokkal
+- 180 perces próbaérettségi, esszéíró szószámlálóval, 14 mintaesszé, szóbeli tételvázlatok 15 perces gyakorlóval
+- 17 saját rajzolású térkép (alap: Natural Earth, közkincs), idővonal, fogalomtár, személyek, keresés
+
+## Felépítés
+
+| Mappa / fájl | Tartalom |
+| --- | --- |
+| `src/index.html`, `src/app.js`, `src/styles.css` | az oldal sablonja, kódja és stílusa (keretrendszer nélkül) |
+| `src/data/` | leckék, kvízek, ábrák, fogalomtár, idővonal, feladatok és megoldások (JSON) |
+| `src/maps/` | a térképek SVG-ben |
+| `src/img/feladat/` | a hivatalos feladatlapok feladatonkénti kivágásai |
+| `src/fonts/` | Literata és Source Sans 3 (SIL Open Font License) |
+| `pdf/` | a hivatalos feladatlapok és javítási-értékelési útmutatók (Oktatási Hivatal) |
+| `scripts/build.py` | összeállítja az oldalt: `dist/site/` (képek külön fájlban) és `dist/offline/` (egyetlen fájl) |
+| `scripts/validate.py` | adatellenőrzés (lefedettség, évszámok, pontszámok, sémák) |
+| `scripts/smoke.py` | böngészős tesztek 320/390/1280 px-en, világos és sötét módban |
+| `scripts/maps/` | térképrajzoló (Natural Earth + térképenkénti tartalom) |
+
+## Használat
+
+```bash
+python3 scripts/build.py      # dist/site/index.html és dist/offline/tori-erettsegi-offline.html
+python3 scripts/validate.py   # 0 hiba legyen
+python3 scripts/smoke.py      # Playwright + Chrome kell hozzá
+```
+
+A térképek újrarajzolásához (`python3 scripts/maps/specs.py [térkép-id]`) a `shapely` és `pyproj` csomag,
+valamint a Natural Earth GeoJSON-fájljai kellenek a `/home/claude/ne` mappában
+(forrás: https://github.com/nvkelso/natural-earth-vector, `geojson/` mappa).
+
+## Források és jogok
+
+- A hivatalos feladatlapok és útmutatók az Oktatási Hivatal nyilvános dokumentumai, változatlan formában, hivatkozással.
+- A tananyag, a megoldások, az ábrák és a térképek saját munka. A tényeket az OH történelem-tankönyveivel és nyilvános forrásokkal vetettük össze; a nem ellenőrizhető állítások listája a leckefájlok `ellenorizetlen` mezőjében van.
+- Térképalap: Natural Earth (közkincs). A történelmi határok közelítők.

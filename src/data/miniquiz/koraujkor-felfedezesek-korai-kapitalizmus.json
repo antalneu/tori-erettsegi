@@ -1,0 +1,153 @@
+{
+ "lecke": "koraujkor-felfedezesek-korai-kapitalizmus",
+ "kerdesek": [
+  {
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik évtől számítják a magyar tankönyvek az újkort?",
+   "opciok": [
+    "1453",
+    "1492",
+    "1517",
+    "1526"
+   ],
+   "helyes": 1,
+   "magyarazat": "1492-től, Amerika felfedezésétől. A 1453 (Konstantinápoly eleste) a felfedezések egyik előzménye, de nem az újkor kezdete.",
+   "id": "q1"
+  },
+  {
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A felfedezések nyomán a kereskedelem súlypontja a Földközi-tengerről az Atlanti-óceán partvidékére tolódott.",
+   "helyes": true,
+   "magyarazat": "Igaz. Lisszabon, Sevilla, majd Antwerpen, Amszterdam és London lett a kereskedelem központja; Itália háttérbe szorult.",
+   "id": "q2"
+  },
+  {
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmakat a jelentésükkel!",
+   "parok": [
+    [
+     "árforradalom",
+     "az amerikai nemesfém miatti tartós áremelkedés"
+    ],
+    [
+     "manufaktúra",
+     "bérmunkára és munkamegosztásra épülő kézi nagyüzem"
+    ],
+    [
+     "konkvisztádor",
+     "amerikai birodalmakat leigázó spanyol hódító"
+    ],
+    [
+     "tőzsde",
+     "értékpapírok rendszeres piaca"
+    ]
+   ],
+   "magyarazat": "Az árforradalom infláció; a manufaktúra még nem gépi gyár; a konkvisztádor spanyol hódító; a tőzsdén értékpapírt adnak-vesznek.",
+   "id": "q3"
+  },
+  {
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A bérmunkásokat foglalkoztató, munkamegosztáson alapuló kézi nagyüzem neve: ___.",
+   "opciok": [
+    "manufaktúra",
+    "céh",
+    "major",
+    "gyár"
+   ],
+   "helyes": 0,
+   "magyarazat": "A manufaktúra kézi munkán alapul. A gyár gépi nagyüzem, az csak az ipari forradalommal jelenik meg.",
+   "id": "q4"
+  },
+  {
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Konstantinápoly eleste",
+     "ev": "1453"
+    },
+    {
+     "t": "Dias eléri Afrika déli csücskét",
+     "ev": "1488"
+    },
+    {
+     "t": "Kolumbusz Amerikába ér",
+     "ev": "1492"
+    },
+    {
+     "t": "Vasco da Gama Indiában",
+     "ev": "1498"
+    },
+    {
+     "t": "Magellán és Elcano Föld körüli útja",
+     "ev": "1519–1522"
+    }
+   ],
+   "magyarazat": "1453 → 1488 → 1492 → 1498 → 1519–1522.",
+   "id": "q5"
+  },
+  {
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy útvonal Spanyolországból nyugat felé indul, és a Karib-tengernél ér véget. Kié?",
+   "opciok": [
+    "Bartolomeu Diasé",
+    "Kolumbusz Kristófé",
+    "Vasco da Gamáé",
+    "Magellánét"
+   ],
+   "helyes": 1,
+   "magyarazat": "A nyugat felé induló, Karib-térségig jutó út Kolumbuszé. Dias és Da Gama kelet felé, Afrika mentén haladt.",
+   "id": "q6"
+  },
+  {
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "Angliában a bekerítésekkel elűzött parasztokból lettek a manufaktúrák bérmunkásai.",
+   "helyes": true,
+   "magyarazat": "Igaz. A földesurak juhlegelőt alakítottak ki a gyapjúért; az elűzöttek a városokban bérmunkát vállaltak.",
+   "id": "q7"
+  },
+  {
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Mi jellemezte a 16. században Kelet-Közép-Európát, így Magyarországot?",
+   "opciok": [
+    "A bérmunka és a manufaktúrák elterjedése",
+    "Az örökös jobbágyság és a majorsági gazdálkodás megerősödése",
+    "A tőzsde és a részvénytársaságok kialakulása",
+    "A földek bekerítése juhlegelőnek"
+   ],
+   "helyes": 1,
+   "magyarazat": "A nyugati élelmiszerkereslet miatt a földesurak majorságot építettek, a jobbágyokat röghöz kötötték. A másik három nyugati jelenség.",
+   "id": "q8"
+  },
+  {
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Kolumbusz haláláig tudta, hogy új kontinenst fedezett fel.",
+   "helyes": false,
+   "magyarazat": "Hamis. Kolumbusz végig azt hitte, hogy Ázsia keleti partjainál járt, ezért nevezték az őslakosokat indiánoknak.",
+   "id": "q9"
+  },
+  {
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Melyik három térséget kötötte össze az atlanti kereskedelmi háromszög?",
+   "opciok": [
+    "Európa, Afrika, Amerika",
+    "Európa, Ázsia, Afrika",
+    "Európa, Amerika, Ausztrália",
+    "Afrika, Ázsia, Amerika"
+   ],
+   "helyes": 0,
+   "magyarazat": "Európából iparcikkek Afrikába, rabszolgák Amerikába, ültetvényi termékek Európába. Ázsia nem volt a háromszög csúcsa.",
+   "id": "q10"
+  }
+ ]
+}

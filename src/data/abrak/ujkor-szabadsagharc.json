@@ -1,0 +1,39 @@
+{
+  "lecke": "ujkor-szabadsagharc",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "A szabadságharc nagy szakaszai",
+      "lepes": 1,
+      "magyarazat": "A harc önvédelemként indult, a tavaszi sikerek után a függetlenség kimondásáig jutott, végül az orosz túlerő döntötte el. Minden szakasznál figyeld meg, ki volt a fő ellenfél.",
+      "kerdes": "Melyik szakaszban és miért vált a harc a dinasztia elleni nyílt háborúvá?",
+      "forras": "OH-TOR10TB, 176–187. o. (PDF-oldal)",
+      "lepesek": [
+        {"ev": "1848. nyár–ősz", "nev": "Önvédelmi harc", "leiras": "szerb felkelés, Jelačić támadása; Pákozdnál (szept. 29.) a honvédek megállítják"},
+        {"ev": "1848. december – 1849. március", "nev": "Téli hadjárat", "leiras": "Windisch-Grätz elfoglalja Pestet, a kormány Debrecenbe költözik; kápolnai vereség"},
+        {"ev": "1849. április–május", "nev": "Tavaszi hadjárat", "leiras": "Görgei vezetésével sorozatos győzelmek; május 21-én Buda visszafoglalása"},
+        {"ev": "1849. április 14.", "nev": "Függetlenség kimondása", "leiras": "válasz az olmützi alkotmányra: a Habsburg-ház trónfosztása Debrecenben"},
+        {"ev": "1849. nyár", "nev": "Orosz beavatkozás, bukás", "leiras": "kétszázezres cári sereg; augusztus 13-án Görgei Világosnál leteszi a fegyvert"},
+        {"ev": "1849. október 6.", "nev": "Megtorlás", "leiras": "Aradon kivégzik a 13 honvédtábornokot, Pesten Batthyány Lajost"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Olmützi alkotmány és Függetlenségi nyilatkozat",
+      "lepes": 2,
+      "magyarazat": "Az uralkodó és a magyar országgyűlés néhány hét különbséggel egymást kizáró döntést hozott. Ezután megegyezésre már nem volt esély.",
+      "kerdes": "Miért nem javított a függetlenség kimondása az ország nemzetközi helyzetén?",
+      "forras": "OH-TOR10TB, 180–181. o. (PDF-oldal)",
+      "oszlopok": ["Olmützi alkotmány", "Függetlenségi nyilatkozat"],
+      "sorok": [
+        {"szempont": "Időpont", "ertekek": ["1849. március 4.", "1849. április 14., Debrecen"]},
+        {"szempont": "Ki hozta?", "ertekek": ["Ferenc József, a birodalom népeinek részvétele nélkül (oktrojált)", "az országgyűlés, Kossuth javaslatára"]},
+        {"szempont": "Magyarország helyzete", "ertekek": ["tartományi rangra süllyed", "független állam"]},
+        {"szempont": "A Habsburgok", "ertekek": ["az uralkodó abszolút hatalmat kap", "a Habsburg-házat megfosztják a tróntól"]},
+        {"szempont": "Ki vezeti az országot?", "ertekek": ["a birodalmi kormányzat", "Kossuth kormányzó elnök, Szemere Bertalan miniszterelnök"]}
+      ]
+    }
+  ]
+}

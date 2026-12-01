@@ -1,0 +1,170 @@
+{
+ "lecke": "koraujkor-maria-terezia-ii-jozsef",
+ "kerdesek": [
+  {
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik évben lépett trónra Mária Terézia?",
+   "opciok": [
+    "1711",
+    "1740",
+    "1780",
+    "1790"
+   ],
+   "helyes": 1,
+   "magyarazat": "1740-ben. 1780-ban II. József követte, 1711-ben a szatmári békét kötötték.",
+   "id": "q1"
+  },
+  {
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A felvilágosult abszolutizmusban az uralkodó a reformokat felülről, rendeletekkel hajtja végre.",
+   "helyes": true,
+   "magyarazat": "Igaz. A felvilágosult eszméket az uralkodó az állam erősítése érdekében, a rendek megkerülésével valósítja meg.",
+   "id": "q2"
+  },
+  {
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a rendeleteket az évszámaikkal!",
+   "parok": [
+    [
+     "kettős vámhatár",
+     "1754"
+    ],
+    [
+     "úrbéri rendelet",
+     "1767"
+    ],
+    [
+     "Ratio Educationis",
+     "1777"
+    ],
+    [
+     "türelmi rendelet",
+     "1781"
+    ]
+   ],
+   "magyarazat": "A vámrendelet 1754, az úrbéri rendelet 1767, a Ratio Educationis 1777 (Mária Terézia), a türelmi rendelet 1781 (II. József).",
+   "id": "q3"
+  },
+  {
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "II. Józsefet azért nevezték ___ királynak, mert nem koronáztatta meg magát.",
+   "opciok": [
+    "kalapos",
+    "napkirály",
+    "szent",
+    "jó"
+   ],
+   "helyes": 0,
+   "magyarazat": "A „kalapos király” gúnynév arra utal, hogy nem viselte a Szent Koronát, így nem kellett esküt tennie.",
+   "id": "q4"
+  },
+  {
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Mária Terézia trónra lépése",
+     "ev": "1740"
+    },
+    {
+     "t": "Kettős vámhatár",
+     "ev": "1754"
+    },
+    {
+     "t": "Úrbéri rendelet",
+     "ev": "1767"
+    },
+    {
+     "t": "Ratio Educationis",
+     "ev": "1777"
+    },
+    {
+     "t": "Jobbágyrendelet",
+     "ev": "1785"
+    }
+   ],
+   "magyarazat": "1740 → 1754 → 1767 → 1777 → 1785.",
+   "id": "q5"
+  },
+  {
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Melyik rendelet szabályozta egységesen a jobbágytelek nagyságát és a jobbágyok szolgáltatásait?",
+   "opciok": [
+    "az úrbéri rendelet",
+    "a türelmi rendelet",
+    "a nyelvrendelet",
+    "a vámrendelet"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az 1767-es úrbéri rendelet. A türelmi rendelet vallási, a nyelvrendelet nyelvi, a vámrendelet gazdasági kérdést szabályozott.",
+   "id": "q6"
+  },
+  {
+   "lepes": 3,
+   "tipus": "parosit",
+   "k": "Párosítsd a rendeleteket a tartalmukkal!",
+   "parok": [
+    [
+     "úrbéri rendelet",
+     "a jobbágyterhek egységes szabályozása"
+    ],
+    [
+     "Ratio Educationis",
+     "egységes állami iskolarendszer"
+    ],
+    [
+     "türelmi rendelet",
+     "protestánsok és ortodoxok szabad vallásgyakorlata"
+    ],
+    [
+     "nyelvrendelet",
+     "német hivatalos nyelv"
+    ]
+   ],
+   "magyarazat": "Az úrbéri rendelet a terheket, a Ratio az iskolákat, a türelmi rendelet a vallásgyakorlást, a nyelvrendelet a hivatalos nyelvet szabályozta.",
+   "id": "q7"
+  },
+  {
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "II. Józsefet megkoronázták magyar királlyá, ahogy Mária Teréziát.",
+   "helyes": false,
+   "magyarazat": "Hamis. II. József nem koronáztatta meg magát, ezért „kalapos király”; Mária Teréziát 1741-ben megkoronázták.",
+   "id": "q8"
+  },
+  {
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mit szüntetett meg az 1785-ös jobbágyrendelet Magyarországon?",
+   "opciok": [
+    "az örökös jobbágyságot (röghöz kötést)",
+    "a robotot",
+    "a földesúri adókat",
+    "a jobbágyságot teljesen"
+   ],
+   "helyes": 0,
+   "magyarazat": "A jobbágyok szabadon költözhettek, de a robot és a terhek megmaradtak. A jobbágyfelszabadítás csak 1848-ban történt.",
+   "id": "q9"
+  },
+  {
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Melyik rendelet NEM maradt érvényben II. József 1790-es visszavonása után?",
+   "opciok": [
+    "a nyelvrendelet",
+    "a türelmi rendelet",
+    "a jobbágyrendelet",
+    "a lelkészségekről szóló rendelet"
+   ],
+   "helyes": 0,
+   "magyarazat": "A nyelvrendeletet visszavonták. Három rendelet maradt érvényben: a türelmi, a jobbágy- és a lelkészségekről szóló.",
+   "id": "q10"
+  }
+ ]
+}

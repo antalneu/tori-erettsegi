@@ -1,0 +1,37 @@
+{
+  "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "1989: így buktak meg a kommunista diktatúrák",
+      "lepes": 1,
+      "magyarazat": "A szovjet támogatás megszűnése után mindenhol összeomlott a kommunista hatalom, de a módja országonként eltért: tárgyalás, tömegtüntetés vagy fegyveres felkelés.",
+      "kerdes": "Melyik országban nem volt békés az átmenet, és miért?",
+      "forras": "OH-TOR12TB, 86–87., 92–94. o. (PDF-oldal)",
+      "oszlopok": ["Hogyan bukott meg a diktatúra?", "Fontos szereplő, esemény"],
+      "sorok": [
+        {"szempont": "Lengyelország", "ertekek": ["tárgyalások az ellenzékkel, részben szabad választás (1989)", "Szolidaritás, Lech Wałęsa"]},
+        {"szempont": "Magyarország", "ertekek": ["kerekasztal-tárgyalások, megegyezés a szabad választásokról", "határnyitás az NDK-s menekültek előtt (1989. szeptember)"]},
+        {"szempont": "NDK", "ertekek": ["menekülthullám, a berlini fal megnyitása (1989. november 9.)", "Németország egyesítése (1990. október 3., Kohl)"]},
+        {"szempont": "Csehszlovákia", "ertekek": ["tömegtüntetések, vér nélkül: „bársonyos forradalom”", "Václav Havel, a későbbi államfő"]},
+        {"szempont": "Románia", "ertekek": ["fegyveres népfelkelés és puccs (1989. december)", "Ceaușescu diktatúrájának bukása"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Repedések a szovjet tömbön: 1956, 1968, 1980",
+      "lepes": 6,
+      "magyarazat": "A szovjet uralom évtizedekig csak erővel maradt fenn. 1980-ban azonban a szovjet vezetés már nem mert közvetlenül beavatkozni.",
+      "kerdes": "Mi változott 1956-hoz képest a szovjet vezetés lehetőségeiben 1980-ra?",
+      "forras": "OH-TOR12TB, 51., 83., 87., 91. o. (PDF-oldal)",
+      "oszlopok": ["Magyarország 1956", "Csehszlovákia 1968", "Lengyelország 1980–1981"],
+      "sorok": [
+        {"szempont": "Mozgalom", "ertekek": ["forradalom és szabadságharc", "politikai reformok (prágai tavasz)", "sztrájkok; független szakszervezet: Szolidaritás"]},
+        {"szempont": "Hogyan ért véget?", "ertekek": ["szovjet katonai támadás (november 4.)", "a Varsói Szerződés több államának katonai beavatkozása", "Jaruzelski hatalomátvétele, rendkívüli állapot, a Szolidaritás betiltása"]},
+        {"szempont": "Szovjet szerep", "ertekek": ["közvetlen szovjet beavatkozás", "a Szovjetunió szövetségeseivel együtt avatkozott be", "nem mertek közvetlenül beavatkozni"]}
+      ]
+    }
+  ]
+}

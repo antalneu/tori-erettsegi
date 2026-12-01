@@ -1,0 +1,762 @@
+[
+ {
+  "id": "gorog-perzsa-haboruk",
+  "cim": "A görög világ és a perzsa háborúk (Kr. e. 490–479)",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "svg": "maps/gorog-perzsa-haboruk.svg",
+  "alt": "Térkép Görögországról és Kis-Ázsiáról: a perzsa hadjáratok útvonalai és a főbb csaták helyszínei (Marathón, Thermopülai, Szalamisz, Plataiai), valamint Athén, Spárta, Olümpia és Delphoi.",
+  "figyelj": [
+   "Keresd meg Athént és Spártát: a két legerősebb görög városállam közül Athén Attikában, Spárta a Peloponnészosz-félsziget déli részén fekszik.",
+   "Kövesd a Kr. e. 490-es tengeri hadjáratot (piros nyíl): a perzsák a tengeren át, Marathónnál szálltak partra Attikában.",
+   "Kövesd a Kr. e. 480-as szárazföldi hadjáratot: Xerxész serege a Hellészpontoszon át, Thrákián és Thesszálián keresztül érkezett – ezért Thermopülai szorosa volt a kulcs.",
+   "Figyeld meg, hogy Kis-Ázsia ión városai (pl. Milétosz) a Perzsa Birodalom alá tartoztak: innen indult az ión felkelés.",
+   "Olümpia és Delphoi nem hadszíntér, hanem a görögség közös szentélye – a „hellének” egységének egyik jele."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-b",
+    "cimke": "Görögország (a görög poliszok világa)"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "Perzsa Birodalom kis-ázsiai területe"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Perzsa hadjárat Kr. e. 490 (tengeren)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Perzsa hadjárat Kr. e. 480 (szárazföldön)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely",
+    "jel": "csata"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "romai-birodalom",
+  "cim": "A Római Birodalom legnagyobb kiterjedése (Traianus uralma, 117)",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet",
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "svg": "maps/romai-birodalom.svg",
+  "alt": "Térkép a Római Birodalomról a 2. század elején: a Földközi-tenger körüli tartományok, a Rajna–Duna limes, Róma, Aquincum, Savaria, Alexandria és Jeruzsálem.",
+  "figyelj": [
+   "A birodalom a Földközi-tenger („a mi tengerünk”) köré épült: szinte minden nagy tartomány kijutott a tengerre.",
+   "Keresd meg Pannóniát a Duna mentén: a mai Dunántúl a birodalom határán, a limes mellett feküdt, Aquincum és Savaria a tartomány fontos városai.",
+   "Kövesd a limest (szaggatott vonal): a Rajna és a Duna természetes védelmi vonal volt, Dácia ezen a vonalon túlra nyúló hódítás.",
+   "Figyeld meg Itáliát és Rómát a birodalom közepén, Actiumot pedig a Kr. e. 31-es tengeri csata helyszíneként.",
+   "Jeruzsálem és Júdea a birodalom keleti peremén feküdt – itt született a kereszténység."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-a",
+    "cimke": "A Római Birodalom (117 körül)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "A limes a Rajna és a Duna között",
+    "jel": "hatar-regi"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely (Actium)",
+    "jel": "csata"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "arab-hoditas",
+  "cim": "Az arab hódítás (622–750)",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-iszlam-arab-hoditas"
+  ],
+  "svg": "maps/arab-hoditas.svg",
+  "alt": "Térkép az arab hódítás szakaszairól: az Arab-félsziget Mohamed idején, az első kalifák hódításai (Szíria, Egyiptom, Perzsia), majd az Omajjád-kalifátus (Észak-Afrika, Hispania, Közép-Ázsia); Mekka, Damaszkusz, Poitiers.",
+  "figyelj": [
+   "Az iszlám az Arab-félszigetről indult: Mekka és Medina (a nyíl a Mohamed Mekkából Medinába költözését, a hidzsrát, 622 jelöli) a kiindulópont.",
+   "Hasonlítsd össze a három színt: a hódítás három szakaszban, alig több mint száz év alatt hozta létre a Spanyolországtól Közép-Ázsiáig érő birodalmat.",
+   "Keresd meg Bizáncot (Konstantinápolyt): a Bizánci Birodalom Kis-Ázsiát megtartotta, de elvesztette Szíriát és Egyiptomot.",
+   "A nyugati terjeszkedés Poitiers-nél (732) megállt a Frank Birodalom határán – ez a nyugati kereszténység számára fontos fordulópont."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-c",
+    "cimke": "Arab-félsziget – Mohamed uralma alatt (632-ig)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Az első kalifák hódításai (632–661)"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Az Omajjád-kalifátus hódításai (661–750)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Bizánci Birodalom",
+    "jel": "terulet-f"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Hidzsra: Mekkából Medinába (622)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely (Poitiers)",
+    "jel": "csata"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "honfoglalas-kalandozasok",
+  "cim": "A honfoglalás útvonala és a kalandozások főbb irányai",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "svg": "maps/honfoglalas-kalandozasok.svg",
+  "alt": "Térkép a honfoglalás útvonaláról az Etelközből a Vereckei-hágón át a Kárpát-medencébe, valamint a nyugati és bizánci kalandozások irányairól és csataihelyeiről (Pozsony 907, Brenta 899, Merseburg 933, Augsburg 955, Arkadiopolisz 970).",
+  "figyelj": [
+   "Az Etelköz a Dnyeper és a Dnyeszter vidékén volt; a magyarok a Vereckei-hágón át keltek át a Kárpátokon és érkeztek a Kárpát-medencébe (895 körül).",
+   "A Kárpát-medence természetes védelmet adó „tál”, amelyet a Kárpátok íve fog közre – a Duna és a Tisza szeli át.",
+   "A nyugati kalandozások (kékeszöld nyilak) Itália és a német területek (Keleti Frank Királyság, 962-től Német-római Császárság) felé vezettek; a sort az augsburgi vereség (955) zárta le.",
+   "A bizánci kalandozások (sárga nyíl) Konstantinápolyig jutottak; az Arkadiopolisz melletti vereség (970) lezárta a korszakot.",
+   "A csatahelyek évszámai kulcsadatok: 899 Brenta (győzelem), 907 Pozsony (győzelem), 933 Merseburg és 955 Augsburg (vereség)."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-a",
+    "cimke": "A honfoglalás útvonala a Vereckei-hágón át",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Kárpát-medence",
+    "jel": "terulet-f"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Nyugati kalandozások",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Bizánci kalandozások",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Etelköz (sraffozott terület)",
+    "jel": "sraff"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely",
+    "jel": "csata"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "arpad-kori-magyarorszag",
+  "cim": "Az Árpád-kori Magyarország (főbb helyszínek)",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas",
+   "kozepkor-aranybulla-tatarjaras",
+   "kozepkor-anjou-karoly"
+  ],
+  "svg": "maps/arpad-kori-magyarorszag.svg",
+  "alt": "Térkép az Árpád-kori Magyar Királyságról a Duna és a Tisza folyóval, az országhatárral és a főbb helyszínekkel: Esztergom, Székesfehérvár, Buda, Pannonhalma, Pécs, Kalocsa, Muhi, Erdély és Horvátország.",
+  "figyelj": [
+   "Az ország középpontja a Duna és a Tisza által átszelt Kárpát-medence; a határt nagyrészt a Kárpátok íve és a Dráva–Száva vonala adta.",
+   "Keresd meg a két kulcsvárost: Esztergom (érseki székhely, királyi székhely) és Székesfehérvár (koronázó- és temetkezőhely) a Dunántúl–Duna-vidék közepén van.",
+   "Pannonhalma (bencés apátság) és Pécs, Kalocsa, Veszprém, Győr, Eger, Gyulafehérvár az egyházszervezet és a vármegyei élet központjai – az államalapítás örökségei.",
+   "Erdély és Horvátország a Magyar Királyság része volt, de külön tartományi jelleggel (erdélyi vajda, horvát bán); itt telepedtek meg a szászok is (Szászföld).",
+   "Muhi (1241) a tatárjárás döntő csatája; Buda a tatárjárás után, IV. Béla idején épült ki erődített városként (1248-ban a pesti polgárokat a Várhegyre telepítette)."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-b",
+    "cimke": "A Magyar Királyság a 11–13. században (közelítő határ)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Horvátország (perszonálunióban, 1102-től)",
+    "jel": "terulet-f"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Szászföld (szász telepesek)",
+    "jel": "sraff"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Királyi központok (Esztergom, Székesfehérvár, Buda)",
+    "jel": "kozpont"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely (Muhi)",
+    "jel": "csata"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "torokellenes-harcok-15-szazad",
+  "cim": "Törökellenes harcok a 15. században",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "svg": "maps/torokellenes-harcok-15-szazad.svg",
+  "alt": "Térkép a Balkánról és a Magyar Királyságról a 15. században: az Oszmán Birodalom terjeszkedése, a hosszú hadjárat útvonala és a nagy csaták helyszínei (Nikápoly 1396, Várna 1444, Nándorfehérvár 1456, Kenyérmező 1479).",
+  "figyelj": [
+   "A Magyar Királyság déli határa a Duna–Száva vonalán húzódott; Nándorfehérvár a határ kulcsvára volt, a „kapu” a Balkán és a Kárpát-medence között.",
+   "Kövesd a hosszú hadjárat (1443–1444) nyilát: Hunyadi serege a Dunától Szerbián át Bulgária felé hatolt, a török Balkán belsejébe.",
+   "Hasonlítsd össze a csatahelyeket: Nikápoly (1396) az Al-Duna mentén, Várna (1444) a Fekete-tenger partján, Nándorfehérvár (1456) a magyar határon, Kenyérmező (1479) pedig Erdélyben – a harc a magyar határvidékre is átterjedt.",
+   "Konstantinápoly 1453-ban került oszmán kézre; a Balkán nagy része ekkor már az Oszmán Birodalom része, a magyar királyság a keresztény Európa „védőbástyája” lett."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-d",
+    "cimke": "Oszmán Birodalom és hódított balkáni területek (a 15. század során, közelítően)"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "Oszmán vazallus fejedelemségek (Havasalföld, Moldva)",
+    "jel": "sraff"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Magyar Királyság"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "A hosszú hadjárat útja (1443–1444)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely",
+    "jel": "csata"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "foldrajzi-felfedezesek",
+  "cim": "A nagy földrajzi felfedezések útvonalai",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "svg": "maps/foldrajzi-felfedezesek.svg",
+  "alt": "Világtérkép a nagy földrajzi felfedezések útvonalaival: Kolumbusz 1492, Bartolomeu Dias 1488, Vasco da Gama 1497–1498 és Magellán–Elcano 1519–1522.",
+  "figyelj": [
+   "Minden hajózás az Ibériai-félszigetről (Spanyolország, Portugália) indul: ez a két ország vezette a felfedezéseket.",
+   "Kolumbusz nyugat felé vitorlázott Ázsia felé, és Amerikában kötött ki (1492) – ezért hívták a térséget „Újvilágnak”.",
+   "Dias (1488) Afrika déli csücskéig, a Jóreménység fokáig jutott; Vasco da Gama (1497–1498) Afrikát megkerülve Indiába (Kalikut) érkezett.",
+   "Magellán expedíciója (1519–1522) Dél-Amerika déli csücskét megkerülve átkelt a Csendes-óceánon; a túlélők, Elcano vezetésével, az első Föld körüli utat teljesítették.",
+   "A térkép szélén a Csendes-óceán útvonala megszakad, a másik oldalon folytatódik."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-a",
+    "cimke": "Kolumbusz első útja (1492; oda: folytonos, vissza: szaggatott)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-e",
+    "cimke": "Bartolomeu Dias (1488)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Vasco da Gama (1497–1498)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Magellán–Elcano (1519–1522)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Fontos állomás",
+    "jel": "csillag"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "harom-reszre-szakadt-orszag",
+  "cim": "A három részre szakadt Magyarország (1541 után)",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas",
+   "koraujkor-erdely"
+  ],
+  "svg": "maps/harom-reszre-szakadt-orszag.svg",
+  "alt": "Térkép a három részre szakadt Magyarországról: a Habsburg-uralom alatti Királyi Magyarország, a török hódoltság és az Erdélyi Fejedelemség, valamint a főbb ostromok és csaták helyszínei.",
+  "figyelj": [
+   "Az ország a mohácsi csata (1526) után, Buda 1541-es eleste nyomán szakadt három részre: Királyi Magyarország, török hódoltság és Erdély.",
+   "Figyeld meg, hogy a Hódoltság az ország közepét – a Duna–Tisza vidéket, az Alföld nagy részét és a Dunántúl déli, középső részét – foglalta el, a Királyi Magyarország pedig a nyugati és északi peremvidékre szorult.",
+   "A végvárvonal városai (Kőszeg 1532, Eger 1552, Szigetvár 1566) a török előrenyomulás megállításáért folytatott harc emlékhelyei.",
+   "Pozsony a Királyi Magyarország, Gyulafehérvár az Erdélyi Fejedelemség központja; Buda a török kézre került ország legfontosabb városa."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-b",
+    "cimke": "Királyi Magyarország (Habsburg-uralom)"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "Török hódoltság (Oszmán Birodalom)"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Erdélyi Fejedelemség (és Partium)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "A középkori Magyar Királyság határa",
+    "jel": "hatar-regi"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely, ostrom",
+    "jel": "csata"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "szabadsagharc-1848-49",
+  "cim": "Az 1848–1849-es szabadságharc főbb helyszínei",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc"
+  ],
+  "svg": "maps/szabadsagharc-1848-49.svg",
+  "alt": "Térkép Magyarországról az 1848–1849-es szabadságharc főbb csatáinak és helyszíneinek jelölésével: Pákozd, Schwechat, Kápolna, Isaszeg, Buda, Debrecen, Temesvár, Világos, Arad, valamint a Jelačić-, Windisch-Grätz-, tavaszi hadjárati és orosz hadmozdulatok.",
+  "figyelj": [
+   "Az első támadás délről, Jelačić seregével érkezett (1848 szeptembere); a pákozdi csata (szept. 29.) a szabadságharc első magyar győzelme volt.",
+   "Windisch-Grätz seregei Bécs felől a Duna mentén törtek előre, és 1849 januárjában bevonultak Pestre; a kormány ekkor Debrecenbe költözött.",
+   "A tavaszi hadjárat (kékeszöld nyíl) Isaszegnél (április 6.) fordult a magyarok javára, Komárom felmentésével és Buda visszavételével (május 21.) zárult.",
+   "Debrecenben mondták ki a Függetlenségi nyilatkozatot (1849. április 14.).",
+   "A nyári orosz beavatkozás északról és keletről szorította be a magyar sereget; a háborút Világosnál (1849. aug. 13.) fejezte be a fegyverletétel, az aradi kivégzések október 6-án történtek."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-a",
+    "cimke": "Császári támadások (Jelačić, Windisch-Grätz; szaggatott: Haynau, 1849 nyara)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "A magyar honvédsereg tavaszi hadjárata (1849)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "Az orosz hadsereg beavatkozása (1849 nyara)",
+    "jel": "nyil"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "A főbb csaták helyszínei",
+    "jel": "csata"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "A Magyar Királyság határa",
+    "jel": "hatar-regi"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "osztrak-magyar-monarchia",
+  "cim": "Az Osztrák–Magyar Monarchia (1867–1918)",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam",
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "svg": "maps/osztrak-magyar-monarchia.svg",
+  "alt": "Térkép az Osztrák–Magyar Monarchiáról a 20. század elején: az osztrák tartományok, a Magyar Királyság (Horvát-Szlavónországgal és Erdéllyel), Bosznia-Hercegovina; Bécs, Budapest, Fiume, Szarajevó.",
+  "figyelj": [
+   "A Monarchia két nagy részből állt (dualizmus): az osztrák tartományok (Bécs székhellyel) és a Magyar Királyság (Budapest) – a kettő közös uralkodóval és közös ügyekkel.",
+   "Figyeld meg, mekkora része volt a Magyar Királyság a birodalomnak: Erdély, a Felvidék, a Délvidék és Horvát-Szlavónország is hozzátartozott.",
+   "Fiume volt Magyarország egyetlen tengeri kikötője, a kiegyezés után a Horvát-Szlavónország mellett külön kezelt város.",
+   "Bosznia-Hercegovinát 1908-ban csatolták a Monarchiához; Szarajevó (1914) az első világháború kirobbanásának helyszíne.",
+   "A Monarchia sokszínű, soknemzetiségű birodalom volt – ez később a széthullás egyik oka lett."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-a",
+    "cimke": "Az osztrák tartományok (Ausztria, Csehország, Galícia stb.)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "A Magyar Királyság (Horvát-Szlavónországgal és Erdéllyel)"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Bosznia-Hercegovina (közös kormányzás alatt)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "A Monarchia határa",
+    "jel": "hatar-uj"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Szarajevó: a trónörökös elleni merénylet (1914)",
+    "jel": "csillag"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "elso-vilaghaboru-frontok",
+  "cim": "Az első világháború frontjai (1914–1918)",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru",
+   "vilaghaboruk-trianon"
+  ],
+  "svg": "maps/elso-vilaghaboru-frontok.svg",
+  "alt": "Európa térképe az első világháború idején: a központi hatalmak és az antant országai, a nyugati, keleti és olasz front vonala, Szarajevó és Doberdó.",
+  "figyelj": [
+   "Európa két szembenálló tömbre szakadt: a központi hatalmak (Németország, az Osztrák–Magyar Monarchia, az Oszmán Birodalom, Bulgária) középen, az antant körülöttük – a központi hatalmak két fronton harcoltak.",
+   "A nyugati front Belgiumtól a svájci határig húzódott; hosszú árokháború alakult ki (Verdun környékén is).",
+   "A keleti front Oroszország ellen húzódott; a Monarchia hadereje nagy része ide és a Balkánra kötődött.",
+   "Az olasz front 1915-ben nyílt meg, amikor Olaszország az antant oldalán belépett a háborúba; az Isonzó mentén és a Doberdó-fennsíkon folytak a csaták.",
+   "Szarajevó (1914. június 28.) a háború kirobbantó merényletének helyszíne; a Monarchia Szerbia ellen indította az első hadjáratot."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-a",
+    "cimke": "Központi hatalmak (Németország, Osztrák–Magyar Monarchia, Oszmán Birodalom, Bulgária)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Antant és szövetségesei (1917 körül)"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "A frontvonalak a háború derekán (közelítő)",
+    "jel": "vonal"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely",
+    "jel": "csata"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Szarajevó (1914)",
+    "jel": "csillag"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "trianon",
+  "cim": "A trianoni békeszerződés (1920): a történelmi Magyarország és az új határ",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "svg": "maps/trianon.svg",
+  "alt": "Térkép a trianoni békeszerződés következményeiről: a történelmi Magyar Királyság határa (szaggatott vonal) és a trianoni Magyarország új határa (vastag vonal); a leszakadt területek az új államokhoz (Csehszlovákia, Románia, Szerb–Horvát–Szlovén Királyság, Ausztria) kerültek.",
+  "figyelj": [
+   "Hasonlítsd össze a szaggatott vonalat (a történelmi Magyar Királyság határa) és a vastag vonalat (az 1920-as új határ): az ország területének nagy része a határon kívülre került.",
+   "A nyertes szomszédok kapták a területeket: Csehszlovákia (Felvidék, Kárpátalja), Románia (Erdély, a Partium és a Bánság keleti része), a Szerb–Horvát–Szlovén Királyság (Délvidék, Horvátország), Ausztria (Burgenland); kisebb északi területek (Árva és Szepes egy része) Lengyelországhoz kerültek.",
+   "Figyeld meg, hogy a határ sok helyen az etnikai határon kívül húzódott: Pozsony, Kassa, Kolozsvár, Nagyvárad, Újvidék mind a határ túloldalára került, a határ mentén magyarok maradtak.",
+   "Sopron és környéke az 1921-es népszavazás után Magyarországnál maradt (a Burgenland többi része Ausztriához került)."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-e",
+    "cimke": "Trianoni Magyarország (az 1920-as új határon belül)"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csehszlovákiához került (Felvidék, Kárpátalja)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Romániához került (Erdély, Partium, keleti Bánság)"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "A Szerb–Horvát–Szlovén Királysághoz került (Délvidék, Horvátország)"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "Ausztriához került (Burgenland)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "A történelmi Magyar Királyság határa",
+    "jel": "hatar-regi"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Az 1920-as új határ",
+    "jel": "hatar-uj"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "revizio-1938-1941",
+  "cim": "A revíziós területgyarapodások 1938–1941",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-trianon"
+  ],
+  "svg": "maps/revizio-1938-1941.svg",
+  "alt": "Térkép a Magyarországhoz 1938 és 1941 között visszacsatolt területekről: a Felvidék déli sávja, Kárpátalja, Észak-Erdély, a Délvidék egy része, Muraköz és a Muravidék.",
+  "figyelj": [
+   "A visszacsatolások négy lépésben történtek: Felvidék déli sávja (1938. november 2., első bécsi döntés), Kárpátalja (1939. március), Észak-Erdély (1940. augusztus 30., második bécsi döntés), Délvidék egy része (1941. április).",
+   "A vastag vonal az 1920 utáni (trianoni) határ, a szaggatott vonal az 1941-es határ: a visszacsatolt területek a kettő közé esnek, és nem érik el a történelmi határt.",
+   "Figyeld meg a módszereket: a Felvidék (1938) és Észak-Erdély (1940) a két bécsi döntéssel (német–olasz döntőbíráskodás), Kárpátalja (1939) és a Délvidék (1941) katonai úton került vissza.",
+   "A revízió ára a német szövetség lett – ez vezetett Magyarország belépéséhez a háborúba (1941)."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-e",
+    "cimke": "Trianoni Magyarország (1920–1938)"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Felvidék déli sávja (1938)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Kárpátalja (1939)"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Észak-Erdély (1940)"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "Délvidék, Muraköz, Muravidék (1941)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Az 1920-as (trianoni) határ",
+    "jel": "hatar-uj"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Az 1941-es határ",
+    "jel": "hatar-regi"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "masodik-vilaghaboru-europa",
+  "cim": "A második világháború Európában (1942 végén)",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru",
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-holokauszt"
+  ],
+  "svg": "maps/masodik-vilaghaboru-europa.svg",
+  "alt": "Európa térképe 1942 végén: Németország, a megszállt országok, a tengelyhatalmak szövetségesei és a szövetségesek (Nagy-Britannia, Szovjetunió); a keleti front legnagyobb kiterjedése és a főbb helyszínek: Danzig, Berlin, Auschwitz, Leningrád, Moszkva, Sztálingrád, Don-kanyar, Normandia.",
+  "figyelj": [
+   "Németország 1942 végére majdnem egész Európát uralma alá vonta: megszállta Nyugat-Európát, Lengyelországot, a Balkánt és a Szovjetunió nyugati részét; nyugaton csak Nagy-Britannia, keleten a Szovjetunió folytatta ellene a harcot.",
+   "A piros vonal a keleti frontot mutatja 1942 végén, legnagyobb kiterjedése idején: Leningrád ostrom alatt, Moszkvától nyugatra, Sztálingrádnál és a Kaukázus lábánál.",
+   "Magyarország, Románia, Olaszország, Bulgária és Finnország a németek szövetségesei voltak; a magyar csapatok (2. magyar hadsereg) a Don-kanyarnál szenvedtek vereséget (1943 januárjában).",
+   "A fordulópontok: Sztálingrád (1943. február 2-án véget ért a csata) és a normandiai partraszállás (1944. június 6.), amely megnyitotta a második frontot.",
+   "Danzig (1939. szeptember 1.) a háború kitörésének, Auschwitz a holokauszt egyik leghírhedtebb helyszíne."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-a",
+    "cimke": "Németország (a Birodalomhoz csatolt területekkel)"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "Német (és szövetséges) megszállás alatt álló területek"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "A tengelyhatalmak szövetségesei és csatlós államai"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Szövetségesek (Nagy-Britannia, Szovjetunió)"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "A keleti front 1942 végén (közelítő)",
+    "jel": "vonal"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Csatahely",
+    "jel": "csata"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Auschwitz-Birkenau haláltábor",
+    "jel": "csillag"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "ketpolusu-europa",
+  "cim": "A kétpólusú Európa: NATO és Varsói Szerződés (1955 után)",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag",
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "svg": "maps/ketpolusu-europa.svg",
+  "alt": "Európa térképe a hidegháború idején: a NATO-tagállamok, a Varsói Szerződés tagjai, az el nem kötelezett és semleges államok, a vasfüggöny vonala, Nyugat- és Kelet-Németország (NSZK, NDK) és Berlin.",
+  "figyelj": [
+   "Európa kettéosztott: a NATO (1949) nyugati tagállamai és a Varsói Szerződés (1955) tagjai között húzódott a vasfüggöny (szaggatott vonal), az Északi-tengertől az Adriáig.",
+   "Németország kettészakadt: Nyugat-Németország (NSZK, a NATO tagja 1955-től) és Kelet-Németország (NDK, a Varsói Szerződés tagja); Berlin az NDK területén belül volt kettéosztva.",
+   "Magyarország a Varsói Szerződés tagja lett (1955), ezért a szovjet befolyási övezetbe tartozott; ez határozta meg mozgásterét 1956-ban is.",
+   "Jugoszlávia (el nem kötelezett), valamint Ausztria, Svájc, Svédország, Finnország kívül maradt a két tömbön.",
+   "A Szovjetunió a keleti tömb központja, az Amerikai Egyesült Államok (a térképen kívül) a nyugatié."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-b",
+    "cimke": "NATO-tagállamok (az 1950-es évek közepén)"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Varsói Szerződés tagállamai (Szovjetunió, Lengyelország, Csehszlovákia, NDK, Magyarország, Románia, Bulgária, Albánia)"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Semleges és el nem kötelezett államok (Jugoszlávia, Ausztria, Svájc, Svédország, Finnország, Írország, Spanyolország)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "A vasfüggöny vonala",
+    "jel": "szaggatott"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "hataron-tuli-magyarok",
+  "cim": "Határon túli magyarok régiói",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-hataron-tuli-magyarok-nemzetisegek"
+  ],
+  "svg": "maps/hataron-tuli-magyarok.svg",
+  "alt": "Térkép a Kárpát-medence magyarlakta határon túli régióiról: Felvidék (Szlovákia), Kárpátalja (Ukrajna), Erdély és Székelyföld (Románia), Vajdaság (Szerbia), Muravidék (Szlovénia), Drávaszög (Horvátország), Burgenland (Ausztria).",
+  "figyelj": [
+   "A határon túli magyar közösségek hét ország területén élnek: Szlovákiában, Ukrajnában, Romániában, Szerbiában, Horvátországban, Szlovéniában és Ausztriában.",
+   "A legnagyobb magyar közösség Erdélyben él; Székelyföldön (Hargita, Kovászna megye, Maros megye egy része) összefüggő magyar többségű térség van, Marosvásárhely itt a legfontosabb város.",
+   "A Felvidéken (Szlovákia déli sávja) és a Délvidéken (a mai Vajdaság) a magyarok a határ mentén élnek; Kárpátalján a Tisza felső folyásánál, Beregszász környékén.",
+   "A térkép a határok 1920-as (trianoni) vonalát követi: ezek a mai államhatárok is, a magyar közösségek a Kárpát-medencében, a történelmi országon belül élnek."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-e",
+    "cimke": "Magyarország"
+   },
+   {
+    "szin": "--map-a",
+    "cimke": "Felvidék (Szlovákia) és Kárpátalja (Ukrajna)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Erdély és Partium (Románia)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Székelyföld",
+    "jel": "sraff"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "Vajdaság (Szerbia), Drávaszög és Horvátország, Muravidék (Szlovénia)"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "Burgenland (Ausztria)"
+   },
+   {
+    "szin": "--map-text",
+    "cimke": "Magyarország határa",
+    "jel": "hatar-uj"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ },
+ {
+  "id": "eu-bovules",
+  "cim": "Az Európai Unió bővülése",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "svg": "maps/eu-bovules.svg",
+  "alt": "Európa térképe az Európai Unió bővülési körei szerint színezve: az 1957-es alapító tagok, a 20. századi csatlakozók, a 2004-es keleti bővítés országai (köztük Magyarország), és a 2007–2013 között csatlakozók; Brüsszel.",
+  "figyelj": [
+   "Az Európai Gazdasági Közösséget 1957-ben (római szerződés) hat nyugat-európai ország hozta létre; az Európai Unió 1992-ben, a maastrichti szerződéssel jött létre.",
+   "A 20. századi bővítések (1973–1995) nyugat- és dél-európai országokat hoztak a közösségbe; az Egyesült Királyság 1973-ban lépett be, és 2020-ban kilépett.",
+   "A 2004-es „keleti bővítés” tíz új tagot hozott, köztük Magyarországot (2004. május 1.), a közép-európai és balti országokat, Máltát és Ciprust.",
+   "Románia és Bulgária 2007-ben, Horvátország 2013-ban csatlakozott. Brüsszel az EU legfontosabb intézményeinek székhelye."
+  ],
+  "jelmagyarazat": [
+   {
+    "szin": "--map-a",
+    "cimke": "Alapító tagok (1957)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Csatlakozók 1973–1995 (Írország, Dánia, Görögország, Spanyolország, Portugália, Ausztria, Svédország, Finnország)"
+   },
+   {
+    "szin": "--map-c",
+    "cimke": "A 2004-es bővítés (köztük Magyarország)"
+   },
+   {
+    "szin": "--map-d",
+    "cimke": "2007–2013 (Bulgária, Románia, Horvátország)"
+   },
+   {
+    "szin": "--map-b",
+    "cimke": "Nagy-Britannia: 1973–2020 között tag (halványabb)",
+    "jel": "terulet-ex"
+   }
+  ],
+  "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
+ }
+]

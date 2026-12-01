@@ -1,0 +1,97 @@
+{
+  "lecke": "kozepkor-aranybulla-tatarjaras",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Mit rögzít az Aranybulla, és kinek kedvez?",
+      "lepes": 2,
+      "magyarazat": "A legtöbb cikkely a szervienseket védte a bárók hatalmaskodásával szemben. Más pontok a király adományozását korlátozták, az utolsó pedig ellenállási jogot biztosított.",
+      "kerdes": "Miért éppen a szerviensek érdekében született a legtöbb cikkely?",
+      "forras": "OH-TOR09TB, 139. o. (PDF-oldal)",
+      "szintek": [
+        {
+          "elemek": [
+            {
+              "nev": "Aranybulla (1222)",
+              "leiras": "II. András kiváltságlevele aranypecséttel, Székesfehérváron kiadva",
+              "kiemel": true
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "A szerviensek jogai",
+              "leiras": "adómentesség; ítélet nélkül nem foghatók el; határon túl csak a király költségén harcolnak"
+            },
+            {
+              "nev": "Korlátok a királynak",
+              "leiras": "nem adhat egész vármegyét; tilos a méltóságok halmozása; idegen nem kaphat birtokot, hivatalt"
+            },
+            {
+              "nev": "Ellenállási záradék",
+              "leiras": "a 31. cikkely: ha a király megszegi az oklevelet, ellenállhatnak neki"
+            }
+          ]
+        }
+      ],
+      "kotok": [
+        {
+          "felirat": "kiváltságokat ad és korlátokat szab",
+          "irany": "le"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "IV. Béla politikája a tatárjárás előtt és után",
+      "lepes": 1,
+      "magyarazat": "A tatárjárás után Béla szinte mindenben az ellenkezőjét tette, mint korábban. Az ország megerősödött, de az új politika nyertesei a várakat építő bárók lettek.",
+      "kerdes": "Miért vezetett a tatárjárás utáni politika hosszú távon a királyi hatalom gyengüléséhez?",
+      "forras": "OH-TOR09TB, 139., 141–143. o. (PDF-oldal)",
+      "oszlopok": [
+        "A tatárjárás előtt",
+        "A tatárjárás után"
+      ],
+      "sorok": [
+        {
+          "szempont": "Birtokpolitika",
+          "ertekek": [
+            "visszaveszi az eladományozott királyi birtokokat",
+            "jelentős birtokokat adományoz híveinek"
+          ]
+        },
+        {
+          "szempont": "Viszony az előkelőkhöz",
+          "ertekek": [
+            "a vezető réteg minden csoportjával szembekerül",
+            "megbékélést keres velük"
+          ]
+        },
+        {
+          "szempont": "Várépítés",
+          "ertekek": [
+            "a várépítés tiltott",
+            "a kővár a birtokadomány feltétele; Budán királyi kővár épül"
+          ]
+        },
+        {
+          "szempont": "Betelepítés",
+          "ertekek": [
+            "befogadja a kunokat: csak neki hűséges harcosok",
+            "visszahívja a kunokat, külföldi telepeseket (hospeseket) hív"
+          ]
+        },
+        {
+          "szempont": "Következmény",
+          "ertekek": [
+            "megosztott ország a tatár támadáskor",
+            "megerősödnek a bárók, gyengül a királyi hatalom"
+          ]
+        }
+      ]
+    }
+  ]
+}

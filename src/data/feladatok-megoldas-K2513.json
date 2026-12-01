@@ -1,0 +1,815 @@
+[
+ {
+  "id": "K2513-01",
+  "cim": "Az athéni demokrácia Plutarkhosz Periklész-életrajzában (forráselemzés)",
+  "temakor": "t1",
+  "lecke": "okor-athen-demokracia",
+  "altema": "1.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "cserépszavazás",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "a népgyűlés (ekklészia)",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "sztratégosz (hadvezér)",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "A sorsolás minden jelentkező polgárnak egyenlő esélyt adott a hivatalra, és megakadályozta, hogy valaki sokáig egy kézben tartsa a hatalmat (más megfogalmazás is jó).",
+    "pont": 1
+   }
+  ],
+  "tipp": "A b) részben nem a Tanácsot (ötszázak tanácsa) kell írni: a szónoklatok és a cserépszavazás helye a népgyűlés volt."
+ },
+ {
+  "id": "K2513-02",
+  "cim": "Az arab hódítás és a keresztény Jeruzsálem (forráselemzés)",
+  "temakor": "t2",
+  "lecke": "kozepkor-iszlam-arab-hoditas",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "altema": "2.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "iszlám (muszlim, muzulmán hit is jó)",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "kalifa",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Jeruzsálem",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Itt feszítették keresztre és itt támadt fel Jézus (itt működött); elfogadható az is, hogy a Szentföld a keresztes hadjáratok célpontja volt.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A d) részben konkrét eseményt kell említeni (keresztre feszítés, feltámadás) – az általános »szent hely« megjelölés kevés."
+ },
+ {
+  "id": "K2513-03",
+  "cim": "A 10. századi kalandozó hadjáratok (térkép és tárgyi források)",
+  "temakor": "t2",
+  "lecke": "kozepkor-honfoglalas-kalandozasok",
+  "altema": "2.4",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "A) – a visszacsapó (reflex)íj.",
+    "pont": 1,
+    "miert_nem": "A B) számszeríj, a nyílpuska középkori európai fegyver; a 10. századi magyarok legjellemzőbb fegyvere az A) kép visszacsapó íja volt."
+   },
+   {
+    "jel": "b)",
+    "valasz": "3. – a német területek (a térképen ide mutat a legtöbb nyíl).",
+    "pont": 1,
+    "miert_nem": "A Bizánci Birodalom és a későbbi Franciaország felé is indultak hadjáratok, de a térképen a legtöbb nyíl a német területek felé mutat."
+   },
+   {
+    "jel": "c)",
+    "valasz": "Bármelyik: zsákmányszerzés; a támadások megelőzése; felderítés; külföldi uralkodó szövetségeseként vagy zsoldjában harcoltak.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "2. – az ellenség kiismerte és kivédte a magyar harcmodort.",
+    "pont": 1,
+    "miert_nem": "Az 1. és a 3. nem történt meg: a nyugati kalandozások végét az ellenség felkészülése, a magyar harcmód kiismerése okozta (955)."
+   }
+  ],
+  "tipp": "A számszeríj (B) és az alabárd (D) későbbi korok fegyvere; a b) részben a nyilakat érdemes megszámolni, nem a távolságot nézni."
+ },
+ {
+  "id": "K2513-04",
+  "cim": "Montesquieu hatalommegosztási elmélete (ábraelemzés)",
+  "temakor": "t3",
+  "lecke": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+  "altema": "3.6",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "végrehajtó hatalmi ág (a kardot tartó alak)",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "törvényhozó hatalmi ág (a választott testület, amely a törvényt megszavazza)",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "bírói / igazságszolgáltató hatalmi ág (a mérleg jelképével)",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "A zsarnokságot, önkényuralmat (abszolutizmust): a hatalom ne összpontosuljon egy kézben (más megfogalmazás is jó).",
+    "pont": 1
+   }
+  ],
+  "tipp": "Az ábra jelképeit (kard, ülésező testület, mérleg) és a »megszavaz« nyilat használd – sokan felcserélik a végrehajtó és a bírói ágat."
+ },
+ {
+  "id": "K2513-05",
+  "cim": "Tomori Pál levele a mohácsi csata előtt (komplex tesztfeladat)",
+  "temakor": "t3",
+  "lecke": "koraujkor-mohacs-harom-reszre-szakadas",
+  "altema": "3.3",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "II. Lajos királynak.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Bármely három (elemenként 1 pont): a segítségül küldött urak lassan érkeztek, vagy visszahívták őket; egymásnak ellentmondó utasítások; pénzhiány, a katonák zsoldja és ellátása nem biztosított; a száva menti gázlók őrzése nem megoldható; félő, hogy a katonák elszöknek.",
+    "pont": 3
+   },
+   {
+    "jel": "c)",
+    "valasz": "2. és 4. – a végvárrendszer megmaradt várai (pl. Pétervárad) és a határfolyók, a Száva és a Duna (elemenként 1 pont).",
+    "pont": 2,
+    "miert_nem": "A Kárpátok, a mocsarak és a keresztény seregek nem szerepelnek a levélben: Tomori a megmaradt várakról és a Száva-Duna vonalról ír, és szerinte nincs kivel ellenállnia."
+   }
+  ],
+  "tipp": "A b) részben saját szavaiddal, de a forrásra támaszkodva fogalmazz; három különböző körülményt kell írni, a pénzhiány két megfogalmazása csak egyszer ér pontot."
+ },
+ {
+  "id": "K2513-06",
+  "cim": "A Liverpool–Manchester vasútvonal (forráselemzés)",
+  "temakor": "t4",
+  "lecke": "ujkor-ipari-forradalom",
+  "altema": "4.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "1. és 3. – fellendült a kereskedelmi szállítás, és jelentősen csökkent a menetidő (elemenként 1 pont).",
+    "pont": 2,
+    "miert_nem": "A népesség városba áramlásáról, a nehézipar fellendüléséről és a népességrobbanásról a forrás nem ír; csak az áruszállítás és a rövidebb menetidő szerepel."
+   },
+   {
+    "jel": "b)",
+    "valasz": "A mozdonyok zaja és füstje: környezetszennyezés, a vasút mentén élők zavarása.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "A kikötőbe érkezett a nyersanyag (gyapot) a manchesteri gyáraknak, és innen vitték a kész textilárut a piacokra (bármelyik).",
+    "pont": 1
+   }
+  ],
+  "tipp": "Az a) részben csak a szövegből igazolható előnyt jelöld: a nehézipar fellendülése igaz, de a forrás nem írja."
+ },
+ {
+  "id": "K2513-07",
+  "cim": "Nemzetiségek a dualizmus korában (források és etnikai térkép)",
+  "temakor": "t4",
+  "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+  "altema": "4.9",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "a románok (oláhok)",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "3. – magyar parasztok földhöz juttatása (betelepítése) a vegyes lakosságú területeken.",
+    "pont": 1,
+    "miert_nem": "Bethlen magyar szigetekről és a területi összeköttetésről beszél, tehát magyar telepítésre gondolt, nem a nyelvhasználat szabályozására (1., 2.)."
+   },
+   {
+    "jel": "c)",
+    "valasz": "2. – a ruszinok (az északkeleti Kárpátok hegyvidékén éltek).",
+    "pont": 1,
+    "miert_nem": "A német és a szerb nemzetiség nem az északkeleti Kárpátok hegyvidékén élt; a térkép szerint ez a vidék ruszin."
+   },
+   {
+    "jel": "d)",
+    "valasz": "3. – gazdasági elmaradottságuk és hagyományos társadalmuk miatt nem alakult ki erős polgári-értelmiségi réteg, amely nemzeti célokat képviselt volna.",
+    "pont": 1,
+    "miert_nem": "Az 1. és a 2. nem igaz: a forrás nem durva fellépésről szól, a ruszinok pedig a korszak végére sem fogytak el, csak nem lett erős értelmiségi rétegük."
+   }
+  ],
+  "tipp": "A b) részben a nyelvi intézkedések nem változtatnak a lélekszám-arányokon; Bethlen a magyar népesség megerősítésére gondolt."
+ },
+ {
+  "id": "K2513-08",
+  "cim": "A trianoni békeszerződés gazdasági következményei (térképelemzés)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-trianon",
+  "altema": "5.3",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "–",
+    "valasz": "2., 3., 6., 8. – visszaesett a nehézipari termelés; felértékelődött a megmaradt barnaszén; egyes nyersanyagok (pl. a kősó vagy a nemesérc) összes lelőhelye elcsatolt területre került; a határ kijelölésében a vasútvonalak is szerepet játszottak (elemenként 1 pont).",
+    "pont": 4,
+    "miert_nem": "Hamis az 1. (Erdélyben több lelőhely volt), a 4. (a búzatermő terület egy része elveszett), az 5. (Budapest-központú maradt) és a 7. (a gázmezők kívül estek)."
+   }
+  ],
+  "tipp": "A térképen a legtöbb nyersanyag Erdélyben és a Felvidéken van, nem Kárpátalján; a vasúthálózat Budapest-központú maradt."
+ },
+ {
+  "id": "K2513-09",
+  "cim": "Partizánháború a második világháborúban (forráselemzés)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-masodik-vilaghaboru",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "altema": "5.7",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "–",
+    "valasz": "1., 4., 6., 8. – a megszállók olykor aránytalanul torolták meg a partizántámadást (falu felgyújtása); a partizánok felderítést is végeztek; a megszállók kegyetlenségét félelmük is táplálta (a civilek között rejtőző ellenség); a partizánok a közlekedést és az utánpótlást rombolták (elemenként 1 pont).",
+    "pont": 4,
+    "miert_nem": "A 2., 3., 5., 7. és 9. nem igazolható: a partizánok civilnek álcázták magukat, a hadsereggel és pártszervezetekkel együttműködtek, szerepük jelentős volt."
+   }
+  ],
+  "tipp": "A forrásban a partizánok párt- és katonai irányítással, a civilek közé keveredve működtek – az ezzel ellentétes állítások (2., 3., 9.) csapdák."
+ },
+ {
+  "id": "K2513-10",
+  "cim": "A Kádár-korszak mindennapjai karikatúrákon (képelemzés)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-kadar-korszak",
+  "altema": "6.5",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "A) és D) – a felduzzasztott, teljesítménybér nélküli adminisztráció és a munkaidő végét váró dolgozók (elemenként 1 pont).",
+    "pont": 2,
+    "miert_nem": "A B) az árakról, a C) a farmerdivatról, az E) a lakásigénylésről szól; csak az A) és a D) mutat renyhe, hatékonytalan hivatali munkát."
+   },
+   {
+    "jel": "b)",
+    "valasz": "E) – a lakáskérvény benyújtása után hosszú évekig kellett várni.",
+    "pont": 1,
+    "miert_nem": "Az A) és a D) a munkavégzésről, a B) az árakról, a C) a divatról szól; a lakásra való hosszú várakozást az E) mutatja."
+   },
+   {
+    "jel": "c)",
+    "valasz": "C) – a gyerek nem akar »közönséges magyar farmerban« járni, a nyugati márkát utánozzák.",
+    "pont": 1,
+    "miert_nem": "Az A) és a D) a hivatali munka, a B) az árak, az E) a lakáshiány kigúnyolása; csak a C) a nyugati farmer másolása."
+   }
+  ],
+  "tipp": "A B) (szabad árak) karikatúra marad ki; sokan a b) sorba teszik, pedig ott a várakozás, nem az ár a lényeg."
+ },
+ {
+  "id": "K2513-11",
+  "cim": "A gazdasági rendszerváltoztatás az 1990-es kormányprogramban (forráselemzés)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-rendszervaltoztatas",
+  "altema": "6.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "infláció (folyamatos, gyorsuló áremelkedés)",
+    "pont": 1,
+    "miert_nem": "A gyorsuló áremelkedés és az erős forint célja az inflációra utal; a munkanélküliség és az államadósság nem erről szól."
+   },
+   {
+    "jel": "b)",
+    "valasz": "munkanélküliség (átképzés, vállalkozóvá válás mint kiút)",
+    "pont": 1,
+    "miert_nem": "Az átképzés és a vállalkozóvá válás a munkanélküliség kezelése; az infláció az áremelkedésről szól, a kárpótlás pedig a sérelmek orvoslásáról."
+   },
+   {
+    "jel": "c)",
+    "valasz": "kárpótlás (a parasztság sérelmeinek orvoslása)",
+    "pont": 1,
+    "miert_nem": "A jóvátétel háborús fizetési kötelezettség; a parasztság elszenvedett sérelmeinek és az 1947-es tulajdonviszonyoknak az orvoslása a kárpótlás."
+   },
+   {
+    "jel": "d)",
+    "valasz": "privatizáció (az állami nagyvállalatok magánkézbe adása, külföldi tőke)",
+    "pont": 1,
+    "miert_nem": "Nem az államadósságról van szó: az állami nagyvállalatok helyét magánvállalkozások és külföldi tőke veszi át, vagyis privatizáció."
+   }
+  ],
+  "tipp": "A jóvátétel háborús kötelezettség, nem a saját állampolgárok kártalanítása – a c) részben ezt sokan összekeverik a kárpótlással."
+ },
+ {
+  "id": "K2513-12",
+  "cim": "A világ demográfiai változásai: korfák és népességgrafikon (diagramelemzés)",
+  "temakor": "t7",
+  "lecke": "jelenkor-nepesseg-nepmozgasok",
+  "altema": "7.1",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Európa: D (keskeny alap, elöregedő népesség); Afrika: C (széles alapú piramis, sok fiatal); Ázsia: B (a fiatal korosztályok már nem bővülnek). Elemenként 1 pont.",
+    "pont": 3,
+    "miert_nem": "Az A) kimarad; az Afrikára jellemző széles alapú piramis a C), az elöregedő Európáé a keskeny alapú D), Ázsiáé a kiegyenlítettebb B)."
+   },
+   {
+    "jel": "b)",
+    "valasz": "2. – a népesség tovább nő, de a növekedés lassul, és a század második felére megtorpan.",
+    "pont": 1,
+    "miert_nem": "Az 1. a csúcs utáni csökkenést, a 3. egyenletes növekedést mutat; a valóság: a növekedés lassul, és a század végére megáll."
+   }
+  ],
+  "tipp": "A korfa alja a legfiatalabb korosztály: a széles alap magas születésszámot, a keskeny alap elöregedést jelez."
+ },
+ {
+  "id": "K2513-13",
+  "cim": "A korai kapitalizmus társadalmi hatásai (rövid kifejtős)",
+  "temakor": "t3",
+  "lecke": "koraujkor-felfedezesek-korai-kapitalizmus",
+  "altema": "3.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Keret: a korai kapitalizmus a 16–17. században alakult ki; Nyugat- és Közép-Európa eltérő útja.",
+    "Forrás (Anglia): a szántókat bekerített legelővé alakították, mert a juhtartás kevesebb munkáskezet igényelt és nagyobb hasznot hozott; a bérlő parasztokat elűzték.",
+    "Következmény: az elűzött parasztokból lettek a manufaktúrák bérmunkásai; az angol nemesség egy része tőkés vállalkozóvá vált.",
+    "Nyugat-Európa: megerősödtek a polgári, tőkés rétegek (manufaktúra-, bank-, részvénytársaság-tulajdonosok), nőtt a városi népesség, kialakult a bérmunkásság.",
+    "Közép-Európa: a jobbágyrendszer megmerevedett (örökös jobbágyság, röghöz kötés), terjedt a majorsági gazdálkodás, nőtt a robot; a gabonakonjunktúra haszna a nemességé lett.",
+    "Fogalmak: kapitalizmus, tőkés, bérmunkás, örökös jobbágyság, manufaktúra, majorság."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "A korai kapitalizmus társadalmi következményeinek bemutatása (nem a gazdasági jelenségeké!), Nyugat- és Közép-Európára is kitérve.",
+      "A pont az F és E szempontokon elért eredménytől függ: ha ezek legalább felét megszerzed, 2 pont jár; ha ezekre 0 pontot kapsz, az egész feladat 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időben: a 16–17. század.",
+      "Térben: a jelenségek Nyugat-, illetve Közép-Európára jellemzők."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. kapitalizmus, tőkés, bérmunkás, örökös jobbágyság.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, logikusan felépített mondatok, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával (vázlatpontokra nem jár pont)."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F)",
+     "pont": 3,
+     "elemek": [
+      "Tény a forrásból (szántóból legelő, az állattartás kevesebb munkaerőt igényel, bekerítés).",
+      "Megállapítás, pl.: a szabad bérlőket elűzték; belőlük lettek a manufaktúrák bérmunkásai; a nemesség egy része tőkés vállalkozó lett."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Tény: Nyugat-Európában megjelentek és megerősödtek a tőkés, polgári csoportok.",
+      "Megállapítás, pl.: ők lettek a manufaktúrák, részvénytársaságok, bankok tulajdonosai; nőtt a városi lakosság; megjelent a bérmunkásság."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Tény: Közép-Európában megmerevedett a jobbágyrendszer.",
+      "Megállapítás, pl.: röghöz kötés; a majorsági gazdálkodás erősödése; több robot; a mezőgazdasági fellendülés haszna a nemességnél maradt.",
+      "Minden F/E elemnél 1 pont jár a tény rögzítéséért és 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés); ugyanazt a gondolatot csak egy szempontnál pontozzák."
+     ]
+    }
+   ]
+  },
+  "tipp": "A feladat kifejezetten tiltja a gazdasági jelenségek (árforradalom, tőzsde) leírását; aki ezekről ír, és kihagyja a közép-európai jobbágyságot, sok pontot veszít."
+ },
+ {
+  "id": "K2513-14",
+  "cim": "A nemzetiszocialista fajelmélet (rövid kifejtős)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "altema": "5.4",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Keret: Németország; a nácik hatalomra jutása 1933, nürnbergi törvények 1935, kristályéjszaka 1938.",
+    "Forrás (Hitler: Harcom): a német népnek élettér kell, a terjeszkedés iránya kelet – a területi igényeket a németek felsőbbrendűségével indokolták.",
+    "A fajelmélet lényege: a népek rangsorolása, az »árja« németek felsőbbrendűsége; alsóbbrendűnek tartották a szlávokat, zsidókat, romákat; áltudományos alapokra (szociáldarwinizmus) épült.",
+    "Antiszemitizmus: a zsidóság üldözése, a nürnbergi törvények jogfosztása (állampolgárság, vagyon), a kristályéjszaka erőszaka – végül a holokauszt.",
+    "További üldözöttek: fogyatékkal élők, homoszexuálisok.",
+    "Fogalmak: nemzetiszocializmus, fajelmélet, antiszemitizmus, élettér, nürnbergi törvények, holokauszt."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "A nemzetiszocialista fajelmélet jellemzőinek bemutatása a forrás felhasználásával.",
+      "A pont az F és E szempontokon elért eredménytől függ: ha ezek legalább felét megszerzed, 2 pont jár; ha ezekre 0 pontot kapsz, az egész feladat 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Egy időbeli elem (pl. 1933, 1935, 1938), és a megállapítások Németországra vonatkoznak."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. nemzetiszocialista / náci, fajelmélet, antiszemitizmus / zsidóellenesség, holokauszt / kristályéjszaka / nürnbergi törvények.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, logikusan felépített mondatok, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával (vázlatpontokra nem jár pont)."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F)",
+     "pont": 3,
+     "elemek": [
+      "Tény a forrásból (területet követelt a németeknek; keleti terjeszkedés).",
+      "Megállapítás, pl.: az élettér-elmélet; a szlávok alsóbbrendűnek tartása; a területi igényt a faji felsőbbrendűséggel indokolták; hivatkozás a középkori német terjeszkedésre."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Tény: a németeket / az árja fajt felsőbbrendűnek tartották.",
+      "Megállapítás, pl.: a népek kategorizálása; alsóbbrendűnek nyilvánított csoportok; ezen alapult a holokauszt; áltudományos igazolás; a szociáldarwinizmusból fejlődött ki."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Tény: a nemzetiszocializmus antiszemita volt.",
+      "Megállapítás, pl.: zsidóüldözés; állampolgárság és vagyon elvétele; nürnbergi törvények; kristályéjszaka; holokauszt.",
+      "Minden F/E elemnél 1 pont jár a tény rögzítéséért és 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés); ugyanazt a gondolatot csak egy szempontnál pontozzák."
+     ]
+    }
+   ]
+  },
+  "tipp": "A forrás az élettérről szól – sokan nem kapcsolják össze a fajelmélettel, pedig az F pont épp ezért az összefüggésért jár."
+ },
+ {
+  "id": "K2513-15",
+  "cim": "IV. Béla uralkodása és az újjáépítés (hosszú kifejtős)",
+  "temakor": "t2",
+  "lecke": "kozepkor-aranybulla-tatarjaras",
+  "altema": "2.5",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   11,
+   12
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Keret: IV. Béla 1235–1270 között uralkodott; a muhi csata 1241, a tatárok kivonulása 1242.",
+    "Közvetlen következmények: súlyos pusztítás főleg az Alföldön és a keleti országrészben, népességcsökkenés (kb. 20%), éhínség, elnéptelenedett települések, katonai veszteségek.",
+    "Külpolitika (1. forrás): lányai házasságával szövetséget kötött a lengyel és rutén hercegekkel, hogy időben értesüljön a tatár tervekről és a veszélyt az országon kívül állíthassa meg.",
+    "Várépítés (2. forrás): Buda, Esztergom, Fehérvár megerősítése, kővárak – a régi gyepűrendszer helyett; földadományokért cserébe a birtokosoktól is várépítést várt; a magánvárak később gyengítették a királyi hatalmat.",
+    "Betelepítés (3. forrás): a hospesek kiváltságai (bíróválasztás, egy összegű adó, vásártartás) – németek, vallonok, csehek, lengyelek, románok érkeztek; városfejlődés.",
+    "Kunok visszahívása: a haderő megerősítése, keresztény hit felvétele feltétellel, az Alföldön kaptak szállásterületet, kollektív kiváltságokat.",
+    "Hadsereg és társadalom: bandériumok, nehézlovasság, a szerviensek / köznemesség jogainak megerősítése; a bárókkal való kiegyezés.",
+    "Fogalmak: tatárok / mongolok, kővár, hospes, kiváltság, kunok, bandérium, király, nemes, hadjárat."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "IV. Béla tatárjárás utáni intézkedéseinek bemutatása, a tatárjárás közvetlen következményeivel, a források felhasználásával.",
+      "A pont az F és E szempontokon elért eredménytől függ: ha ezek legalább felét megszerzed, 2 pont jár; ha ezekre 0 pontot kapsz, az egész feladat 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás időben (T1)",
+     "pont": 2,
+     "elemek": [
+      "Két időbeli elem, pl. muhi csata (1241), tatár kivonulás (1242), IV. Béla uralkodásának kezdete (1235) és vége (1270)."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben (T2)",
+     "pont": 2,
+     "elemek": [
+      "Egy térbeli elem, pl. a pusztulás főleg az Alföldön, keleten, a folyóvölgyekben volt; kun szállásterület az Alföldön; román betelepülés Erdélybe; németek, szászok a Szepességben, Erdélyben."
+     ]
+    },
+    {
+     "szempont": "Általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. király, nemes, (kő)vár, hadjárat.",
+      "Legalább hármat használj szakszerűen."
+     ]
+    },
+    {
+     "szempont": "Konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. tatárok / mongolok, földbirtokos / báró / nemes, kiváltság, kunok / szászok.",
+      "Legalább hármat használj szakszerűen."
+     ]
+    },
+    {
+     "szempont": "Szövegalkotás (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, logikusan felépített mondatok, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F1)",
+     "pont": 3,
+     "elemek": [
+      "Tény: lányai kiházasításával szövetséget épített a tatárok ellen.",
+      "Megállapítás, pl.: lengyel, pápai, nyugati segítséget remélt; a tatárjáráskor szövetséges nélkül maradt; a támadást az országon kívül akarta megállítani; a későbbi tatár támadást sikerrel verték vissza."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F2)",
+     "pont": 3,
+     "elemek": [
+      "Tény a forrásból (Buda vára; várépítés kezdeményezése; felkészülés új támadásra).",
+      "Megállapítás, pl.: a kővárak ellenálltak; új védelmi rendszer; a gyepű megszűnt; a nemesek is építettek várat; a földadomány feltétele lett a várépítés."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F3)",
+     "pont": 3,
+     "elemek": [
+      "Tény a forrásból (a hospesek bírót választhattak, egy összegben adóztak, vásárt tarthattak) VAGY legalább két betelepülő nép megnevezése.",
+      "Megállapítás, pl.: a népességpusztulás miatt kellett a betelepítés; kiváltságokért cserébe jöttek; társadalmi átalakulás; megindult a városfejlődés."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Tény a tatárjárás közvetlen következményeiről (pusztítás, népességcsökkenés, elnéptelenedés, katonai veszteség).",
+      "Megállapítás, pl.: munkaerő és haderő pótlása kellett; a cél a benépesítés; éhínség; kb. 20%-os pusztulás."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Tény IV. Béla új politikai lépéseiről (földadományozás; bandériumok; a szerviensek jogainak megerősítése).",
+      "Megállapítás, pl.: várépítés mint feltétel; a magánvárak gyengítették a királyi hatalmat; védelmi képesség erősítése; városfalak; a bandérium fogalma; nőtt a nehézlovasság; kiegyezés a bárókkal."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Tény: IV. Béla visszahívta a kunokat.",
+      "Megállapítás, pl.: román és szláv bevándorlás a peremvidékekre; nőtt a királyi haderő; feltétel a kereszténység; vándorlás a középső és keleti területekre; adómentesség katonáskodásért, kollektív kiváltságok.",
+      "Minden F/E elemnél 1 pont jár a tény rögzítéséért és 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés); ugyanazt a gondolatot csak egy szempontnál pontozzák."
+     ]
+    },
+    {
+     "szempont": "Önálló ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli helyes ismeretekkel és megállapításokkal egészítsd ki és támaszd alá az elemzést."
+     ]
+    }
+   ]
+  },
+  "tipp": "Gyakori hiba, hogy a felelet a tatárjárás menetét (Muhi csata részletei) meséli el, miközben az újjáépítés intézkedései és azok következményei hoznák a pontokat."
+ },
+ {
+  "id": "K2513-16",
+  "cim": "A Rákosi-korszak gazdaságpolitikája (hosszú kifejtős)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-rakosi-diktatura",
+  "altema": "6.3",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12,
+   13,
+   14
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Keret: a Rákosi-korszak 1948/1949-től 1953/1956-ig; Magyarország a szovjet tömb része, a gazdaságpolitika szovjet mintát követett.",
+    "Ideológia: a kommunista tanítás szerint a magántulajdon a kizsákmányolás forrása, a cél a köztulajdon és a szocializmus építése, az osztályharc hangsúlyozása.",
+    "Államosítás (1. forrás): Rákosi szerint 1949-re az ipar 91,1%-a állami vagy társadalmi kézbe került – erre épülhetett a tervgazdálkodás, az állam szabta meg az árakat és a béreket.",
+    "Tervgazdaság: ötéves terv, mennyiségi előírások, a minőség és a kereslet háttérbe szorult, nincs verseny, munkaverseny, meghamisított eredmények.",
+    "Erőltetett iparosítás: elsősorban nehézipar és hadiipar (fegyverkezési verseny), az ország adottságait figyelmen kívül hagyva; munkaerő a mezőgazdaságból és a nők munkába állításával.",
+    "Kollektivizálás (2. forrás): a kulákok bűnbakká tétele, magas adók, beszolgáltatás, padlássöprés; a parasztok nagy része mégsem lépett be, sokan elhagyták a földet, visszaesett a termelés, élelmiszerhiány.",
+    "Finanszírozás (3. forrás): a békekölcsön – a dolgozóktól kikényszerített hitel az államnak, amelyet a propaganda önkéntes, a háborút megelőző áldozatként mutatott be.",
+    "Fogalmak: államosítás, tervgazdálkodás, termelőszövetkezet / kollektivizálás, kulák, ipar, mezőgazdaság, kölcsön, kommunista."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "A Rákosi-korszak gazdaságpolitikája fő jellemzőinek és ideológiai hátterének bemutatása a források alapján.",
+      "A pont az F és E szempontokon elért eredménytől függ: ha ezek legalább felét megszerzed, 2 pont jár; ha ezekre 0 pontot kapsz, az egész feladat 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás időben (T1)",
+     "pont": 2,
+     "elemek": [
+      "A korszak kezdete (1948 vagy 1949) és vége (1953 vagy 1956)."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben (T2)",
+     "pont": 2,
+     "elemek": [
+      "Magyarország a szovjet tömb része volt, a gazdaságpolitika szovjet mintát követett."
+     ]
+    },
+    {
+     "szempont": "Általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. ipar, mezőgazdaság, kölcsön / (állam)kötvény, kommunista / szocialista.",
+      "Legalább hármat használj szakszerűen."
+     ]
+    },
+    {
+     "szempont": "Konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. államosítás, tervgazdálkodás / tervutasításos rendszer, termelőszövetkezet / kollektivizálás / téeszesítés, kulák.",
+      "Legalább hármat használj szakszerűen."
+     ]
+    },
+    {
+     "szempont": "Szövegalkotás (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, logikusan felépített mondatok, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F1)",
+     "pont": 3,
+     "elemek": [
+      "Tény a forrásból (az ipar túlnyomó része állami; az államosítást a kizsákmányolás megszüntetésével indokolták).",
+      "Megállapítás, pl.: erre épült a tervgazdálkodás; az állam szabta meg a béreket, árakat; a cél a köztulajdon; a propaganda osztályharcként, a nép győzelmeként mutatta be."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F2)",
+     "pont": 3,
+     "elemek": [
+      "Tény a karikatúráról (a kulákokat a szocializmus akadályozóiként, ellenszenves figurákként ábrázolja).",
+      "Megállapítás, pl.: a kollektivizálásnak ellenálló parasztokat nevezték kuláknak; osztályellenséggé bélyegezték őket; a magántulajdon ellentétes volt az ideológiával; bűnbakká tették őket a mezőgazdasági bajokért."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F3)",
+     "pont": 3,
+     "elemek": [
+      "Tény a forrásból (a dolgozók békekölcsönt jegyeztek; a pénz az iparba és a városfejlesztésbe ment).",
+      "Megállapítás, pl.: valójában az államnak adott hitel volt; nem önkéntes; a propaganda szerint így előzték meg a nyugati háborút."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Tény: tervgazdaságot hoztak létre.",
+      "Megállapítás, pl.: előírt termelési mennyiségek; a minőség háttérbe szorult; a kínálat nem igazodott a kereslethez; nincs verseny; munkaverseny; hamisított eredmények."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Tény: erőltetett iparosítás zajlott.",
+      "Megállapítás, pl.: főleg nehézipar; a fegyverkezési verseny szerepe; munkaerő a mezőgazdaságból és a nők munkába állásából; az adottságok figyelmen kívül hagyása; a munkásság mint a rendszer támasza."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Tény: kollektivizálás, téeszesítés folyt.",
+      "Megállapítás, pl.: nyomás adókkal, beszolgáltatással, kulákellenes propagandával, padlássöpréssel; a parasztság nagy része nem lépett be; sokan otthagyták a mezőgazdaságot; visszaesés, élelmiszer-ellátási gondok; az ideológia a köztulajdont követelte.",
+      "Minden F/E elemnél 1 pont jár a tény rögzítéséért és 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés); ugyanazt a gondolatot csak egy szempontnál pontozzák."
+     ]
+    },
+    {
+     "szempont": "Önálló ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli helyes ismeretekkel és megállapításokkal egészítsd ki és támaszd alá az elemzést."
+     ]
+    }
+   ]
+  },
+  "tipp": "Sokan csak a terrorról és a mindennapokról írnak; itt a gazdaságpolitika elemeit (államosítás, terv, iparosítás, téesz) kell összekötni az ideológiával és a forrásokkal."
+ }
+]

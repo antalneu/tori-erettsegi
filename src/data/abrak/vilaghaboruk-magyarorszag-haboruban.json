@@ -1,0 +1,36 @@
+{
+  "lecke": "vilaghaboruk-magyarorszag-haboruban",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "A területi revízió négy lépése (1938–1941)",
+      "lepes": 1,
+      "magyarazat": "Az ország négy lépésben szerzett vissza területeket, de mindegyik mögött német (és olasz) támogatás állt. Ez egyre szorosabban Németországhoz kötötte Magyarországot.",
+      "kerdes": "Melyik lépésnél nem volt szükség nagyhatalmi döntésre, és miért?",
+      "forras": "OH-TOR11TB, 206., 228–231. o. (PDF-oldal)",
+      "lepesek": [
+        {"ev": "1938. november 2.", "nev": "Első bécsi döntés", "leiras": "német–olasz döntés: a Felvidék magyarlakta déli sávja visszakerül"},
+        {"ev": "1939. március", "nev": "Kárpátalja", "leiras": "a honvédség bevonul a főleg ruszinok lakta területre, Hitler megengedi"},
+        {"ev": "1940. augusztus 30.", "nev": "Második bécsi döntés", "leiras": "Észak-Erdély és a Székelyföld visszakerül"},
+        {"ev": "1941. április", "nev": "Délvidék", "leiras": "a jugoszláv állam szétesése után a magyar csapatok bevonulnak"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Három háborús miniszterelnök: Teleki, Bárdossy, Kállay",
+      "lepes": 6,
+      "magyarazat": "A három kormányfő eltérő módon próbált egyensúlyozni a német nyomás és a magyar érdekek között. Figyeld meg, hogyan ér véget egyes kormányok működése!",
+      "kerdes": "Kinek a politikája vezetett közvetlenül a német megszálláshoz, és miért?",
+      "forras": "OH-TOR11TB, 228., 231–234., 236. o. (PDF-oldal)",
+      "oszlopok": ["Teleki Pál", "Bárdossy László", "Kállay Miklós"],
+      "sorok": [
+        {"szempont": "Hivatalban", "ertekek": ["1939. február – 1941. április", "1941. április – 1942. március", "1942. március – 1944. március"]},
+        {"szempont": "Irány", "ertekek": ["revízió német segítséggel, de távolságtartás, angol kapcsolatok", "engedékeny a németekkel szemben", "hintapolitika: titkos tárgyalások a britekkel"]},
+        {"szempont": "Fő esemény", "ertekek": ["Kárpátalja, második bécsi döntés", "hadba lépés a Szovjetunió ellen (1941. június 27.)", "a 2. hadsereg doni katasztrófája (1943. január)"]},
+        {"szempont": "Vége", "ertekek": ["öngyilkosság (1941. április 3.)", "Horthy menesztette", "német megszállás (1944. március 19.)"]}
+      ]
+    }
+  ]
+}

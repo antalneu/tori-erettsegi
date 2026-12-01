@@ -1,0 +1,42 @@
+{
+  "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "adat",
+      "cim": "Magyarország nemzetiségi megoszlása 1910-ben (Horvátország nélkül)",
+      "lepes": 1,
+      "magyarazat": "A magyar anyanyelvűek aránya 1910-re 54,5%-ra nőtt, de az ország így is soknemzetiségű maradt: a lakosság közel fele más anyanyelvű volt.",
+      "kerdes": "Mely két tényező növelte a magyarság arányát a dualizmus korában?",
+      "forras": "OH-TOR11TB, 52. o. (PDF-oldal)",
+      "egyseg": "%",
+      "adatok": [
+        {"nev": "Magyar", "ertek": 54.5},
+        {"nev": "Román", "ertek": 16.1},
+        {"nev": "Szlovák", "ertek": 10.9},
+        {"nev": "Német", "ertek": 10.4},
+        {"nev": "Szerb", "ertek": 3.0},
+        {"nev": "Ruszin", "ertek": 2.5},
+        {"nev": "Horvát", "ertek": 1.1},
+        {"nev": "Egyéb", "ertek": 1.5}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Torlódó társadalom: a régi és az új világ egymás mellett",
+      "lepes": 2,
+      "magyarazat": "A dualizmus korában a rendi jegyeket őrző agrártársadalom és az új, ipari-polgári társadalom egymás mellett élt és hatott egymásra. Hasonlítsd össze a két „lépcsőt” rétegenként!",
+      "kerdes": "Miért akart a társadalom többi csoportja az egykori köznemességhez hasonulni?",
+      "forras": "OH-TOR11TB, 56–59. o. (PDF-oldal)",
+      "oszlopok": ["Agrártársadalom (régi)", "Ipari, polgári társadalom (új)"],
+      "sorok": [
+        {"szempont": "A csúcson", "ertekek": ["birtokos arisztokrácia: a vezető politikusok, a termőföld harmada", "nagypolgárság: bankok, nagyvállalatok; főleg német és zsidó családok"]},
+        {"szempont": "Középen", "ertekek": ["dzsentri: eladósodik, állami hivatalt, majd értelmiségi pályát választ", "polgári középosztály: tisztviselők, értelmiségiek, vegyes eredettel"]},
+        {"szempont": "Kis önállók", "ertekek": ["gazdag- (50–200 hold), közép- és szegényparasztság", "kispolgárság: kisiparosok, kiskereskedők, állami kisalkalmazottak"]},
+        {"szempont": "Alul", "ertekek": ["földnélküli agrárproletárok (pl. kubikosok), uradalmi cselédek", "ipari munkásság: családdal 1910-ben 2,5 millió fő (13%)"]},
+        {"szempont": "Politikai szerep", "ertekek": ["a „történelmi osztályok” kezében az aktív politika", "a nagypolgárság csak közvetve szólt bele a politikába"]}
+      ]
+    }
+  ]
+}

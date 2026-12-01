@@ -1,0 +1,162 @@
+{
+ "lecke": "kozepkor-epiteszeti-stilusok",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik stílus legfőbb ismertetőjegye a csúcsív?",
+   "opciok": [
+    "román",
+    "gótikus",
+    "reneszánsz",
+    "bizánci"
+   ],
+   "helyes": 1,
+   "magyarazat": "A csúcsív a gótika alapeleme. A román és a reneszánsz épületeken félköríves ívek vannak."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A román templomok ablaka azért kicsi, mert a vastag falak tartják a nehéz kőboltozatot.",
+   "helyes": true,
+   "magyarazat": "Igaz. A falakat nagy nyílások gyengítenék, ezért kicsi az ablak, belül sötét a tér; a gótikában a külső támrendszer veszi át a tartást."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd az építészeti elemet a stílussal, amelyre jellemző!",
+   "parok": [
+    [
+     "támív és támpillér",
+     "gótikus"
+    ],
+    [
+     "dongaboltozat, vastag fal",
+     "román"
+    ],
+    [
+     "kupola és antik oszloprend",
+     "reneszánsz"
+    ]
+   ],
+   "magyarazat": "A támrendszer a gótika jegye, a dongaboltozat és a vastag fal a románé, a kupola és az antik oszloprend a reneszánszé."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A gótikus katedrális terhét kívül a támpillérek és a ___ vezetik le.",
+   "opciok": [
+    "támívek",
+    "dongaboltozatok",
+    "timpanonok",
+    "lőrések"
+   ],
+   "helyes": 0,
+   "magyarazat": "A támpillér és a hozzá csatlakozó támív a gótikus templom külső tartószerkezete, ezért lehet a fal vékony és nagy ablakos."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy képen csúcsíves ablakok, kívül támívek és egy nagy, színes kerek ablak látszik. Melyik stílus és melyik példa illik hozzá?",
+   "opciok": [
+    "gótika, párizsi Notre-Dame",
+    "román, speyeri dóm",
+    "reneszánsz, firenzei dómkupola",
+    "román, jáki templom"
+   ],
+   "helyes": 0,
+   "magyarazat": "A csúcsív, a támív és a rózsaablak együtt gótikus épületre utal, ilyen a Notre-Dame. A speyeri dóm és a jáki templom román, vastag falú, kis ablakú."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "II. Konrád megkezdi a speyeri dóm építését",
+     "ev": "1030"
+    },
+    {
+     "t": "A Saint-Denis apátsági templom szentélyének átépítése: a gótika születése",
+     "ev": "1140"
+    },
+    {
+     "t": "A bélapátfalvi ciszterci templom építése megkezdődik",
+     "ev": "1232"
+    },
+    {
+     "t": "Megkezdik a prágai Szent Vitus-székesegyház építését",
+     "ev": "1344"
+    },
+    {
+     "t": "Mátyás és Beatrix házassága, itáliai mesterek érkeznek Budára",
+     "ev": "1476"
+    }
+   ],
+   "magyarazat": "A sorrend: speyeri dóm (1030) → Saint-Denis (1140–1144) → Bélapátfalva (1232 után) → prágai Szent Vitus (1344) → Mátyás és Beatrix házassága (1476)."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Egy leírás szerint az épület homlokzata szimmetrikus, a bejárat fölött háromszög alakú oromzat (timpanon) van, a közepén kupola emelkedik. Mely stílus példája?",
+   "opciok": [
+    "román",
+    "gótikus",
+    "reneszánsz",
+    "mindhárom lehet"
+   ],
+   "helyes": 2,
+   "magyarazat": "A szimmetria, a timpanon, az antik formák és a kupola a reneszánsz jegyei. A román épület zömök és kis ablakú, a gótikus csúcsíves és függőleges."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Minden félköríves ívű templom román stílusú.",
+   "helyes": false,
+   "magyarazat": "Hamis. A félköríves ív a reneszánszban is visszatér; a megkülönböztetéshez az antik oszloprendet, a kupolát, a szimmetriát és az ablakok arányát is nézd."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Melyik állítás igaz a gótikus templom szerkezetéről?",
+   "opciok": [
+    "A boltozat terhét a bordák és a külső támrendszer vezeti le, a fal nem tartja",
+    "A vastag fal tartja a boltozatot, ezért kicsi az ablak",
+    "A kupola tartja a templom súlyát",
+    "A gótikában nincs boltozat"
+   ],
+   "helyes": 0,
+   "magyarazat": "A gótikában a bordák a pillérekre, onnan a támívek és támpillérek vezetik le a terhet. A vastag fal tartása a román stílus jellemzője, ezt gyakran keverik össze."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "parosit",
+   "k": "Párosítsd a magyarországi emléket a stílusával!",
+   "parok": [
+    [
+     "jáki templom",
+     "román"
+    ],
+    [
+     "kassai Szent Erzsébet-dóm",
+     "gótikus"
+    ],
+    [
+     "esztergomi Bakócz-kápolna",
+     "reneszánsz"
+    ]
+   ],
+   "magyarazat": "Ják román, a kassai dóm gótikus, a Bakócz-kápolna reneszánsz. A reneszánsz Mátyás és Beatrix révén Itálián kívül az elsők között jelent meg nálunk."
+  }
+ ]
+}

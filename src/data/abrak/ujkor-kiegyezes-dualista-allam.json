@@ -1,0 +1,53 @@
+{
+  "lecke": "ujkor-kiegyezes-dualista-allam",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Az Osztrák–Magyar Monarchia felépítése 1867 után",
+      "lepes": 1,
+      "magyarazat": "Két önálló állam közös uralkodóval és három közös üggyel. Közös parlament nem volt: a közös minisztériumokat a két törvényhozás küldöttségei, a delegációk ellenőrizték.",
+      "kerdes": "Miért maradt nagy az uralkodó befolyása a közös ügyekben?",
+      "forras": "OH-TOR11TB, 30–32. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Közös uralkodó", "leiras": "Ferenc József: osztrák császár és magyar király; a hadsereg vezetése az ő kezében", "kiemel": true}]},
+        {"elemek": [
+          {"nev": "Közös külügyminisztérium"},
+          {"nev": "Közös hadügyminisztérium"},
+          {"nev": "Közös pénzügyminisztérium", "leiras": "csak a közös ügyek költségeit intézi"}
+        ]},
+        {"elemek": [
+          {"nev": "Magyar delegáció", "leiras": "60 fő"},
+          {"nev": "Osztrák delegáció", "leiras": "60 fő"}
+        ]},
+        {"elemek": [
+          {"nev": "Magyar országgyűlés", "leiras": "neki felelős a magyar kormány; megszavazza az adót és az újonclétszámot"},
+          {"nev": "Osztrák törvényhozás", "leiras": "neki felelős az osztrák kormány"}
+        ]}
+      ],
+      "kotok": [
+        {"felirat": "irányítja, kinevezi", "irany": "le"},
+        {"felirat": "ellenőrzik – külön ülésezve", "irany": "fel"},
+        {"felirat": "kiküldik", "irany": "fel"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "1848 és 1867: mennyi önállóság maradt?",
+      "lepes": 6,
+      "magyarazat": "A kiegyezés az 1848-as törvényekre épült, de a vitás ügyeket (külügy, hadügy, pénzügy) közös üggyé tette. Ezért vitatták egész korszakon át a „48-asok” és a „67-esek”.",
+      "kerdes": "Miért mondhatta Deák, hogy a közös védelem a Pragmatica Sanctióból következik?",
+      "forras": "OH-TOR10TB, 167–169. o.; OH-TOR11TB, 30–32. o. (PDF-oldal)",
+      "oszlopok": ["Áprilisi törvények (1848)", "Kiegyezés (1867)"],
+      "sorok": [
+        {"szempont": "Kapcsolat Ausztriával", "ertekek": ["nem tisztázták, a perszonálunióhoz közelített", "dualizmus: közös uralkodó és közös ügyek"]},
+        {"szempont": "Hadügy", "ertekek": ["a hadsereg kérdését nem rendezték egyértelműen", "közös hadsereg; a honvédség csak kiegészítő erő"]},
+        {"szempont": "Külügy", "ertekek": ["a külképviseletek birodalmi kézben maradtak", "közös külügyminisztérium"]},
+        {"szempont": "Pénzügy", "ertekek": ["önálló magyar pénzügyminiszter (Kossuth)", "közös pénzügy a közös ügyekre; az adót az országgyűlés szavazza meg"]},
+        {"szempont": "Kormány", "ertekek": ["országgyűlésnek felelős kormány (Batthyány)", "országgyűlésnek felelős kormány (Andrássy)"]},
+        {"szempont": "Az uralkodó többletjoga", "ertekek": ["rendeletei csak miniszteri ellenjegyzéssel érvényesek", "előszentesítés (törvényben nem rögzítve), a hadsereg irányítása"]}
+      ]
+    }
+  ]
+}

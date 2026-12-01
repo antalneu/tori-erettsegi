@@ -1,0 +1,3210 @@
+{
+ "megjegyzes": "Ez NEM a hivatalos tételsor: a középszintű szóbeli tételeket az iskolád állítja össze, és előre csak a 20–22 címből álló tematikát hozza nyilvánosságra (legalább 60 nappal a vizsgaidőszak előtt), a tételeket magukat csak a vizsgán látod. Ez a 21 gyakorló tételvázlat a követelmény szabályai szerint készült (hat kötelező tématerület + szabad témakör, magyar és 1849 utáni arány), hogy begyakorold a 15 perces, forrásokra épülő feleletet. Mindig vesd össze az iskolád tematikájával, és a vázlatot a kapott forrásokhoz igazítsd.",
+ "szabad_temakor": "forradalom – reform – kompromisszum (a követelményben példaként említett szabad témakör)",
+ "aranyok": {
+  "tetelek_szama": 21,
+  "magyar": "12/21 = 57.1%",
+  "egyetemes": "9/21 = 42.9%",
+  "1849_utan": "10/21 = 47.6%",
+  "teruletenkent": {
+   "Gazdaság, gazdaságpolitika, anyagi kultúra": 3,
+   "Népesség, település, életmód": 3,
+   "Egyén, közösség, társadalom": 2,
+   "Politikai berendezkedések a modern korban": 3,
+   "Politikai intézmények, eszmék, ideológiák": 3,
+   "Nemzetközi konfliktusok és együttműködés": 3,
+   "Szabad témakör": 4
+  }
+ },
+ "tetelek": [
+  {
+   "id": "sz01",
+   "cim": "A földrajzi felfedezések és a korai kapitalizmus kialakulása",
+   "terulet": "Gazdaság, gazdaságpolitika, anyagi kultúra",
+   "magyar": false,
+   "1849_utan": false,
+   "leckek": [
+    "koraujkor-felfedezesek-korai-kapitalizmus"
+   ],
+   "szempontok": [
+    "A felfedezések okai és feltételei",
+    "A portugál és a spanyol felfedezőutak, a gyarmatosítás",
+    "A világkereskedelem és a gazdaság átalakulása (árforradalom, korai kapitalizmus)",
+    "Eltérő fejlődési utak: Nyugat-Európa és Kelet-Közép-Európa"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a 15. század végén Európa kilép a Földközi-tenger világából; a magyar periodizáció 1492-től számítja az újkort.",
+    "**Okok:** drága keleti áruk (fűszer, selyem), nemesfémhiány, az oszmán–arab közvetítő kereskedelem → új tengeri útvonal keresése. **Feltételek:** fejlettebb hajók és navigációs eszközök, bővülő földrajzi ismeretek.",
+    "**Portugálok kelet felé:** Dias 1488-ban eléri Afrika déli csücskét, Vasco da Gama 1498-ban Indiát (Kalikut).",
+    "**Spanyolok nyugat felé:** Kolumbusz 1492-ben Amerikát; Magellán (és Elcano) expedíciója 1519–1522 között megteszi az első Föld körüli utat; 1494: a tordesillasi szerződés felosztja az érdekszférákat.",
+    "**Gyarmatosítás:** Cortés az Azték Birodalmat, Pizarro az Inka Birodalmat dönti meg; az őslakosság pusztulása → afrikai rabszolga-kereskedelem.",
+    "**Világkereskedelem:** a súlypont a Földközi-tengerről az Atlanti-óceánra kerül (Antwerpen, Amszterdam, London); kelet-indiai társaságok (1600 angol, 1602 holland) – részvénytársaságok.",
+    "**Árforradalom (ok → okozat):** amerikai ezüst özönlik Európába → infláció → nyernek a vállalkozók, vesztenek a fix jövedelműek.",
+    "**Korai kapitalizmus Nyugat-Európában:** tőke, tőkés és bérmunkás, manufaktúra (kézi munka munkamegosztással), bank, tőzsde, részvény.",
+    "**Kelet-Közép-Európa (Magyarország is):** a nyugati élelmiszer-kereslet a majorság bővítését ösztönzi → robot, röghöz kötés → örökös jobbágyság; a fejlődési különbség nő.",
+    "**Összegzés:** a felfedezések összekapcsolták a kontinenseket (a világgazdaság kezdete), de a haszon és a teher egyenlőtlenül oszlott meg."
+   ],
+   "fogalmak": [
+    "gyarmat",
+    "világkereskedelem",
+    "árforradalom (infláció)",
+    "tőke",
+    "tőkés",
+    "bérmunkás",
+    "manufaktúra",
+    "kapitalizmus",
+    "bank",
+    "tőzsde",
+    "részvény",
+    "örökös jobbágyság"
+   ],
+   "evszamok": [
+    "1488 – Dias eléri Afrika déli csücskét (Jóreménység foka)",
+    "1492 – Amerika felfedezése (Kolumbusz)",
+    "1494 – a tordesillasi szerződés",
+    "1498 – Vasco da Gama megérkezik Indiába",
+    "1519–1522 – Magellán (és Elcano) expedíciója, az első Föld körüli út",
+    "1602 – a holland Kelet-indiai Társaság megalakulása"
+   ],
+   "szemelyek": [
+    "Kolumbusz Kristóf",
+    "Vasco da Gama",
+    "Ferdinánd Magellán",
+    "Bartolomeu Dias",
+    "Hernán Cortés"
+   ],
+   "forrastipusok": [
+    "térkép a nagy felfedezések útvonalairól",
+    "korabeli szöveges forrás részlete (pl. felfedező úti beszámolója)",
+    "statisztikai diagram az Európába érkező amerikai nemesfém mennyiségéről",
+    "grafikon a 16. századi gabonaárak alakulásáról (árforradalom)",
+    "kép egy manufaktúra munkafolyamatáról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a tétel tárgya, korszak (15. sz. vége – 17. sz. eleje), a felelet menete"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Okok és feltételek; utalás a szöveges forrásra"
+    },
+    {
+     "perc": "3–6",
+     "mit": "Portugál és spanyol utak a térkép alapján (évszámok, helyszínek)"
+    },
+    {
+     "perc": "6–8",
+     "mit": "Gyarmatosítás és a világkereskedelem átrendeződése"
+    },
+    {
+     "perc": "8–11",
+     "mit": "Árforradalom (diagram, grafikon értelmezése), korai kapitalizmus, manufaktúra (kép)"
+    },
+    {
+     "perc": "11–13",
+     "mit": "Kelet-Közép-Európa: örökös jobbágyság, a fejlődési különbség oka"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: rövid és hosszú távú következmények"
+    }
+   ],
+   "kerdesek": [
+    "Miért éppen a portugálok és a spanyolok jártak az élen?",
+    "Mi a különbség a manufaktúra és a gyár között?",
+    "Kik nyertek és kik vesztettek az árforradalmon?",
+    "Miért alakult ki az örökös jobbágyság Kelet-Közép-Európában?",
+    "Hogyan változtak meg a kereskedelmi központok a felfedezések után?"
+   ],
+   "hibak": [
+    "Azt állítani, hogy Kolumbusz tudta: új kontinenst fedezett fel (ő Indiába akart eljutni).",
+    "„Magellán körbehajózta a Földet” – ő útközben meghalt, az expedíciót Elcano fejezte be.",
+    "Az árforradalmat politikai forradalomnak tekinteni – valójában gyors, tartós áremelkedés.",
+    "„A manufaktúrában gépekkel dolgoztak” – kézi munka folyt, munkamegosztással.",
+    "Azt mondani, hogy a felfedezések egész Európában a kapitalizmust hozták el – keleten az örökös jobbágyság erősödött.",
+    "A térképet csak felmutatni, de nem olvasni le róla útvonalat, irányt, helyszínt."
+   ],
+   "forrasok": [
+    "lecke: koraujkor-felfedezesek-korai-kapitalizmus",
+    "lexika t3",
+    "kovetelmeny 3.1"
+   ]
+  },
+  {
+   "id": "sz02",
+   "cim": "Az ipari forradalom első hulláma: textilipar, gőzgép, közlekedés, gyáripar",
+   "terulet": "Gazdaság, gazdaságpolitika, anyagi kultúra",
+   "magyar": false,
+   "1849_utan": false,
+   "leckek": [
+    "ujkor-ipari-forradalom"
+   ],
+   "szempontok": [
+    "Miért Nagy-Britanniában kezdődött az ipari forradalom?",
+    "A textilipar és a gőzgép szerepe, a gyár megjelenése",
+    "A közlekedési forradalom",
+    "Társadalmi és környezeti következmények"
+   ],
+   "vazlat": [
+    "**Bevezetés:** az ipari forradalom a kézi termelésről a gépi nagyiparra való áttérés; első hulláma kb. 1760-tól Nagy-Britanniában indult.",
+    "**Okok Nagy-Britanniában:** felhalmozott tőke (kereskedelem), gyarmatok (gyapot, piac), szabad munkaerő, szén- és vaskészlet, fejlett kereskedelem.",
+    "**Textilipar mint húzóágazat:** fonógépek (Hargreaves 1764, Arkwright 1769), mechanikus szövőszék (Cartwright 1785) → az egyik terület gépesítése kikényszeríti a másikét (láncreakció).",
+    "**Gőzgép:** Watt 1769-es szabadalma (külön kondenzátor) – univerzális energiaforrás → a gyár már nem kötődik a vízfolyáshoz; a szén- és vasipar fellendül.",
+    "**A gyár:** gépek, munkamegosztás, tömegtermelés, olcsóbb termékek; ipari központok (pl. Manchester).",
+    "**Közlekedési forradalom:** 1825 az első gőzvontatású közforgalmú vasút (Stockton–Darlington), 1830 a Liverpool–Manchester vonal; gőzhajó → olcsó, gyors szállítás, egységes piac.",
+    "**Társadalmi következmények:** urbanizáció, ipari munkásság és tőkés vállalkozók, rossz munka- és lakáskörülmények, munkanélküliség; szakszervezetek szerveződése.",
+    "**Környezeti következmények:** szénfüst, szennyezett folyók, zsúfolt városnegyedek.",
+    "**Terjedés:** fokozatosan a kontinensre; Magyarországon a reformkorban indult (pl. Ganz Ábrahám budai öntödéje, 1844).",
+    "**Összegzés:** a gépi nagyipar átalakította a termelést, a településszerkezetet és a társadalmat; a 19. század utolsó harmadában a második hullám (elektromosság, vegyipar) folytatta."
+   ],
+   "fogalmak": [
+    "ipari forradalom",
+    "gőzgép",
+    "gyár",
+    "manufaktúra",
+    "tömegtermelés",
+    "urbanizáció",
+    "munkanélküliség",
+    "szabad verseny",
+    "szakszervezet"
+   ],
+   "evszamok": [
+    "1764 – Hargreaves fonógépe",
+    "1769 – Watt gőzgép-szabadalma",
+    "1785 – Cartwright mechanikus szövőszéke",
+    "1825 – az első gőzvontatású közforgalmú vasút (Stockton–Darlington)",
+    "1830 – a Liverpool–Manchester vasútvonal megnyitása",
+    "1844 – Ganz Ábrahám budai öntödéje"
+   ],
+   "szemelyek": [
+    "James Watt",
+    "George Stephenson",
+    "Hargreaves",
+    "Cartwright",
+    "Ganz Ábrahám"
+   ],
+   "forrastipusok": [
+    "statisztikai táblázat Nagy-Britannia szén- és nyersvastermeléséről",
+    "grafikon egy ipari nagyváros (pl. Manchester) népességének növekedéséről",
+    "kép egy korabeli gyárteremről",
+    "ábra a gőzgép működési elvéről",
+    "korabeli szöveges forrás a munkáskörülményekről",
+    "térkép a brit vasúthálózat kiépüléséről"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: fogalom, hely, idő"
+    },
+    {
+     "perc": "1–3",
+     "mit": "A brit előfeltételek, ok-okozati láncban"
+    },
+    {
+     "perc": "3–6",
+     "mit": "Textilipar és gőzgép (ábra), a gyár megjelenése (kép)"
+    },
+    {
+     "perc": "6–8",
+     "mit": "Közlekedési forradalom (térkép), a szén- és vasipar (táblázat)"
+    },
+    {
+     "perc": "8–12",
+     "mit": "Társadalmi és környezeti következmények (grafikon, szöveges forrás)"
+    },
+    {
+     "perc": "12–14",
+     "mit": "Terjedés, magyarországi kezdetek"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés, kitekintés a második hullámra"
+    }
+   ],
+   "kerdesek": [
+    "Miért éppen a textiliparban kezdődött a gépesítés?",
+    "Miben különbözik a gyár a manufaktúrától?",
+    "Miért nevezhetjük a gőzgépet kulcstalálmánynak?",
+    "Milyen új társadalmi csoportok jöttek létre?",
+    "Mivel foglalkozik a második ipari forradalom, és miben más?"
+   ],
+   "hibak": [
+    "„Watt feltalálta a gőzgépet” – ő a meglévő gőzgépet tökéletesítette.",
+    "Az elektromosságot vagy az autót az első hullámhoz sorolni.",
+    "Azt állítani, hogy az ipari forradalom egyszerre indult egész Európában.",
+    "A manufaktúrát és a gyárat összemosni.",
+    "Csak találmányokat sorolni, az okokat és a következményeket kihagyni."
+   ],
+   "forrasok": [
+    "lecke: ujkor-ipari-forradalom",
+    "lexika t4",
+    "kovetelmeny 4.2"
+   ]
+  },
+  {
+   "id": "sz03",
+   "cim": "A rendszerváltoztatás és a piacgazdaságra való áttérés Magyarországon",
+   "terulet": "Gazdaság, gazdaságpolitika, anyagi kultúra",
+   "magyar": true,
+   "1849_utan": true,
+   "leckek": [
+    "hideghaboru-rendszervaltoztatas",
+    "hideghaboru-kadar-korszak"
+   ],
+   "szempontok": [
+    "A tervgazdaság válsága a Kádár-korszak végén",
+    "A politikai rendszerváltoztatás főbb lépései",
+    "Privatizáció, kárpótlás, külföldi tőke, a külkereskedelem átalakulása",
+    "A gazdasági átalakulás társadalmi ára"
+   ],
+   "vazlat": [
+    "**Bevezetés:** 1989–1990-ben egyszerre zajlott a politikai (egypártrendszer → többpárti jogállam) és a gazdasági (tervgazdaság → piacgazdaság) átalakulás – békés, tárgyalásos úton.",
+    "**Előzmények:** a kádári tervgazdaság válsága, hiánygazdaság, eladósodás (adósságspirál); az 1968-as új gazdasági mechanizmus korlátai; Gorbacsov reformjai a Szovjetunióban.",
+    "**Politikai lépések röviden:** MDF (1987, Lakitelek), Fidesz és SZDSZ (1988); Nemzeti Kerekasztal (1989. június 13. – szeptember 18.); 1989. október 23.: a Magyar Köztársaság kikiáltása; 1990: első szabad választások, Antall-kormány.",
+    "**Külső feltételek:** 1991: a szovjet csapatok kivonulása, a KGST és a Varsói Szerződés megszűnése → visszanyert szuverenitás, de a keleti piacok elvesztése.",
+    "**Privatizáció:** az állami vállalatok magánkézbe kerülése; a külföldi tőke meghatározó szerepe (a bevételek csúcsa 1994–1998).",
+    "**Kárpótlás:** a korábban elvett vagyonért kárpótlási jegy – részleges jóvátétel, nem teljes kártérítés.",
+    "**Szerkezetváltás:** a nehézipar és a nagyüzemek leépülése, üzembezárások; új szolgáltatások; a külkereskedelem nyugatra fordul.",
+    "**Társadalmi ár (ok → okozat):** a versenyképtelen üzemek bezárása → tömeges munkanélküliség; a piaci árak → infláció; csökkenő életszínvonal, növekvő társadalmi különbségek.",
+    "**Összegzés:** létrejöttek a piacgazdaság és a jogállam keretei, ez megalapozta a nyugati integrációt (2004 EU-tagság), de az átmenet sokaknak veszteséget hozott."
+   ],
+   "fogalmak": [
+    "tervgazdaság",
+    "hiánygazdaság",
+    "adósságspirál",
+    "rendszerváltoztatás",
+    "Nemzeti Kerekasztal",
+    "piacgazdaság",
+    "privatizáció",
+    "kárpótlás",
+    "infláció",
+    "munkanélküliség",
+    "jogállam",
+    "KGST"
+   ],
+   "evszamok": [
+    "1968 – az új gazdasági mechanizmus bevezetése",
+    "1987 – a lakiteleki találkozó",
+    "1989. június 13. – szeptember 18. – a Nemzeti Kerekasztal tárgyalásai",
+    "1989. október 23. – a Magyar Köztársaság kikiáltása",
+    "1990 – az első szabad választások",
+    "1991 – a szovjet csapatok kivonulása Magyarországról"
+   ],
+   "szemelyek": [
+    "Mihail Sz. Gorbacsov",
+    "Németh Miklós",
+    "Pozsgay Imre",
+    "Antall József",
+    "Göncz Árpád",
+    "Horn Gyula"
+   ],
+   "forrastipusok": [
+    "statisztikai grafikon a munkanélküliség alakulásáról 1989 után",
+    "statisztikai táblázat a külkereskedelem irányának változásáról (KGST- és nyugati országok)",
+    "diagram az ipari termelés változásáról",
+    "választási plakát 1990-ből",
+    "korabeli szöveges forrás (újságcikk vagy törvényrészlet) a privatizációról vagy a kárpótlásról",
+    "karikatúra a gazdasági átalakulásról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: kettős (politikai és gazdasági) átalakulás"
+    },
+    {
+     "perc": "1–3",
+     "mit": "A tervgazdaság válsága, okok"
+    },
+    {
+     "perc": "3–6",
+     "mit": "A politikai rendszerváltoztatás lépései (plakát, évszámok)"
+    },
+    {
+     "perc": "6–10",
+     "mit": "Privatizáció, kárpótlás, külföldi tőke, külkereskedelem (táblázat, szöveges forrás)"
+    },
+    {
+     "perc": "10–13",
+     "mit": "Társadalmi következmények (grafikon, karikatúra)"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés és értékelés"
+    }
+   ],
+   "kerdesek": [
+    "Miért nevezzük tárgyalásos, nem forradalmi átmenetnek?",
+    "Mi a különbség a privatizáció és a kárpótlás között?",
+    "Miért nőtt meg ugrásszerűen a munkanélküliség?",
+    "Milyen hatással volt a KGST megszűnése a magyar gazdaságra?",
+    "Melyik pártok alkották az első szabadon választott kormányt?"
+   ],
+   "hibak": [
+    "A rendszerváltoztatást forradalomnak vagy erőszakos fordulatnak nevezni.",
+    "A köztársaság kikiáltását 1990-re tenni (helyesen: 1989. október 23.).",
+    "A kárpótlást teljes kártérítésnek tekinteni.",
+    "Csak a politikai eseményeket mondani el, a gazdasági átalakulást (a tétel lényegét) nem.",
+    "Az MSZP-t az MSZMP-vel azonosítani."
+   ],
+   "forrasok": [
+    "lecke: hideghaboru-rendszervaltoztatas",
+    "lecke: hideghaboru-kadar-korszak",
+    "lexika t6",
+    "kovetelmeny 6.6"
+   ]
+  },
+  {
+   "id": "sz04",
+   "cim": "Földesúr, jobbágy, polgár: az uradalom és a város a középkori Európában",
+   "terulet": "Népesség, település, életmód",
+   "magyar": false,
+   "1849_utan": false,
+   "leckek": [
+    "kozepkor-uradalom-es-varos"
+   ],
+   "szempontok": [
+    "Az uradalom felépítése, a földesúr és a jobbágy viszonya",
+    "A jobbágyok kötelességei és jogai (európai és magyar példák)",
+    "A középkori város kiváltságai és lakói, a céhek",
+    "Helyi és távolsági kereskedelem"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a középkorban (476–1492) a népesség túlnyomó része falun élt; a gazdaság alapegysége az uradalom, a 11–13. századtól a városok is újjáéledtek.",
+    "**Az uradalom:** két része a majorság (a földesúr saját kezelésű földje, robottal művelve) és a jobbágytelkek.",
+    "**Agrárfejlődés:** a háromnyomásos gazdálkodás (9–11. sz.) → nagyobb termés, többlettermék → népességnövekedés, csere.",
+    "**A jobbágy kötelességei:** robot, terményjáradék (később pénzjáradék), tized az egyháznak, ajándék; Magyarországon kilenced (1351) és kapuadó.",
+    "**A jobbágy jogai:** a telek használata és öröklése, saját gazdaság, sok helyen szabad költözés; a földesúr védelmet adott és bíráskodott.",
+    "**A város újjáéledése (ok → okozat):** többlettermék és kereskedelem → elkülönülő kézművesség és kereskedelem → városok.",
+    "**Városi kiváltságok:** önkormányzat, saját bíróság, vásártartási jog, egy összegben fizetett adó – „a városi levegő szabaddá tesz”; nem minden városlakó volt polgár.",
+    "**Céhek:** az azonos mesterséget űzők szervezetei – minőség, ár, létszám szabályozása, a kontárok kizárása, segélyezés.",
+    "**Kereskedelem:** helyi piacok; távolsági kereskedelem: levantei (Velence – keleti áruk) és Hanza (északi nyersanyagok).",
+    "**Összegzés:** a falu és a város munkamegosztása, a rendi társadalom; az 1347-es nagy pestisjárvány súlyos népességcsökkenést okozott."
+   ],
+   "fogalmak": [
+    "uradalom",
+    "földesúr",
+    "majorság",
+    "jobbágy",
+    "robot",
+    "tized",
+    "kilenced",
+    "kiváltság",
+    "polgár",
+    "céh",
+    "rend",
+    "szabad királyi város"
+   ],
+   "evszamok": [
+    "476–1492 – a középkor",
+    "1347 – a nagy pestisjárvány kitörése Európában",
+    "1351 – I. (Nagy) Lajos törvényei (kilenced, szabad költözés)"
+   ],
+   "szemelyek": [
+    "I. (Nagy) Lajos",
+    "I. (Anjou) Károly"
+   ],
+   "forrastipusok": [
+    "ábra egy középkori uradalom felépítéséről",
+    "korabeli szöveges forrás: városi kiváltságlevél részlete",
+    "céhszabályzat részlete",
+    "térkép a levantei és a Hanza kereskedelmi útvonalairól",
+    "kép egy középkori város látképéről vagy alaprajzáról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: korszak, a falu és a város szerepe"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Az uradalom felépítése az ábra alapján, háromnyomásos gazdálkodás"
+    },
+    {
+     "perc": "4–7",
+     "mit": "Jobbágyi kötelességek és jogai, magyar példák (kilenced, kapuadó)"
+    },
+    {
+     "perc": "7–10",
+     "mit": "A város: kiváltságlevél értelmezése, lakói"
+    },
+    {
+     "perc": "10–12",
+     "mit": "Céhek (céhszabályzat), városkép"
+    },
+    {
+     "perc": "12–14",
+     "mit": "Helyi és távolsági kereskedelem a térképen"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés"
+    }
+   ],
+   "kerdesek": [
+    "Mi a különbség a tized és a kilenced között?",
+    "Miért volt fontos a jobbágy számára a szabad költözés joga?",
+    "Mi volt a céhek célja, és kiket sújtott a szabályozásuk?",
+    "Ki számított polgárnak a középkori városban?",
+    "Milyen árukat szállított a levantei és a Hanza-kereskedelem?"
+   ],
+   "hibak": [
+    "„A jobbágy a földesúr rabszolgája volt” – a jobbágynak volt saját gazdasága és voltak jogai.",
+    "„A majorság a jobbágyok földje” – a majorság a földesúr saját kezelésű földje.",
+    "A tized (egyháznak) és a kilenced (földesúrnak) összekeverése.",
+    "„A céhek gyárakban termeltek” – kézműves műhelyekben dolgoztak.",
+    "„Minden városlakó polgár volt” – csak a polgárjoggal rendelkezők."
+   ],
+   "forrasok": [
+    "lecke: kozepkor-uradalom-es-varos",
+    "lexika t2",
+    "kovetelmeny 2.2"
+   ]
+  },
+  {
+   "id": "sz05",
+   "cim": "IV. Béla: a tatárjárás pusztítása és az ország újjáépítése",
+   "terulet": "Népesség, település, életmód",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "kozepkor-aranybulla-tatarjaras"
+   ],
+   "szempontok": [
+    "IV. Béla politikája a tatárjárás előtt és a belső ellentétek",
+    "A tatárjárás menete és következményei (népesség, települések)",
+    "Az újjáépítés: várépítés, betelepítés, városfejlődés",
+    "IV. Béla politikájának hosszú távú hatásai"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a 13. század közepi mongol támadás az Árpád-kori Magyarország egyik legsúlyosabb csapása volt; IV. Béla (1235–1270) újjáépítő munkája miatt „második honalapító”.",
+    "**Előzmények:** II. András birtokadományai és az elégedetlenség → 1222: az Aranybulla; IV. Béla birtokvisszavételei, a királyi hatalom erősítése.",
+    "**Belső ellentét (ok → okozat):** a kunok befogadása (1239) → a bárók és a lakosság elégedetlensége → Kötöny meggyilkolása, a kunok kivonulása – az ország megosztottan várta a támadást.",
+    "**A tatárjárás:** Batu kán seregei; 1241. április 11.: a muhi csata (Sajó menti) veresége; a király menekülése; 1241–1242: az ország pusztítása.",
+    "**Népesség és települések:** jelentős népességpusztulás, főként az Alföldön; a földvárak nem nyújtottak védelmet, a kőfallal védett helyek inkább.",
+    "**Újjáépítés – védelem:** kővárak építése (a birtokadomány feltételeként is), Buda erődített városának kiépülése (1248: a pesti polgárok áttelepítése a Várhegyre).",
+    "**Újjáépítés – népesség:** hospesek (vendégek) behívása kiváltságokkal (pl. 1263, komári hospesek), a kunok visszahívása; városfejlődés.",
+    "**Külpolitika:** leányai kiházasításával szövetségeseket szerzett.",
+    "**Hosszú távú következmény:** a várakkal és bandériumokkal rendelkező bárók megerősödtek → a későbbi tartományurak.",
+    "**Összegzés:** IV. Béla politikája a tatárjárás után megfordult (birtokvisszavételtől a birtokadományig); a település- és népességszerkezet átalakult."
+   ],
+   "fogalmak": [
+    "Aranybulla",
+    "tatárok/mongolok",
+    "kunok",
+    "hospes (vendég)",
+    "kővár",
+    "bandérium",
+    "kiváltság",
+    "szerviens",
+    "fő- és köznemes"
+   ],
+   "evszamok": [
+    "1222 – az Aranybulla kiadása",
+    "1235–1270 – IV. Béla uralkodása",
+    "1239 – a kunok befogadása",
+    "1241. április 11. – a muhi csata",
+    "1241–1242 – a tatárjárás",
+    "1248 – a pesti polgárok áttelepítése a budai Várhegyre"
+   ],
+   "szemelyek": [
+    "IV. Béla",
+    "II. András",
+    "Batu kán",
+    "Kötöny",
+    "Kálmán herceg"
+   ],
+   "forrastipusok": [
+    "térkép a mongol támadás irányairól és a muhi csata helyszínéről",
+    "korabeli szöveges forrás részlete (pl. Rogerius krónikája – szemtanú leírása)",
+    "IV. Béla levele a pápához (politikai célú irat) részlete",
+    "kiváltságlevél részlete hospesek számára",
+    "kép egy 13. századi kővár romjáról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: korszak, a tétel kérdései"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Előzmények: Aranybulla, IV. Béla belpolitikája, kunkérdés"
+    },
+    {
+     "perc": "4–7",
+     "mit": "A tatárjárás menete a térkép és Rogerius leírása alapján"
+    },
+    {
+     "perc": "7–9",
+     "mit": "Népességi és települési következmények"
+    },
+    {
+     "perc": "9–13",
+     "mit": "Újjáépítés: kővárak, Buda, hospesek (kiváltságlevél, kép), IV. Béla levele"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Hosszú távú hatások, összegzés („második honalapító”)"
+    }
+   ],
+   "kerdesek": [
+    "Miért okozott belső feszültséget a kunok befogadása?",
+    "Miért kezdett IV. Béla a tatárjárás után birtokokat adományozni?",
+    "Kik voltak a hospesek, és milyen jogokat kaptak?",
+    "Miért nevezik IV. Bélát második honalapítónak?",
+    "Mennyire tekinthető hiteles forrásnak IV. Béla levele a pápához?"
+   ],
+   "hibak": [
+    "A muhi csatát 1242-re tenni (helyesen: 1241).",
+    "Azt mondani, hogy az Aranybulla a bárók jogait védte – főként a szerviensek (köznemesek) érdekeit rögzítette.",
+    "A tatárjárás okát egyedül a mongolok erejében látni, a belső megosztottságot kihagyni.",
+    "IV. Béla tatárjárás előtti és utáni politikáját összekeverni.",
+    "A „második honalapító” címet Istvánhoz vagy I. Károlyhoz kötni."
+   ],
+   "forrasok": [
+    "lecke: kozepkor-aranybulla-tatarjaras",
+    "lexika t2",
+    "kovetelmeny 2.5b, 2.5c",
+    "en.wikipedia.org/wiki/Béla_IV_of_Hungary – 1248: a pesti polgárok áttelepítése a Duna túlpartján lévő hegyre (keresztellenőrzés)"
+   ]
+  },
+  {
+   "id": "sz06",
+   "cim": "A határon túli magyarok és a magyarországi nemzetiségek helyzete napjainkban",
+   "terulet": "Népesség, település, életmód",
+   "magyar": true,
+   "1849_utan": true,
+   "leckek": [
+    "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+    "vilaghaboruk-trianon"
+   ],
+   "szempontok": [
+    "A határon túli magyar közösségek kialakulásának történeti háttere",
+    "Demográfiai helyzet és a fogyás okai",
+    "Oktatás, nyelvhasználat, autonómiatörekvések; a magyar állam szerepe",
+    "A hazai nemzetiségek és a cigányság jogai és helyzete"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a trianoni békediktátum (1920) óta a magyarság jelentős része a szomszédos hét országban él kisebbségként; Magyarországon pedig 13 elismert nemzetiség él.",
+    "**Történeti sérelmek:** 1945: Beneš-dekrétumok Csehszlovákiában, megtorlások a Délvidéken (Csúrog, Járek); a romániai falurombolás terve; 1989: a temesvári események (Tőkés László) → romániai forradalom; 1990: fekete március Marosvásárhelyen.",
+    "**Demográfia:** a legnagyobb közösség Romániában (Erdély) él, majd Szlovákiában és Szerbiában; a létszám 2001 és 2022 között mindenhol csökkent.",
+    "**A fogyás okai (ok → okozat):** természetes fogyás + kivándorlás + asszimiláció (vegyes házasság, többségi nyelvű iskola) → a közösségek zsugorodása.",
+    "**Fő kérdések:** anyanyelvű oktatás, nyelvhasználat a hivatalokban, autonómiatörekvések (pl. Székelyföld); példaképek: Esterházy János, Márton Áron, Tőkés László.",
+    "**Magyarország szerepe:** az Alaptörvény D) cikke szerint felelősséget visel a határon túli magyarokért; 2011-től egyszerűsített honosítás (kettős állampolgárság); az EU-tagság (2004) közös keretet ad a szomszédokkal.",
+    "**Hazai nemzetiségek:** az Alaptörvény államalkotó tényezőnek tekinti őket; jogaikat a 2011. évi CLXXIX. törvény részletezi: anyanyelvhasználat, nemzetiségi oktatás, helyi és országos nemzetiségi önkormányzat, nemzetiségi lista és szószóló, a diszkrimináció tilalma.",
+    "**Létszámok és a cigányság:** 2022-ben a két legnépesebb nemzetiség a cigány (209 909 fő) és a német (142 551 fő); a cigányság az egyetlen anyaország nélküli nemzetiség – kulcskérdés az oktatás és a diszkrimináció elleni fellépés.",
+    "**Összegzés:** a kisebbségi lét mindkét oldalon a jogok érvényesítésén és a nyelv, kultúra megőrzésén múlik; a demográfiai folyamatok kedvezőtlenek."
+   ],
+   "fogalmak": [
+    "nemzetiség",
+    "asszimiláció",
+    "autonómia",
+    "kettős állampolgárság",
+    "diszkrimináció",
+    "nemzetiségi önkormányzat",
+    "Beneš-dekrétum",
+    "lakosságcsere",
+    "falurombolás"
+   ],
+   "evszamok": [
+    "1920. június 4. – a trianoni békediktátum",
+    "1945 – a Beneš-dekrétumok Csehszlovákiában",
+    "1989 – a temesvári események, a romániai forradalom",
+    "1990 – fekete március Marosvásárhelyen",
+    "2004 – Magyarország az Európai Unió tagja lesz",
+    "2011 – az egyszerűsített honosítás (kettős állampolgárság) bevezetése; a nemzetiségi törvény"
+   ],
+   "szemelyek": [
+    "Esterházy János",
+    "Márton Áron",
+    "Tőkés László",
+    "Nicolae Ceaușescu"
+   ],
+   "forrastipusok": [
+    "térkép a magyarlakta területekről a szomszédos országokban",
+    "statisztikai táblázat a határon túli magyarok számáról (2001 és 2022 körüli népszámlálások)",
+    "diagram a magyarországi nemzetiségek létszámáról (2022)",
+    "jogszabályrészlet (az Alaptörvény D) cikke vagy a nemzetiségi törvény)",
+    "fénykép (pl. kétnyelvű helységnévtábla)"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: kik a határon túli magyarok és a hazai nemzetiségek"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Történeti háttér, a térkép alapján a közösségek elhelyezkedése"
+    },
+    {
+     "perc": "4–7",
+     "mit": "Demográfia és a fogyás okai (táblázat)"
+    },
+    {
+     "perc": "7–9",
+     "mit": "Oktatás, nyelvhasználat, autonómia; a magyar állam szerepe (jogszabályrészlet)"
+    },
+    {
+     "perc": "9–13",
+     "mit": "Hazai nemzetiségek, jogaik, létszámuk (diagram), a cigányság helyzete"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés, saját értékelés"
+    }
+   ],
+   "kerdesek": [
+    "Melyik szomszédos országban él a legtöbb magyar?",
+    "Milyen okai vannak a határon túli magyarság fogyásának?",
+    "Mit jelent az autonómia, és hol merült fel igényként?",
+    "Mi a nemzetiségi önkormányzat feladata?",
+    "Miben különleges a cigányság helyzete a többi nemzetiséghez képest?"
+   ],
+   "hibak": [
+    "A fogyást kizárólag a kivándorlással magyarázni (a természetes fogyás és az asszimiláció is ok).",
+    "A legnagyobb létszámot és a legnagyobb arányt összekeverni a táblázat olvasásakor.",
+    "A cigányságot bevándorló csoportnak tekinteni.",
+    "A nemzetiségi önkormányzatot a települési önkormányzattal azonosítani.",
+    "Csak a múltat (Trianon) tárgyalni, a mai helyzetet (a tétel lényegét) alig."
+   ],
+   "forrasok": [
+    "lecke: jelenkor-hataron-tuli-magyarok-nemzetisegek",
+    "lexika t5, t7",
+    "kovetelmeny 7.3"
+   ]
+  },
+  {
+   "id": "sz07",
+   "cim": "A zsidó vallás és a kereszténység: hit, közösség, terjedés",
+   "terulet": "Egyén, közösség, társadalom",
+   "magyar": false,
+   "1849_utan": false,
+   "leckek": [
+    "okor-zsido-vallas-keresztenyseg"
+   ],
+   "szempontok": [
+    "A zsidó monoteizmus alapjai és a közösség története",
+    "A kereszténység kialakulása és tanításai",
+    "A kereszténység terjedése: üldözéstől az államvallásig",
+    "A két vallás kapcsolata és hatása az európai kultúrára"
+   ],
+   "vazlat": [
+    "**Bevezetés:** az ókori Kelet többistenhitű vallásai között a zsidóság egyistenhite egyedülálló volt; ebből nőtt ki a kereszténység.",
+    "**A zsidó vallás alapjai:** egy Isten, aki szövetséget kötött választott népével; Ábrahám ősatya, Mózes – Tízparancsolat; szent irat: Héber Biblia (Ószövetség).",
+    "**Közösség és állam:** Dávid (Jeruzsálem), Salamon (jeruzsálemi templom); a próféták a Messiás eljövetelét hirdették.",
+    "**Szétszóródás (ok → okozat):** a templom lerombolása Kr. e. 587-ben (babiloni fogság), majd Kr. u. 70-ben → diaszpóra; a vallás és a törvények tartották össze a közösséget.",
+    "**A kereszténység születése:** Kr. u. 1. század, Júdea; Jézus a szeretetet, a megbocsátást, Isten országát hirdette; Kr. u. 30 körül kereszthalál – a hívek szerint feltámadt, ő a Messiás.",
+    "**Terjedés:** az apostolok, főként Péter és Pál; Pál a nem zsidók felé is megnyitotta a vallást (misszió); a városi közösségek élén püspökök.",
+    "**Üldözéstől az államvallásig:** üldözések → 313: milánói rendelet (szabad vallásgyakorlás, Constantinus) → 325: niceai zsinat (hitvallás) → 380: államvallás.",
+    "**Tanítás és szertartás:** Biblia = Ószövetség + Újszövetség (evangéliumok, levelek); keresztség és úrvacsora.",
+    "**Összegzés:** a közös gyökér (egyistenhit, Ószövetség) mellett a döntő különbség Jézus Messiás voltának elfogadása; a kereszténység az európai kultúra alapja lett."
+   ],
+   "fogalmak": [
+    "politeizmus",
+    "monoteizmus",
+    "Ószövetség / Héber Biblia",
+    "Tízparancsolat",
+    "próféta",
+    "Messiás",
+    "diaszpóra",
+    "apostol",
+    "evangélium / Újszövetség",
+    "keresztség és úrvacsora",
+    "püspök",
+    "zsinat"
+   ],
+   "evszamok": [
+    "Kr. e. 587 – Jeruzsálem és a templom lerombolása, a babiloni fogság",
+    "Kr. e. 538 – a zsidók hazatérése Kürosz engedélyével",
+    "Kr. u. 30 körül – Jézus kereszthalála",
+    "Kr. u. 70 – a jeruzsálemi templom lerombolása",
+    "313 – a milánói rendelet",
+    "325 – a niceai zsinat",
+    "380 – a kereszténység államvallás lesz"
+   ],
+   "szemelyek": [
+    "Ábrahám",
+    "Mózes",
+    "Dávid",
+    "Salamon",
+    "Jézus",
+    "Szent Péter",
+    "Szent Pál",
+    "Constantinus"
+   ],
+   "forrastipusok": [
+    "térkép az ókori Palesztináról és a kereszténység terjedéséről",
+    "szöveges forrás a Héber Bibliából (pl. a Tízparancsolat részlete)",
+    "evangéliumi szövegrészlet (Jézus tanítása)",
+    "a milánói rendelet részlete",
+    "kép ókeresztény jelképekről vagy sírkamráról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: monoteizmus az ókori Keleten"
+    },
+    {
+     "perc": "1–5",
+     "mit": "A zsidó vallás tanításai és a közösség története (bibliai részlet, térkép)"
+    },
+    {
+     "perc": "5–8",
+     "mit": "Jézus tanítása (evangéliumi részlet), a kereszténység születése"
+    },
+    {
+     "perc": "8–12",
+     "mit": "Terjedés, üldözés, milánói rendelet, államvallás"
+    },
+    {
+     "perc": "12–14",
+     "mit": "A két vallás összevetése (hasonlóság, különbség)"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés: hatás Európára"
+    }
+   ],
+   "kerdesek": [
+    "Mi a különbség a politeizmus és a monoteizmus között?",
+    "Mit jelent a Messiás, és miben tér el a két vallás felfogása?",
+    "Miért terjedhetett gyorsan a kereszténység a Római Birodalomban?",
+    "Mi a különbség a milánói rendelet és az államvallássá válás között?",
+    "Mit jelent a diaszpóra, és mi tartotta össze a zsidó közösségeket?"
+   ],
+   "hibak": [
+    "„A kereszténység a görög vallásból alakult ki” – a zsidó vallásból nőtt ki.",
+    "„A milánói rendelettel államvallás lett” – csak szabad vallásgyakorlást adott (313); államvallás 380-ban.",
+    "Péter és Pál szerepét felcserélni.",
+    "A Messiást a prófétával azonosítani.",
+    "Betlehemet (Jézus születése) és Jeruzsálemet (kereszthalál) összekeverni."
+   ],
+   "forrasok": [
+    "lecke: okor-zsido-vallas-keresztenyseg",
+    "lexika t1",
+    "kovetelmeny 1.3"
+   ]
+  },
+  {
+   "id": "sz08",
+   "cim": "A zsidóság jogfosztása és a holokauszt Európában és Magyarországon",
+   "terulet": "Egyén, közösség, társadalom",
+   "magyar": true,
+   "1849_utan": true,
+   "leckek": [
+    "vilaghaboruk-holokauszt",
+    "vilaghaboruk-magyarorszag-haboruban"
+   ],
+   "szempontok": [
+    "A jogfosztás lépései Németországban és Magyarországon",
+    "A népirtás megszervezése Európában",
+    "A magyarországi holokauszt 1944-ben: gettósítás, deportálás, nyilas terror",
+    "Felelősség, embermentés, emlékezet"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a holokauszt az európai zsidóság náci Németország és szövetségesei által végrehajtott üldözése és kb. 6 millió ember meggyilkolása. Folyamat: kirekesztés → jogfosztás → vagyonfosztás → megbélyegzés → gettó → deportálás → megsemmisítés.",
+    "**Ideológiai háttér:** antiszemitizmus és náci fajelmélet.",
+    "**Németország:** 1935: nürnbergi törvények; 1938: kristályéjszaka; a háborúban gettók, tömeges kivégzések; 1942. január 20.: wannsee-i konferencia; haláltáborok (Auschwitz-Birkenau).",
+    "**Jogfosztás Magyarországon:** 1920: numerus clausus; zsidótörvények: 1938, 1939 (faji alapú meghatározás), 1941 (vegyes házasságok tilalma); munkaszolgálat.",
+    "**Háborús tömeggyilkosságok:** 1941: Kamenyec-Podolszkij; 1942: Újvidék.",
+    "**1944 (ok → okozat):** a német megszállás (március 19.) → német–magyar együttműködéssel gettósítás → 1944. május 15. – július 9.: a vidéki zsidóság (kb. 434–437 ezer ember) deportálása, főleg Auschwitzba; Horthy július 7-én leállíttatta a deportálásokat.",
+    "**Nyilas uralom:** budapesti gettó, Duna-parti tömeggyilkosságok; a gettó felszabadítása 1945. január 18-án.",
+    "**Embermentők:** Raoul Wallenberg, Salkaházi Sára, Sztehlo Gábor, Apor Vilmos.",
+    "**Összegzés:** a magyarországi holokauszt áldozatainak száma kb. 564 ezer; a népirtás a teljes jogfosztás következménye volt, amelyben a magyar állam is felelős."
+   ],
+   "fogalmak": [
+    "antiszemitizmus",
+    "fajelmélet",
+    "numerus clausus",
+    "zsidótörvények",
+    "munkaszolgálat",
+    "gettó",
+    "deportálás",
+    "koncentrációs tábor",
+    "haláltábor",
+    "népirtás",
+    "holokauszt"
+   ],
+   "evszamok": [
+    "1920 – a numerus clausus törvény",
+    "1935 – a nürnbergi törvények",
+    "1938 – az első zsidótörvény; a kristályéjszaka",
+    "1939 – a második zsidótörvény",
+    "1941 – a harmadik zsidótörvény; a kamenyec-podolszkiji tömeggyilkosság",
+    "1942. január 20. – a wannsee-i konferencia",
+    "1944. március 19. – Magyarország német megszállása",
+    "1944. május 15. – július 9. – a vidéki zsidóság deportálása"
+   ],
+   "szemelyek": [
+    "Adolf Hitler",
+    "Horthy Miklós",
+    "Edmund Veesenmayer",
+    "Szálasi Ferenc",
+    "Raoul Wallenberg",
+    "Salkaházi Sára",
+    "Sztehlo Gábor",
+    "Apor Vilmos"
+   ],
+   "forrastipusok": [
+    "törvényszöveg-részlet (zsidótörvény)",
+    "térkép a haláltáborokról és a deportálások útvonalairól",
+    "statisztikai táblázat a deportáltak és az áldozatok számáról",
+    "korabeli fénykép (pl. gettó, sárga csillag)",
+    "túlélő visszaemlékezésének részlete",
+    "korabeli rendelet vagy hirdetmény részlete"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a holokauszt fogalma, a folyamat lépései"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Jogfosztás Németországban; a népirtás megszervezése (térkép)"
+    },
+    {
+     "perc": "4–7",
+     "mit": "Magyarország: numerus clausus, zsidótörvények (törvényrészlet), munkaszolgálat, Kamenyec-Podolszkij"
+    },
+    {
+     "perc": "7–11",
+     "mit": "1944: megszállás, gettósítás, deportálás (táblázat, fénykép, visszaemlékezés)"
+    },
+    {
+     "perc": "11–13",
+     "mit": "Nyilas terror Budapesten, embermentők"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: felelősség, emlékezet"
+    }
+   ],
+   "kerdesek": [
+    "Mi a különbség a koncentrációs tábor és a haláltábor között?",
+    "Miben tért el a második zsidótörvény az elsőtől?",
+    "Mi változott 1944. március 19. után?",
+    "Miért nem deportálták 1944 nyarán a budapesti zsidóságot?",
+    "Kik voltak az embermentők, és hogyan segítettek?"
+   ],
+   "hibak": [
+    "Azt állítani, hogy a deportálásokat egyedül a németek hajtották végre (a magyar közigazgatás közreműködött).",
+    "A magyarországi holokausztot 1944-re szűkíteni (a jogfosztás 1920-tól, a tömeggyilkosság 1941-től).",
+    "A koncentrációs tábort és a haláltábort azonosnak tekinteni.",
+    "A zsidótörvények sorrendjét és tartalmát felcserélni.",
+    "Azt mondani, hogy a budapesti zsidókat is deportálták 1944 nyarán."
+   ],
+   "forrasok": [
+    "lecke: vilaghaboruk-holokauszt",
+    "lexika t5",
+    "kovetelmeny 5.9"
+   ]
+  },
+  {
+   "id": "sz09",
+   "cim": "Az angol alkotmányos monarchia és az amerikai köztársaság működése",
+   "terulet": "Politikai berendezkedések a modern korban",
+   "magyar": false,
+   "1849_utan": false,
+   "leckek": [
+    "koraujkor-alkotmanyos-allamok-felvilagosodas"
+   ],
+   "szempontok": [
+    "Az alkotmányos monarchia kialakulása és működése Angliában",
+    "A felvilágosodás államelméletei",
+    "Az Egyesült Államok létrejötte és alkotmánya",
+    "A két berendezkedés összevetése"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a 17–18. századi Európában az abszolutizmus volt jellemző (XIV. Lajos); ezzel szemben Angliában alkotmányos monarchia, Amerikában köztársaság jött létre.",
+    "**Anglia útja:** a dicsőséges forradalom (1688) és a Jognyilatkozat (1689) korlátozta a király hatalmát: törvényt és adót csak a parlament szavazhat meg.",
+    "**A brit rendszer működése:** kétkamarás parlament, cenzusos választójog, két párt, a parlamentnek felelős kormány és miniszterelnök – „a király uralkodik, de nem kormányoz”.",
+    "**Eszmei háttér:** Locke (társadalmi szerződés, természetes jogok), Montesquieu (1748, a hatalmi ágak megosztása), Rousseau (1762, népfelség).",
+    "**Az USA születése:** 1776: Függetlenségi nyilatkozat (természetes jogok, népfelség) → függetlenségi háború → 1787: alkotmány (Philadelphia), 1789-ben lép hatályba.",
+    "**Az USA működése:** szövetségi állam, elnöki köztársaság; törvényhozás: Kongresszus (Szenátus + Képviselőház); végrehajtás: elnök (első: George Washington); bíráskodás: Legfelsőbb Bíróság; a hatalmi ágak kölcsönösen ellenőrzik egymást.",
+    "**Összevetés:** közös – alkotmányosság, hatalmi ágak megosztása, korlátozott (cenzusos) választójog; eltérés – monarchia ↔ köztársaság, a parlamentnek felelős miniszterelnök ↔ a Kongresszustól független elnök.",
+    "**Hatás:** az 1789-es francia forradalom és az Emberi és polgári jogok nyilatkozata, később a magyar reformkor és 1848 mintája.",
+    "**Összegzés:** a két modell a modern alkotmányos államok két alaptípusa lett (parlamentáris és elnöki rendszer)."
+   ],
+   "fogalmak": [
+    "abszolutizmus",
+    "alkotmány",
+    "alkotmányos monarchia",
+    "felelős kormány",
+    "miniszterelnök",
+    "cenzus",
+    "felvilágosodás",
+    "társadalmi szerződés",
+    "hatalmi ágak megosztása",
+    "népfelség",
+    "köztársaság",
+    "elnök"
+   ],
+   "evszamok": [
+    "1688 – a dicsőséges forradalom Angliában",
+    "1689 – az angol Jognyilatkozat",
+    "1748 – Montesquieu: A törvények szelleméről",
+    "1776 – az amerikai Függetlenségi nyilatkozat",
+    "1787 – az amerikai alkotmány megalkotása",
+    "1789 – a francia forradalom kitörése"
+   ],
+   "szemelyek": [
+    "XIV. Lajos",
+    "John Locke",
+    "Charles Louis Montesquieu",
+    "Jean-Jacques Rousseau",
+    "George Washington"
+   ],
+   "forrastipusok": [
+    "ábra a brit alkotmányos monarchia felépítéséről",
+    "ábra az amerikai alkotmány hatalmi ágairól",
+    "a Jognyilatkozat részlete",
+    "a Függetlenségi nyilatkozat részlete",
+    "Montesquieu-szövegrészlet a hatalmi ágakról",
+    "térkép Észak-Amerika keleti partvidékéről (a 13 gyarmat)"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: abszolutizmus és alternatívái"
+    },
+    {
+     "perc": "1–5",
+     "mit": "Anglia: dicsőséges forradalom, Jognyilatkozat (részlet), a rendszer működése (ábra)"
+    },
+    {
+     "perc": "5–7",
+     "mit": "A felvilágosodás államelméletei (Montesquieu-részlet)"
+    },
+    {
+     "perc": "7–11",
+     "mit": "Az USA: Függetlenségi nyilatkozat (részlet), alkotmány (ábra, térkép)"
+    },
+    {
+     "perc": "11–14",
+     "mit": "Összevetés: hasonlóságok, különbségek, hatás"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés"
+    }
+   ],
+   "kerdesek": [
+    "Mit jelent, hogy a király uralkodik, de nem kormányoz?",
+    "Kinek felelős a brit miniszterelnök és kinek az amerikai elnök?",
+    "Melyik gondolkodó nevéhez köthető a népfelség és melyikhez a hatalmi ágak megosztása?",
+    "Miért volt cenzusos a választójog?",
+    "Milyen hatással volt az amerikai függetlenség Európára?"
+   ],
+   "hibak": [
+    "„Az alkotmányos monarchiában a király hozza a törvényeket” – a törvényhozás a parlamenté.",
+    "Montesquieu és Rousseau elveit felcserélni.",
+    "Az Emberi és polgári jogok nyilatkozatát az USA-hoz és 1776-hoz kötni (Franciaország, 1789).",
+    "Azt állítani, hogy a 18. századi Angliában általános választójog volt.",
+    "Az amerikai elnököt a brit miniszterelnökhöz hasonlóan a törvényhozásnak felelősnek mondani."
+   ],
+   "forrasok": [
+    "lecke: koraujkor-alkotmanyos-allamok-felvilagosodas",
+    "lexika t3",
+    "kovetelmeny 3.6a, 3.6b"
+   ]
+  },
+  {
+   "id": "sz10",
+   "cim": "Két totális diktatúra: a nemzetiszocialista Németország és a kommunista Szovjetunió",
+   "terulet": "Politikai berendezkedések a modern korban",
+   "magyar": false,
+   "1849_utan": true,
+   "leckek": [
+    "vilaghaboruk-totalis-diktaturak"
+   ],
+   "szempontok": [
+    "A totális állam jellemzői",
+    "A szovjet diktatúra kiépülése, gazdaság és terror",
+    "A náci hatalomátvétel, ideológia és gazdaság",
+    "A két rendszer összehasonlítása"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a totális állam egy párt és egy ideológia nevében a társadalom egészét ellenőrzi: egypártrendszer, vezérkultusz, terror, propaganda, tömegszervezetek.",
+    "**Szovjetunió – kiépülés:** 1917: bolsevik hatalomátvétel; 1922: a Szovjetunió létrejötte; Lenin halála után Sztálin egyeduralma.",
+    "**Szovjet gazdaság (ok → okozat):** ötéves tervek 1928-tól, tervgazdaság, nehézipari prioritás; erőszakos kollektivizálás, a kulákok üldözése → éhínség (holodomor, 1932–1933).",
+    "**Szovjet terror:** nagy terror (1936–1938), koncepciós perek, GULAG-táborok; személyi kultusz.",
+    "**Németország – hatalomátvétel:** a világválság (1929) és a tömeges munkanélküliség → 1933. január 30.: Hitler kancellár (törvényes úton) → felhatalmazási törvény, egypártrendszer → 1934-től Führer.",
+    "**Náci ideológia:** fajelmélet, antiszemitizmus (1935: nürnbergi törvények, 1938: kristályéjszaka), élettér-elmélet.",
+    "**Náci gazdaság és terjeszkedés:** közmunkák, fegyverkezés, önellátásra törekvés, háborús felkészülés; 1938: Anschluss, müncheni konferencia.",
+    "**Összehasonlítás:** hasonló módszerek (egypárt, vezérkultusz, terror, propaganda, tömegszervezetek) – eltérő ideológia (faji ↔ osztályalapú) és gazdaság (állami irányítás a magántulajdon megtartásával ↔ tervgazdaság, állami tulajdon).",
+    "**Összegzés:** 1939-ben szövetséget kötöttek (Molotov–Ribbentrop-paktum), 1941-től egymás ellen harcoltak; mindkét rendszer milliók halálát okozta."
+   ],
+   "fogalmak": [
+    "totális állam",
+    "egypártrendszer",
+    "személyi kultusz",
+    "nemzetiszocializmus",
+    "fajelmélet",
+    "antiszemitizmus",
+    "Führer",
+    "tervgazdaság",
+    "kollektivizálás",
+    "kulák",
+    "GULAG",
+    "koncepciós per"
+   ],
+   "evszamok": [
+    "1917 – a bolsevik hatalomátvétel",
+    "1922 – a Szovjetunió létrejötte",
+    "1928 – az első szovjet ötéves terv kezdete",
+    "1929 – a gazdasági világválság kezdete",
+    "1933. január 30. – Hitler kancellár lesz",
+    "1935 – a nürnbergi törvények",
+    "1936–1938 – a nagy terror a Szovjetunióban",
+    "1938 – az Anschluss és a müncheni konferencia"
+   ],
+   "szemelyek": [
+    "Vlagyimir I. Lenin",
+    "Joszif V. Sztálin",
+    "Adolf Hitler"
+   ],
+   "forrastipusok": [
+    "náci és szovjet propagandaplakát",
+    "statisztikai táblázat a szovjet ipari termelés növekedéséről",
+    "grafikon a németországi munkanélküliség alakulásáról 1929 után",
+    "szöveges forrás (pl. a nürnbergi törvények részlete)",
+    "térkép a GULAG-táborok elhelyezkedéséről",
+    "fénykép tömeggyűlésről vagy felvonulásról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a totális állam fogalma"
+    },
+    {
+     "perc": "1–5",
+     "mit": "Szovjetunió: kiépülés, tervgazdaság (táblázat), terror (térkép)"
+    },
+    {
+     "perc": "5–9",
+     "mit": "Németország: hatalomátvétel (grafikon), ideológia (szöveges forrás), gazdaság, terjeszkedés"
+    },
+    {
+     "perc": "9–13",
+     "mit": "Összehasonlítás a plakátok és a fénykép segítségével"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés, kitekintés a háborúra"
+    }
+   ],
+   "kerdesek": [
+    "Hogyan jutott hatalomra Hitler?",
+    "Mi a különbség a két rendszer ideológiája között?",
+    "Mi volt a kollektivizálás célja és következménye?",
+    "Milyen eszközökkel ellenőrizték a társadalmat?",
+    "Miért nevezhető mindkét rendszer totálisnak?"
+   ],
+   "hibak": [
+    "„Hitler puccsal jutott hatalomra 1933-ban” – törvényes úton nevezték ki kancellárrá, utána építette le a demokráciát.",
+    "A nácizmust és a kommunizmust ideológiailag azonosnak tekinteni (a módszerek hasonlók, az eszmék nem).",
+    "Azt állítani, hogy a szovjet iparosítás növelte az életszínvonalat.",
+    "A müncheni konferenciát Hitler és Sztálin megállapodásának tartani.",
+    "A náci gazdaságot tervgazdaságnak nevezni."
+   ],
+   "forrasok": [
+    "lecke: vilaghaboruk-totalis-diktaturak",
+    "lexika t5",
+    "kovetelmeny 5.4"
+   ]
+  },
+  {
+   "id": "sz11",
+   "cim": "A kommunista diktatúra Magyarországon: a Rákosi-diktatúra és a kádári rendszer összevetése",
+   "terulet": "Politikai berendezkedések a modern korban",
+   "magyar": true,
+   "1849_utan": true,
+   "leckek": [
+    "hideghaboru-rakosi-diktatura",
+    "hideghaboru-kadar-korszak"
+   ],
+   "szempontok": [
+    "A kommunista hatalomátvétel lépései",
+    "A Rákosi-diktatúra működése: terror, gazdaságpolitika, mindennapok",
+    "A kádári rendszer: megtorlás, konszolidáció, „kádári alku”",
+    "A két korszak hasonlóságai és különbségei"
+   ],
+   "vazlat": [
+    "**Bevezetés:** 1948 és 1989 között Magyarországon kommunista pártállam működött; két szakasza a Rákosi-diktatúra (1948–1956) és a Kádár-rendszer (1956–1989). Közös keret: egypártrendszer, szovjet megszállás és függés.",
+    "**Hatalomátvétel:** 1945-ben a Kisgazdapárt nyert, de a kommunisták szovjet támogatással, szalámitaktikával szerezték meg a hatalmat: Kovács Béla letartóztatása és a kékcédulás választás (1947), MDP (1948), népköztársasági alkotmány (1949).",
+    "**Rákosi – terror:** ÁVH, internálás, kitelepítések (Hortobágy), Recsk; koncepciós perek (Mindszenty, Rajk – 1949); egyházüldözés.",
+    "**Rákosi – gazdaság és mindennapok (ok → okozat):** államosítás, tervgazdaság, erőltetett nehézipari fejlesztés (Sztálinváros), kollektivizálás és beszolgáltatás → hiány, jegyrendszer, alacsony életszínvonal; személyi kultusz, propaganda.",
+    "**Átmenet:** Sztálin halála (1953) után Nagy Imre első kormánya enyhített; a feszültségek 1956-ban robbantak ki.",
+    "**Kádár – megtorlás és konszolidáció:** munkásőrség (1957), Nagy Imre kivégzése (1958); 1963: amnesztia (részleges közkegyelem) – az elnyomás „puhább” formái.",
+    "**Kádári alku:** a politikai hallgatás és 1956 elhallgatása fejében viszonylagos jólét és magánszféra; téeszesítés 1959-től, háztáji; új gazdasági mechanizmus (1968); kultúrpolitika: „három T” (Aczél György); gulyáskommunizmus.",
+    "**Válság:** hiánygazdaság, nyugati hitelekből finanszírozott jólét → adósságspirál, IMF-tagság (1982); 1988-ban Kádárt leváltják.",
+    "**Összevetés és összegzés:** mindkettő diktatúra volt (pártállam, szabad választások hiánya, szovjet csapatok); különbség az erőszak mértékében és a fogyasztás, magánélet szabadságában."
+   ],
+   "fogalmak": [
+    "pártállam",
+    "szalámitaktika",
+    "Államvédelmi Hatóság (ÁVH)",
+    "koncepciós per",
+    "internálás",
+    "kitelepítés",
+    "államosítás",
+    "kollektivizálás",
+    "beszolgáltatás",
+    "tervgazdaság",
+    "MSZMP",
+    "munkásőrség",
+    "háztáji",
+    "új gazdasági mechanizmus",
+    "„három T”",
+    "gulyáskommunizmus",
+    "adósságspirál"
+   ],
+   "evszamok": [
+    "1947 – a kékcédulás választás",
+    "1948 – az MDP megalakulása",
+    "1948–1956 – a Rákosi-diktatúra",
+    "1949 – a kommunista alkotmány; a Rajk-per",
+    "1953 – Sztálin halála, Nagy Imre első kormánya",
+    "1956–1989 – a Kádár-rendszer",
+    "1958 – Nagy Imre és társainak kivégzése",
+    "1963 – amnesztia (részleges közkegyelem)",
+    "1968 – az új gazdasági mechanizmus bevezetése"
+   ],
+   "szemelyek": [
+    "Rákosi Mátyás",
+    "Kovács Béla",
+    "Mindszenty József",
+    "Rajk László",
+    "Nagy Imre",
+    "Kádár János",
+    "Aczél György"
+   ],
+   "forrastipusok": [
+    "propagandaplakát az 1950-es évekből",
+    "statisztikai táblázat a reálbérek alakulásáról a két korszakban",
+    "korabeli szöveges forrás (pl. Kádár-beszéd vagy pártdokumentum részlete)",
+    "fénykép Sztálinvárosról vagy egy termelőszövetkezetről",
+    "karikatúra a hiánygazdaságról",
+    "diagram a mezőgazdasági szektor tulajdonviszonyainak változásáról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a pártállam két szakasza"
+    },
+    {
+     "perc": "1–3",
+     "mit": "A hatalomátvétel lépései"
+    },
+    {
+     "perc": "3–7",
+     "mit": "Rákosi-diktatúra: terror, gazdaság, propaganda (plakát, fénykép)"
+    },
+    {
+     "perc": "7–11",
+     "mit": "Kádár-rendszer: megtorlás, amnesztia, kádári alku, ÚGM (szöveges forrás, táblázat)"
+    },
+    {
+     "perc": "11–13",
+     "mit": "Válság és bukás (karikatúra)"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összevetés és összegzés"
+    }
+   ],
+   "kerdesek": [
+    "Mit jelent a szalámitaktika?",
+    "Miért volt hiány a Rákosi-korszakban?",
+    "Mi volt a „kádári alku” lényege?",
+    "Miben hozott újat az új gazdasági mechanizmus, és miért nem volt piacgazdaság?",
+    "Miért nevezhető a Kádár-rendszer is diktatúrának?"
+   ],
+   "hibak": [
+    "Azt állítani, hogy a kommunisták megnyerték az 1945-ös választást.",
+    "A Rákosi-korszakot 1945-tel kezdeni (a teljes diktatúra 1948–1949-től).",
+    "A Kádár-korszakot demokratikusnak vagy „nem diktatúrának” nevezni.",
+    "Az új gazdasági mechanizmust piacgazdaságnak nevezni.",
+    "A téeszesítést csak a Rákosi-korszakhoz kötni (a tömeges téeszesítés 1959-től zajlott)."
+   ],
+   "forrasok": [
+    "lecke: hideghaboru-rakosi-diktatura",
+    "lecke: hideghaboru-kadar-korszak",
+    "lexika t6",
+    "kovetelmeny 6.3, 6.5"
+   ]
+  },
+  {
+   "id": "sz12",
+   "cim": "Az athéni demokrácia intézményei és működése a virágkorban",
+   "terulet": "Politikai intézmények, eszmék, ideológiák",
+   "magyar": false,
+   "1849_utan": false,
+   "leckek": [
+    "okor-athen-demokracia"
+   ],
+   "szempontok": [
+    "Az athéni demokrácia kialakulásának lépései",
+    "Az államszervezet intézményei",
+    "A működés elvei (sorsolás, napidíj, cserépszavazás)",
+    "A demokrácia korlátai és öröksége"
+   ],
+   "vazlat": [
+    "**Bevezetés:** Athén városállam (polisz) a Kr. e. 6–5. században jutott el az arisztokrácia uralmától a demokráciáig; virágkora a Kr. e. 5. század közepe.",
+    "**Kialakulás:** Szolón (Kr. e. 594) vagyon szerint sorolta csoportokba a polgárokat; Kleiszthenész (Kr. e. 508) tíz területi phülé, ötszázak tanácsa, cserépszavazás – a demokrácia kezdete.",
+    "**Megerősödés (ok → okozat):** a perzsa háborúk (Kr. e. 490: marathóni csata) és a flotta → a hajókon szolgáló szegény polgárok súlya nő; Ephialtész (Kr. e. 462) megtöri az Areioszpagosz hatalmát.",
+    "**Népgyűlés:** a legfőbb döntéshozó szerv; minden nagykorú athéni férfi polgár részt vehetett – törvények, háború és béke, tisztségviselők.",
+    "**Ötszázak tanácsa és esküdtbíróság:** a tanács előkészítette az ügyeket; az esküdtbíróság ítélkezett.",
+    "**Sztratégoszok:** tíz választott, újraválasztható hadvezér – ezért lehetett Periklész hosszú ideig vezető.",
+    "**Működési elvek:** a tisztségek többségét sorsolták; a napidíj a szegényeknek is lehetővé tette a részvételt; cserépszavazással tíz évre száműzhették a zsarnokságra törőnek tartott polgárt; közvetlen demokrácia.",
+    "**Korlátok:** politikai joga csak a felnőtt athéni férfi polgároknak volt (nők, rabszolgák, idegenek nem); a népgyűlést szónokok befolyásolhatták; a demokrácia a déloszi szövetség jövedelmeire is támaszkodott.",
+    "**Összegzés:** Periklész korában Athén a görög világ központja lett (Kr. e. 447: a Parthenón építésének kezdete); a demokrácia eszméje a későbbi korok mintája, de a mai képviseleti demokráciától eltér."
+   ],
+   "fogalmak": [
+    "városállam (polisz)",
+    "arisztokrácia",
+    "démosz",
+    "demokrácia",
+    "népgyűlés",
+    "ötszázak tanácsa",
+    "esküdtbíróság",
+    "sztratégosz",
+    "cserépszavazás",
+    "napidíj",
+    "rabszolga"
+   ],
+   "evszamok": [
+    "Kr. e. 594 – Szolón reformjai",
+    "Kr. e. 508 – Kleiszthenész reformjai",
+    "Kr. e. 490 – a marathóni csata",
+    "Kr. e. 462 – Ephialtész reformja",
+    "Kr. e. 5. sz. közepe – az athéni demokrácia fénykora",
+    "Kr. e. 429 – Periklész halála"
+   ],
+   "szemelyek": [
+    "Szolón",
+    "Kleiszthenész",
+    "Ephialtész",
+    "Periklész"
+   ],
+   "forrastipusok": [
+    "ábra az athéni államszervezetről",
+    "ókori szöveges forrás (pl. Plutarkhosz Periklész-életrajzának részlete)",
+    "kép cserépszavazáshoz használt cserépről (osztrakon)",
+    "térkép Attikáról és a déloszi szövetségről",
+    "kép az Akropoliszról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: polisz, hely és idő"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Kialakulás: Szolón, Kleiszthenész, perzsa háborúk (térkép)"
+    },
+    {
+     "perc": "4–9",
+     "mit": "Az intézmények az ábra alapján: népgyűlés, tanács, esküdtbíróság, sztratégoszok"
+    },
+    {
+     "perc": "9–12",
+     "mit": "Működési elvek: sorsolás, napidíj, cserépszavazás (szöveges forrás, kép)"
+    },
+    {
+     "perc": "12–14",
+     "mit": "Korlátok: kik maradtak ki"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés: Periklész kora, örökség (Akropolisz)"
+    }
+   ],
+   "kerdesek": [
+    "Miért sorsolták a tisztségek többségét?",
+    "Miért választották a sztratégoszokat?",
+    "Mi volt a napidíj szerepe?",
+    "Kik nem rendelkeztek politikai jogokkal?",
+    "Miben különbözik az athéni demokrácia a mai demokráciáktól?"
+   ],
+   "hibak": [
+    "„Athénban mindenki szavazhatott” – csak a nagykorú athéni férfi polgárok.",
+    "„A sztratégoszokat is sorsolták” – őket választották.",
+    "Az athéni demokráciát képviseletinek nevezni (közvetlen volt).",
+    "A cserépszavazást intézménynek nevezni (eljárás, amelyet a népgyűlés hajtott végre).",
+    "Kleiszthenész és Periklész szerepét felcserélni."
+   ],
+   "forrasok": [
+    "lecke: okor-athen-demokracia",
+    "lexika t1",
+    "kovetelmeny 1.1"
+   ]
+  },
+  {
+   "id": "sz13",
+   "cim": "Géza és I. (Szent) István államszervező tevékenysége",
+   "terulet": "Politikai intézmények, eszmék, ideológiák",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "kozepkor-allamalapitas",
+    "kozepkor-honfoglalas-kalandozasok"
+   ],
+   "szempontok": [
+    "Az államalapítás előzményei és Géza fejedelem politikája",
+    "István hatalmának megszilárdítása és a királyság elismerése",
+    "Az egyházszervezés és a világi igazgatás (vármegye, királyi birtok)",
+    "Az államalapítás jelentősége"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a honfoglalás (895) után a kalandozások kudarca megmutatta, hogy a magyarság csak keresztény királyságként maradhat fenn Európában.",
+    "**Géza (kb. 972–997):** béke a császárral (973: követek Quedlinburgban), megkeresztelkedés, hittérítők behívása, riválisok félreállítása, István és Gizella házassága.",
+    "**István hatalomra jutása:** 997: győzelem Koppány felett, aki a hatalomra a nemzetség legidősebb tagjaként tartott igényt – nem pusztán pogány felkelés, hanem trónharc.",
+    "**Királyság:** 1000/1001: koronázás (II. Szilveszter pápa koronája, III. Ottó támogatása) → független keresztény királyság; Gyula és Ajtony legyőzése.",
+    "**Egyházszervezés:** két érsekség (Esztergom, Kalocsa), püspökségek, kolostorok; tized → az egyház a királyi hatalom támasza.",
+    "**Világi igazgatás:** nádor, ispánok vezette királyi vármegyék; gazdasági alap a hatalmas királyi birtok (földbirtokrendszer).",
+    "**Külpolitika:** 1030–1031: II. Konrád császár támadásának visszaverése – a függetlenség megőrzése.",
+    "**Gondok:** Imre herceg halála (1031) → István halála (1038) után trónutódlási harcok.",
+    "**Összegzés:** Géza és István munkája tartós intézményeket (vármegye, egyházmegye) teremtett, és beillesztette Magyarországot a keresztény Európába."
+   ],
+   "fogalmak": [
+    "fejedelem",
+    "szeniorátus",
+    "vármegye",
+    "ispán",
+    "nádor",
+    "egyházmegye",
+    "érsekség",
+    "tized",
+    "királyi birtok",
+    "Szent Korona",
+    "kettős kereszt",
+    "kancellária"
+   ],
+   "evszamok": [
+    "895 – a honfoglalás",
+    "972 körül – Géza fejedelemségének kezdete",
+    "973 – magyar követek I. Ottó quedlinburgi gyűlésén",
+    "997 – Géza halála, István győzelme Koppány felett",
+    "1000/1001 – István királlyá koronázása",
+    "997/1000–1038 – I. (Szent) István uralkodása",
+    "1030–1031 – II. Konrád támadásának visszaverése"
+   ],
+   "szemelyek": [
+    "Géza",
+    "I. (Szent) István",
+    "Koppány",
+    "Gizella",
+    "Szent Imre",
+    "II. Szilveszter pápa",
+    "III. Ottó császár"
+   ],
+   "forrastipusok": [
+    "térkép a vármegyékről és az egyházmegyékről István korában",
+    "István törvényeinek részlete",
+    "az Intelmek részlete",
+    "krónikarészlet vagy krónikaillusztráció (pl. Képes krónika)",
+    "kép a koronázási palástról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: miért kellett új államot szervezni?"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Géza politikája"
+    },
+    {
+     "perc": "4–7",
+     "mit": "István: Koppány legyőzése, koronázás (krónikarészlet, kép)"
+    },
+    {
+     "perc": "7–11",
+     "mit": "Egyházszervezés és vármegyerendszer (térkép, törvényrészlet)"
+    },
+    {
+     "perc": "11–13",
+     "mit": "Külpolitika, trónutódlás (Intelmek)"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: az államalapítás jelentősége"
+    }
+   ],
+   "kerdesek": [
+    "Miért volt szükség a kereszténység felvételére?",
+    "Mi volt a különbség István és Koppány hatalmi igénye között?",
+    "Mi a különbség a vármegye és az egyházmegye között?",
+    "Mit jelent, hogy az egyház a királyi hatalom támasza volt?",
+    "Miért fontos a koronázás a független királyság szempontjából?"
+   ],
+   "hibak": [
+    "Azt mondani, hogy István 1000-ben lépett trónra (997-től fejedelem, 1000/1001-től király).",
+    "A királyi vármegyét nemesi önkormányzatként leírni.",
+    "Koppány lázadását egyszerű pogány felkelésnek nevezni.",
+    "Az egyházmegyét és a vármegyét összekeverni.",
+    "Géza szerepét kihagyni."
+   ],
+   "forrasok": [
+    "lecke: kozepkor-allamalapitas",
+    "lexika t2",
+    "kovetelmeny 2.5a"
+   ]
+  },
+  {
+   "id": "sz14",
+   "cim": "Az Alaptörvény, a hatalmi ágak és Magyarország az Európai Unióban",
+   "terulet": "Politikai intézmények, eszmék, ideológiák",
+   "magyar": true,
+   "1849_utan": true,
+   "leckek": [
+    "jelenkor-alaptorveny-europai-unio"
+   ],
+   "szempontok": [
+    "Az Alaptörvény és a hatalmi ágak megosztása",
+    "A választási rendszer és az önkormányzatok",
+    "Az európai integráció lépései és Magyarország csatlakozása",
+    "Az Európai Unió főbb szervei és működésük"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a rendszerváltoztatás után Magyarország többpárti jogállam lett; jelenlegi alkotmánya az Alaptörvény (elfogadva 2011. április 18-án, hatályos 2012. január 1-jétől, azóta többször módosították).",
+    "**Szerkezet:** Alapvetés, Szabadság és felelősség, Az állam; a sarkalatos törvényekhez a jelen lévő képviselők kétharmada kell.",
+    "**Törvényhozó hatalom:** Országgyűlés – 199 képviselő, négyévente választják; vegyes választási rendszer: két szavazat (egyéni jelölt + lista), 106 egyéni és 93 listás mandátum, 5%-os küszöb, nemzetiségi listák.",
+    "**Végrehajtó hatalom:** a Kormány; a miniszterelnököt az Országgyűlés választja.",
+    "**Bírói hatalom és független szervek:** bíróságok (élükön a Kúria), Alkotmánybíróság; köztársasági elnök (az Országgyűlés választja 5 évre), alapvető jogok biztosa, Állami Számvevőszék, ügyészség → a hatalmi ágak egymást ellensúlyozzák.",
+    "**Közvetlen demokrácia és helyi szint:** népszavazás (200 000 aláírás esetén kötelező elrendelni); önkormányzati választás ötévente.",
+    "**Integráció:** 1957: római szerződés, 1992: maastrichti szerződés (Európai Unió); Magyarország: 1999 NATO, 2004 EU, 2007 schengeni övezet.",
+    "**Az EU szervei:** Európai Tanács (irányok), az EU Tanácsa és az Európai Parlament (jogalkotás), Európai Bizottság (javaslattétel, végrehajtás, Brüsszel), az EU Bírósága.",
+    "**Összegzés:** a hatalom megosztása nemzeti és uniós szinten is érvényesül; a polgár választóként és népszavazáson is részt vesz a döntésekben."
+   ],
+   "fogalmak": [
+    "Alaptörvény",
+    "sarkalatos törvények",
+    "hatalmi ágak megosztása",
+    "Alkotmánybíróság",
+    "népszavazás",
+    "közvetett és közvetlen demokrácia",
+    "Európai Tanács",
+    "Európai Unió Tanácsa",
+    "Európai Parlament",
+    "Európai Bizottság",
+    "schengeni egyezmény",
+    "integráció"
+   ],
+   "evszamok": [
+    "1957 – a római szerződés",
+    "1992 – a maastrichti szerződés",
+    "1999 – Magyarország belép a NATO-ba",
+    "2004 – Magyarország belép az Európai Unióba",
+    "2007 – csatlakozás a schengeni övezethez",
+    "2012 – az Alaptörvény hatálybalépése"
+   ],
+   "szemelyek": [
+    "Antall József",
+    "Göncz Árpád",
+    "Horn Gyula",
+    "Orbán Viktor"
+   ],
+   "forrastipusok": [
+    "ábra a magyar államszervezetről (hatalmi ágak)",
+    "az Alaptörvény részlete",
+    "diagram egy országgyűlési választás mandátumeloszlásáról",
+    "ábra az Európai Unió intézményeiről",
+    "térkép az EU tagállamairól és a bővítésekről"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: jogállam, Alaptörvény"
+    },
+    {
+     "perc": "1–6",
+     "mit": "Hatalmi ágak és független szervek az ábra és az Alaptörvény-részlet alapján"
+    },
+    {
+     "perc": "6–8",
+     "mit": "Választási rendszer (diagram), népszavazás, önkormányzatok"
+    },
+    {
+     "perc": "8–10",
+     "mit": "Az integráció lépései, Magyarország csatlakozása (térkép)"
+    },
+    {
+     "perc": "10–14",
+     "mit": "Az EU intézményei és működésük (ábra)"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés"
+    }
+   ],
+   "kerdesek": [
+    "Ki választja a köztársasági elnököt és a miniszterelnököt?",
+    "Mi a sarkalatos törvény?",
+    "Hogyan épül fel a magyar választási rendszer?",
+    "Mi a különbség az Európai Tanács és az Európai Unió Tanácsa között?",
+    "Mikor lett Magyarország a NATO, illetve az EU tagja?"
+   ],
+   "hibak": [
+    "Azt írni, hogy a köztársasági elnököt a nép közvetlenül választja.",
+    "Az Európai Tanácsot, az Európai Unió Tanácsát és az Európa Tanácsot összekeverni.",
+    "Úgy gondolni, hogy az Európai Parlament egyedül alkot uniós jogszabályt.",
+    "A sarkalatos törvényhez az összes képviselő kétharmadát kérni (a jelen lévőkét kell).",
+    "Az EU-csatlakozást 1999-re vagy 2007-re tenni.",
+    "Elavult adatot mondani: az Alaptörvényt többször módosították, a vizsga előtt nézd meg a hatályos szabályokat."
+   ],
+   "forrasok": [
+    "lecke: jelenkor-alaptorveny-europai-unio",
+    "lexika t7",
+    "kovetelmeny 7.1a, 7.2"
+   ]
+  },
+  {
+   "id": "sz15",
+   "cim": "A mohácsi csata, az ország három részre szakadása és a várháborúk (1541–1568)",
+   "terulet": "Nemzetközi konfliktusok és együttműködés",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "koraujkor-mohacs-harom-reszre-szakadas",
+    "kozepkor-hunyadiak-torokellenes-harcok"
+   ],
+   "szempontok": [
+    "A mohácsi vereség előzményei és okai",
+    "A kettős királyválasztás és következményei",
+    "Az ország három részre szakadása",
+    "A várháborúk és a drinápolyi béke"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a 16. században az Oszmán Birodalom I. Szulejmán alatt Közép-Európa felé terjeszkedett; Magyarország a Habsburg és az oszmán hatalom ütközőzónája lett.",
+    "**Előzmények (ok):** gyenge Jagelló-kori királyi hatalom, pártharcok, pénzhiány; 1521: Nándorfehérvár eleste → összeomlik a déli végvárrendszer.",
+    "**Mohács:** 1526. augusztus 29.: a Tomori Pál vezette kis magyar sereg veresége, II. Lajos halála.",
+    "**Kettős királyválasztás (1526):** Szapolyai János (Székesfehérvár) és I. Ferdinánd (Pozsony) → belháború, a török Szapolyait támogatja.",
+    "**Út a három részre szakadásig:** 1538: váradi béke; 1540: János halála; 1541: Buda eleste (cselvetés) → királyi Magyarország (Habsburg), hódoltság, Erdélyi Fejedelemség (török függésben).",
+    "**Várháborúk:** Kőszeg sikeres védelme (1532, Jurisics Miklós), Eger sikeres védelme (1552, Dobó István), Szigetvár eleste (1566, Zrínyi Miklós; Szulejmán halála az ostrom alatt).",
+    "**Lezárás:** 1568: drinápolyi béke – a Habsburgok és az oszmánok rögzítik a kialakult határokat.",
+    "**Következmények:** végvárrendszer, elnéptelenedés főként a hódoltságban, kettős adóztatás a határvidéken, a Habsburg-uralom kezdete Magyarországon.",
+    "**Összegzés:** Mohács nem azonnali, hanem fokozatos összeomlást indított el; a három részre szakadás másfél évszázadra meghatározta az ország sorsát (1686: Buda visszafoglalása)."
+   ],
+   "fogalmak": [
+    "szultán",
+    "janicsár",
+    "kettős királyválasztás",
+    "török hódoltság",
+    "királyi Magyarország",
+    "Erdélyi Fejedelemség",
+    "végvár",
+    "várháborúk",
+    "kettős adóztatás"
+   ],
+   "evszamok": [
+    "1521 – Nándorfehérvár eleste",
+    "1526. augusztus 29. – a mohácsi csata",
+    "1526 – a kettős királyválasztás",
+    "1532 – Kőszeg védelme",
+    "1538 – a váradi béke",
+    "1541 – Buda eleste, az ország három részre szakadása",
+    "1552 – Eger védelme",
+    "1566 – Szigetvár eleste",
+    "1568 – a drinápolyi béke"
+   ],
+   "szemelyek": [
+    "I. Szulejmán",
+    "II. Lajos",
+    "Tomori Pál",
+    "Szapolyai János",
+    "I. Ferdinánd",
+    "Jurisics Miklós",
+    "Dobó István",
+    "Zrínyi Miklós (a szigetvári hős)"
+   ],
+   "forrastipusok": [
+    "térkép a három részre szakadt országról",
+    "csatavázlat vagy korabeli ábrázolás a mohácsi csatáról",
+    "korabeli szöveges forrás (krónika- vagy követjelentés-részlet)",
+    "kép egy végvárról (pl. Eger)",
+    "statisztikai táblázat a végvárak katonaságáról vagy költségeiről"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: nemzetközi helyzet a 16. század elején"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Előzmények, okok"
+    },
+    {
+     "perc": "3–6",
+     "mit": "Mohács (csatavázlat, szöveges forrás), kettős királyválasztás"
+    },
+    {
+     "perc": "6–9",
+     "mit": "Három részre szakadás (térkép)"
+    },
+    {
+     "perc": "9–12",
+     "mit": "Várháborúk, végvárrendszer (kép, táblázat), drinápolyi béke"
+    },
+    {
+     "perc": "12–15",
+     "mit": "Következmények és összegzés"
+    }
+   ],
+   "kerdesek": [
+    "Miért szenvedett vereséget a magyar sereg Mohácsnál?",
+    "Miért választottak két királyt 1526-ban?",
+    "Melyik három részre szakadt az ország, és ki uralta őket?",
+    "Miért volt sikeres Eger és miért esett el Szigetvár?",
+    "Ki tartotta fenn a végvárrendszert?"
+   ],
+   "hibak": [
+    "„Mohács után a török azonnal elfoglalta az országot” – a három részre szakadás 1541-ben következett be.",
+    "Szigetvár védelmét sikeresnek mondani, mint Egerét.",
+    "Azt mondani, hogy a kettős királyválasztásnál Ferdinándot választották meg először (Szapolyai volt az első).",
+    "Az Erdélyi Fejedelemséget teljesen független államnak tekinteni.",
+    "Azt állítani, hogy a végvárakat a magyar rendek egyedül tartották fenn."
+   ],
+   "forrasok": [
+    "lecke: koraujkor-mohacs-harom-reszre-szakadas",
+    "lexika t3",
+    "kovetelmeny 3.3"
+   ]
+  },
+  {
+   "id": "sz16",
+   "cim": "Az első világháború: hadviselő felek, frontok és a háború jellege",
+   "terulet": "Nemzetközi konfliktusok és együttműködés",
+   "magyar": false,
+   "1849_utan": true,
+   "leckek": [
+    "vilaghaboruk-elso-vilaghaboru"
+   ],
+   "szempontok": [
+    "A háború okai és kitörése",
+    "A hadviselő felek és a főbb frontok",
+    "A háború jellege: állóháború, új fegyverek, totális háború",
+    "Magyarország részvétele és a háború következményei"
+   ],
+   "vazlat": [
+    "**Bevezetés:** az 1914–1918 közötti háború volt az első, amely az egész társadalmat mozgósította – ezért nevezték Nagy Háborúnak.",
+    "**Okok:** mélyebb okok: nagyhatalmi ellentétek, két szövetségi rendszer, fegyverkezési verseny, nacionalizmus; közvetlen ok: a szarajevói merénylet (1914. június 28.) → a Monarchia hadüzenete Szerbiának (július 28.).",
+    "**Hadviselő felek:** antant (Nagy-Britannia, Franciaország, Oroszország; 1915-től Olaszország, 1916-tól Románia, 1917-től az USA) – központi hatalmak (Németország, Osztrák–Magyar Monarchia, Oszmán Birodalom, Bulgária).",
+    "**Frontok:** nyugati front (állóháború), keleti (orosz) front, szerb, olasz (Isonzó, Doberdó) és román front.",
+    "**A háború jellege (ok → okozat):** a villámháborús tervek kudarca → állóháború, lövészárok; új fegyverek: géppuska, szögesdrót, harci gáz, tank, repülő, tengeralattjáró → tömeges veszteségek.",
+    "**Totális háború:** tömeghadseregek, hadigazdaság, a hátország mozgósítása, propaganda, cenzúra, hadikölcsön.",
+    "**Fordulat 1917-ben:** az USA belépése és a bolsevik hatalomátvétel Oroszországban → breszt-litovszki különbéke (1918. március 3.).",
+    "**Vége:** 1918 őszén a központi hatalmak összeomlanak: padovai fegyverszünet (november 3.), compiègne-i fegyverszünet (november 11.).",
+    "**Magyarország:** a Monarchia részeként harcolt a szerb, orosz, olasz és román fronton; súlyos emberveszteség, nélkülözés a hátországban.",
+    "**Összegzés:** négy birodalom bukása, új nemzetállamok, Párizs környéki békék; a Monarchia felbomlása Magyarországon forradalmakhoz és Trianonhoz vezetett."
+   ],
+   "fogalmak": [
+    "antant",
+    "központi hatalmak",
+    "front",
+    "állóháború",
+    "villámháború",
+    "hátország",
+    "hadigazdaság",
+    "totális háború",
+    "hadifogság"
+   ],
+   "evszamok": [
+    "1914. június 28. – a szarajevói merénylet",
+    "1914–1918 – az első világháború",
+    "1915 – Olaszország belép a háborúba az antant oldalán",
+    "1916 – Románia hadba lép, betör Erdélybe",
+    "1917 – az USA belépése a háborúba; a bolsevik hatalomátvétel",
+    "1918. november 3. – a padovai fegyverszünet",
+    "1918. november 11. – a compiègne-i fegyverszünet"
+   ],
+   "szemelyek": [
+    "II. Vilmos",
+    "II. Miklós",
+    "Tisza István",
+    "IV. Károly",
+    "Woodrow Wilson"
+   ],
+   "forrastipusok": [
+    "térkép a frontokról és a szövetségi rendszerekről",
+    "statisztikai táblázat a hadviselő országok emberveszteségéről",
+    "kép a lövészárok-hadviselésről vagy az új fegyverekről",
+    "háborús propagandaplakát (pl. hadikölcsön)",
+    "korabeli szöveges forrás (frontlevél vagy visszaemlékezés részlete)"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a Nagy Háború fogalma"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Okok és kitörés"
+    },
+    {
+     "perc": "3–6",
+     "mit": "Hadviselő felek és frontok a térkép alapján"
+    },
+    {
+     "perc": "6–10",
+     "mit": "A háború jellege: állóháború, új fegyverek (kép), totális háború (plakát, szöveges forrás)"
+    },
+    {
+     "perc": "10–12",
+     "mit": "1917–1918 fordulat és vége; emberveszteség (táblázat)"
+    },
+    {
+     "perc": "12–14",
+     "mit": "Magyarország részvétele"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés: következmények"
+    }
+   ],
+   "kerdesek": [
+    "Miért nem lehet a szarajevói merényletet a háború egyetlen okának tekinteni?",
+    "Miért alakult ki állóháború a nyugati fronton?",
+    "Mit jelent a totális háború?",
+    "Mely frontokon harcoltak magyar katonák?",
+    "Miért volt fordulópont 1917?"
+   ],
+   "hibak": [
+    "Olaszországot a központi hatalmak oldalán harcolónak mondani.",
+    "A szarajevói merényletet a háború egyetlen okának tekinteni.",
+    "A villámháborút az első világháború jellemzőjének írni (a villámháború kudarcot vallott; a második világháború jellemzője).",
+    "A padovai (november 3.) és a compiègne-i (november 11.) fegyverszünetet összekeverni.",
+    "Azt állítani, hogy Magyarország önálló államként lépett be a háborúba."
+   ],
+   "forrasok": [
+    "lecke: vilaghaboruk-elso-vilaghaboru",
+    "lexika t5",
+    "kovetelmeny 5.1; a követelmény szóbeli példatétele"
+   ]
+  },
+  {
+   "id": "sz17",
+   "cim": "A hidegháború: a szovjet–amerikai szembenállás és a két világrend",
+   "terulet": "Nemzetközi konfliktusok és együttműködés",
+   "magyar": false,
+   "1849_utan": true,
+   "leckek": [
+    "hideghaboru-ketpolusu-vilag",
+    "hideghaboru-ketpolusu-vilag-felbomlasa"
+   ],
+   "szempontok": [
+    "A hidegháború kialakulása",
+    "A két tömb szervezetei és a német kérdés",
+    "A két világrend jellemzői",
+    "A szembenállás válságpontjai"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a hidegháború (kb. 1947–1991) az USA és a Szovjetunió vezette két tömb szembenállása volt – közvetlen háború nélkül, de fegyverkezéssel, propagandával és helyi háborúkkal.",
+    "**Előzmény:** a második világháború után a győztesek együttműködése (1945: az ENSZ létrejötte) gyorsan felbomlott; Kelet-Közép-Európa szovjet befolyás alá került (vasfüggöny).",
+    "**Kezdet (ok → okozat):** 1947: Truman-doktrína és Marshall-terv – a kommunizmus feltartóztatása → a szovjet tömb elzárkózása.",
+    "**Szervezetek:** NATO (1949) – KGST (1949, gazdasági) és Varsói Szerződés (1955, katonai).",
+    "**A német kérdés:** berlini blokád (1948–1949) → 1949: két német állam, a nyugati NSZK és a keleti NDK; 1961: a berlini fal.",
+    "**A két világrend:** nyugaton többpártrendszer, piacgazdaság, jogállam; keleten pártállam, tervgazdaság, diktatúra.",
+    "**Válságpontok:** koreai háború (1950–1953), berlini fal (1961), kubai rakétaválság (1962), Vietnam, Afganisztán.",
+    "**Magyar vonatkozás:** Magyarország a szovjet tömb része volt (KGST, Varsói Szerződés) – ez határozta meg 1945 utáni sorsát.",
+    "**Összegzés:** a kétpólusú világ a 20. század második felének meghatározó rendje volt; a berlini fal lebontásával (1989) és a Szovjetunió felbomlásával (1991) ért véget."
+   ],
+   "fogalmak": [
+    "hidegháború",
+    "szuperhatalom",
+    "kétpólusú világ",
+    "vasfüggöny",
+    "Marshall-terv",
+    "NATO",
+    "Varsói Szerződés",
+    "KGST",
+    "a berlini fal",
+    "ENSZ"
+   ],
+   "evszamok": [
+    "1945 – az ENSZ létrejötte",
+    "1947 – a hidegháború kezdete (Truman-doktrína, Marshall-terv)",
+    "1948–1949 – a berlini blokád",
+    "1949 – a NATO és a KGST létrejötte; az NSZK és az NDK megalakulása",
+    "1950–1953 – a koreai háború",
+    "1955 – a Varsói Szerződés létrehozása",
+    "1961 – a berlini fal felépítése",
+    "1962 – a kubai rakétaválság"
+   ],
+   "szemelyek": [
+    "Harry S. Truman",
+    "Joszif V. Sztálin",
+    "Winston Churchill",
+    "Nyikita Sz. Hruscsov",
+    "John F. Kennedy"
+   ],
+   "forrastipusok": [
+    "térkép a két katonai tömbről Európában",
+    "korabeli szöveges forrás (pl. Churchill vasfüggöny-beszédének vagy a Truman-doktrínának a részlete)",
+    "karikatúra a szuperhatalmak versengéséről",
+    "statisztikai diagram a fegyverkezési kiadásokról vagy a nukleáris robbanófejek számáról",
+    "fénykép a berlini falról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a hidegháború fogalma"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Kialakulás, Truman-doktrína, Marshall-terv (szöveges forrás)"
+    },
+    {
+     "perc": "4–7",
+     "mit": "A két tömb szervezetei a térkép alapján; a német kérdés (fénykép)"
+    },
+    {
+     "perc": "7–9",
+     "mit": "A két világrend összevetése"
+    },
+    {
+     "perc": "9–13",
+     "mit": "Válságpontok, fegyverkezés (diagram, karikatúra)"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Magyar vonatkozás és összegzés"
+    }
+   ],
+   "kerdesek": [
+    "Miért nevezzük „hidegnek” ezt a háborút?",
+    "Mi volt a Marshall-terv célja?",
+    "Melyik szervezet katonai és melyik gazdasági a szovjet tömbben?",
+    "Miért jött létre két német állam?",
+    "Miért volt veszélyes a kubai rakétaválság?"
+   ],
+   "hibak": [
+    "A hidegháborút a két szuperhatalom közvetlen háborújának gondolni.",
+    "Az NSZK-t és az NDK-t összekeverni.",
+    "A berlini falat 1949-re vagy 1945-re datálni (1961).",
+    "A NATO-t és a Varsói Szerződést egyszerre alapítottnak tekinteni.",
+    "A KGST-t katonai szövetségnek nevezni."
+   ],
+   "forrasok": [
+    "lecke: hideghaboru-ketpolusu-vilag",
+    "lexika t6",
+    "kovetelmeny 6.1"
+   ]
+  },
+  {
+   "id": "sz18",
+   "cim": "A reformkor fő kérdései; Széchenyi István és Kossuth Lajos programja és vitája",
+   "terulet": "Szabad témakör",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "ujkor-reformkor",
+    "ujkor-uj-eszmek"
+   ],
+   "szempontok": [
+    "A reformkor fő kérdései (nyelv, jobbágykérdés, polgári alkotmányosság)",
+    "Széchenyi programja",
+    "Kossuth programja és a reformellenzék",
+    "A Széchenyi–Kossuth vita lényege"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a reformkor (1830–1848) a feudális Magyarország polgári átalakításának programját fogalmazta meg; nyitánya Széchenyi *Hitel* című műve (1830). (Szabad témakör: reform – forradalom – kompromisszum.)",
+    "**Háttér:** a liberalizmus és a nacionalizmus eszméi; Magyarország elmaradottsága (ősiség, robot, céhek, hitelhiány); 1825: az országgyűlés újra összeül, Széchenyi felajánlása az Akadémiára.",
+    "**A magyar nyelv ügye:** a nemzeti nyelv mint a nemzet összetartó ereje → 1844: törvény a magyar államnyelvről.",
+    "**A jobbágykérdés:** örökváltság (önkéntes vagy kötelező, állami kárpótlással) → jobbágyfelszabadítás; Kölcsey szerepe az 1832–1836-os országgyűlésen.",
+    "**A polgári alkotmányosság:** közteherviselés, jogegyenlőség, népképviselet; a reformellenzék programja az érdekegyesítés (kiváltságok feladása, jogkiterjesztés).",
+    "**Széchenyi:** gazdasági modernizáció (hitel, ősiség eltörlése), fokozatosság, a Béccsel való egyetértés; alkotásai: MTA, Lánchíd, gőzhajózás, Duna-szabályozás.",
+    "**Kossuth:** Pesti Hírlap (1841), nyilvánosság, kötelező örökváltság, közteherviselés, iparfejlesztés, Védegylet (1844); a reformellenzék vezére.",
+    "**A vita lényege:** cél közös (polgári átalakulás), eltérés a módszerben, a tempóban és a Habsburg-kapcsolatban; Széchenyi a társadalmi robbanástól és a nemzetiségek ellenállásától tartott.",
+    "**Összegzés:** 1847: Ellenzéki Párt és Ellenzéki nyilatkozat – az 1848-as áprilisi törvények előképe; a reformok törvényes úton 1848-ban valósultak meg."
+   ],
+   "fogalmak": [
+    "reformkor",
+    "liberalizmus",
+    "nacionalizmus",
+    "alsó- és felsőtábla",
+    "érdekegyesítés",
+    "közteherviselés",
+    "jobbágyfelszabadítás",
+    "örökváltság",
+    "ősiség",
+    "cenzúra",
+    "Védegylet"
+   ],
+   "evszamok": [
+    "1825 – Széchenyi felajánlása a Magyar Tudományos Akadémia létrehozására",
+    "1830 – megjelenik Széchenyi Hitel című műve",
+    "1830–1848 – a reformkor",
+    "1832–1836 – az első reformországgyűlés Pozsonyban",
+    "1844 – törvény a magyar államnyelvről; a Védegylet megalakulása",
+    "1847 – az Ellenzéki Párt megalakulása, Ellenzéki nyilatkozat"
+   ],
+   "szemelyek": [
+    "Széchenyi István",
+    "Kossuth Lajos",
+    "Wesselényi Miklós",
+    "Kölcsey Ferenc",
+    "Deák Ferenc",
+    "Klemens Metternich"
+   ],
+   "forrastipusok": [
+    "szöveges forrás Széchenyi műveiből (pl. a Hitel részlete)",
+    "szöveges forrás Kossuthtól (Pesti Hírlap-cikk részlete)",
+    "statisztikai táblázat a reformkori Magyarország gazdaságáról vagy társadalmáról",
+    "kép a Lánchídról vagy egy reformkori alkotásról",
+    "karikatúra vagy korabeli ábrázolás az országgyűlésről"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a reformkor fogalma, időhatárai"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Eszmei és gazdasági háttér (táblázat)"
+    },
+    {
+     "perc": "3–7",
+     "mit": "Fő kérdések: nyelv, jobbágykérdés, alkotmányosság"
+    },
+    {
+     "perc": "7–10",
+     "mit": "Széchenyi programja (Hitel-részlet, kép)"
+    },
+    {
+     "perc": "10–13",
+     "mit": "Kossuth programja, a vita lényege (Pesti Hírlap-részlet)"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: út 1848 felé"
+    }
+   ],
+   "kerdesek": [
+    "Mit jelent az érdekegyesítés?",
+    "Mi a különbség az önkéntes és a kötelező örökváltság között?",
+    "Miért akarta Széchenyi eltörölni az ősiséget?",
+    "Miben nem értett egyet Széchenyi és Kossuth?",
+    "Hol ülésezett a reformkori országgyűlés?"
+   ],
+   "hibak": [
+    "Széchenyit a reformok ellenzőjének tekinteni, mert vitatkozott Kossuthtal.",
+    "A reformkori országgyűlést Pesten elhelyezni (Pozsonyban ülésezett).",
+    "Azt írni, hogy a jobbágyfelszabadítás a reformkorban megvalósult (1848-ban történt).",
+    "Az érdekegyesítést és a közteherviselést összekeverni.",
+    "A vitát személyes ellentétként, nem programbeli különbségként bemutatni."
+   ],
+   "forrasok": [
+    "lecke: ujkor-reformkor",
+    "lexika t4",
+    "kovetelmeny 4.3"
+   ]
+  },
+  {
+   "id": "sz19",
+   "cim": "Az 1848–1849-es forradalom és szabadságharc: az áprilisi törvényektől Világosig",
+   "terulet": "Szabad témakör",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "ujkor-1848-forradalom-aprilisi-torvenyek",
+    "ujkor-szabadsagharc"
+   ],
+   "szempontok": [
+    "A pesti forradalom és az áprilisi törvények",
+    "A szabadságharc okai: harc a dinasztiával és a nemzetiségekkel",
+    "A tavaszi hadjárat és a Függetlenségi nyilatkozat",
+    "A szabadságharc leverése és a megtorlás"
+   ],
+   "vazlat": [
+    "**Bevezetés:** 1848 az európai forradalmak éve; Magyarországon a reformkor programja forradalmi gyorsasággal, de törvényes úton valósult meg, majd fegyveres harc következett.",
+    "**Március:** Kossuth felirati javaslata (március 3.), bécsi forradalom és Metternich bukása (március 13.) → 1848. március 15.: vértelen pesti forradalom, 12 pont, Nemzeti dal; március 17.: Batthyány-kormány.",
+    "**Áprilisi törvények (1848. április 11.):** felelős kormány, népképviseleti országgyűlés Pesten (cenzusos választójog), közteherviselés, jobbágyfelszabadítás állami kárpótlással, ősiség eltörlése, sajtószabadság, nemzetőrség, unió Erdéllyel → a rendiség megszűnt.",
+    "**Okok a harcra:** az udvar vissza akarta venni az engedményeket; a nemzetiségek kollektív jogokat követeltek, a magyar vezetés a politikai nemzet elvét vallotta.",
+    "**Önvédelmi harc:** Jelačić támadása (szeptember 11.) → pákozdi csata (szeptember 29.); az Országos Honvédelmi Bizottmány (Kossuth) irányít; Ferenc József trónra lép (december 2.).",
+    "**Válság és fordulat:** Windisch-Grätz bevonul Pestre (1849. január 5.), a kormány Debrecenbe költözik; olmützi alkotmány (március 4.).",
+    "**Tavaszi hadjárat (1849. április–május):** Görgei győzelmei (Isaszeg, április 6.), Buda visszafoglalása (május 21.); Erdélyben Bem József; 1849. április 14.: Függetlenségi nyilatkozat Debrecenben, a Habsburg-ház trónfosztása.",
+    "**Leverés:** orosz beavatkozás → világosi fegyverletétel (1849. augusztus 13.).",
+    "**Megtorlás:** 1849. október 6.: az aradi vértanúk és Batthyány Lajos kivégzése (Pesten); Haynau rémuralma, emigráció.",
+    "**Összegzés:** a szabadságharc elbukott, de az áprilisi törvények vívmányai (jobbágyfelszabadítás, polgári jogegyenlőség) alapjaiban megmaradtak, és a kiegyezés kiindulópontjai lettek."
+   ],
+   "fogalmak": [
+    "márciusi ifjak",
+    "12 pont",
+    "sajtószabadság",
+    "áprilisi törvények",
+    "felelős minisztérium",
+    "népképviseleti országgyűlés",
+    "jobbágyfelszabadítás",
+    "honvédség",
+    "politikai nemzet",
+    "Függetlenségi nyilatkozat",
+    "trónfosztás",
+    "emigráció"
+   ],
+   "evszamok": [
+    "1848. március 15. – a pesti forradalom",
+    "1848. április 11. – az áprilisi törvények",
+    "1848. szeptember 29. – a pákozdi csata",
+    "1849. április–május – a tavaszi hadjárat",
+    "1849. április 14. – a Függetlenségi nyilatkozat",
+    "1849. május 21. – Buda visszavétele",
+    "1849. augusztus 13. – a világosi fegyverletétel",
+    "1849. október 6. – az aradi vértanúk és Batthyány kivégzése"
+   ],
+   "szemelyek": [
+    "Petőfi Sándor",
+    "Kossuth Lajos",
+    "Batthyány Lajos",
+    "Görgei Artúr",
+    "Bem József",
+    "Josip Jelačić",
+    "Ferenc József",
+    "Julius Haynau"
+   ],
+   "forrastipusok": [
+    "a 12 pont szövege (közkincs)",
+    "az áprilisi törvények részlete",
+    "térkép a tavaszi hadjáratról",
+    "korabeli kép (pl. a március 15-i események ábrázolása)",
+    "a Függetlenségi nyilatkozat részlete",
+    "statisztikai táblázat a nemzetiségek arányáról 1848 körül"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: európai keret"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Március 15. (12 pont, kép), Batthyány-kormány"
+    },
+    {
+     "perc": "4–6",
+     "mit": "Az áprilisi törvények tartalma és jelentősége (törvényrészlet)"
+    },
+    {
+     "perc": "6–8",
+     "mit": "A harc okai: udvar és nemzetiségek (táblázat)"
+    },
+    {
+     "perc": "8–12",
+     "mit": "Hadi események: Pákozd, téli válság, tavaszi hadjárat (térkép), Függetlenségi nyilatkozat (részlet)"
+    },
+    {
+     "perc": "12–14",
+     "mit": "Leverés és megtorlás"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés: mi maradt meg a vívmányokból?"
+    }
+   ],
+   "kerdesek": [
+    "Miért nevezzük az áprilisi törvényeket a polgári átalakulás alapjának?",
+    "Miért fordultak szembe a nemzetiségek a magyar kormánnyal?",
+    "Mi volt a Függetlenségi nyilatkozat jelentősége?",
+    "Miért bukott el a szabadságharc?",
+    "Hol végezték ki Batthyány Lajost?"
+   ],
+   "hibak": [
+    "Azt állítani, hogy az áprilisi törvényeket március 15-én fogadták el Pesten (Pozsonyban születtek, április 11-én szentesítették).",
+    "Az 1848-as választójogot általánosnak mondani (cenzusos volt).",
+    "A Függetlenségi nyilatkozatot Pesten elhelyezni (Debrecen).",
+    "Batthyányt az aradi vértanúk közé sorolni (Pesten végezték ki).",
+    "A tavaszi hadjárat vezetőjének Kossuthot megnevezni (Görgei)."
+   ],
+   "forrasok": [
+    "lecke: ujkor-1848-forradalom-aprilisi-torvenyek",
+    "lecke: ujkor-szabadsagharc",
+    "lexika t4",
+    "kovetelmeny 4.4"
+   ]
+  },
+  {
+   "id": "sz20",
+   "cim": "A kiegyezés okai, a közös ügyek és a dualista magyar államszervezet",
+   "terulet": "Szabad témakör",
+   "magyar": true,
+   "1849_utan": true,
+   "leckek": [
+    "ujkor-kiegyezes-dualista-allam",
+    "ujkor-dualizmus-gazdasag-tarsadalom"
+   ],
+   "szempontok": [
+    "A kiegyezés előzményei és okai",
+    "A kiegyezés tartalma: közös ügyek, gazdasági kiegyezés",
+    "A dualista magyar államszervezet",
+    "A kiegyezés megítélése, a közjogi kérdés"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a szabadságharc leverése után közel két évtized kellett ahhoz, hogy az udvar és a magyar politikai elit megegyezzen: az 1867-es kiegyezés kompromisszum volt. (Szabad témakör: kompromisszum.)",
+    "**Előzmények:** katonai diktatúra, Bach-korszak (1851–1859, neoabszolutizmus); a magyar válasz a passzív ellenállás és az emigráció.",
+    "**Birodalmi okok:** az 1859-es itáliai és az 1866-os königgrätzi vereség, pénzügyi válság → az udvarnak szüksége volt a magyar támogatásra.",
+    "**Magyar okok:** a passzív ellenállás eredménytelensége, nagyhatalmi fenyegetés, gazdasági érdekek; Deák húsvéti cikke (1865) – jogfolytonosság, megegyezési szándék.",
+    "**A kiegyezés (1867):** Osztrák–Magyar Monarchia; közös ügyek: külügy, hadügy és az ezeket fedező pénzügy; delegációk; gazdasági kiegyezés tízévente megújítva (vámunió).",
+    "**Megvalósulás:** Ferenc József koronázása (1867. június 8.); első miniszterelnök Andrássy Gyula; 1868: horvát–magyar kiegyezés, nemzetiségi törvény, népiskolai törvény.",
+    "**Államszervezet:** a király széles jogkörrel, felelős kormány, kétkamarás országgyűlés, cenzusos választójog, nyílt szavazás.",
+    "**Közjogi kérdés:** a 67-es kormánypárt (1875-től Szabadelvű Párt, Tisza Kálmán 1875–1890) és a 48-as Függetlenségi Párt vitája; Kossuth elutasította a kiegyezést.",
+    "**Összegzés:** a kiegyezés korlátozott önállóságot, de hosszú békés fejlődést és gazdasági fellendülést hozott; a nemzetiségi és a választójogi kérdés megoldatlan maradt."
+   ],
+   "fogalmak": [
+    "neoabszolutizmus",
+    "passzív ellenállás",
+    "emigráció",
+    "húsvéti cikk",
+    "kiegyezés",
+    "közös ügyek",
+    "delegáció",
+    "dualizmus",
+    "közjogi kérdés",
+    "nyílt és titkos szavazás",
+    "Szabadelvű Párt",
+    "Függetlenségi Párt"
+   ],
+   "evszamok": [
+    "1851–1859 – a Bach-korszak",
+    "1865 – Deák húsvéti cikke",
+    "1866 – a königgrätzi csata",
+    "1867 – a kiegyezés",
+    "1868 – a horvát–magyar kiegyezés; a nemzetiségi törvény; a népiskolai törvény",
+    "1875–1890 – Tisza Kálmán miniszterelnöksége"
+   ],
+   "szemelyek": [
+    "Ferenc József",
+    "Deák Ferenc",
+    "Andrássy Gyula",
+    "Kossuth Lajos",
+    "Tisza Kálmán",
+    "Eötvös József"
+   ],
+   "forrastipusok": [
+    "ábra a dualista Monarchia és a magyar állam szerkezetéről",
+    "szöveges forrás (Deák húsvéti cikkének vagy Kossuth Kasszandra-levelének részlete)",
+    "a kiegyezési törvény részlete",
+    "térkép az Osztrák–Magyar Monarchiáról",
+    "kép Ferenc József koronázásáról",
+    "statisztikai táblázat a választójogosultak arányáról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a kiegyezés mint kompromisszum"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Előzmények: neoabszolutizmus, passzív ellenállás"
+    },
+    {
+     "perc": "3–6",
+     "mit": "Okok mindkét oldalon (szöveges forrás)"
+    },
+    {
+     "perc": "6–9",
+     "mit": "A kiegyezés tartalma (törvényrészlet, ábra, térkép)"
+    },
+    {
+     "perc": "9–12",
+     "mit": "Államszervezet, választójog (táblázat), koronázás (kép)"
+    },
+    {
+     "perc": "12–14",
+     "mit": "Közjogi kérdés, pártok, megítélés"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés"
+    }
+   ],
+   "kerdesek": [
+    "Miért kényszerült az udvar a megegyezésre?",
+    "Melyek voltak a közös ügyek?",
+    "Mi volt a delegációk szerepe?",
+    "Miért ellenezte Kossuth a kiegyezést?",
+    "Milyen volt a dualizmus kori választójog?"
+   ],
+   "hibak": [
+    "Azt állítani, hogy a kiegyezés után Magyarország teljesen független lett.",
+    "Kossuthot a kiegyezés hívének mondani.",
+    "A delegációkat a két ország közös parlamentjének nevezni.",
+    "Azt írni, hogy a dualista Magyarországon általános és titkos választójog volt.",
+    "A közös ügyek közé a belügyet vagy az oktatást sorolni."
+   ],
+   "forrasok": [
+    "lecke: ujkor-kiegyezes-dualista-allam",
+    "lexika t4",
+    "kovetelmeny 4.8, 4.5b"
+   ]
+  },
+  {
+   "id": "sz21",
+   "cim": "Az 1956-os forradalom és szabadságharc: okok, célok, leverés, megtorlás",
+   "terulet": "Szabad témakör",
+   "magyar": true,
+   "1849_utan": true,
+   "leckek": [
+    "hideghaboru-1956",
+    "hideghaboru-rakosi-diktatura"
+   ],
+   "szempontok": [
+    "A forradalom okai",
+    "A forradalom kitörése és céljai",
+    "A kormánypolitika változásai, a szabadságharc és leverése",
+    "A megtorlás és 1956 emlékezete"
+   ],
+   "vazlat": [
+    "**Bevezetés:** 1956 a szovjet típusú diktatúra elleni első nagy, fegyveres népfelkelés volt Közép-Európában. (Szabad témakör: forradalom.)",
+    "**Okok:** a Rákosi-terror, gazdasági nyomor, nemzeti sérelmek (szovjet megszállás); a desztalinizáció és a rendszer hitelvesztése; Rákosi leváltása (1956 júliusa) után is folytatódó feszültség.",
+    "**Előkészület:** a MEFESZ újjáalakulása Szegeden (október 16.), egyetemi követelések (16 pont).",
+    "**Kitörés (október 23.):** diáktüntetés → a Sztálin-szobor ledöntése → harc a Rádiónál → fegyveres felkelés; helyszínek: Kossuth tér, Corvin köz.",
+    "**Radikalizálódás (ok → okozat):** szovjet beavatkozás (október 24.) és sortüzek (Kossuth tér, október 25.; Mosonmagyaróvár) → a felkelés kiterjed, munkástanácsok alakulnak.",
+    "**Nagy Imre fordulata:** október 28.: tűzszünet, a forradalom elismerése; október 30.: többpártrendszer; november 1.: semlegesség, kilépés a Varsói Szerződésből.",
+    "**Leverés:** november 4.: szovjet támadás, Kádár-kormány; a fegyveres ellenállás és a munkástanácsok még hetekig küzdöttek.",
+    "**Megtorlás:** kb. 230 kivégzett – egyes összesítések, köztük a tankönyv, 300 felettit adnak – (Nagy Imre, Maléter Pál – 1958. június 16.), sok tízezer elítélt, internálás; kb. 200 ezer menekült.",
+    "**Összegzés:** a forradalom katonailag elbukott, de célja (függetlenség, többpártrendszer, semlegesség) a rendszerváltoztatás alapja lett: 1989. június 16. újratemetés, 1989. október 23. a köztársaság kikiáltása."
+   ],
+   "fogalmak": [
+    "forradalom",
+    "szabadságharc",
+    "MEFESZ",
+    "pesti srácok",
+    "Molotov-koktél",
+    "munkástanács",
+    "sortüzek",
+    "semlegesség",
+    "többpártrendszer",
+    "megtorlás"
+   ],
+   "evszamok": [
+    "1956. október 23. – a forradalom kitörése",
+    "1956. október 25. – a Kossuth téri sortűz",
+    "1956. október 28. – tűzszünet, Nagy Imre rádióbeszéde",
+    "1956. november 1. – kilépés a Varsói Szerződésből, a semlegesség kimondása",
+    "1956. november 4. – a szovjet támadás",
+    "1958. június 16. – Nagy Imre és társainak kivégzése",
+    "1989. június 16. – Nagy Imre és mártírtársai újratemetése"
+   ],
+   "szemelyek": [
+    "Nagy Imre",
+    "Gerő Ernő",
+    "Maléter Pál",
+    "Kádár János",
+    "Mindszenty József",
+    "Rákosi Mátyás"
+   ],
+   "forrastipusok": [
+    "szöveges forrás: a diákok követeléseinek (16 pont) részlete",
+    "térkép Budapest harci helyszíneiről",
+    "fénykép (pl. a ledöntött Sztálin-szobor, pesti srácok)",
+    "rádióbeszéd vagy kormánynyilatkozat részlete (Nagy Imre)",
+    "statisztikai táblázat a megtorlásról és az emigrációról",
+    "korabeli plakát vagy röplap"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: 1956 jelentősége"
+    },
+    {
+     "perc": "1–4",
+     "mit": "Okok (Rákosi-korszak öröksége)"
+    },
+    {
+     "perc": "4–7",
+     "mit": "Kitörés és célok (16 pont, fénykép, térkép)"
+    },
+    {
+     "perc": "7–10",
+     "mit": "Nagy Imre fordulata (rádióbeszéd-részlet)"
+    },
+    {
+     "perc": "10–12",
+     "mit": "Leverés, november 4."
+    },
+    {
+     "perc": "12–14",
+     "mit": "Megtorlás, emigráció (táblázat)"
+    },
+    {
+     "perc": "14–15",
+     "mit": "Összegzés: 1956 és 1989"
+    }
+   ],
+   "kerdesek": [
+    "Miért nevezzük forradalomnak és szabadságharcnak is?",
+    "Milyen célokat fogalmaztak meg a diákok?",
+    "Hogyan változott Nagy Imre politikája október 23. és november 1. között?",
+    "Miért nem segített a Nyugat?",
+    "Mikor és hogyan rehabilitálták Nagy Imrét?"
+   ],
+   "hibak": [
+    "Azt írni, hogy Nagy Imre vezette a tüntetést október 23-án.",
+    "A forradalmat „ellenforradalomnak” nevezni (ez a Kádár-rendszer propagandakifejezése volt).",
+    "A szovjet támadást november 1-jére vagy október 23-ra tenni.",
+    "Nagy Imre kivégzését 1956-ra tenni (1958).",
+    "Kádár Jánost végig a forradalom ellenfelének tekinteni (november 1-jéig a Nagy Imre-kormány tagja volt)."
+   ],
+   "forrasok": [
+    "lecke: hideghaboru-1956",
+    "lexika t6",
+    "kovetelmeny 6.4"
+   ]
+  },
+  {
+   "id": "sz22",
+   "kiegeszito": true,
+   "cim": "Trianon és következményei; a Horthy-korszak első évtizede (a bethleni konszolidáció)",
+   "terulet": "Politikai berendezkedések a modern korban",
+   "magyar": true,
+   "1849_utan": true,
+   "leckek": [
+    "vilaghaboruk-trianon",
+    "vilaghaboruk-konszolidacio-kulturpolitika"
+   ],
+   "szempontok": [
+    "A trianoni békeszerződés aláírása és a határok kijelölésének szempontjai",
+    "A békeszerződés politikai, gazdasági, társadalmi és lelki következményei",
+    "A bethleni konszolidáció: politikai berendezkedés és gazdasági stabilizáció",
+    "Kultúrpolitika (Klebelsberg) és a rendszer árnyoldalai"
+   ],
+   "vazlat": [
+    "**Bevezetés:** az első világháború után a Monarchia felbomlott, Magyarország a vesztesek közé került; a tétel két kérdése: mit jelentett Trianon, és hogyan szilárdult meg az ország 1920 után (korszak: 1920–1931).",
+    "**Előzmények:** a háború végén a cseh, román és szerb csapatok megszállták a nemzetiségek lakta területeket; a forradalmak és a tanácsköztársaság miatt az antant sokáig nem ismert el tárgyalóképes kormányt.",
+    "**A békeszerződés:** a magyar küldöttséget (Apponyi Albert) csak 1920 januárjában hallgatták meg, amikor a határok lényegében eldőltek; aláírás: 1920. június 4., Versailles, Nagy-Trianon-palota; hatályba lépés: 1921. július 26.",
+    "**Területi és népességi veszteség (térkép!):** a történelmi ország kb. kétharmadát és lakosságának több mint felét elvesztette; a megmaradt ország kb. 93 ezer km², kb. 8 millió lakos; több mint 3 millió magyar került az új határokon túlra, sokan a határ mentén, tömbben. A határokat nem népszavazással, hanem stratégiai, gazdasági és politikai szempontok szerint húzták meg (csak Sopron környékén volt népszavazás, 1921 decemberében).",
+    "**Következmények:** gazdasági (nyersanyaglelőhelyek, vasúthálózat és piacok szétszakadása, jóvátétel), társadalmi (menekültek, vagonlakók), lelki (békediktátum, revízió mint nemzeti cél); a kisantant (1920–1921) bekerítette az országot.",
+    "**Politikai berendezkedés:** 1920-tól királyság kormányzóval – Horthy Miklós; 1921-ben IV. Károly két sikertelen visszatérési kísérlete, a Habsburgok trónfosztása. Teleki Pál után **Bethlen István** miniszterelnök (1921–1931).",
+    "**Bethlen politikai konszolidációja:** korlátozott parlamentáris rendszer – az Egységes Párt (1922) a szűkített választójog és a vidéki nyílt szavazás miatt mindig biztos többséget szerzett; a szélsőségek visszaszorítása, a KMP betiltása, a Bethlen–Peyer-paktum (1921) a szociáldemokratákkal.",
+    "**Gazdasági konszolidáció:** Népszövetségi tagság (1922), népszövetségi kölcsön és a Magyar Nemzeti Bank (1924), a pengő bevezetése (1927) → az infláció megszűnik; az iparszerkezet átalakul (könnyűipar, gyógyszeripar, villamosipar).",
+    "**Külpolitika és kultúrpolitika:** kitörés az elszigeteltségből (olasz–magyar barátsági szerződés, 1927); Klebelsberg Kuno a „kultúrfölény” gondolatával oktatást épít (iskolák, analfabetizmus csökkenése), tudományos sikerek (Szent-Györgyi Albert Nobel-díja, 1937).",
+    "**Árnyoldalak és összegzés:** szűk választójog, nagybirtok megmaradása, numerus clausus (1920); a világválság (1929) megrendítette a konszolidációt, Bethlen 1931-ben lemondott; a revízió lett a külpolitika fő célja, ami később a tengelyhatalmak felé sodorta az országot."
+   ],
+   "fogalmak": [
+    "békediktátum",
+    "revízió",
+    "kisantant",
+    "jóvátétel",
+    "Népszövetség",
+    "kisebbségvédelem",
+    "utódállam",
+    "vagonlakók",
+    "kormányzó",
+    "konszolidáció",
+    "Egységes Párt",
+    "nyílt szavazás",
+    "Magyar Nemzeti Bank",
+    "pengő",
+    "numerus clausus",
+    "kultúrfölény"
+   ],
+   "evszamok": [
+    "1920. június 4. – a trianoni békeszerződés aláírása",
+    "1920 – a numerus clausus törvény; Horthy kormányzó (1920–1944)",
+    "1921. július 26. – a trianoni szerződés hatályba lépése",
+    "1921 – Bethlen István miniszterelnök (1921–1931); Bethlen–Peyer-paktum",
+    "1921 – nyugat-magyarországi felkelés; decemberben soproni népszavazás",
+    "1922 – az Egységes Párt megalakulása; Magyarország belép a Népszövetségbe",
+    "1924 – népszövetségi kölcsön; a Magyar Nemzeti Bank megalapítása",
+    "1927 – a pengő bevezetése; olasz–magyar barátsági szerződés",
+    "1929 – a gazdasági világválság kezdete",
+    "1931 – Bethlen lemond"
+   ],
+   "szemelyek": [
+    "Apponyi Albert",
+    "Horthy Miklós",
+    "Bethlen István",
+    "Klebelsberg Kuno",
+    "Teleki Pál",
+    "Georges Clemenceau",
+    "Szent-Györgyi Albert"
+   ],
+   "forrastipusok": [
+    "térkép a trianoni határokról és az elcsatolt területek nyelvi/nemzetiségi viszonyairól",
+    "térkép a nyersanyagokról, iparról és vasútvonalakról a trianoni határok mentén",
+    "korabeli szöveges forrás (pl. a békeszerződésről szóló nyilatkozat vagy a népszövetségi kölcsön jegyzőkönyve)",
+    "statisztikai táblázat a területi és népességi veszteségről",
+    "ábra a két világháború közötti pártviszonyokról",
+    "korabeli plakát vagy fotó (revíziós propaganda, vagonlakók)"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: korszak (1920–1931), a tétel két része (Trianon, konszolidáció)"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Előzmények: a háború vége, a forradalmak, a megszállások"
+    },
+    {
+     "perc": "3–6",
+     "mit": "A békeszerződés a térkép és a táblázat alapján: aláírás, veszteségek, a határkijelölés elvei"
+    },
+    {
+     "perc": "6–8",
+     "mit": "Következmények: gazdasági, társadalmi, lelki; a revízió és a kisantant"
+    },
+    {
+     "perc": "8–11",
+     "mit": "Bethlen István konszolidációja: Egységes Párt, nyílt szavazás, paktum, kölcsön, pengő (ábra, szöveg)"
+    },
+    {
+     "perc": "11–13",
+     "mit": "Külpolitika, Klebelsberg kultúrpolitikája, árnyoldalak"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: a rendszer jellege, a világválság és a revízió hosszú távú hatása"
+    }
+   ],
+   "kerdesek": [
+    "Miért nem kértek ki népszavazást a határok meghúzásakor, és hol volt mégis?",
+    "Miért nevezték a magyarok békediktátumnak a trianoni szerződést?",
+    "Milyen gazdasági következményekkel járt a határok elcsatolása?",
+    "Mit jelentett a korlátozott parlamentarizmus Bethlen idején?",
+    "Hogyan állították meg az inflációt, és mi lett a pengő?",
+    "Mi volt Klebelsberg „kultúrfölény” elmélete?"
+   ],
+   "hibak": [
+    "A trianoni békét az első világháború kezdetéhez vagy a tanácsköztársasághoz kötni – 1920. június 4-én írták alá.",
+    "A veszteség és a megmaradt terület összekeverése: a történelmi ország kb. kétharmadát és lakosságának több mint felét vesztette el, a megmaradt ország kb. 93 ezer km², kb. 8 millió lakos; a határon túlra került magyarok száma több mint 3 millió.",
+    "Azt állítani, hogy Magyarország a béke után köztársaság volt – királyság maradt kormányzóval, király nélkül.",
+    "A bethleni rendszert diktatúrának vagy teljes demokráciának nevezni – korlátozott parlamentáris rendszer volt.",
+    "A népszövetségi kölcsön és a pengő évszámának összekeverése (1924, illetve 1927).",
+    "A numerus clausust az 1938-as zsidótörvényekkel azonosítani – 1920-ban hozták."
+   ],
+   "forrasok": [
+    "lecke: vilaghaboruk-trianon",
+    "lecke: vilaghaboruk-konszolidacio-kulturpolitika",
+    "kovetelmeny (szóbeli tématerületek)"
+   ]
+  },
+  {
+   "id": "sz23",
+   "kiegeszito": true,
+   "cim": "Hunyadi Mátyás uralkodása: központosított hatalom, jövedelmek, külpolitika és kultúra",
+   "terulet": "Politikai intézmények, eszmék, ideológiák",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "kozepkor-hunyadiak-torokellenes-harcok"
+   ],
+   "szempontok": [
+    "Mátyás trónra jutása és a hatalom megszilárdítása",
+    "A központosított királyi hatalom eszközei: adórendszer, zsoldos hadsereg",
+    "Külpolitika: déli védekezés, nyugati terjeszkedés",
+    "A reneszánsz udvar és az uralkodás mérlege"
+   ],
+   "vazlat": [
+    "**Bevezetés:** Mátyás (ur. 1458–1490) a középkori Magyarország egyik legjelentősebb uralkodója; a tétel témája: hogyan építette ki központosított hatalmát, mire költötte jövedelmeit, mi volt a külpolitikája.",
+    "**Előzmények:** a Hunyadi János által vezetett török elleni harcok, a nándorfehérvári diadal (1456); Hunyadi László kivégzése (1457) után a rendek 1458. január 24-én Pesten, a befagyott Dunán királlyá választották Mátyást.",
+    "**A hatalom megszilárdítása:** a Szent Koronát 1463-ban a bécsújhelyi szerződésben váltotta vissza III. Frigyestől (80 000 forint); 1464-ben koronázták meg; a bárók és a rendek ellenállását (pl. 1471-es összeesküvés Vitéz János és Janus Pannonius részvételével) leverte.",
+    "**Központosított rendi monarchia:** erős királyi hatalom, a királytól függő hivatalnokréteg, az országgyűlés szerepének háttérbe szorítása.",
+    "**Jövedelmek:** az 1467-es adóreform (háztartásonként szedett kincstári adó, „füstpénz”) és a rendkívüli hadiadó (kb. egy forint portánként, szinte évente); a jövedelem többszörösére nőtt, de az adóterhek elégedetlenséget (1467: erdélyi felkelés) szültek; a nemesség adómentes volt, a terheket főleg a jobbágyok viselték.",
+    "**Kiadások – a fekete sereg:** állandó, fizetett zsoldos hadsereg (az 1480-as években 15–20 ezer fő), vezére közé tartozott Kinizsi Pál; a seregre és a nagy háborúkra ment a pénz java.",
+    "**Déli külpolitika:** Mátyás védekezett (Jajca 1463, Szabács 1476); a kenyérmezei csatában (1479) Kinizsi Pál és Báthory István győzte le a betörő oszmán sereget – a nagy támadó háborúhoz a király szerint nem volt elég erő, a Nyugat pedig nem segített.",
+    "**Nyugati terjeszkedés:** a cseh háborúk (1468-tól, Podjebrád György ellen), a cseh korona melléktartományai (Morvaország, Szilézia, Lausitz), az osztrák tartományok, Bécs elfoglalása 1485. június 1-jén; a német-római cím megszerzésére is törekedett. Cél: erőforrások és tekintély növelése.",
+    "**Reneszánsz udvar:** a Corvina-könyvtár, a budai és visegrádi palota, humanisták (Janus Pannonius, Bonfini, a történetíró).",
+    "**Összegzés:** Mátyás halála (1490) után a bárók gyenge királyt választottak, a fekete sereget feloszlatták (1492), a központosítás eredményei elvesztek; a török veszélyt nem szüntette meg."
+   ],
+   "fogalmak": [
+    "központosított rendi monarchia",
+    "fekete sereg",
+    "zsoldos",
+    "rendkívüli hadiadó",
+    "füstpénz (kincstári adó)",
+    "Corvina",
+    "végvár",
+    "országgyűlés",
+    "reneszánsz"
+   ],
+   "evszamok": [
+    "1458. január 24. – Mátyást királlyá választják (1458–1490)",
+    "1463 – bécsújhelyi szerződés: Mátyás visszaváltja a Szent Koronát",
+    "1467 – Mátyás adóreformja; erdélyi felkelés",
+    "1468 – a cseh háború kezdete",
+    "1471 – Vitéz János és Janus Pannonius összeesküvése",
+    "1479 – a kenyérmezei csata",
+    "1485 – Mátyás bevonul Bécsbe",
+    "1490 – Mátyás halála; 1492 – a fekete sereg feloszlatása"
+   ],
+   "szemelyek": [
+    "Hunyadi Mátyás",
+    "Hunyadi János",
+    "Kinizsi Pál",
+    "Báthory István",
+    "III. (Habsburg) Frigyes",
+    "Podjebrád György",
+    "Vitéz János és Janus Pannonius",
+    "Antonio Bonfini"
+   ],
+   "forrastipusok": [
+    "szöveges forrás Mátyás leveléből vagy egy krónikás (pl. Bonfini) részlete",
+    "térkép Mátyás hadjáratairól és hódításairól (cseh és osztrák tartományok, Bécs)",
+    "táblázat vagy diagram Mátyás jövedelmeiről és kiadásairól",
+    "ábra a központosított királyi hatalom intézményeiről",
+    "kép egy Corvináról vagy a visegrádi palotáról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: Mátyás kora (1458–1490), a felelet menete"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Hunyadi János öröksége, Mátyás megválasztása és a korona visszaváltása"
+    },
+    {
+     "perc": "3–6",
+     "mit": "Központosítás: adóreform, rendkívüli hadiadó, a fekete sereg (táblázat/diagram)"
+    },
+    {
+     "perc": "6–9",
+     "mit": "Külpolitika a térkép alapján: déli védekezés, kenyérmező, cseh és osztrák hódítások"
+    },
+    {
+     "perc": "9–11",
+     "mit": "A forrás értelmezése: a török elleni harc elhanyagolásának vádja és Mátyás indokai"
+    },
+    {
+     "perc": "11–13",
+     "mit": "Reneszánsz udvar, Corvina, humanisták"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: a központosítás mérlege, halála és az örökség"
+    }
+   ],
+   "kerdesek": [
+    "Mivel indokolta Mátyás, hogy nem a törökök ellen vezetett nagy támadó hadjáratot?",
+    "Miért kellett a fekete sereg fenntartásához ennyi pénz?",
+    "Kik fizették a Mátyás-kori adókat, és miért nőtt az elégedetlenség?",
+    "Mi a különbség Hunyadi János és Mátyás török-politikája között?",
+    "Miért omlott össze Mátyás halála után a központosított hatalom?"
+   ],
+   "hibak": [
+    "Azt írni, hogy Mátyást Prágában választották királlyá – Pesten, a befagyott Dunán; Prágában a cseh király fogva tartotta.",
+    "A fekete sereget nemesi felkelésnek nevezni – állandó fizetett zsoldos hadsereg volt.",
+    "A nemesség adóját a jövedelmek forrásának tekinteni – a nemesség adómentes volt.",
+    "Összekeverni Hunyadi János nándorfehérvári diadalát (1456) Mátyás kenyérmezei győzelmével (1479).",
+    "Azt mondani, hogy Mátyás megszüntette a török veszélyt – délen inkább védekezett.",
+    "A központosított rendi monarchiát korlátlan, rendek nélküli hatalomnak tekinteni – a rendek befolyását háttérbe szorította, de nem szüntette meg az országgyűlést."
+   ],
+   "forrasok": [
+    "lecke: kozepkor-hunyadiak-torokellenes-harcok (forrásai: en.wikipedia Matthias Corvinus, Black Army of Hungary, Economic Reforms of Matthias Corvinus; K2413 fl 3. feladat; K2511 fl 3. feladat)",
+    "kovetelmeny 2.6c (Mátyás központosított hatalma, jövedelmei és kiadásai)"
+   ]
+  },
+  {
+   "id": "sz24",
+   "kiegeszito": true,
+   "cim": "A Rákóczi-szabadságharc (1703–1711): okok, fordulópontok, a szatmári béke",
+   "terulet": "Szabad témakör",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "koraujkor-rakoczi-ujranepesules"
+   ],
+   "szempontok": [
+    "A török kiűzése után kialakult helyzet és a szabadságharc okai",
+    "A szabadságharc főbb szakaszai és a kuruc állam kiépítése",
+    "A bukás okai",
+    "A szatmári béke és jelentősége (kompromisszum)"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a török kiűzése után a Habsburgok ellen kitört szabadságharc (1703–1711); szabad témakör: harc és kompromisszum (forradalom – reform – kompromisszum).",
+    "**Előzmények:** 1683 Bécs ostroma, 1684 Szent Liga, 1686 Buda visszafoglalása, 1687 második mohácsi csata, 1697 Zenta (Savoyai Jenő), 1699 karlócai béke – Magyarország a Habsburgok kezére kerül (a Temesköz kivételével).",
+    "**Okok:** 1687: a pozsonyi országgyűlés elismeri a Habsburg-örökösödést, a nemesség lemond az ellenállási jogról; a visszaszerzett birtokokért fizetni kell; a császári katonaság zsarol, nőnek az adók, folyik a rekatolizáció (protestánsok üldözése).",
+    "**A kitörés:** 1703-ban a Lengyelországba menekült II. Rákóczi Ferenc a paraszti (kuruc) felkelés élére áll (Bercsényi Miklóssal); a spanyol örökösödési háború lekötötte a Habsburg-erőket, XIV. Lajos pénzzel támogatta a felkelést; a kurucok gyors sikereket arattak.",
+    "**A kuruc állam kiépítése:** 1705, szécsényi országgyűlés – rendi konföderáció, Rákóczi vezérlő fejedelem, mellette szenátus.",
+    "**Trónfosztás:** 1707, ónodi országgyűlés – a Habsburg-ház trónfosztása; célja nemzetközi elismerés és szövetséges keresése, de elismerés nem érkezett.",
+    "**Fordulat és bukás okai:** 1704 Höchstädt (Blenheim): a francia–bajor sereg veresége; XIV. Lajos nem kötött szövetséget; a finanszírozás összeomlott; a jobbágyok nem bírták a harcot és az adót egyszerre; 1708 trencséni vereség után tömeges átállások.",
+    "**A szatmári béke (1711):** Károlyi Sándor megegyezése a császári féllel (Pálffy); amnesztia a kurucoknak (hűségeskü fejében), a rendi alkotmány megőrzése; kb. 12 ezer felkelő tette le a fegyvert. Rákóczi nem fogadta el, száműzetésbe ment (meghalt 1735-ben Rodostóban).",
+    "**Jelentősége:** a Habsburgok és a rendek között kompromisszum: a rendek elismerik a dinasztia uralmát, a dinasztia tiszteletben tartja a rendi alkotmányt – Magyarország nem olvadt be az örökös tartományokba; erre épült a 18. századi együttműködés (Mária Terézia kora).",
+    "**Összegzés:** katonai vereség, de politikai eredmény (alkotmány megőrzése); a békét követően indult az ország újranépesülése, soknemzetiségűvé válása."
+   ],
+   "fogalmak": [
+    "kuruc",
+    "labanc",
+    "szabadságharc",
+    "rendi konföderáció",
+    "vezérlő fejedelem",
+    "trónfosztás (detronizáció)",
+    "amnesztia",
+    "Szent Liga (1684)",
+    "ellenállási jog feladása (1687)",
+    "rendi alkotmány"
+   ],
+   "evszamok": [
+    "1683 – Bécs sikertelen török ostroma",
+    "1686 – Buda visszafoglalása",
+    "1699 – karlócai béke",
+    "1703–1711 – a Rákóczi-szabadságharc",
+    "1705 – szécsényi országgyűlés: rendi konföderáció, Rákóczi vezérlő fejedelem",
+    "1707 – ónodi országgyűlés: a Habsburg-ház trónfosztása",
+    "1708 – trencséni vereség",
+    "1711 – szatmári béke"
+   ],
+   "szemelyek": [
+    "II. Rákóczi Ferenc",
+    "Bercsényi Miklós",
+    "Károlyi Sándor",
+    "I. Lipót",
+    "XIV. Lajos",
+    "Savoyai Jenő"
+   ],
+   "forrastipusok": [
+    "szöveges forrás (pl. Rákóczi kiáltványa vagy a szécsényi/ónodi országgyűlés határozata)",
+    "térkép a szabadságharc hadszíntereiről és a kuruc ellenőrzés alatt álló területekről",
+    "szöveges forrás a szatmári béke pontjairól",
+    "időrendi feladat (események sorba rendezése)",
+    "korabeli kép vagy festmény (kuruc katonák, Rákóczi)"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: 1703–1711, a felelet menete (harc és kompromisszum)"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Előzmények: a török kiűzése, 1687, a Habsburg-abszolutizmus"
+    },
+    {
+     "perc": "3–5",
+     "mit": "Okok; a kitörés 1703-ban, külpolitikai háttér (spanyol örökösödési háború)"
+    },
+    {
+     "perc": "5–8",
+     "mit": "A kuruc állam és az országgyűlések: Szécsény, Ónod (forrás, időrend)"
+    },
+    {
+     "perc": "8–10",
+     "mit": "A bukás okai: Höchstädt, pénzügyek, Trencsén"
+    },
+    {
+     "perc": "10–13",
+     "mit": "A szatmári béke tartalma, Rákóczi sorsa; a térkép/forrás értelmezése"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: a kompromisszum jelentősége és következményei"
+    }
+   ],
+   "kerdesek": [
+    "Miért tört ki a szabadságharc a török kiűzése után?",
+    "Mi a különbség a szécsényi és az ónodi országgyűlés határozatai között?",
+    "Miért nem kapott Rákóczi külföldi segítséget?",
+    "Győzelemnek vagy vereségnek tekinthető a szatmári béke?",
+    "Kik voltak a kurucok és kik a labancok?"
+   ],
+   "hibak": [
+    "Azt írni, hogy a szabadságharc a török ellen folyt – a Habsburgok ellen.",
+    "A szatmári békét Rákóczi győzelmének tekinteni – kompromisszum volt, Rákóczi nem fogadta el, és külföldre ment.",
+    "Az ónodi országgyűlésen Rákóczit királlyá választottnak mondani – a Habsburg-házat fosztották meg a trónjától; Rákóczi vezérlő fejedelem volt (Szécsény, 1705).",
+    "A szécsényi (1705) és az ónodi (1707) országgyűlés összekeverése.",
+    "A trencséni vereséget (1708) a háború kezdetéhez kötni – fordulópont, utána a mozgalom meggyengült.",
+    "A karlócai békét (1699) a szatmári békével (1711) összekeverni."
+   ],
+   "forrasok": [
+    "lecke: koraujkor-rakoczi-ujranepesules (forrásai: en.wikipedia Rákóczi's War of Independence; K2511 ut 15. feladat; K2413 ut 5. feladat)",
+    "kovetelmeny 3.5"
+   ]
+  },
+  {
+   "id": "sz25",
+   "kiegeszito": true,
+   "cim": "Mária Terézia és II. József reformjai: a felvilágosult abszolutizmus Magyarországon",
+   "terulet": "Politikai intézmények, eszmék, ideológiák",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "koraujkor-maria-terezia-ii-jozsef",
+    "koraujkor-alkotmanyos-allamok-felvilagosodas"
+   ],
+   "szempontok": [
+    "A felvilágosult abszolutizmus lényege és a reformok okai",
+    "Mária Terézia óvatos reformjai",
+    "II. József radikális rendeletei",
+    "A visszavonás, az eredmények és a magyar rendek reakciója"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a 18. század második felében a Habsburg Birodalom uralkodói felülről, rendeletekkel próbálták modernizálni az államot (felvilágosult abszolutizmus); a tétel: Mária Terézia (1740–1780) és II. József (1780–1790) reformjai Magyarországon.",
+    "**Előzmények:** a szatmári béke (1711) utáni kompromisszum; a magyar országgyűlés 1723-ban elfogadta a Pragmatica Sanctiót (nőági öröklés); az osztrák örökösödési háború (1740–1748) után Szilézia elvesztése megmutatta, hogy a birodalmat erősebbé, egységesebbé és jövedelmezőbbé kell tenni.",
+    "**Fogalom:** felvilágosult abszolutizmus – az uralkodó a felvilágosodás egyes eszméit (közjó, oktatás, vallási türelem, ésszerű államszervezet) felülről, a rendek megkerülésével valósítja meg az állam erősítésére (hasonló uralkodó: II. Frigyes).",
+    "**Mária Terézia:** a rendekkel való nyílt szakítást kerülve, óvatosan reformált: 1741-ben a magyar rendek katonai segítséget szavaztak meg neki; 1754 – vámrendelet (kettős vámhatár), 1767 – úrbéri rendelet, 1777 – Ratio Educationis.",
+    "**A vámrendelet gazdasági hatása:** a magyar mezőgazdasági termékek olcsón áramlottak az örökös tartományokba, az osztrák–cseh iparcikkek piacot kaptak → Magyarország nyersanyag- és élelmiszer-szállító maradt, a magyar ipar fejlődése akadályozott lett (a reformkor egyik fő sérelme).",
+    "**Az úrbéri rendelet és az oktatás:** az úrbérrendelet országosan szabályozta a jobbágytelek nagyságát és a terheket (robot, kilenced) – az állam adóalapját védte; a Ratio Educationis egységes, állami felügyeletű iskolarendszert hozott létre.",
+    "**II. József:** a „kalapos király”, mert nem koronáztatta meg magát, így nem kellett esküt tennie a rendi alkotmányra; rendeletekkel kormányzott, a vármegyék helyett kerületeket szervezett.",
+    "**II. József főbb rendeletei:** 1781 – türelmi rendelet (a protestánsoknak és ortodoxoknak szabad vallásgyakorlat, hivatalviselés); szerzetesrendek feloszlatása; 1784 – nyelvrendelet (a latin helyett a német lett a hivatalos nyelv); népszámlálás; 1785 – jobbágyrendelet (az örökös jobbágyság eltörlése: szabad költözés, tanulás, mesterségválasztás; a robot megmaradt). A jobbágyrendelet háttere az 1784-es erdélyi Horea-felkelés.",
+    "**Az ellenállás és a visszavonás:** a nemesség és a vármegyék szembefordultak vele, a török háború (1788-tól) kudarcot hozott; 1790-ben halálos ágyán – három kivétellel (türelmi rendelet, jobbágyrendelet, lelkészségekről szóló rendelet) – visszavonta rendeleteit.",
+    "**Összegzés:** a reformok az állam erősítését szolgálták; a nyelvrendelet felerősítette a magyar nemzeti mozgalmat (a reformkori nyelvharc előzménye), a türelmi és jobbágyrendelet tartós maradt; tanulság: a rendek akarata ellenére felülről erőltetett reformok nem tarthatók fenn."
+   ],
+   "fogalmak": [
+    "felvilágosult abszolutizmus",
+    "Pragmatica Sanctio",
+    "kettős vámhatár (vámrendelet)",
+    "úrbéri rendelet",
+    "Ratio Educationis",
+    "türelmi rendelet",
+    "nyelvrendelet",
+    "jobbágyrendelet",
+    "„kalapos király”",
+    "örökös jobbágyság"
+   ],
+   "evszamok": [
+    "1723 – a magyar országgyűlés elfogadja a Pragmatica Sanctiót",
+    "1740–1780 – Mária Terézia uralkodása",
+    "1740–1748 – az osztrák örökösödési háború",
+    "1754 – vámrendelet (kettős vámhatár)",
+    "1767 – úrbéri rendelet",
+    "1777 – Ratio Educationis",
+    "1780–1790 – II. József uralkodása",
+    "1781 – türelmi rendelet",
+    "1784 – nyelvrendelet",
+    "1785 – jobbágyrendelet",
+    "1790 – II. József halála, a rendeletek visszavonása"
+   ],
+   "szemelyek": [
+    "Mária Terézia",
+    "II. József",
+    "III. Károly",
+    "II. Frigyes"
+   ],
+   "forrastipusok": [
+    "szöveges forrás egy rendeletből (pl. türelmi rendelet, nyelvrendelet)",
+    "rendelet – tartalom – uralkodó párosító feladat",
+    "térkép a birodalom tartományairól és a vámhatárokról",
+    "táblázat vagy diagram a népességről és a nemzetiségekről (II. József népszámlálása)",
+    "korabeli ábrázolás (II. József mint „kalapos király”, karikatúra)"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: korszak (1740–1790), a felvilágosult abszolutizmus fogalma"
+    },
+    {
+     "perc": "1–3",
+     "mit": "Előzmények és okok: Pragmatica Sanctio, osztrák örökösödési háború"
+    },
+    {
+     "perc": "3–6",
+     "mit": "Mária Terézia reformjai: vámrendelet, úrbéri rendelet, Ratio Educationis (forrás/táblázat)"
+    },
+    {
+     "perc": "6–10",
+     "mit": "II. József rendeletei: türelmi, nyelv-, jobbágyrendelet, kerületek; a „kalapos király”"
+    },
+    {
+     "perc": "10–12",
+     "mit": "Az ellenállás, a visszavonás és a három kivétel"
+    },
+    {
+     "perc": "12–13",
+     "mit": "A reformok gazdasági és nemzeti hatása (nyelvrendelet, vámrendelet)"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: Mária Terézia és II. József összehasonlítása, tanulság"
+    }
+   ],
+   "kerdesek": [
+    "Mi a különbség Mária Terézia és II. József reformjai között?",
+    "Miért volt hátrányos Magyarországra nézve a kettős vámhatár?",
+    "Miért hívták II. Józsefet „kalapos királynak”?",
+    "Mit rendelt el a nyelvrendelet, és milyen hatása lett?",
+    "Mely rendeletei maradtak érvényben II. József halála után?"
+   ],
+   "hibak": [
+    "A türelmi rendeletet Mária Teréziának tulajdonítani – II. József adta ki 1781-ben.",
+    "Azt mondani, hogy a jobbágyrendelet megszüntette a jobbágyságot – csak az örökös jobbágyságot (röghöz kötés); a robot megmaradt, a jobbágyfelszabadítás 1848-ban történt.",
+    "A kettős vámhatárt a magyar ipar védelmének nevezni – az osztrák és cseh iparnak adott piacot.",
+    "Azt állítani, hogy II. József minden rendeletét visszavonta – három kivétel érvényben maradt.",
+    "A nyelvrendeletet a magyar nyelv hivatalossá tételének nevezni – a németet tette hivatalos nyelvvé.",
+    "II. Józsefet is megkoronázottnak mondani – nem koronáztatta meg magát."
+   ],
+   "forrasok": [
+    "lecke: koraujkor-maria-terezia-ii-jozsef (forrásai: en.wikipedia Maria Theresa, Joseph II, Patent of Toleration; britannica; mek.oszk.hu)",
+    "lecke: koraujkor-alkotmanyos-allamok-felvilagosodas",
+    "kovetelmeny 3.6; a lecke szerint a vámrendelet 1754-es évszáma webesen nem igazolt (tankönyvi adat)"
+   ]
+  },
+  {
+   "id": "sz26",
+   "kiegeszito": true,
+   "cim": "A második világháború fordulópontjai: a háború világméretűvé válásától a győzelemig",
+   "terulet": "Nemzetközi konfliktusok és együttműködés",
+   "magyar": false,
+   "1849_utan": true,
+   "leckek": [
+    "vilaghaboruk-masodik-vilaghaboru"
+   ],
+   "szempontok": [
+    "A háború kezdete és a német sikerek (1939–1941)",
+    "A háború kiterjedése 1941-ben",
+    "A fordulópontok 1942–1943-ban (Csendes-óceán, Észak-Afrika, keleti front)",
+    "A szövetségesek offenzívája és a háború befejezése (1944–1945)"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a második világháború (1939–1945) a történelem legpusztítóbb háborúja volt (becslések szerint 50–70 millió halott); a tétel azt vizsgálja, mikor és miért billent át a háború a szövetségesek javára.",
+    "**Kitörés:** a megbékítési politika (München, 1938) és a Molotov–Ribbentrop-paktum (1939. augusztus 23.) után 1939. szeptember 1-jén Németország megtámadja Lengyelországot; a nyugati hatalmak „furcsa háborúja”.",
+    "**Német villámháborúk (1939–1940):** Lengyelország, Dánia, Norvégia, a Benelux-államok, Franciaország (fegyverszünet: 1940. június 22.); az angliai csata (1940. július–október).",
+    "**1941 – világháborúvá szélesedik:** június 22.: a Szovjetunió megtámadása (Barbarossa-terv); augusztus: Atlanti Charta; december 7.: Japán megtámadja Pearl Harbort, az USA belép a háborúba (térkép: a tengelyhatalmak legnagyobb kiterjedése).",
+    "**1942 – Csendes-óceán és Észak-Afrika:** a midwayi csata (1942. június 4–7.): négy japán anyahajó elsüllyed, az USA átveszi a kezdeményezést; a második el-alameini csata (1942. október 23. – november 4.): a tengelyerők kénytelenek visszavonulni Tunéziába.",
+    "**Sztálingrád (1942. július 17. – 1943. február 2.):** a szovjet ellentámadás (Uranus-hadművelet, 1942. november 19.) bekeríti a német 6. hadsereget, amely 1943. február 2-án letette a fegyvert; a keleti fronton a stratégiai kezdeményezés a Szovjetunióhoz kerül – a háború legfontosabb fordulópontja.",
+    "**Kurszk (1943. július 5. – augusztus 23.):** a németek utolsó nagy keleti offenzívája kudarc; a Vörös Hadsereg ezután folyamatosan támad.",
+    "**A szövetségesek offenzívája:** 1943: teheráni konferencia; 1944. június 6.: partraszállás Normandiában – megnyílik a második front; 1945. február: jaltai konferencia (Németország megszállási övezetei).",
+    "**A vég:** 1945. május 8–9.: Németország kapitulációja (európai háború vége); augusztus 6.: Hirosima ellen atomtámadás (augusztus 9.: Nagaszaki), szeptember 2.: Japán kapitulációja.",
+    "**Összegzés:** a háború jellege (totális háború, holokauszt, partizánháború); következmények: ENSZ, két szuperhatalom (USA, Szovjetunió) → hidegháború."
+   ],
+   "fogalmak": [
+    "tengelyhatalmak",
+    "szövetségesek",
+    "villámháború",
+    "totális háború",
+    "Molotov–Ribbentrop-paktum",
+    "Barbarossa-terv",
+    "második front",
+    "Atlanti Charta",
+    "jaltai konferencia",
+    "partizán",
+    "furcsa háború",
+    "angliai csata"
+   ],
+   "evszamok": [
+    "1939. szeptember 1. – Németország megtámadja Lengyelországot",
+    "1940. június 22. – Franciaország fegyverszünete",
+    "1941. június 22. – Németország megtámadja a Szovjetuniót",
+    "1941. december 7. – Pearl Harbor",
+    "1942. június 4–7. – a midwayi csata",
+    "1942. október 23. – november 4. – a második el-alameini csata",
+    "1943. február 2. – a sztálingrádi csata vége",
+    "1943. július 5. – augusztus 23. – a kurszki csata",
+    "1944. június 6. – partraszállás Normandiában",
+    "1945. május 8–9. – Németország kapitulációja",
+    "1945. szeptember 2. – Japán kapitulációja"
+   ],
+   "szemelyek": [
+    "Adolf Hitler",
+    "Joszif V. Sztálin",
+    "Winston Churchill",
+    "Franklin D. Roosevelt",
+    "Erwin Rommel",
+    "Bernard Montgomery",
+    "Charles de Gaulle"
+   ],
+   "forrastipusok": [
+    "térkép a második világháború frontjairól és a tengelyhatalmak legnagyobb kiterjedéséről",
+    "térkép a normandiai partraszállásról vagy a sztálingrádi csatáról",
+    "kronológiai (időrendi) feladat",
+    "szöveges forrás (pl. Atlanti Charta, Hitler vagy Churchill beszéde)",
+    "karikatúra (pl. Molotov–Ribbentrop-paktum)",
+    "fotó, plakát (pl. Pearl Harbor, normandiai partraszállás)"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a háború időszaka, a „fordulópont” fogalma"
+    },
+    {
+     "perc": "1–3",
+     "mit": "A háború kitörése és a német villámháborúk"
+    },
+    {
+     "perc": "3–5",
+     "mit": "1941: a Szovjetunió megtámadása, Pearl Harbor – világháború (térkép)"
+    },
+    {
+     "perc": "5–8",
+     "mit": "1942: Midway, El-Alamein; a Csendes-óceán és Észak-Afrika"
+    },
+    {
+     "perc": "8–11",
+     "mit": "Sztálingrád és Kurszk: a keleti front fordulata"
+    },
+    {
+     "perc": "11–13",
+     "mit": "Normandia, a második front, konferenciák; a háború vége 1945-ben"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: a fordulópontok sorrendje, a háború jellege és következményei"
+    }
+   ],
+   "kerdesek": [
+    "Melyik csatát tekintik a háború legfontosabb fordulópontjának, és miért?",
+    "Miért vált 1941-ben világháborúvá a háború?",
+    "Mit jelentett a második front megnyitása?",
+    "Mi a különbség a villámháború és a hosszú, kimerítő háború között?",
+    "Miért nem esett egyszerre Európában és Ázsiában a háború vége?"
+   ],
+   "hibak": [
+    "A második világháború kezdetét 1941-re vagy a Szovjetunió megtámadására tenni – 1939. szeptember 1.",
+    "Összekeverni Sztálingrádot (keleti front, 1942–1943) és Normandiát (nyugati front, 1944).",
+    "Midwayt és Pearl Harbort ugyanabba az évbe helyezni – Pearl Harbor 1941. december 7., Midway 1942. június.",
+    "Azt írni, hogy az európai háború Hirosimával ért véget – Európában 1945. május 8–9-én, Ázsiában szeptember 2-án.",
+    "A partraszállást a második világháború kezdetéhez kötni – 1944. június 6-án nyílt meg a második front.",
+    "Csak a katonai eseményeket felsorolni, a diplomáciai fordulatokat (Atlanti Charta, teheráni és jaltai konferencia) kihagyni."
+   ],
+   "forrasok": [
+    "lecke: vilaghaboruk-masodik-vilaghaboru",
+    "en.wikipedia.org/wiki/Battle_of_Midway – 1942. június 4–7., négy japán anyahajó (ellenőrizve)",
+    "en.wikipedia.org/wiki/Battle_of_Stalingrad – 1942. július 17. – 1943. február 2., Uranus 1942. november 19. (ellenőrizve)",
+    "en.wikipedia.org/wiki/Battle_of_Kursk – 1943. július 5. – augusztus 23. (ellenőrizve)",
+    "en.wikipedia.org/wiki/Battle_of_El_Alamein – 1942. október 23. – november 4. (ellenőrizve)"
+   ]
+  },
+  {
+   "id": "sz27",
+   "kiegeszito": true,
+   "cim": "A második ipari forradalom: új energiaforrások, új iparágak, tömegtermelés és következményei",
+   "terulet": "Gazdaság, gazdaságpolitika, anyagi kultúra",
+   "magyar": false,
+   "1849_utan": true,
+   "leckek": [
+    "ujkor-ipari-forradalom",
+    "ujkor-dualizmus-gazdasag-tarsadalom"
+   ],
+   "szempontok": [
+    "Az első és a második ipari forradalom különbsége (központok, hajtóerők)",
+    "Új energiaforrások, találmányok és iparágak",
+    "A termelés szervezete: tudományos kutatás, nagyvállalat, futószalag",
+    "Társadalmi és gazdasági következmények; magyar vonatkozások"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a második ipari forradalom a 19. század utolsó harmadától az első világháborúig tartott; központjai az Egyesült Államok és Németország lettek (az első hullám Nagy-Britanniában indult, kb. 1760-tól).",
+    "**Különbség az első hullámtól:** az első hullám a gőzgépre, a textiliparra és a vasútra épült; a másodikban a tudományos kutatás és fejlesztés vezetett az újításokhoz (Edison menlo parki laboratóriuma, 1876).",
+    "**Új energiaforrások:** az elektromosság és a kőolaj; Edison 1879-ben gyakorlatban használható izzólámpát készített, 1882-ben New Yorkban áramszolgáltató erőművet indított – az elektromosság átalakította a mindennapokat (villanyvilágítás, villamos).",
+    "**Új iparágak:** vegyipar, elektrotechnika, gépipar, acélgyártás; távközlés: Bell telefonja (1876); robbanómotor és autó (Benz, 1886).",
+    "**A termelés szervezete:** Henry Ford a T-modellt 1908-tól gyártotta, 1913-tól futószalagon – tömegtermelés: szabványosítás, alacsonyabb költség, az autó szélesebb rétegeknek is elérhető.",
+    "**Tőkekoncentráció:** a nagyvállalatok felvásárolják a kisebbeket → monopóliumok; az ipari és a banki tőke összeolvad (pénztőke, finánctőke); a szabad verseny helyét részben a nagyvállalatok veszik át.",
+    "**Magyar vonatkozások (az 1849 utáni gyors iparosodás):** a Ganz-gyár (alapítója Ganz Ábrahám, budai öntöde 1844) elektrotechnikai újításai és Kandó Kálmán villamos vontatása; Csonka János és Bánki Donát karburátora (szabadalom: 1893).",
+    "**Következmények:** urbanizáció, az ipari munkásság és a nagypolgárság erősödése, munkanélküliség veszélye, monopóliumok, a világgazdaság szorosabbra fűződése; a kényelem és a munka napszaktól függetlenedése.",
+    "**Összegzés:** az USA és Németország megelőzte Nagy-Britanniát; az innováció a tudományos kutatásra és a nagyvállalatokra épült; az új technológiák a 20. század életmódját alapozták meg."
+   ],
+   "fogalmak": [
+    "második ipari forradalom",
+    "kutatás és fejlesztés",
+    "tömegtermelés",
+    "futószalag",
+    "monopólium",
+    "tőkekoncentráció és -centralizáció",
+    "pénztőke (finánctőke)",
+    "urbanizáció",
+    "munkanélküliség",
+    "nehézipar"
+   ],
+   "evszamok": [
+    "1844 – Ganz Ábrahám budai öntödéje",
+    "1876 – Bell telefonszabadalma; Edison laboratóriuma Menlo Parkban",
+    "1879 – Edison izzólámpája",
+    "1886 – Benz autója",
+    "1893 – Csonka János és Bánki Donát karburátora",
+    "1908 – a Ford T-modell gyártásának kezdete",
+    "1913 – Ford bevezeti a mozgó futószalagot"
+   ],
+   "szemelyek": [
+    "Thomas Edison",
+    "Henry Ford",
+    "Ganz Ábrahám",
+    "Kandó Kálmán",
+    "Csonka János és Bánki Donát"
+   ],
+   "forrastipusok": [
+    "kép (pl. futószalag az autógyárban, Edison laboratóriuma)",
+    "térkép vagy diagram az ipari termelés alakulásáról országonként",
+    "statisztikai táblázat (acél-, szén- vagy autótermelés)",
+    "szöveges forrás egy korabeli beszámolóból (pl. az elektromosság hatásáról)",
+    "időrend – találmányok sorba rendezése",
+    "ábra a nagyvállalatok kialakulásáról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: időszak, központok, az első és második hullám viszonya"
+    },
+    {
+     "perc": "1–3",
+     "mit": "A kutatás-fejlesztés szerepe: Edison, a laboratórium"
+    },
+    {
+     "perc": "3–6",
+     "mit": "Új energiaforrások és iparágak: elektromosság, kőolaj, vegyipar, telefon, robbanómotor (kép/időrend)"
+    },
+    {
+     "perc": "6–9",
+     "mit": "Ford és a futószalag, tömegtermelés; nagyvállalatok, monopóliumok"
+    },
+    {
+     "perc": "9–11",
+     "mit": "Magyar vonatkozások: Ganz, Kandó, Csonka–Bánki"
+    },
+    {
+     "perc": "11–13",
+     "mit": "Társadalmi következmények: urbanizáció, munkásság, életmód"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: hatás a világgazdaságra, az első hullámmal való összehasonlítás"
+    }
+   ],
+   "kerdesek": [
+    "Miben különbözött a második ipari forradalom az elsőtől?",
+    "Miért nevezzük a futószalagot a tömegtermelés jelképének?",
+    "Hogyan változtatta meg az elektromosság a mindennapokat?",
+    "Miért kerültek az USA és Németország az élre?",
+    "Melyek a monopóliumok kialakulásának következményei?"
+   ],
+   "hibak": [
+    "Az ipari forradalom két hullámát összekeverni – az első a gőzgépre és a textiliparra épült, a második az elektromosságra és a kutatás-fejlesztésre.",
+    "A futószalagot Edisonnak tulajdonítani – Ford vezette be (1913).",
+    "Azt írni, hogy Nagy-Britannia maradt a vezető hatalom – az USA és Németország megelőzte.",
+    "Összekeverni az izzólámpa (Edison, 1879) és a futószalag (Ford, 1913) feltalálóját és évszámát.",
+    "A tömegtermelést a manufaktúrával azonosítani – a manufaktúra kézi munka, munkamegosztással.",
+    "A magyar mérnököket említés nélkül hagyni: a Ganz gyár és a Csonka–Bánki karburátor magyar vonatkozás."
+   ],
+   "forrasok": [
+    "lecke: ujkor-ipari-forradalom (forrásai: en.wikipedia Second Industrial Revolution, Thomas Edison, Ford Model T, Abraham Ganz, Kálmán Kandó, János Csonka; K2612 ut 14. feladat)",
+    "lecke: ujkor-dualizmus-gazdasag-tarsadalom",
+    "A lecke jelölte ellenőrizetlen adatokat (pl. Puskás Tivadar 1881, Galamb József, Bessemer–Siemens–Martin) nem vettük át."
+   ]
+  },
+  {
+   "id": "sz28",
+   "kiegeszito": true,
+   "cim": "A reformkor nagy vitái: Széchenyi és Kossuth útja (nyelv, jobbágykérdés, adózás, gazdaság)",
+   "terulet": "Politikai intézmények, eszmék, ideológiák",
+   "magyar": true,
+   "1849_utan": false,
+   "leckek": [
+    "ujkor-reformkor"
+   ],
+   "szempontok": [
+    "A reformkor fő vitakérdései és a reformellenzék közös céljai",
+    "Széchenyi István programja és módszere",
+    "Kossuth Lajos programja és módszere",
+    "A két politikus vitájának lényege, a pártok kialakulása (1846–1847)"
+   ],
+   "vazlat": [
+    "**Bevezetés:** a reformkor (1830–1848) a polgári átalakulás programjának kidolgozása; a tétel a kor vitakérdéseit és a két meghatározó politikus eltérő útját mutatja be.",
+    "**Helyzet:** rendi alkotmány, a rendi országgyűlés Pozsonyban (alsó- és felsőtábla); az adómentes nemesség, a robotoló jobbágyság, gyenge polgárság; a bécsi udvar (Metternich) cenzúrával és perekkel fékezte a reformokat.",
+    "**A közös cél:** a rendi kiváltságok fokozatos felszámolása, érdekegyesítés (a nemesség és a nép érdekeinek összekapcsolása), közteherviselés, jobbágyfelszabadítás, nemzeti nyelv és gazdaság fejlesztése.",
+    "**Vitakérdés 1 – a gazdaság és a hitel:** Széchenyi *Hitel* (1830): az ősiség eltörlése, hitelképes birtok; 1825: felajánlás az Akadémiára; alkotásai: Lánchíd, gőzhajózás, Duna-szabályozás. Kossuth: iparfejlesztés, védővámok; Védegylet (1844), az első magyar iparműkiállítás (1842).",
+    "**Vitakérdés 2 – a jobbágykérdés:** a reformerek az örökváltságot sürgették: önkéntes (földesúr–jobbágy megegyezése) vagy kötelező (törvény írja elő, Kossuth szerint állami kárpótlással); a reformkorban csak az önkéntes örökváltság lehetősége valósult meg (1839–1840), a jobbágyfelszabadítás 1848-ban történt.",
+    "**Vitakérdés 3 – a nyelv:** a latin helyett a magyar nyelv hivatalossá tétele; 1844: törvény a magyar államnyelvről – a nemzetiségekkel való ellentét kiéleződött (politikai nemzet és kultúrnemzet).",
+    "**Vitakérdés 4 – az adózás:** közteherviselés (a nemesség is adózzon) – a nemesség adómentességének megszüntetése, jogkiterjesztés.",
+    "**Széchenyi és Kossuth vitája:** a cél közös, a különbség a módszerben, a tempóban és a Habsburg-kapcsolatban. Széchenyi fokozatos reformot akart a Habsburg-házzal egyetértésben, és a társadalmi robbanástól, a nemzetiségek ellenállásától tartott; Kossuth gyorsabb, a nyilvánosságra és a köznemességre támaszkodó átalakítást akart (Pesti Hírlap, 1841). A vita írásban is megjelent: Kelet népe (1841).",
+    "**A reformellenzék és a pártok:** a reformellenzék vezetője egyre inkább Kossuth; Deák Ferenc, Batthyány Lajos mérsékelt ellenzék; 1846: Konzervatív Párt (Dessewffy Emil, Széchenyi óvatos reformokat akart); 1847: Ellenzéki Párt, Ellenzéki nyilatkozat (Deák fogalmazta); centralisták (Eötvös József) és Fiatal Magyarország (Petőfi).",
+    "**Összegzés:** a reformkori viták kijelölték az 1848-as áprilisi törvények programját (jobbágyfelszabadítás, közteherviselés, népképviselet); a két politikus egymást kiegészítette: Széchenyi elindította a reformkort, Kossuth a politikai nyilvánosságra építve vezette tovább."
+   ],
+   "fogalmak": [
+    "reformkor",
+    "érdekegyesítés",
+    "közteherviselés",
+    "örökváltság",
+    "jobbágyfelszabadítás",
+    "ősiség",
+    "Védegylet",
+    "cenzúra",
+    "alsó- és felsőtábla",
+    "politikai nemzet és kultúrnemzet",
+    "Konzervatív Párt",
+    "centralisták",
+    "Fiatal Magyarország"
+   ],
+   "evszamok": [
+    "1825 – az országgyűlés újra összeül; Széchenyi felajánlása az Akadémiára",
+    "1830 – Széchenyi Hitel című műve",
+    "1832–1836 – az első reformországgyűlés",
+    "1839–1840 – országgyűlés: amnesztia, az önkéntes örökváltság elfogadása",
+    "1841 – Kossuth a Pesti Hírlap szerkesztője; Széchenyi–Kossuth vita (Kelet népe)",
+    "1842 – az első magyar iparműkiállítás",
+    "1844 – törvény a magyar államnyelvről; a Védegylet megalakulása",
+    "1846. november – a Konzervatív Párt megalakulása",
+    "1847 – az Ellenzéki Párt és az Ellenzéki nyilatkozat"
+   ],
+   "szemelyek": [
+    "Széchenyi István",
+    "Kossuth Lajos",
+    "Wesselényi Miklós",
+    "Kölcsey Ferenc",
+    "Deák Ferenc",
+    "Klemens Metternich",
+    "Batthyány Lajos",
+    "Eötvös József",
+    "Dessewffy Emil"
+   ],
+   "forrastipusok": [
+    "szöveges forrás Széchenyi Hitel vagy Kelet népe című művéből",
+    "szöveges forrás Kossuth Pesti Hírlap-cikkéből vagy az Ellenzéki nyilatkozatból",
+    "táblázat Széchenyi és Kossuth programjának összehasonlításához",
+    "kép vagy térkép a reformkori gazdaságról (Lánchíd, gőzhajózás, vasút)",
+    "időrendi feladat a reformkor eseményeiről",
+    "ábra a reformkori pártokról"
+   ],
+   "idobeosztas": [
+    {
+     "perc": "0–1",
+     "mit": "Bevezetés: a reformkor jellemzése, a tétel szerkezete"
+    },
+    {
+     "perc": "1–3",
+     "mit": "A rendi Magyarország helyzete, az országgyűlés és a bécsi udvar szerepe"
+    },
+    {
+     "perc": "3–5",
+     "mit": "A közös reformcélok: érdekegyesítés, közteherviselés, örökváltság, nyelv"
+    },
+    {
+     "perc": "5–8",
+     "mit": "Széchenyi programja és alkotásai (forrás: Hitel vagy Kelet népe)"
+    },
+    {
+     "perc": "8–11",
+     "mit": "Kossuth programja: Pesti Hírlap, Védegylet, kötelező örökváltság; a vita lényege (táblázat)"
+    },
+    {
+     "perc": "11–13",
+     "mit": "A pártok kialakulása 1846–1847: Konzervatív Párt, Ellenzéki Párt"
+    },
+    {
+     "perc": "13–15",
+     "mit": "Összegzés: a viták szerepe, út 1848-ig"
+    }
+   ],
+   "kerdesek": [
+    "Miben értett egyet Széchenyi és Kossuth, és miben különbözött a véleményük?",
+    "Mit jelent az érdekegyesítés, és miért volt fontos?",
+    "Miért nem valósult meg a jobbágyfelszabadítás a reformkorban?",
+    "Mit hozott a nyelvkérdés a nemzetiségekkel való viszonyra?",
+    "Miért tartotta Széchenyi veszélyesnek Kossuth radikalizmusát?"
+   ],
+   "hibak": [
+    "Széchenyit a reformok ellenzőjének tekinteni – a reformkor elindítója volt, csak a tempót és a módszert vitatta.",
+    "Azt írni, hogy a jobbágyfelszabadítás a reformkorban megvalósult – csak az önkéntes örökváltság lehetősége; a felszabadítás 1848-ban történt.",
+    "Az érdekegyesítést és a közteherviselést összekeverni – az érdekegyesítés átfogó program, a közteherviselés az egyik eleme.",
+    "A reformkori országgyűlést Pesten elhelyezni – Pozsonyban ülésezett.",
+    "A Konzervatív Pártot Dessewffy Aurélhoz kötni – az 1846-os pártot Dessewffy Emil vezette; Aurél 1842-ben meghalt.",
+    "Kossuthot és Széchenyit eltérő célú politikusoknak tekinteni – a polgári átalakulás célja közös volt."
+   ],
+   "forrasok": [
+    "lecke: ujkor-reformkor (forrásai: hu.wikipedia Reformkor; K2612 ut 15. feladat; K2413 ut 7. feladat; en.wikipedia Conservative Party (Hungary))",
+    "kovetelmeny 4.3",
+    "A lecke szerint ellenőrizetlen (nem vettük át): Pest–Vác vasút 1846, Wesselényi pere 1834, Batthyány/Eötvös/Petőfi életévei."
+   ]
+  }
+ ],
+ "forrasok": [
+  "kovetelmeny_2024.pdf – C) Vizsgaleírás, középszintű szóbeli vizsga (tételsor szabályai, tématerületek, arányok, értékelés)",
+  "tematika.json – leckék, lexika (kerettanterv), szobeli_temateruletek",
+  "src/data/leckek-*.json – a kapcsolódó leckék ellenőrzött évszámai, személyei, fogalmai",
+  "hu.wikipedia.org/wiki/Reformkor – 1825, 1832–1836, Pesti Hírlap 1841, Védegylet 1844 (keresztellenőrzés)",
+  "en.wikipedia.org/wiki/Battle_of_Mohi – 1241. április 11. (keresztellenőrzés)",
+  "en.wikipedia.org/wiki/Stephen_I_of_Hungary – koronázás 1000. december 25. vagy 1001. január 1. (keresztellenőrzés)",
+  "en.wikipedia.org/wiki/Little_War_in_Hungary – 1532, 1552, 1566, 1568 (keresztellenőrzés)"
+ ],
+ "ellenorizetlen": [
+  "sz14: az Alaptörvényt 2026-ban jelentősen módosították (a lecke jelzése szerint); az intézményi adatokat (199 képviselő, választási rendszer, köztársasági elnök választása) a vizsga előtt a hatályos szöveggel érdemes összevetni.",
+  "sz15: a „kettős adóztatás” fogalmát a forrás lecke tankönyvi alaptudásként, külön webes ellenőrzés nélkül közli.",
+  "A forrástípusok és a kiegészítő kérdések mintajellegűek (nem hivatalos tételekből származnak); konkrét forrásszöveget, számadatot a vázlatok nem idéznek."
+ ]
+}

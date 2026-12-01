@@ -1,0 +1,42 @@
+{
+  "lecke": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Az angol alkotmányos monarchia működése a 18. században",
+      "lepes": 1,
+      "magyarazat": "A Jognyilatkozat (1689) után a kormányt nem a király, hanem a parlament ellenőrizte. Kövesd a nyilakat: ki kit nevez ki, ki kinek felel, ki kit választ.",
+      "kerdes": "Miért csak akkor működött a rendszer, ha a király a parlamenti többség vezetőjét nevezte ki miniszterelnöknek?",
+      "forras": "OH-TOR10TB, 73. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Király", "leiras": "„uralkodik, de nem kormányoz”"}]},
+        {"elemek": [{"nev": "Kormány és miniszterelnök", "leiras": "a végrehajtó hatalom; a parlamenti többséget szerző párt adja"}]},
+        {"elemek": [{"nev": "Parlament", "leiras": "törvényhozás; két párt versengett benne: a toryk és a whigek", "kiemel": true}]},
+        {"elemek": [{"nev": "Választópolgárok", "leiras": "vagyoni és műveltségi cenzus miatt a népességnek csak néhány százaléka"}]}
+      ],
+      "kotok": [
+        {"felirat": "kinevezi a miniszterelnököt", "irany": "le"},
+        {"felirat": "felelős a parlamentnek – a parlament ellenőrzi", "irany": "mindket"},
+        {"felirat": "képviselőket választanak", "irany": "fel"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Három államelmélet: Locke, Montesquieu, Rousseau",
+      "lepes": 2,
+      "magyarazat": "Mindhárom gondolkodó a nép jogaiból vezette le az állam hatalmát, de másképp képzelték el, hogyan ellenőrizze a nép a hatalmat.",
+      "kerdes": "Melyik elképzelés valósult meg az amerikai alkotmányban, és miért?",
+      "forras": "OH-TOR10TB, 80. és 84–86. o. (PDF-oldal)",
+      "oszlopok": ["Locke", "Montesquieu", "Rousseau"],
+      "sorok": [
+        {"szempont": "Alapgondolat", "ertekek": ["társadalmi szerződés; természetes jogok: élet, szabadság, tulajdon", "hatalmi ágak megosztása (A törvények szelleméről, 1748)", "népfelség, amely közvetlenül érvényesül"]},
+        {"szempont": "Ideális állam", "ertekek": ["alkotmányos monarchia", "alkotmányos királyság", "közvetlen demokrácia kisebb közösségekben"]},
+        {"szempont": "Képviselet", "ertekek": ["a polgárok ellenőrizzék a hatalmat", "választott képviselők, cenzusos választójog", "elveti a képviseleti rendszert"]},
+        {"szempont": "Hatalmi ágak", "ertekek": ["ne ugyanazok hozzák és hajtsák végre a törvényt", "törvényhozó, végrehajtó, bírói – függetlenek, ellenőrzik egymást", "nem kell szétválasztani, a nép maga ellenőriz"]},
+        {"szempont": "Ha a hatalom visszaél", "ertekek": ["a nép elmozdíthatja a zsarnokot", "a hatalmi ágak kölcsönösen megakadályozzák", "a többség akaratának az egyén is alárendelődik"]}
+      ]
+    }
+  ]
+}

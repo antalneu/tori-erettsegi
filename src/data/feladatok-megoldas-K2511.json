@@ -1,0 +1,865 @@
+[
+ {
+  "id": "K2511-01",
+  "cim": "Görög és római templomépítészet (képelemzés)",
+  "temakor": "t1",
+  "lecke": "okor-gorog-romai-epiteszet",
+  "altema": "1.2",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "B) – a római Pantheon: az oszlopos, oromzatos előcsarnok görög mintát követ, a belső teret viszont római újításként kupola fedi.",
+    "pont": 1,
+    "miert_nem": "Az A) tiszta görög templom, kupola nélkül, a C) pedig bazilika, nem görög mintájú előcsarnokkal; csak a Pantheon (B) mutat görög homlokzatot római kupolával."
+   },
+   {
+    "jel": "b)",
+    "valasz": "C) – a Santa Sabina: bazilika típusú templom (a piaci-bírósági csarnokok mintájára), a bejárattal szemközti végén félköríves szentély (apszis).",
+    "pont": 1,
+    "miert_nem": "Sem az A) (görög templom), sem a B) (kerek, kupolás Pantheon) nem bazilika; félköríves szentély csak a C) Santa Sabinán van."
+   },
+   {
+    "jel": "c)",
+    "valasz": "1. és 3. – a tágas belső tér, amely sok hívőt be tud fogadni, valamint a boltív használata (elemenként 1 pont).",
+    "pont": 2,
+    "miert_nem": "A 2. a lépcsős talapzat és a 4. az oszlopsor görög örökség, az 5. támpillér pedig gótikus; római újítás a tágas belső tér és a boltív."
+   }
+  ],
+  "tipp": "A c) részben a lépcsős talapzat és az oszlopsor görög örökség, a támpillér pedig gótikus jellemző – ezeket gyakran tévesen jelölik római újításnak."
+ },
+ {
+  "id": "K2511-02",
+  "cim": "Az iszlám vallás: Korán-részlet és mecset (forráselemzés)",
+  "temakor": "t2",
+  "lecke": "kozepkor-iszlam-arab-hoditas",
+  "altema": "2.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Mohamed próféta.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Mekka (a Szent Mecset, vagyis a Kába városa).",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Jeruzsálem – a zsidó hagyomány szent városa volt az ima első iránya.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "C) – díszes, patkóíves imafülke emberalakok nélkül; az A) és a B) képen szentek és a feszület keresztény templomra utal.",
+    "pont": 1,
+    "miert_nem": "Az A) mozaikján Mária a gyermek Jézussal és királyok látszanak, a B) oltárán feszület van: mindkettő keresztény templom; csak a C) imafülke (mihrab) iszlám."
+   }
+  ],
+  "tipp": "Sokan felcserélik az ima régi és új irányát (Jeruzsálem → Mekka); figyeld a forrásban a »fordítsd orcádat« utasítást."
+ },
+ {
+  "id": "K2511-03",
+  "cim": "Hunyadi Mátyás háborúi (térkép és elbeszélő források)",
+  "temakor": "t2",
+  "lecke": "kozepkor-hunyadiak-torokellenes-harcok",
+  "altema": "2.6",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "4. – az erdélyi csatahely (kenyérmezei csata), ahol Kinizsi Pál hátba támadta az Erdélybe betört sereget.",
+    "pont": 1,
+    "miert_nem": "A 3. szintén Erdélyben van, de Báthory és Kinizsi csatája a Szászváros melletti Kenyérmezőn (4.) zajlott."
+   },
+   {
+    "jel": "b)",
+    "valasz": "1. – Bécs: dunai város, a császár városa, amely ostrom és éhezés után megnyitotta kapuit Mátyás előtt.",
+    "pont": 1,
+    "miert_nem": "Az 5. és a 6. nem város, hanem a meghódított területek; a leírás a Duna-parti császári városról, Bécsről szól (1.)."
+   },
+   {
+    "jel": "c)",
+    "valasz": "5. – Csehország: a pápa Podjebrád György »eretnek« (huszita) király ellen buzdította háborúra Mátyást.",
+    "pont": 1,
+    "miert_nem": "A 6. a császár elleni háborúban szerzett osztrák terület, nem Podjebrád országa; a cseh király elleni háború területe az 5."
+   },
+   {
+    "jel": "d)",
+    "valasz": "A törökök (oszmánok, az Oszmán Birodalom serege).",
+    "pont": 1
+   }
+  ],
+  "tipp": "A térképen három sorszám kimarad: ne a Mátyás által meghódított területek (6.) vagy más csatahelyek felé vigyen el a figyelmetlen olvasás – a forrás kulcsszavaira (Erdély, Duna, császár, eretnek) támaszkodj."
+ },
+ {
+  "id": "K2511-04",
+  "cim": "A korai kapitalizmus: részvénytársaság és bekerítés (forráselemzés)",
+  "temakor": "t3",
+  "lecke": "koraujkor-felfedezesek-korai-kapitalizmus",
+  "altema": "3.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "4. – részvényt vásároltak, vagyis tőkével beszálltak a társaság vállalkozásába.",
+    "pont": 1,
+    "miert_nem": "Hajót, birtokot vagy luxuscikket nem vásároltak: a jegyzők pénzösszegeket jegyeztek a közös vállalkozásban, vagyis részvényt vettek."
+   },
+   {
+    "jel": "b)",
+    "valasz": "3. – a távolsági kereskedelem sok tőkét igényelt és kockázatos volt, ezért osztották meg több befektető között.",
+    "pont": 1,
+    "miert_nem": "Nem az volt a cél, hogy minden kereskedő megéljen (1.), és nem a fegyveresek száma (2.); a távolsági kereskedelem a nagy tőke és a kockázat miatt vált közös vállalkozássá."
+   },
+   {
+    "jel": "c)",
+    "valasz": "4. – a parasztokat: a szántók legelővé alakítása (bekerítés) őket fosztotta meg földjüktől.",
+    "pont": 1,
+    "miert_nem": "A bekerítés nem az iparosokat vagy kereskedőket, nem is a földbirtokosokat sértette: a szántóföldekről a paraszt bérlők, munkások szorultak ki."
+   },
+   {
+    "jel": "d)",
+    "valasz": "1. – mindkét forrás vállalkozóit a haszonszerzés vezérelte.",
+    "pont": 1,
+    "miert_nem": "Az Újvilág nemesfémjéről és a verseny korlátozásáról egyik forrás sem szól; a közös vonás a haszonszerzés."
+   }
+  ],
+  "tipp": "Az a) kérdésnél sokan a hajót jelölik – de a jegyzők pénzt adtak a közös vállalkozásba, cserébe részesedést (részvényt) kaptak."
+ },
+ {
+  "id": "K2511-05",
+  "cim": "Katolikus megújulás: a nagyszombati egyetem alapítása (forrás és címerek)",
+  "temakor": "t3",
+  "lecke": "koraujkor-reformacio-katolikus-megujulas",
+  "altema": "3.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Pázmány Péter (bíboros, esztergomi érsek).",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Esztergom (az esztergomi főegyházmegye).",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Nagyszombat (a jezsuiták nagyszombati kollégiuma).",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "1635 – az évszám az ELTE címerén olvasható.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Az a) részben a keresztnév is kell; a d) részben a címerek közül azt kell megtalálni, amelyik a nagyszombati egyetem jogutódjáé (ELTE)."
+ },
+ {
+  "id": "K2511-06",
+  "cim": "Az angol ipar fejlődésének tényezői Szemere Bertalan szerint (forráselemzés)",
+  "temakor": "t4",
+  "lecke": "ujkor-ipari-forradalom",
+  "altema": "4.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "–",
+    "valasz": "1., 2., 5., 7. – egyéni érdekeltség (a munka gyümölcse a dolgozóé), polgári tulajdon (biztos, szabadon adható-vehető birtok), szabad verseny (nincs monopólium, az állam nem avatkozik be) és olcsó energiaforrás (kimeríthetetlen kőszénbányák). Elemenként 1 pont.",
+    "pont": 4,
+    "miert_nem": "A forrás nem említ alkotmányos monarchiát, konzervativizmust, győztes háborúkat, találmányokat vagy vasutat; csak a jogi biztonságot, a szabad versenyt, az oktatást és a nyersanyagot, szenet."
+   }
+  ],
+  "tipp": "Csak a forrásban ténylegesen megjelenő tényezőt jelöld: a találmányok és a vasút fontosak voltak, de Szemere szövegében nem szerepelnek."
+ },
+ {
+  "id": "K2511-07",
+  "cim": "A zsidó emancipáció lépései a törvényekben (forráselemzés, táblázatos válasz)",
+  "temakor": "t4",
+  "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "altema": "4.9",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Egyik évszám sem – az 1868-as törvény kifejezetten kimondja, hogy senkit sem lehet más felekezet ünnepeinek megtartására kötelezni, kötelező szünnap csak a vasárnap.",
+    "pont": 1,
+    "miert_nem": "Az 1895-ös törvény kiterjesztette az 1868-as rendelkezéseket a zsidókra, de az 1868-as törvény kimondja, hogy senkit nem lehet más felekezet ünnepére kötelezni; kötelező szünnap csak a vasárnap."
+   },
+   {
+    "jel": "b)",
+    "valasz": "1895 – a tábori lelkész a bevett vallásoknak járt, a zsidó vallás pedig csak 1895-ben lett bevett.",
+    "pont": 1,
+    "miert_nem": "1848-ban a lelkészekről szóló rendelkezés csak a bevett vallásokra vonatkozott, a zsidó vallás pedig csak 1895-ben vált bevetté."
+   },
+   {
+    "jel": "c)",
+    "valasz": "1867 – ekkor kapták meg a zsidók a teljes polgári és politikai jogegyenlőséget (így a választójogot is).",
+    "pont": 1,
+    "miert_nem": "1848-ban csak a vallásfelekezetek egyenlősége szerepel; a polgári és politikai jogok teljes köre az 1867-es törvénnyel nyílt meg a zsidók előtt."
+   },
+   {
+    "jel": "d)",
+    "valasz": "1895 – a bevett vallások iskoláit támogatta az állam, ez a zsidó hitközségekre a recepcióval terjedt ki.",
+    "pont": 1,
+    "miert_nem": "1867-ben polgári és politikai jogot kaptak a zsidók, de az állami költségvetésből való támogatás a bevett vallásokat illette, ezért csak 1895-től."
+   }
+  ],
+  "tipp": "Az 1848-as törvény csak a bevett felekezetekre vonatkozott, ezért a zsidókra nem: sokan itt tévesen 1848-at írnak."
+ },
+ {
+  "id": "K2511-08",
+  "cim": "Hadijog és háborús bűnök a második világháborúban (képek, térkép és szerződésszöveg)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-masodik-vilaghaboru",
+  "altema": "5.7",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "D) – Drezda szőnyegbombázása a védtelen városok és lakott helyek támadásának tilalmát sértette.",
+    "pont": 1,
+    "miert_nem": "Drezda lakott város bombázása a D) cikket sérti; az A) a semlegesekre, a B) a hadüzenetre, a C) a hadifoglyokra vonatkozik."
+   },
+   {
+    "jel": "b)",
+    "valasz": "B) – Pearl Harbort Japán hadüzenet nélkül támadta meg.",
+    "pont": 1,
+    "miert_nem": "Pearl Harbor ellen Japán hadüzenet nélkül támadt (B); a nem védett városok tilalma (D) és a hadifoglyok védelme (C) nem erről szól."
+   },
+   {
+    "jel": "c)",
+    "valasz": "C) – a katyńi vérengzés: a fogságba esett lengyel tiszteket kivégezték, holott a hadifoglyokkal emberségesen kellett volna bánni.",
+    "pont": 1,
+    "miert_nem": "A fogságba esett lengyel katonák kivégzése a hadifoglyokkal való emberséges bánásmód megszegése (C), nem a hadüzenet vagy a bombázás tilalma."
+   },
+   {
+    "jel": "d)",
+    "valasz": "B) – a semleges Hollandia, Belgium és Luxemburg lerohanása is előzetes hadüzenet nélkül történt.",
+    "pont": 1,
+    "miert_nem": "1940-ben Nyugaton semleges országokat támadtak meg hadüzenet nélkül (B); az A) cikk a semlegesek fegyverszállítási jogáról szól, nem a megtámadásukról."
+   }
+  ],
+  "tipp": "Egy betűjel (B) két helyre is kerül, és az A) (a semlegesek kötelezettségei) kimarad – sokan kényszeresen minden betűt felhasználnak."
+ },
+ {
+  "id": "K2511-09",
+  "cim": "Propagandaplakát a Tanácsköztársaság idejéből (képelemzés)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-forradalmak-1918-1920",
+  "altema": "5.2",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "A munkásság és a parasztság (bármilyen sorrendben, elemenként 1 pont). A »kulák« nem fogadható el.",
+    "pont": 2
+   },
+   {
+    "jel": "b)",
+    "valasz": "3. – a plakát az élelmet visszatartó parasztot teszi felelőssé a városi nyomorért, vagyis bűnbakot állít.",
+    "pont": 1,
+    "miert_nem": "Az 1. és a 2. nem illik: a plakát nem együttműködést hirdet, és nem az osztályharc győzelmét; a parasztot teszi bűnbakká a városi hiányért."
+   },
+   {
+    "jel": "c)",
+    "valasz": "2. – a beszolgáltatási kötelezettséget akarták elfogadtatni.",
+    "pont": 1,
+    "miert_nem": "Az államosítás és a hadsereg ellátása nem a parasztokra vonatkozó propaganda célja; a plakát a termény beszolgáltatásának kötelezettségét akarta elfogadtatni."
+   }
+  ],
+  "tipp": "A plakát nem az együttműködést hirdeti: a dolgozó városiak vádlón fordulnak a jól táplált parasztpár felé – ezt sokan félreolvassák."
+ },
+ {
+  "id": "K2511-10",
+  "cim": "A hidegháború kezdete egy 1947-es karikatúrán (képelemzés)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "altema": "6.1",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Sztálin.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Bármely érv, pl.: a nyugati oldal kocsija a szabadságot és kényelmet jelképezi (Görögország és Törökország oda száll be), a bal oldali alak udvarias, a szovjet vezető erőszakos. Önmagában az angol feliratokra hivatkozni nem elég.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "3. – a kétpólusú világ kialakulását.",
+    "pont": 1,
+    "miert_nem": "1947-ben nem az ENSZ megalakulása (1945) és nem a béketárgyalás (1946–47) a téma; a karikatúra két tömb közötti választást mutat, a kétpólusú világ kialakulását."
+   },
+   {
+    "jel": "d)",
+    "valasz": "Ausztria – négyhatalmi megszállás után semleges, demokratikus állam lett.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A b) részben ne a karikatúra nyelvére hivatkozz, hanem arra, hogyan ábrázolja a két oldalt (szabadság kontra kényszer)."
+ },
+ {
+  "id": "K2511-11",
+  "cim": "A Rákosi-korszak mezőgazdasági propagandája (komplex tesztfeladat)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-rakosi-diktatura",
+  "altema": "6.3",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "3. – kollektivizálás (a tsz-csoport jobb eredményét állítja szembe az egyéni gazdáéval).",
+    "pont": 1,
+    "miert_nem": "Nem az államosításról és nem a beszolgáltatásról szól: a példa a közösen művelt, tszcs-ben gazdálkodó földet állítja szembe az egyéni gazdával, vagyis a kollektivizálást dicséri."
+   },
+   {
+    "jel": "b)",
+    "valasz": "kulák",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "1. – a hivatalos válasz szerint a nagyüzemi gazdálkodás a hatékonyabb.",
+    "pont": 1,
+    "miert_nem": "A korabeli propaganda a nagyüzem hatékonyságát hangsúlyozta; az egyéni érdekeltség (2.) a magángazdálkodást, a terror (3.) a diktatúra valóságát jelentette, ezt nem mondhatták ki."
+   },
+   {
+    "jel": "d)",
+    "valasz": "1. – a traktorra hívó plakát a termelőszövetkezeti nagyüzemhez kapcsolódik.",
+    "pont": 1,
+    "miert_nem": "A 2. a Népfront választási plakátja, a 3. a borbeadásra buzdít (beszolgáltatás); a téesz nagyüzemhez a gépekkel dolgozó, traktoros (1.) plakát kapcsolódik."
+   },
+   {
+    "jel": "e)",
+    "valasz": "2. és 5. – felgyorsult a falusiak városba költözése, és az élelmiszerhiány miatt visszatért a jegyrendszer (elemenként 1 pont).",
+    "pont": 2,
+    "miert_nem": "A háztáji gazdálkodás engedélyezése és támogatása a Kádár-korszak agrárpolitikájának jellemzője, ezért az 1. itt nem fogadható el; a teljes tsz-be kényszerítés csak az 1960-as évek elején sikerült (3.), a mezőgazdaságban dolgozók aránya pedig csökkent (4.)."
+   }
+  ],
+  "tipp": "Az e) részben a háztáji engedélyezése és a teljes téeszesítés a Kádár-korszakra jellemző – ezeket gyakran tévesen a Rákosi-korszakhoz kötik."
+ },
+ {
+  "id": "K2511-12",
+  "cim": "A nemzetiségek jogai a mai Magyarországon (ábra és jogszabályok)",
+  "temakor": "t7",
+  "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "altema": "7.3",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "11. – nemzetiségi önkormányzatok.",
+    "pont": 1,
+    "miert_nem": "A választott nemzetiségi önkormányzat a képviselet része (11.); az 5. csak intézménylétrehozás, a 10. pedig az országgyűlési képviselet."
+   },
+   {
+    "jel": "b)",
+    "valasz": "7. – a diszkrimináció elutasítása.",
+    "pont": 1,
+    "miert_nem": "A kirekesztés és az üldözés tilalma a védelemhez tartozik: a diszkrimináció elutasítása (7.), nem az egyéni vagy a közösségi jog."
+   },
+   {
+    "jel": "c)",
+    "valasz": "10. – nemzetiségi képviselő vagy szószóló az Országgyűlésben (a nemzetiségi listára külön szavazólap).",
+    "pont": 1,
+    "miert_nem": "A nemzetiségi listára külön szavazólap az országgyűlési képviselet (10.); a 11. a helyi önkormányzatok, nem a parlament."
+   },
+   {
+    "jel": "d)",
+    "valasz": "A romák (cigányok) és a németek (svábok), bármilyen sorrendben, elemenként 0,5 pont.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A b) idézet a kirekesztés és üldözés tilalmáról szól, ezért a diszkrimináció elutasítása (7.) a jó válasz, nem az erőszakos asszimiláció (8.)."
+ },
+ {
+  "id": "K2511-13",
+  "cim": "A liberalizmus politikai és gazdasági céljai (rövid kifejtős)",
+  "temakor": "t4",
+  "lecke": "ujkor-uj-eszmek",
+  "altema": "4.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Bevezetés: a liberalizmus a felvilágosodás és a francia forradalom után, a 19. század első felében terjedt el Európában és Amerikában.",
+    "Politikai célok: alkotmányosság, népfelség, törvény előtti egyenlőség, hatalmi ágak szétválasztása, szabadságjogok, népképviselet és bővülő választójog; szemben az abszolutizmussal és a rendi kiváltságokkal.",
+    "Gazdasági célok: szabad verseny és szabad vállalkozás, a magántulajdon védelme, minimális állami beavatkozás; a céhek, monopóliumok, jobbágyság és kötött nemesi birtok felszámolása.",
+    "Forrás (Mazzini): közös név, nyelv, hit, hagyomány és természetes határok – mégis hét államra szakadt az olasz nép, nincs közös piac és alkotmány.",
+    "Közös cél: a liberalizmus és a nacionalizmus egyaránt a polgári nemzetállam (egységes piac, közös alkotmány) megteremtését akarta.",
+    "Fogalmak: liberalizmus, alkotmány, nemzetállam, szabad verseny, jogegyenlőség, népfelség."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "A liberalizmus politikai és gazdasági céljainak bemutatása, a forrásból a nacionalizmussal közös cél feltárása.",
+      "A pont az F és E szempontokon elért eredménytől függ: ha ezek legalább felét megszerzed, 2 pont jár; ha ezekre 0 pontot kapsz, az egész feladat 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időben: a felvilágosodás / francia forradalom utáni, 19. század eleji kialakulás.",
+      "Térben: elterjedése az európai és amerikai államokban."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. liberalizmus, alkotmány / nemzetállam / polgári nemzet, szabad verseny / kapitalizmus, jogegyenlőség / hatalmi ágak megosztása / népfelség.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, logikusan felépített mondatok, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával (vázlatpontokra nem jár pont)."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F)",
+     "pont": 3,
+     "elemek": [
+      "Rögzíts egy összekötő kapcsot vagy célt Mazzini szövegéből (közös nyelv, terület, kultúra, történelem, ill. közös alkotmány, piac).",
+      "Megállapítás: a liberalizmus és a nacionalizmus közös célja a polgári nemzetállam létrehozása."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Tény: a fő politikai cél az alkotmányosság, népfelség, jogegyenlőség.",
+      "Megállapítás, pl.: bővülő választójog, népképviselet, hatalmi ágak szétválasztása, szabadságjogok biztosítása, szembenállás az abszolutizmussal, a kiváltságok eltörlése."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Tény: a fő gazdasági cél a szabad versenyes, kapitalista gazdaság.",
+      "Megállapítás, pl.: a vállalkozás és munkavállalás szabadsága, kis állami szerep, a céhek, monopóliumok, jobbágyság, kötött nemesi földbirtok megszüntetése.",
+      "Minden F/E elemnél 1 pont jár a tény rögzítéséért és 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés); ugyanazt a gondolatot csak egy szempontnál pontozzák."
+     ]
+    }
+   ]
+  },
+  "tipp": "Gyakori hiba, hogy a válasz csak a politikai célokat sorolja, a gazdasági célokra és a nacionalizmussal közös nemzetállam-célra nem tér ki – így két tartalmi elem is elveszhet."
+ },
+ {
+  "id": "K2511-14",
+  "cim": "Európa népességének változása 1960 után (rövid kifejtős, táblázat)",
+  "temakor": "t7",
+  "lecke": "jelenkor-nepesseg-nepmozgasok",
+  "altema": "7.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Idő és tér: a 20. század második fele és a 21. század eleje; Európa mint a fejlett világ része.",
+    "Táblázat: Európa népessége 1960 és 2020 között 606-ról 750 millióra nőtt, de a 20 évenkénti növekedés üteme 15%-ról 3%-ra esett; a világ népessége közben több mint kétszeresére nőtt.",
+    "Következtetés: Európa aránya a világ népességében csökken; a népességrobbanás itt korábban (a 19. században) lezajlott, a népesség hamarosan fogyhat.",
+    "Okok: alacsony és csökkenő születésszám (a nők munkavállalása, később kötött és ritkább házasságok), közben nő a várható élettartam (orvostudomány, egészségügy, jobb ellátás).",
+    "Következmények: elöregedő társadalom, csökkenő aktív keresői arány, munkaerőhiány.",
+    "Bevándorlás: főleg Ázsiából és Afrikából, Nyugat-Európába; összefügg a gyarmatbirodalmak felbomlásával és a munkaerőhiánnyal, hozzájárul a népesség növekedéséhez, de feszültségeket is okoz.",
+    "Fogalmak: népességnövekedés / -fogyás, migráció, születési és halálozási arány, öregedő társadalom."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Európa népességváltozásának bemutatása 1945 után, okokkal és következményekkel.",
+      "A pont az F és E szempontokon elért eredménytől függ: ha ezek legalább felét megszerzed, 2 pont jár; ha ezekre 0 pontot kapsz, az egész feladat 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időben: a 20. század második fele és a 21. század eleje.",
+      "Térben egy elem, pl. Európa a fejlett világ demográfiai mintáját követi; a bevándorlók Ázsiából, Afrikából érkeznek; főleg Nyugat-Európába."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. népesség, népességnövekedés / népességfogyás, migráció / bevándorlás, születés / halálozás / öregedő társadalom.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, logikusan felépített mondatok, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával (vázlatpontokra nem jár pont)."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F)",
+     "pont": 3,
+     "elemek": [
+      "Tény a táblázatból (pl. lassuló növekedés; Európa lassabban nőtt, mint a világ).",
+      "Megállapítás, pl.: Európa részaránya csökken; a népességrobbanás itt korábban zajlott; várható a fogyás; az egyenetlen változás népmozgást ösztönöz; a bevándorlás is növeli a népességet."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Tény a születésekről (alacsony, csökkenő termékenység) VAGY a várható élettartamról (magas, növekvő).",
+      "Megállapítás, pl.: a nők helyzetének változása, kevesebb és későbbi házasság; elöregedés, csökkenő aktív keresői arány; a csecsemőhalandóság visszaszorulása, orvostudomány, jobb ellátás."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Tény: jelentős az Európába irányuló bevándorlás.",
+      "Megállapítás, pl.: a gyarmati rendszer felbomlásával indult; a fejlődés és az elöregedés munkaerőhiányt okozott; feszültségeket szül; hozzájárul a népesség növekedéséhez.",
+      "Minden F/E elemnél 1 pont jár a tény rögzítéséért és 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés); ugyanazt a gondolatot csak egy szempontnál pontozzák."
+     ]
+    }
+   ]
+  },
+  "tipp": "Sokan csak leírják a táblázat számait; pont a számokból levont következtetésért (pl. Európa súlyának csökkenése) és az okok, következmények feltárásáért jár."
+ },
+ {
+  "id": "K2511-15",
+  "cim": "A Rákóczi-szabadságharc: a kuruc állam és bukása (hosszú kifejtős)",
+  "temakor": "t3",
+  "lecke": "koraujkor-rakoczi-ujranepesules",
+  "altema": "3.5",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   11,
+   12
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Keret: a szabadságharc 1703–1711 között zajlott; kiindulópontja Északkelet-Magyarország (Kárpátalja, Hegyalja).",
+    "Kezdet és társadalmi feszültség (1. forrás): a parasztfelkelés megrémítette a nemességet, a nemesek egyszerre tartottak a néptől és a császáriaktól; Rákóczi feladata a társadalmi összefogás és a fegyelmezett hadsereg megteremtése volt.",
+    "Kezdeti sikerek: kuruc győzelmek, a nemesség jelentős része csatlakozott, XIV. Lajos francia támogatása (pénz, tanácsadók), saját pénzverés; Rákóczit erdélyi fejedelemmé is választották.",
+    "A kuruc állam kiépítése (2. forrás): a szécsényi országgyűlésen (1705) rendi konföderáció jött létre, Rákóczi vezérlő fejedelem lett, mellette szenátus működött; a hatalmon a rendekkel osztozott, ekkor még nem a teljes elszakadás volt a cél.",
+    "Nehézségek (3. forrás): az ónodi országgyűlés (1707) a nemességre is kiterjedő adót szavazott meg, ami sértette a kiváltságokat; a hadsereg finanszírozása mégis akadozott, a jobbágyok nem bírták egyszerre a harcot és az adót.",
+    "Ónod: a Habsburgok (I. József) trónfosztása – célja a kiegyezés elzárása és külföldi szövetséges szerzése, de a függetlenséget nem ismerték el, sokan elfordultak Rákóczitól.",
+    "Bukás okai: elmaradt külföldi segítség, pénzhiány, a császári sereg fölénye, katonai vereségek (pl. Trencsén, 1708), a jobbágykatonák elszivárgása.",
+    "Lezárás: a szatmári béke (1711) kompromisszum – amnesztia, a rendi jogok megőrzése; Rákóczi nem fogadta el, száműzetésbe ment.",
+    "Fogalmak: kuruc, rendi konföderáció, vezérlő fejedelem, trónfosztás, amnesztia, országgyűlés, jobbágy, nemes."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "A kuruc állam kiépítési kísérletének, nehézségeinek és bukása okainak bemutatása, Rákóczi szerepével, a források felhasználásával.",
+      "A pont az F és E szempontokon elért eredménytől függ: ha ezek legalább felét megszerzed, 2 pont jár; ha ezekre 0 pontot kapsz, az egész feladat 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás időben (T1)",
+     "pont": 2,
+     "elemek": [
+      "A szabadságharc kezdete (1703) és vége (1711)."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben (T2)",
+     "pont": 2,
+     "elemek": [
+      "Két térbeli elem, pl. kiinduló terület (Északkelet-Magyarország, Kárpátalja, Hegyalja), az országgyűlések helyszínei (Szécsény, Ónod, Sárospatak), a béke helye (Szatmár)."
+     ]
+    },
+    {
+     "szempont": "Általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. országgyűlés, nemes, fejedelem, jobbágy.",
+      "Legalább hármat használj szakszerűen."
+     ]
+    },
+    {
+     "szempont": "Konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. kuruc, trónfosztás, rendek / rendi konföderáció, amnesztia.",
+      "Legalább hármat használj szakszerűen."
+     ]
+    },
+    {
+     "szempont": "Szövegalkotás (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, logikusan felépített mondatok, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F1)",
+     "pont": 3,
+     "elemek": [
+      "Tény az 1. forrásból (paraszt–nemes ellentét; a császáriakkal egyik réteg sem rokonszenvezett).",
+      "Megállapítás, pl.: a feszültség megmaradt; Rákóczinak sikerült összefogást teremtenie és fegyelmeznie a sereget; a Habsburg-ellenesség összekötötte a rétegeket."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F2)",
+     "pont": 3,
+     "elemek": [
+      "Tény a 2. forrásból (vezérlő fejedelemmé választás; szenátorok kinevezése).",
+      "Megállapítás, pl.: a rendek szövetsége (konföderáció) alakult meg, a hatalmon Rákóczi és a rendek osztoztak; még nem akartak elszakadni; a szenátus Rákóczit is ellenőrizte."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F3)",
+     "pont": 3,
+     "elemek": [
+      "Tény: a háború folytatására a nemességet is megadóztatták (3. forrás).",
+      "Megállapítás, pl.: a finanszírozás mégis ellehetetlenült; a nemesség egy része elfordult; sértette a kiváltságokat; erőszak az országgyűlésen; a jobbágyok nem bírták a terheket."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Tény Rákóczi vezető szerepéről (kezdeti győzelmek, erdélyi fejedelemség, a nemesség megnyerése, francia támogatás).",
+      "Megállapítás, pl.: a sikerek és a spanyol örökösödési háború békére hajlította a Habsburgokat; francia tanácsadók, saját pénzverés; széles társadalmi támogatás."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Tény: az ónodi országgyűlés kimondta a Habsburgok trónfosztását.",
+      "Megállapítás, pl.: a kiegyezés megakadályozása, külföldi szövetséges keresése; elfordulás Rákóczitól; a függetlenséget nem ismerték el."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Tény: a kurucok vereséget szenvedtek, békére kényszerültek.",
+      "Megállapítás, pl.: nem jött külföldi segítség; a jobbágyok elhagyták a sereget; pénzhiány; császári fölény; a szatmári béke elfogadható volt a nemességnek, amnesztiát kaptak; Rákóczi emigrált.",
+      "Minden F/E elemnél 1 pont jár a tény rögzítéséért és 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés); ugyanazt a gondolatot csak egy szempontnál pontozzák."
+     ]
+    },
+    {
+     "szempont": "Önálló ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli helyes ismeretekkel és megállapításokkal egészítsd ki és támaszd alá az elemzést."
+     ]
+    }
+   ]
+  },
+  "tipp": "Gyakori pontvesztés, hogy a felelet csak eseménytörténetet mesél; az államszervezés (konföderáció, szenátus, adózás) és a bukás okai kapják a pontok nagy részét."
+ },
+ {
+  "id": "K2511-16",
+  "cim": "A bethleni konszolidáció (hosszú kifejtős)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "altema": "5.5",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12,
+   13
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Keret: Bethlen István miniszterelnöksége 1921–1931; a háttér a világháborús vereség, a forradalmak és a trianoni területvesztés.",
+    "Konszolidáció fogalma: a politikai és gazdasági helyzet megszilárdítása; a régi elit részleges visszatérése, korlátozott parlamentarizmus.",
+    "Kormánypárt: az Egységes Párt (a kisgazdák és a keresztény párt egy részéből), stabil, konzervatív kormánypárt, amely a korszakban végig hatalmon maradt.",
+    "Választójog: szűkítés (iskolai végzettséghez kötés, a nőknél magasabb korhatár), vidéken nyílt szavazás – ez a kormánypárt győzelmét segítette; Klebelsberg az írástudatlanokkal érvelt (2. forrás).",
+    "Bethlen–Peyer-paktum (1. forrás): a szociáldemokraták legálisan működhettek, de a gyülekezést korlátozták (utcai tüntetés tilos), a vasutasok körében nem lehetett szakszervezet – az ellenzék megszelídítése.",
+    "Gazdaság: népszövetségi kölcsön (Népszövetség ellenőrizte a költségvetést), a Magyar Nemzeti Bank megalapítása, majd a pengő bevezetése (3. forrás, a felülbélyegzett korona) – megszűnt az infláció.",
+    "Szerkezetváltás: a könnyűipar (textil), a vegyipar, gyógyszer- és elektronikai ipar fellendülése, mivel az osztrák és cseh konkurencia megszűnt a határok miatt.",
+    "Értékelés: stabilitás és gazdasági növekedés, de korlátozott demokrácia.",
+    "Fogalmak: konszolidáció, nyílt szavazás, Egységes Párt, Magyar Nemzeti Bank, pengő, kölcsön, választójog."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "A Bethlen-kormány fő belpolitikai és gazdasági lépéseinek bemutatása, a konszolidáció fogalmával és jelentőségével.",
+      "A pont az F és E szempontokon elért eredménytől függ: ha ezek legalább felét megszerzed, 2 pont jár; ha ezekre 0 pontot kapsz, az egész feladat 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás időben (T1)",
+     "pont": 2,
+     "elemek": [
+      "Bethlen miniszterelnökségének kezdete (1921) és vége (1931)."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben (T2)",
+     "pont": 2,
+     "elemek": [
+      "Utalás a trianoni területvesztésre."
+     ]
+    },
+    {
+     "szempont": "Általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. kölcsön, ipar, választójog, kormány.",
+      "Legalább hármat használj szakszerűen."
+     ]
+    },
+    {
+     "szempont": "Konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. nyílt szavazás, Magyar Nemzeti Bank, pengő, konszolidáció.",
+      "Legalább hármat használj szakszerűen."
+     ]
+    },
+    {
+     "szempont": "Szövegalkotás (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, logikusan felépített mondatok, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F1)",
+     "pont": 3,
+     "elemek": [
+      "Tény a paktumból (korlátozott gyülekezés, tiltott utcai tüntetés, korlátozott szakszervezeti működés, nincs vasutas szakszervezet).",
+      "Megállapítás, pl.: a kormánypárt stabilizálta hatalmát, korlátozta az ellenzéket; korlátozott parlamentarizmus; a szociáldemokrata párt legálisan működhetett."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F2)",
+     "pont": 3,
+     "elemek": [
+      "Tény Klebelsberg szövegéből (titkos szavazáshoz olvasni kell tudni; visszaélés veszélye).",
+      "Megállapítás, pl.: vidéken (a nagyvárosokon kívül) nyílt szavazás volt, ami a kormánypártnak kedvezett."
+     ]
+    },
+    {
+     "szempont": "Forráshasználat (F3)",
+     "pont": 3,
+     "elemek": [
+      "Tény: a korona helyett bevezették a pengőt.",
+      "Megállapítás, pl.: megszűnt az infláció; előzménye a népszövetségi kölcsön és a jegybank alapítása."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "A konszolidáció fogalma (a politikai, gazdasági helyzet megszilárdítása).",
+      "Megállapítás, pl.: a régi elit részleges visszatérése; korlátozott parlamentáris rendszer; a vereség, a Monarchia felbomlása, a proletárdiktatúra és Trianon után következett."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Tény: Bethlen létrehozta az Egységes Pártot VAGY szűkítette a választójogot.",
+      "Megállapítás, pl.: a kisgazdákból és a keresztény párt egy részéből jött létre; végig ugyanaz az erő kormányzott; konzervatív, keresztény-nemzeti párt; iskolai cenzus, nők magasabb korhatára."
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Tény: népszövetségi kölcsönt vettek fel.",
+      "Megállapítás, pl.: gazdasági szerkezetváltás; könnyű-, textil-, vegy-, gyógyszeripar és elektronika fellendülése; megszűnt az osztrák és cseh konkurencia; a Népszövetség ellenőrizte a költségvetést.",
+      "Minden F/E elemnél 1 pont jár a tény rögzítéséért és 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés); ugyanazt a gondolatot csak egy szempontnál pontozzák."
+     ]
+    },
+    {
+     "szempont": "Önálló ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli helyes ismeretekkel és megállapításokkal egészítsd ki és támaszd alá az elemzést."
+     ]
+    }
+   ]
+  },
+  "tipp": "Sokan a konszolidáció fogalmát nem definiálják, és a pengőt a kölcsön és a jegybank nélkül említik – pedig az ok-okozati láncért jár a megállapítás pontja."
+ }
+]

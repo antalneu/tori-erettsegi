@@ -1,0 +1,37 @@
+{
+  "lecke": "vilaghaboruk-masodik-vilaghaboru",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "A második világháború öt szakasza",
+      "lepes": 1,
+      "magyarazat": "A háború első felében a tengelyhatalmak arattak gyors győzelmeket, 1942–1943 fordulópontjai után a szövetségesek kerültek fölénybe.",
+      "kerdes": "Miért 1941 a háború egyik legfontosabb éve?",
+      "forras": "OH-TOR11TB, 209–226. o. (PDF-oldal)",
+      "lepesek": [
+        {"ev": "1939–1940", "nev": "Villámháborúk", "leiras": "Lengyelország, majd Franciaország gyors legyőzése; Nagy-Britannia egyedül marad"},
+        {"ev": "1941", "nev": "A háború világméretűvé válik", "leiras": "június 22.: német támadás a Szovjetunió ellen; december 7.: Pearl Harbor, az USA hadba lép"},
+        {"ev": "1942–1943", "nev": "Fordulópontok", "leiras": "Midway, El-Alamein, Sztálingrád, Kurszk: a tengelyhatalmak elveszítik a kezdeményezést"},
+        {"ev": "1944", "nev": "Szövetséges előretörés", "leiras": "június 6.: partraszállás Normandiában, megnyílik a második front"},
+        {"ev": "1945", "nev": "A háború vége", "leiras": "május 8.: Németország megadja magát; Hirosima, Nagaszaki; szeptember 2.: Japán kapitulál"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Miben volt más a második világháború, mint az első?",
+      "lepes": 6,
+      "magyarazat": "A gépesített mozgóháború és a hadviselési szabályok felrúgása miatt a második világháborúban sokkal több civil halt meg.",
+      "kerdes": "Miért szenvedett a polgári lakosság többet a második világháborúban?",
+      "forras": "OH-TOR11TB, 256–261. o. (PDF-oldal)",
+      "oszlopok": ["Első világháború", "Második világháború"],
+      "sorok": [
+        {"szempont": "Hadviselés", "ertekek": ["főleg állóháború", "gépesített mozgóháború: harckocsik, repülőgépek"]},
+        {"szempont": "Hadviselési szabályok", "ertekek": ["jórészt betartották", "főleg a totális államok felrúgták; a hadifoglyok jogai sérültek"]},
+        {"szempont": "Polgári lakosság", "ertekek": ["nélkülözés, jegyrendszer", "nélkülözés mellett városok bombázása, megtorlások, népirtás"]},
+        {"szempont": "Megszállt országok", "ertekek": ["–", "fegyveres ellenállás, partizánháború és megtorlás (pl. Lidice)"]}
+      ]
+    }
+  ]
+}

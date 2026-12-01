@@ -1,0 +1,188 @@
+{
+ "lecke": "vilaghaboruk-trianon",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mikor írták alá a trianoni békediktátumot?",
+   "opciok": [
+    "1918. október 31.",
+    "1920. június 4.",
+    "1921. július 26.",
+    "1922"
+   ],
+   "helyes": 1,
+   "magyarazat": "1920. június 4-én írták alá Versailles-ban, a Nagy-Trianon-palotában. 1921. július 26-án lépett hatályba."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A vitatott határokról a békekonferencia mindenhol népszavazással döntött.",
+   "helyes": false,
+   "magyarazat": "Hamis. A határokat főleg stratégiai, gazdasági (pl. vasútvonalak) és politikai szempontok szerint húzták meg; népszavazás csak kivételesen volt (Sopron, 1921)."
+  },
+  {
+   "id": "q3",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "A Monarchia nemzetiségi alapon felbomlik",
+     "ev": "1918 ősze"
+    },
+    {
+     "t": "Apponyi Albert vezetésével meghallgatják a magyar küldöttséget",
+     "ev": "1920. január"
+    },
+    {
+     "t": "Aláírják a békeszerződést",
+     "ev": "1920. június 4."
+    },
+    {
+     "t": "Soproni népszavazás",
+     "ev": "1921. december"
+    }
+   ],
+   "magyarazat": "A sorrend: a Monarchia felbomlása (1918 ősze) → a magyar küldöttség meghallgatása (1920. január) → az aláírás (1920. június 4.) → a soproni népszavazás (1921. december)."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a személyeket a szerepükkel!",
+   "parok": [
+    [
+     "Apponyi Albert",
+     "a magyar béketárgyalási küldöttség vezetője"
+    ],
+    [
+     "Teleki Pál",
+     "a vörös térkép készítésének irányítója"
+    ],
+    [
+     "Georges Clemenceau",
+     "a párizsi békekonferencia elnöke"
+    ],
+    [
+     "Woodrow Wilson",
+     "a népek önrendelkezési jogát hirdette (14 pont)"
+    ]
+   ],
+   "magyarazat": "Apponyi vezette a küldöttséget; Teleki Pál irányította a vörös térkép elkészítését; Clemenceau elnökölt a békekonferencián; Wilson 14 pontja hirdette az önrendelkezést."
+  },
+  {
+   "id": "q5",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A Csehszlovákia, Románia és Jugoszlávia alkotta, Magyarországot körülzáró szövetség neve: ___.",
+   "opciok": [
+    "kisantant",
+    "antant",
+    "Népszövetség",
+    "Rongyos Gárda"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kisantant (1920–1921) a három utódállam szövetsége volt, francia támogatással. Ne keverd össze az antanttal, az első világháború győztes szövetségével!"
+  },
+  {
+   "id": "q6",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Melyik államhoz került 1920-ban Kárpátalja?",
+   "opciok": [
+    "Romániához",
+    "Csehszlovákiához",
+    "Ukrajnához",
+    "Ausztriához"
+   ],
+   "helyes": 1,
+   "magyarazat": "A Felvidékkel együtt Kárpátalja is Csehszlovákiához került. Ukrajnához csak jóval később tartozott, ezért 1920-ra ez anakronizmus."
+  },
+  {
+   "id": "q7",
+   "lepes": 2,
+   "tipus": "parosit",
+   "k": "Melyik terület hova került 1920-ban?",
+   "parok": [
+    [
+     "Erdély",
+     "Románia"
+    ],
+    [
+     "Délvidék",
+     "Szerb–Horvát–Szlovén Királyság"
+    ],
+    [
+     "Burgenland",
+     "Ausztria"
+    ],
+    [
+     "Felvidék",
+     "Csehszlovákia"
+    ]
+   ],
+   "magyarazat": "Erdély → Románia; Délvidék → Szerb–Horvát–Szlovén Királyság; Burgenland → Ausztria; Felvidék és Kárpátalja → Csehszlovákia."
+  },
+  {
+   "id": "q8",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A békeszerződés legfeljebb 35 000 fős hadsereget engedélyezett Magyarországnak.",
+   "helyes": true,
+   "magyarazat": "Igaz. A hadsereg létszámát 35 000 főben korlátozták, és az Osztrák–Magyar haditengerészet megszűnt."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A kisantant az antant egyik szervezete volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. A kisantant a háború után létrejött külön szövetség volt (Csehszlovákia, Románia, Jugoszlávia), amelyet Franciaország támogatott."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Nagyjából mekkora volt a trianoni határok közötti ország területe és lakossága?",
+   "opciok": [
+    "kb. 93 ezer km², kb. 8 millió lakos",
+    "kb. 150 ezer km², kb. 12 millió lakos",
+    "kb. 60 ezer km², kb. 5 millió lakos",
+    "kb. 120 ezer km², kb. 10 millió lakos"
+   ],
+   "helyes": 0,
+   "magyarazat": "A megmaradt ország kb. 93 ezer km² volt, kb. 8 millió lakossal, miközben több mint 3 millió magyar került a határokon túlra."
+  },
+  {
+   "id": "q11",
+   "lepes": 1,
+   "tipus": "valaszt",
+   "k": "Kik voltak a „vagonlakók”?",
+   "opciok": [
+    "a határon túlról menekült, vagonokban elszállásolt magyarok",
+    "a Rongyos Gárda tagjai",
+    "a kisantant katonái",
+    "a Nemzeti Hadsereg tisztjei"
+   ],
+   "helyes": 0,
+   "magyarazat": "A vagonlakók a Trianon után elcsatolt területekről érkezett menekültek voltak, akiknek a hatóságok nem tudtak lakást adni."
+  },
+  {
+   "id": "q12",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik állítás igaz Trianon gazdasági hatásaira?",
+   "opciok": [
+    "A vasúthálózat és a piaci kapcsolatok széttörtek, a szénbányászat és a nyersanyagellátás súlyos veszteséget szenvedett",
+    "Magyarország gazdasága megerősödött, mert megszűnt a Monarchia vámunió",
+    "Magyarország tengeri kikötőhöz jutott",
+    "Az ország nehézipari kapacitása megnőtt"
+   ],
+   "helyes": 0,
+   "magyarazat": "A határok átvágták a közlekedési hálózatot és a gazdasági kapcsolatokat; Magyarország tengerpart nélküli lett, a nyersanyagbázis nagy része elveszett."
+  }
+ ]
+}

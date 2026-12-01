@@ -1,0 +1,141 @@
+{
+ "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik város jött létre Buda, Pest és Óbuda egyesítésével?",
+   "opciok": [
+    "Budapest",
+    "Újpest",
+    "Pestbuda",
+    "Szentendre"
+   ],
+   "helyes": 0,
+   "magyarazat": "1873-ban egyesült a három város Budapest néven."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "A nemzetiségi törvény",
+     "ev": "1868"
+    },
+    {
+     "t": "Budapest egyesítése",
+     "ev": "1873"
+    },
+    {
+     "t": "A tiszaeszlári per",
+     "ev": "1883"
+    },
+    {
+     "t": "Lex Apponyi",
+     "ev": "1907"
+    }
+   ],
+   "magyarazat": "1868, 1873, 1883, 1907."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "dzsentri",
+     "elszegényedett köznemesség"
+    ],
+    [
+     "agrárproletár",
+     "földnélküli mezőgazdasági bérmunkás"
+    ],
+    [
+     "torlódó társadalom",
+     "az új polgári társadalom rátorlódik a régi agrárra"
+    ],
+    [
+     "védvám",
+     "a hazai termelést védő vám"
+    ]
+   ],
+   "magyarazat": "A fogalmak a dualizmus kori gazdaság és társadalom alapjai."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az állam a vasútépítők nyereségét ___ törvénnyel biztosította.",
+   "opciok": [
+    "kamatbiztosítási",
+    "nemzetiségi",
+    "népiskolai",
+    "honosítási"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kamatbiztosítási törvény vonzotta a tőkét a vasútépítésbe."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Mi jellemezte a dualizmus kori magyar gazdaságot?",
+   "opciok": [
+    "agrár-ipari ország, élelmiszeripar vezetésével",
+    "tisztán ipari ország",
+    "tisztán agrárország",
+    "állami tervgazdaság"
+   ],
+   "helyes": 0,
+   "magyarazat": "Magyarország agrár-ipari országgá vált; az élelmiszeripar (malomipar) volt a legfontosabb."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A Lex Apponyi (1907) a nemzetiségi iskolákban megerősítette a magyar nyelv kötelező oktatását.",
+   "helyes": true,
+   "magyarazat": "Igaz, a törvény a nemzetiségi iskolákban erősítette a magyar nyelv oktatását."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A dzsentri a nagybirtokos arisztokrácia része volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. A dzsentri az elszegényedett köznemesség volt, nem az arisztokrácia."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mit tartalmazott az 1868-as nemzetiségi törvény?",
+   "opciok": [
+    "egyéni nyelvhasználati jogokat, kollektív jogok nélkül",
+    "területi autonómiát",
+    "kollektív nemzetiségi jogokat",
+    "a magyar nyelv betiltását"
+   ],
+   "helyes": 0,
+   "magyarazat": "A törvény a magyar politikai nemzet elvén alapult: egyéni nyelvhasználatot adott, autonómiát és kollektív jogot nem."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi a memorandumper lényege?",
+   "opciok": [
+    "A Román Nemzeti Párt panasza miatti per, amelyet a magyar kormány nyert",
+    "A szlovákok pere Bécsben",
+    "A zsidók pere",
+    "A munkások pere"
+   ],
+   "helyes": 0,
+   "magyarazat": "A Román Nemzeti Párt memorandumát az uralkodó nem fogadta, a vezetőket pedig elítélték."
+  }
+ ]
+}

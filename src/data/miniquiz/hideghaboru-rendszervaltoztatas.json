@@ -1,0 +1,141 @@
+{
+ "lecke": "hideghaboru-rendszervaltoztatas",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "Antall József miniszterelnök lesz",
+     "ev": "1990"
+    },
+    {
+     "t": "A visegrádi együttműködés megalakulása",
+     "ev": "1991"
+    },
+    {
+     "t": "A Horn-kormány hivatalba lépése",
+     "ev": "1994"
+    },
+    {
+     "t": "A Bokros-csomag bejelentése",
+     "ev": "1995"
+    }
+   ],
+   "magyarazat": "1990 Antall, 1991 Visegrád, 1994 Horn-kormány, 1995 Bokros-csomag."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mikor kiáltották ki a Magyar Köztársaságot?",
+   "opciok": [
+    "1989. október 23.",
+    "1990. május 23.",
+    "1946. február 1.",
+    "1949. augusztus 20."
+   ],
+   "helyes": 0,
+   "magyarazat": "A harmadik köztársaságot 1989. október 23-án hirdették ki, nem 1990-ben. A másodikat 1946-ban."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "privatizáció",
+     "állami tulajdon magánkézbe adása"
+    ],
+    [
+     "kárpótlás",
+     "az elvett vagyonért adott kártalanítás"
+    ],
+    [
+     "infláció",
+     "az árak általános emelkedése"
+    ],
+    [
+     "Nemzeti Kerekasztal",
+     "az átmenetről tárgyaló ellenzéki és állampárti fórum"
+    ]
+   ],
+   "magyarazat": "A kárpótlás nem teljes kártérítés. A Nemzeti Kerekasztalon állapodtak meg a demokratikus átmenet alapjairól."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A rendszerváltás után a tervgazdaságot a ___ váltotta fel.",
+   "opciok": [
+    "piacgazdaság",
+    "kolhozrendszer",
+    "jegyrendszer",
+    "zsákmánygazdaság"
+   ],
+   "helyes": 0,
+   "magyarazat": "A tervgazdaság helyett piacgazdaság épült ki, magántulajdonnal és szabad árakkal."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Mi volt a Bokros-csomag lényege?",
+   "opciok": [
+    "Megszorító gazdasági intézkedések az államadósság csökkentésére",
+    "A kárpótlás kiterjesztése",
+    "A KGST újjáélesztése",
+    "A privatizáció leállítása"
+   ],
+   "helyes": 0,
+   "magyarazat": "A csomag a forint leértékelését, a kiadások és bérek visszafogását, tandíjat és gyorsabb privatizációt tartalmazott."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Ki követte Antall Józsefet a miniszterelnöki székben 1993-ban?",
+   "opciok": [
+    "Boross Péter",
+    "Horn Gyula",
+    "Göncz Árpád",
+    "Németh Miklós"
+   ],
+   "helyes": 0,
+   "magyarazat": "Antall halála után Boross Péter lett miniszterelnök; Horn Gyula csak 1994-ben követte. Göncz köztársasági elnök volt."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A rendszerváltás gazdasági következménye volt a munkanélküliség megjelenése.",
+   "helyes": true,
+   "magyarazat": "Igaz. A korábbi teljes foglalkoztatottság megszűnt, a munkanélküliség a privatizáció és a KGST-piacok elvesztése miatt nőtt."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A kárpótlás teljes kártérítést jelentett a diktatúra alatt elvett vagyonért.",
+   "helyes": false,
+   "magyarazat": "Hamis. Kárpótlási jegyeket adtak, részleges kártalanításként."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mikor jött létre a visegrádi együttműködés?",
+   "opciok": [
+    "1991. február 15.",
+    "1989. október 23.",
+    "1995. március 12.",
+    "2004. május 1."
+   ],
+   "helyes": 0,
+   "magyarazat": "Antall József, Václav Havel és Lech Wałęsa alapította Visegrádon 1991. február 15-én."
+  }
+ ]
+}

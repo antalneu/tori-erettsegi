@@ -1,0 +1,47 @@
+{
+  "lecke": "hideghaboru-rendszervaltoztatas",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "A tárgyalásos átmenet: a Nemzeti Kerekasztal (1989)",
+      "lepes": 1,
+      "magyarazat": "A hatalom és az ellenzék tárgyalóasztalnál egyezett meg az átmenet szabályairól, ezért volt a magyar rendszerváltoztatás békés.",
+      "kerdes": "Miért volt fontos, hogy az ellenzéki pártok egységesen, közösen tárgyaljanak?",
+      "forras": "OH-TOR12TB, 106–108. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [
+          {"nev": "MSZMP", "leiras": "az állampárt"},
+          {"nev": "Ellenzéki Kerekasztal (EKA)", "leiras": "pl. MDF, SZDSZ, Fidesz, FKgP, KDNP, SZDP", "kiemel": true},
+          {"nev": "Társadalmi szervezetek", "leiras": "a háromoldalú tárgyalások harmadik résztvevői"}
+        ]},
+        {"elemek": [
+          {"nev": "Sarkalatos törvények", "leiras": "az átmenet legfontosabb jogszabályai"},
+          {"nev": "Alkotmánymódosítás", "leiras": "1989. október 23.: megszűnik a népköztársaság, kikiáltják a köztársaságot"},
+          {"nev": "Szabad választás feltételei", "leiras": "többpártrendszer, választási szabályok, a pártok támogatása"}
+        ]},
+        {"elemek": [{"nev": "Első szabad választás (1990)", "leiras": "az MDF győz; Antall József MDF–FKgP–KDNP-kormánya"}]}
+      ],
+      "kotok": [
+        {"felirat": "megállapodnak (1989. szeptember)", "irany": "le"},
+        {"felirat": "ezek alapján", "irany": "le"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "adat",
+      "cim": "Állami és magánvállalatok részesedése a GDP-ből",
+      "lepes": 4,
+      "magyarazat": "A privatizáció egy évtized alatt megfordította az arányokat: a gazdaság nagy része magántulajdonba került. A privatizáció 1994 és 1998 között gyorsult fel.",
+      "kerdes": "Milyen előnyei és hátrányai voltak a gyors privatizációnak?",
+      "forras": "OH-TOR12TB, 120. o. (PDF-oldal)",
+      "egyseg": "%",
+      "adatok": [
+        {"nev": "Állami vállalatok, 1989", "ertek": 80},
+        {"nev": "Magánvállalatok, 1989", "ertek": 20},
+        {"nev": "Állami vállalatok, 1998", "ertek": 30},
+        {"nev": "Magánvállalatok, 1998", "ertek": 70}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "lecke": "ujkor-reformkor",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "Hogyan született a törvény a rendi országgyűlésen?",
+      "lepes": 1,
+      "magyarazat": "A pozsonyi országgyűlés kétkamarás volt, és minden törvényhez az uralkodó beleegyezése kellett. Kövesd végig, milyen hosszú és nehézkes volt az út – ezért haladtak lassan a reformok.",
+      "kerdes": "Miért volt a vármegyei követutasítás egyszerre a rendi ellenállás erőssége és a gyors döntés akadálya?",
+      "forras": "OH-TOR10TB, 142–143. o. (PDF-oldal)",
+      "lepesek": [
+        {"nev": "Vármegyegyűlés", "leiras": "a nemesség megvitatja a királyi előterjesztést, és követutasítást ad két követének"},
+        {"nev": "Kerületi ülés", "leiras": "a vármegyei követek a főméltóságok nélkül egyeztetik álláspontjukat"},
+        {"nev": "Alsótábla", "leiras": "megyei és városi követek vitája; az eredményt átiratban a felsőtáblára küldik"},
+        {"nev": "Felsőtábla", "leiras": "főpapok, főnemesek, főispánok; ha módosít, visszaküldi – ez többször ismétlődhet"},
+        {"nev": "Felirat az uralkodóhoz", "leiras": "a két tábla közös álláspontja a Magyar Kancellárián át jut el Bécsbe"},
+        {"nev": "Az uralkodó döntése", "leiras": "ha elutasítja vagy módosítja, a tárgyalás kezdődik elölről"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Széchenyi és Kossuth vitája",
+      "lepes": 4,
+      "magyarazat": "Széchenyi szerint a célokban nem volt különbség közöttük, csak az eszközökben. A liberális közvélemény a gyorsabb átalakítást, vagyis Kossuthot támogatta.",
+      "kerdes": "Miért félt Széchenyi attól, hogy Kossuth radikális politikája forradalomhoz vezet?",
+      "forras": "OH-TOR10TB, 155–156. o. (PDF-oldal)",
+      "oszlopok": ["Széchenyi István", "Kossuth Lajos"],
+      "sorok": [
+        {"szempont": "Ki vezesse a reformot?", "ertekek": ["az arisztokrácia", "a középbirtokos nemesség"]},
+        {"szempont": "Viszony Béccsel", "ertekek": ["óvatos, együttműködik a kormányzattal", "a reformokért a szembenállást is vállalja"]},
+        {"szempont": "Tempó", "ertekek": ["fokozatos, békés reform", "gyorsabb, radikálisabb átalakítás"]},
+        {"szempont": "Kereskedelem", "ertekek": ["szabadkereskedelem", "védővámok (Védegylet, 1844)"]},
+        {"szempont": "Vasút", "ertekek": ["Pest-Buda központú hálózat", "előbb a Vukovár–Fiume vonal, hogy a magyar áru a világpiacra jusson"]},
+        {"szempont": "Fő fórum a vitában", "ertekek": ["Kelet népe (1841)", "Pesti Hírlap"]}
+      ]
+    }
+  ]
+}

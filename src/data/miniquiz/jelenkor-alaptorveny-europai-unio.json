@@ -1,0 +1,145 @@
+{
+ "lecke": "jelenkor-alaptorveny-europai-unio",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az integrációs lépéseket!",
+   "elemek": [
+    {
+     "t": "Schuman-terv",
+     "ev": "1950"
+    },
+    {
+     "t": "Európai Szén- és Acélközösség",
+     "ev": "1951"
+    },
+    {
+     "t": "Római szerződés (EGK, Euratom)",
+     "ev": "1957"
+    },
+    {
+     "t": "Az Európai Unió megalakulása (maastrichti szerződés aláírása)",
+     "ev": "1992"
+    },
+    {
+     "t": "Az euró készpénzként forgalomba kerül",
+     "ev": "2002"
+    }
+   ],
+   "magyarazat": "1950 Schuman-terv → 1951 ESZAK → 1957 Róma → 1992 Maastricht → 2002 euró."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik szerződés hozta létre az Európai Unió mai formáját?",
+   "opciok": [
+    "A maastrichti szerződés",
+    "A római szerződés",
+    "A trianoni békeszerződés",
+    "A párizsi békeszerződés (1947)"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az EU a maastrichti szerződéssel alakult (aláírva 1992, hatályba lépett 1993. november 1-jén); 1957 az EGK és az Euratom éve."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd az intézményt a feladatával!",
+   "parok": [
+    [
+     "Európai Parlament",
+     "közvetlenül választott képviselők, jogalkotás és költségvetés"
+    ],
+    [
+     "Európai Bizottság",
+     "jogszabály-javaslat és végrehajtás"
+    ],
+    [
+     "Európai Tanács",
+     "az állam- és kormányfők csúcsfóruma"
+    ],
+    [
+     "Európai Unió Bírósága",
+     "az uniós jog értelmezése"
+    ]
+   ],
+   "magyarazat": "A Bizottság javaslatot tesz és végrehajt; a Tanács az állam- és kormányfők testülete; a Parlament jogalkotó és költségvetési hatáskörű."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A Schuman-terv 1950-ben a ___ és acélipar közös irányításáról szólt.",
+   "opciok": [
+    "szén",
+    "olaj",
+    "textil",
+    "gépipar"
+   ],
+   "helyes": 0,
+   "magyarazat": "A szén- és acélipar közös irányítása hozta létre az ESZAK-ot, az integráció első lépését."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Melyik a négy szabadság egyike?",
+   "opciok": [
+    "A tőke szabad áramlása",
+    "A büntetőjog közös gyakorlása",
+    "A védelmi kiadások egységesítése",
+    "A választójog kiterjesztése"
+   ],
+   "helyes": 0,
+   "magyarazat": "A négy szabadság: áruk, tőke, szolgáltatások, személyek (munkaerő) szabad áramlása."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik országok voltak az ESZAK hat alapítói közül?",
+   "opciok": [
+    "Franciaország, NSZK, Olaszország, Belgium, Hollandia, Luxemburg",
+    "Magyarország, Lengyelország, Csehszlovákia, NSZK, Franciaország, Olaszország",
+    "Nagy-Britannia, Franciaország, USA, NSZK, Olaszország, Spanyolország",
+    "Svédország, Norvégia, Dánia, Finnország, Írország, Ausztria"
+   ],
+   "helyes": 0,
+   "magyarazat": "A hat alapító: Franciaország, az NSZK, Olaszország és a Benelux-államok. Nagy-Britannia 1973-ban csatlakozott a közösséghez."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az Európa Tanács az Európai Unió intézménye.",
+   "helyes": false,
+   "magyarazat": "Hamis. Az Európa Tanács 1949-ben alakult, székhelye Strasbourg, és önálló szervezet, nem az EU része."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az Európai Unió 1957-ben alakult meg.",
+   "helyes": false,
+   "magyarazat": "Hamis. 1957-ben az EGK és az Euratom jött létre; az EU a maastrichti szerződéssel alakult meg."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mikor lépett hatályba a lisszaboni szerződés?",
+   "opciok": [
+    "2009. december 1.",
+    "1957. március 25.",
+    "1992. február 7.",
+    "2004. május 1."
+   ],
+   "helyes": 0,
+   "magyarazat": "2009. december 1-jén; 2004 a keleti bővítés éve."
+  }
+ ]
+}

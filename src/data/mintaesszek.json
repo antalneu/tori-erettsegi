@@ -1,0 +1,2515 @@
+[
+ {
+  "id": "me01",
+  "tipus": "rovid",
+  "tema": "Az athéni demokrácia működése Periklész korában",
+  "feladat": "Mutassa be a forrás és ismeretei segítségével az athéni demokrácia intézményeit és működését a Kr. e. 5. század közepén! Térjen ki arra is, kik nem rendelkeztek politikai jogokkal!",
+  "forrasok_leiras": "Egy egyszerűsített ábra az athéni államszervezetről (népgyűlés, ötszázak tanácsa, esküdtbíróság, sztratégoszok, sorsolás és választás jelölésével).",
+  "magyar": false,
+  "utan1849": false,
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "szegmensek": [
+   {
+    "t": "Az athéni "
+   },
+   {
+    "t": "demokrácia",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "a Kr. e. 5. század közepén",
+    "k": "T"
+   },
+   {
+    "t": ", Periklész korában élte virágkorát, amikor "
+   },
+   {
+    "t": "Athén a görög világ",
+    "k": "T"
+   },
+   {
+    "t": " vezető "
+   },
+   {
+    "t": "városállama",
+    "k": "K"
+   },
+   {
+    "t": " volt. "
+   },
+   {
+    "t": "Az ábra szerint a legfőbb döntéshozó szerv a népgyűlés volt, ahol minden nagykorú athéni férfi polgár szavazhatott",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "vagyis közvetlen demokrácia működött, a polgárok maguk döntöttek",
+    "k": "E"
+   },
+   {
+    "t": ". A népgyűlés elé kerülő ügyeket az "
+   },
+   {
+    "t": "ötszázak tanácsa",
+    "k": "K"
+   },
+   {
+    "t": " készítette elő, amelynek tagjait a tíz phüléből sorsolták. A tisztségek többségét "
+   },
+   {
+    "t": "sorsolással",
+    "k": "K"
+   },
+   {
+    "t": " töltötték be, "
+   },
+   {
+    "t": "hogy mindenkinek legyen esélye, és senki ne maradhasson tartósan hatalmon",
+    "k": "E"
+   },
+   {
+    "t": ". Kivételt a tíz "
+   },
+   {
+    "t": "sztratégosz",
+    "k": "K"
+   },
+   {
+    "t": " jelentett, "
+   },
+   {
+    "t": "akiket szakértelmük miatt választottak, és újraválaszthatók voltak",
+    "k": "E"
+   },
+   {
+    "t": ". Periklész "
+   },
+   {
+    "t": "napidíjat",
+    "k": "K"
+   },
+   {
+    "t": " vezetett be, "
+   },
+   {
+    "t": "így a szegényebb polgárok is részt vehettek a közéletben",
+    "k": "E"
+   },
+   {
+    "t": ". A "
+   },
+   {
+    "t": "türannisz",
+    "k": "K"
+   },
+   {
+    "t": " megelőzését a "
+   },
+   {
+    "t": "cserépszavazás",
+    "k": "K"
+   },
+   {
+    "t": " szolgálta. Politikai joga azonban csak a felnőtt athéni férfi polgároknak volt, "
+   },
+   {
+    "t": "a nők, a rabszolgák és a letelepedett idegenek kimaradtak",
+    "k": "E"
+   },
+   {
+    "t": "."
+   }
+  ],
+  "megjegyzes": "Minden intézmény mellé odaírja, mi volt a célja vagy miért működött úgy (sorsolás, napidíj, cserépszavazás) – így a tényekből megállapítás lesz, ez hozza a 3-3 pontot. A politikai jogokból kizártak felsorolása a feladat második kérdésére felel."
+ },
+ {
+  "id": "me02",
+  "tipus": "rovid",
+  "tema": "Az iszlám kialakulása és az arab hódítás",
+  "feladat": "Mutassa be a forrás és ismeretei segítségével az iszlám vallás kialakulását és az arab hódítás irányait! Térjen ki a gyors terjeszkedés okaira és arra is, hol állították meg az arabokat Európában!",
+  "forrasok_leiras": "Egy térkép az arab hódításról, amely eltérő színnel jelöli a Mohamed haláláig és az azt követő évszázadban meghódított területeket, nyilakkal a hódítás irányait.",
+  "magyar": false,
+  "utan1849": false,
+  "leckek": [
+   "kozepkor-iszlam-arab-hoditas"
+  ],
+  "szegmensek": [
+   {
+    "t": "Az "
+   },
+   {
+    "t": "iszlám",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "a 7. század elején az Arab-félszigeten",
+    "k": "T"
+   },
+   {
+    "t": " jött létre. Mohamed "
+   },
+   {
+    "t": "610-től",
+    "k": "T"
+   },
+   {
+    "t": " hirdette az egyetlen Isten, Allah imádatát, "
+   },
+   {
+    "t": "ami veszélyeztette a bálványkultuszból hasznot húzó mekkai előkelők érdekeit, ezért ő 622-ben Medinába költözött",
+    "k": "E"
+   },
+   {
+    "t": ". Ezt a "
+   },
+   {
+    "t": "hidzsrát",
+    "k": "K"
+   },
+   {
+    "t": " tekintik az iszlám időszámítás kezdetének. Medinában vallási és politikai közösséget szervezett, majd 630-ban elfoglalta Mekkát. Tanításait a "
+   },
+   {
+    "t": "Korán",
+    "k": "K"
+   },
+   {
+    "t": " őrzi, a hívők kötelességeit az öt pillér foglalja össze. "
+   },
+   {
+    "t": "A térkép szerint Mohamed halála (632) után utódai, a kalifák rövid idő alatt Indiától az Ibériai-félszigetig terjedő birodalmat hoztak létre.",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "A gyors hódítást segítette, hogy a Bizánci és a Perzsa Birodalom kimerült egymás elleni háborúiban",
+    "k": "E"
+   },
+   {
+    "t": ", a hit terjesztését ("
+   },
+   {
+    "t": "dzsihád",
+    "k": "K"
+   },
+   {
+    "t": ") pedig a hívők kötelességének tartották. Európában "
+   },
+   {
+    "t": "Konstantinápoly",
+    "k": "T"
+   },
+   {
+    "t": " sikeres védelme (717–718) és Martell Károly "
+   },
+   {
+    "t": "poitiers-i győzelme (732)",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "állította meg az arab terjeszkedést",
+    "k": "E"
+   },
+   {
+    "t": "."
+   }
+  ],
+  "megjegyzes": "A szöveg nemcsak felsorolja az eseményeket, hanem mindegyiknek megadja az okát (miért kellett Mohamednek elköltöznie, miért volt gyors a hódítás). A térképről leolvasott irányokat az évszámokkal és a megállítás helyszíneivel köti össze."
+ },
+ {
+  "id": "me03",
+  "tipus": "rovid",
+  "tema": "A nagy földrajzi felfedezések okai és következményei",
+  "feladat": "Mutassa be a források és ismeretei segítségével a nagy földrajzi felfedezések okait és fő útvonalait! Térjen ki a felfedezések gazdasági következményeire is!",
+  "forrasok_leiras": "Egy térkép a 15–16. századi felfedezőutak útvonalairól (Dias, Kolumbusz, Vasco da Gama, Magellán), valamint egy grafikon a 16. századi spanyolországi gabonaárak alakulásáról.",
+  "magyar": false,
+  "utan1849": false,
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "szegmensek": [
+   {
+    "t": "A 15. század végén",
+    "k": "T"
+   },
+   {
+    "t": " az "
+   },
+   {
+    "t": "Atlanti-óceán partján fekvő Portugália és Spanyolország",
+    "k": "T"
+   },
+   {
+    "t": " közvetlen tengeri utat keresett Indiába. "
+   },
+   {
+    "t": "A keleti fűszerek ugyanis sok közvetítőn át, nagyon drágán jutottak el Európába, és nemesfémhiány is volt.",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "A térkép szerint a portugálok Afrikát megkerülve jutottak el Indiába",
+    "k": "F"
+   },
+   {
+    "t": ": Vasco da Gama "
+   },
+   {
+    "t": "1498-ban",
+    "k": "T"
+   },
+   {
+    "t": " érkezett meg. Kolumbusz Kristóf a spanyol uralkodók támogatásával nyugat felé hajózott, és "
+   },
+   {
+    "t": "1492-ben",
+    "k": "T"
+   },
+   {
+    "t": " elérte Amerikát, Magellán expedíciója pedig "
+   },
+   {
+    "t": "1519–1522",
+    "k": "T"
+   },
+   {
+    "t": " között először kerülte meg a Földet. A felfedezéseket "
+   },
+   {
+    "t": "gyarmatosítás",
+    "k": "K"
+   },
+   {
+    "t": " követte, és kialakult a "
+   },
+   {
+    "t": "világkereskedelem",
+    "k": "K"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "amelynek súlypontja a Földközi-tengerről az Atlanti-óceán partjára tolódott",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A grafikon a 16. században tartós áremelkedést mutat",
+    "k": "F"
+   },
+   {
+    "t": ": ez az "
+   },
+   {
+    "t": "árforradalom",
+    "k": "K"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "amelyet az amerikai ezüst és arany tömeges beáramlása okozott",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Az áremelkedés a vállalkozó polgárokat gazdagította, a felhalmozott",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "tőke",
+    "k": "K"
+   },
+   {
+    "t": " pedig manufaktúrákba és bankokba áramlott, ami a korai kapitalizmus kibontakozásához vezetett."
+   }
+  ],
+  "megjegyzes": "A bevezetés rögtön megadja az okot (drága keleti áru, nemesfémhiány), a forrásokat pedig nem csak leírja, hanem magyarázza: a térképből az útvonalak, a grafikonból az árforradalom és annak oka derül ki. A K pontokhoz bőven elég a gyarmatosítás, a világkereskedelem, az árforradalom és a tőke helyes használata."
+ },
+ {
+  "id": "me04",
+  "tipus": "rovid",
+  "tema": "A reformáció kibontakozása: Luther és Kálvin",
+  "feladat": "Mutassa be a források és ismeretei segítségével a reformáció kialakulásának okait, Luther és Kálvin tanításának lényegét és a reformáció terjedését!",
+  "forrasok_leiras": "Luther 95 tételéből vett, a búcsúcédulák árusítását bíráló tételek összefoglalása, valamint egy térkép Európa vallási megoszlásáról a 16. század második felében.",
+  "magyar": false,
+  "utan1849": false,
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "szegmensek": [
+   {
+    "t": "A 16. század elejére",
+    "k": "T"
+   },
+   {
+    "t": " sokan bírálták a katolikus egyházat a főpapok világias élete és a "
+   },
+   {
+    "t": "búcsúcédulák",
+    "k": "K"
+   },
+   {
+    "t": " árusítása miatt. Luther Márton "
+   },
+   {
+    "t": "1517-ben Wittenbergben",
+    "k": "T"
+   },
+   {
+    "t": " közzétette 95 tételét, ezzel kezdődött a "
+   },
+   {
+    "t": "reformáció",
+    "k": "K"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A forrásrészletben Luther azt hangsúlyozza, hogy a bűnbocsánatot nem lehet pénzen megvásárolni",
+    "k": "F"
+   },
+   {
+    "t": "; "
+   },
+   {
+    "t": "tanítása szerint az ember egyedül hit által üdvözül, a hit egyetlen alapja pedig a Biblia",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Eszméi a könyvnyomtatás révén gyorsan terjedtek",
+    "k": "E"
+   },
+   {
+    "t": ", és számos német fejedelem támogatta őket, "
+   },
+   {
+    "t": "mert önállóságra törekedtek a császárral szemben, és megszerezhették az egyházi birtokokat",
+    "k": "E"
+   },
+   {
+    "t": ". Így jött létre az "
+   },
+   {
+    "t": "evangélikus egyház",
+    "k": "K"
+   },
+   {
+    "t": ". Kálvin János Genfben az "
+   },
+   {
+    "t": "eleve elrendelés",
+    "k": "K"
+   },
+   {
+    "t": " tanát hirdette, követői alkották a "
+   },
+   {
+    "t": "református egyházat",
+    "k": "K"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A térkép szerint a protestáns egyházak a német területeken, Svájcban, Angliában és Magyarországon is teret nyertek.",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Az 1555-ös augsburgi vallásbéke",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "a fejedelmekre bízta alattvalóik vallásának meghatározását, így a nyugati kereszténység egysége megszűnt",
+    "k": "E"
+   },
+   {
+    "t": "."
+   }
+  ],
+  "megjegyzes": "A szöveg a forrásból kiolvasott bírálatot (búcsúcédulák) rögtön összekapcsolja Luther tanításával, a fejedelmek támogatásánál pedig megnevezi a szándékukat is – ez az összefüggés-feltárás hozza az E pontokat. Figyelj, hogy az evangélikus és a református egyház alapítóját ne keverd össze!"
+ },
+ {
+  "id": "me05",
+  "tipus": "rovid",
+  "tema": "A sztálini diktatúra a Szovjetunióban",
+  "feladat": "Mutassa be a források és ismeretei segítségével a sztálini Szovjetunió gazdaságpolitikáját és a diktatúra működésének eszközeit!",
+  "forrasok_leiras": "Egy táblázat a szovjet nehézipari és fogyasztásicikk-termelés alakulásáról az első ötéves tervek idején, valamint egy korabeli propagandaplakát, amely Sztálint a nép vezéreként ábrázolja.",
+  "magyar": false,
+  "utan1849": true,
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "szegmensek": [
+   {
+    "t": "A Szovjetunióban",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Lenin 1924-es halála után",
+    "k": "T"
+   },
+   {
+    "t": " Sztálin legyőzte riválisait, és "
+   },
+   {
+    "t": "totális diktatúrát",
+    "k": "K"
+   },
+   {
+    "t": " épített ki. A „szocializmus egy országban” jelszavával gyors iparosítást akart, ezért "
+   },
+   {
+    "t": "1928-tól",
+    "k": "T"
+   },
+   {
+    "t": " ötéves tervekkel irányított "
+   },
+   {
+    "t": "tervgazdaságot",
+    "k": "K"
+   },
+   {
+    "t": " vezetett be. "
+   },
+   {
+    "t": "A táblázat szerint a nehézipar termelése gyorsan nőtt, a fogyasztási cikkeké azonban elmaradt",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "így a lakosság életszínvonala alacsony maradt",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Az iparosításhoz szükséges tőkét és élelmiszert a parasztságtól vették el",
+    "k": "E"
+   },
+   {
+    "t": ": "
+   },
+   {
+    "t": "1929-től",
+    "k": "T"
+   },
+   {
+    "t": " erőszakos "
+   },
+   {
+    "t": "kollektivizálás",
+    "k": "K"
+   },
+   {
+    "t": " kezdődött, a módosabb parasztokat "
+   },
+   {
+    "t": "kulákként",
+    "k": "K"
+   },
+   {
+    "t": " üldözték. "
+   },
+   {
+    "t": "Ennek következménye az 1932–1933-as éhínség lett, amelyben milliók haltak meg.",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "A plakáton Sztálint a nép bölcs vezéreként ábrázolják",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "ami a",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "személyi kultusz",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "része volt, és a propaganda a vezért tévedhetetlennek mutatta",
+    "k": "E"
+   },
+   {
+    "t": ". Hatalmát terrorral is megszilárdította: a nagy terror "
+   },
+   {
+    "t": "(1936–1938)",
+    "k": "T"
+   },
+   {
+    "t": " idején "
+   },
+   {
+    "t": "koncepciós pereket",
+    "k": "K"
+   },
+   {
+    "t": " rendeztek, milliók kerültek a "
+   },
+   {
+    "t": "GULAG",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "szibériai",
+    "k": "T"
+   },
+   {
+    "t": " táboraiba."
+   }
+  ],
+  "megjegyzes": "Mindkét forrás megjelenik, és mindkettőhöz tartozik megállapítás (a táblázat az iparosítás egyoldalúságát, a plakát a személyi kultuszt mutatja). A gazdaságpolitikát és a terrort ok-okozati lánc köti össze: iparosítás → a parasztság kizsákmányolása → kollektivizálás → éhínség."
+ },
+ {
+  "id": "me06",
+  "tipus": "rovid",
+  "tema": "A hidegháború kialakulása és a kétpólusú világ",
+  "feladat": "Mutassa be a források és ismeretei segítségével a hidegháború kialakulásának okait és a kétpólusú világrend létrejöttét 1945 és 1955 között!",
+  "forrasok_leiras": "Churchill 1946-os, a „vasfüggönyről” szóló beszédének rövid összefoglalása, valamint egy térkép Európa katonai-politikai megosztottságáról az 1950-es évek közepén (NATO- és Varsói Szerződés-tagállamok).",
+  "magyar": false,
+  "utan1849": true,
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "szegmensek": [
+   {
+    "t": "A második világháború után",
+    "k": "T"
+   },
+   {
+    "t": " a két győztes, az Egyesült Államok és a Szovjetunió szövetsége felbomlott, "
+   },
+   {
+    "t": "mert a közös ellenség legyőzése után előtérbe kerültek eltérő ideológiáik és érdekeik",
+    "k": "E"
+   },
+   {
+    "t": ". A Szovjetunió a "
+   },
+   {
+    "t": "Vörös Hadsereg által megszállt kelet-közép-európai országokban",
+    "k": "T"
+   },
+   {
+    "t": " kommunista hatalomátvételt segített elő. "
+   },
+   {
+    "t": "A forrásban Churchill 1946-ban már arról beszél, hogy Európát vasfüggöny osztja ketté",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "vagyis a kontinens két befolyási övezetre szakadt",
+    "k": "E"
+   },
+   {
+    "t": ". Az USA "
+   },
+   {
+    "t": "1947-ben",
+    "k": "T"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "Truman-doktrínával",
+    "k": "K"
+   },
+   {
+    "t": " a kommunizmus feltartóztatását hirdette meg, a "
+   },
+   {
+    "t": "Marshall-tervvel",
+    "k": "K"
+   },
+   {
+    "t": " pedig gazdasági segélyt nyújtott Nyugat-Európa újjáépítéséhez. Ezt tekintjük a "
+   },
+   {
+    "t": "hidegháború",
+    "k": "K"
+   },
+   {
+    "t": " kezdetének. "
+   },
+   {
+    "t": "A térkép szerint a két",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "szuperhatalom",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "katonai tömböket hozott létre",
+    "k": "F"
+   },
+   {
+    "t": ": "
+   },
+   {
+    "t": "1949-ben",
+    "k": "T"
+   },
+   {
+    "t": " megalakult a "
+   },
+   {
+    "t": "NATO",
+    "k": "K"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "1955-ben",
+    "k": "T"
+   },
+   {
+    "t": " pedig a "
+   },
+   {
+    "t": "Varsói Szerződés",
+    "k": "K"
+   },
+   {
+    "t": ". Németország 1949-ben két államra, az NSZK-ra és az NDK-ra szakadt. "
+   },
+   {
+    "t": "A szembenállás azért maradt „hideg”, mert az atomfegyverek miatt egy nyílt háború mindkét felet elpusztíthatta volna.",
+    "k": "E"
+   }
+  ],
+  "megjegyzes": "A dolgozat két szinten magyaráz: megadja a szembenállás okát (eltérő ideológia és érdekek, szovjet terjeszkedés) és azt is, miért maradt „hideg” a háború. A Truman-doktrína és a Marshall-terv pontos évszámmal, a NATO és a Varsói Szerződés a térképhez kapcsolva szerepel."
+ },
+ {
+  "id": "me07",
+  "tipus": "rovid",
+  "tema": "Németország egyesítése Bismarck vezetésével",
+  "feladat": "Mutassa be a források és ismeretei segítségével Németország egyesítésének módját és fő állomásait! Térjen ki az egységes Németország létrejöttének európai következményeire is!",
+  "forrasok_leiras": "Bismarck 1862. szeptember 30-án, a porosz képviselőház költségvetési bizottsága előtt elmondott, „vas és vér” kifejezéssel ismertté vált beszédének rövid összefoglalása, valamint egy térkép a német egység kialakulásáról (Poroszország és a csatlakozó német államok, Ausztria határaival).",
+  "magyar": false,
+  "utan1849": true,
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "szegmensek": [
+   {
+    "t": "A 19. század közepén",
+    "k": "T"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "német területek",
+    "k": "T"
+   },
+   {
+    "t": " sok kisebb államra tagolódtak, "
+   },
+   {
+    "t": "ami akadályozta a gazdasági fejlődést",
+    "k": "E"
+   },
+   {
+    "t": ". Az egységet végül "
+   },
+   {
+    "t": "Poroszország",
+    "k": "T"
+   },
+   {
+    "t": " valósította meg, amelynek katonai és gazdasági ereje gyorsan nőtt. Bismarck "
+   },
+   {
+    "t": "1862-től",
+    "k": "T"
+   },
+   {
+    "t": " porosz miniszterelnök volt. "
+   },
+   {
+    "t": "A forrásban azt hirdeti, hogy a kor nagy kérdéseit nem beszédek és többségi határozatok, hanem „vas és vér” döntik el",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "vagyis a felülről, háborúkkal végrehajtott egyesítés híve volt",
+    "k": "E"
+   },
+   {
+    "t": ". Ennek megfelelően három háborút vívott Dánia, Ausztria és Franciaország ellen. "
+   },
+   {
+    "t": "A térkép szerint az egyesítés a",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "kisnémet",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "elképzelés szerint, Ausztria nélkül történt",
+    "k": "F"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "1871. január 18-án Versailles-ban",
+    "k": "T"
+   },
+   {
+    "t": " kikiáltották a "
+   },
+   {
+    "t": "Német Császárságot",
+    "k": "K"
+   },
+   {
+    "t": ", I. Vilmos porosz király német "
+   },
+   {
+    "t": "császár",
+    "k": "K"
+   },
+   {
+    "t": " lett. "
+   },
+   {
+    "t": "Az új",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "nemzetállam",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Európa legerősebb ipari és katonai hatalmává vált, ami átalakította az európai erőviszonyokat",
+    "k": "E"
+   },
+   {
+    "t": ", Franciaország pedig Elzász–Lotaringia elvesztése miatt "
+   },
+   {
+    "t": "revansra",
+    "k": "K"
+   },
+   {
+    "t": " törekedett."
+   }
+  ],
+  "megjegyzes": "A szöveg megnevezi az egyesítés módját („felülről”, háborúkkal, kisnémet úton), és a forrásból kiolvasott szándékot összeköti a tényleges eseményekkel. A zárómondat a következményt (új európai erőviszonyok, francia revansvágy) is megadja, ami külön E pontot ér."
+ },
+ {
+  "id": "me08",
+  "tipus": "hosszu",
+  "tema": "Szent István államszervező tevékenysége",
+  "feladat": "Mutassa be a források és ismeretei segítségével I. (Szent) István államszervező tevékenységét! Térjen ki a hatalom megszilárdításának lépéseire, az egyházszervezésre és a királyi vármegyerendszerre is!",
+  "forrasok_leiras": "Egy István törvényeiből vett részlet összefoglalása (a tized fizetése, a keresztény szokások megtartása), az Intelmek egy részlete a befogadott idegenekről, valamint egy térkép az István-kori egyházmegyékről és vármegyeközpontokról.",
+  "magyar": true,
+  "utan1849": false,
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "szegmensek": [
+   {
+    "t": "A magyarság "
+   },
+   {
+    "t": "a 955-ös augsburgi vereség után",
+    "k": "T"
+   },
+   {
+    "t": " válaszút elé került: "
+   },
+   {
+    "t": "a kalandozó életmód fenntarthatatlanná vált, és a",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Német-római Császárság és Bizánc szomszédságában",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "csak keresztény királyságként maradhatott fenn",
+    "k": "E"
+   },
+   {
+    "t": ". Géza fejedelem ezért a nyugati kereszténység mellett döntött, fia, I. (Szent) István "
+   },
+   {
+    "t": "(997/1000–1038)",
+    "k": "T"
+   },
+   {
+    "t": " pedig befejezte az államszervezést. István "
+   },
+   {
+    "t": "997-ben",
+    "k": "T"
+   },
+   {
+    "t": " legyőzte Koppányt, "
+   },
+   {
+    "t": "aki a",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "szeniorátus",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "elve alapján tartott igényt a hatalomra, István viszont az elsőszülöttségi öröklést képviselte",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "1000 karácsonyán vagy 1001. január 1-jén",
+    "k": "T"
+   },
+   {
+    "t": " a pápától kapott koronával "
+   },
+   {
+    "t": "királlyá",
+    "k": "K"
+   },
+   {
+    "t": " koronázták. "
+   },
+   {
+    "t": "Mivel a koronázás a pápa és III. Ottó császár jóváhagyásával történt, Magyarország független keresztény királyság lett, nem vált a császár hűbéresévé.",
+    "k": "E"
+   },
+   {
+    "t": " Később legyőzte Gyulát "
+   },
+   {
+    "t": "Erdélyben",
+    "k": "T"
+   },
+   {
+    "t": " és Ajtonyt "
+   },
+   {
+    "t": "a Maros vidékén",
+    "k": "T"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "így birtokaik a király kezébe kerültek, a királyi birtok pedig hatalma gazdasági alapja lett",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A térkép szerint István két",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "érsekséget",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "(Esztergom, Kalocsa) és több püspökséget alapított",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "vagyis az egész országot",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "egyházmegyékre",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "osztotta",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A törvényrészlet szerint az egyház fenntartására",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "tizedet",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "kellett fizetni, és a király büntette a keresztény szokások megszegését",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "mert az új hit új életrendet követelt",
+    "k": "E"
+   },
+   {
+    "t": ". A helyi igazgatást a királyi "
+   },
+   {
+    "t": "vármegyék",
+    "k": "K"
+   },
+   {
+    "t": " látták el, élükön a király által kinevezett "
+   },
+   {
+    "t": "ispánokkal",
+    "k": "K"
+   },
+   {
+    "t": ", akik "
+   },
+   {
+    "t": "adót",
+    "k": "K"
+   },
+   {
+    "t": " szedtek, katonát állítottak és bíráskodtak. "
+   },
+   {
+    "t": "Az Intelmekben István arra inti fiát, hogy becsülje meg a befogadott idegeneket",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "hiszen a nyugati papok és lovagok nélkülözhetetlenek voltak az államszervezésben",
+    "k": "E"
+   },
+   {
+    "t": ". István munkája nyomán a "
+   },
+   {
+    "t": "keresztény",
+    "k": "K"
+   },
+   {
+    "t": " Magyar Királyság a nyugati keresztény Európa része lett, a vármegye és az egyházmegye pedig évszázadokig az állam alapegysége maradt."
+   }
+  ],
+  "megjegyzes": "Mindhárom forrás szerepel, és mindegyikhez tartozik egy megállapítás (miért kellett tized, miért fontosak az idegenek, mit jelent az egyházmegyei beosztás). A hosszú esszében külön pontot ér két kronológiai (997, 1000/1001) és a térbeli elem (Erdély, Maros vidéke, Esztergom, Kalocsa), valamint az általános (király, egyház, törvény) és a konkrét fogalmak (vármegye, ispán, érsekség, tized) szakszerű használata."
+ },
+ {
+  "id": "me09",
+  "tipus": "hosszu",
+  "tema": "Hunyadi Mátyás központosító politikája",
+  "feladat": "Mutassa be a források és ismeretei segítségével Hunyadi Mátyás központosító politikáját! Térjen ki a király jövedelmeire, hadseregére és külpolitikájának irányaira is!",
+  "forrasok_leiras": "Egy diagram Mátyás királyi jövedelmeinek uralkodása alatti növekedéséről, egy humanista történetíró rövid beszámolója az adóterhek miatti elégedetlenségről, valamint egy térkép Mátyás birodalmáról uralkodása végén.",
+  "magyar": true,
+  "utan1849": false,
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "szegmensek": [
+   {
+    "t": "I. (Hunyadi) Mátyás "
+   },
+   {
+    "t": "1458-ban",
+    "k": "T"
+   },
+   {
+    "t": " került a trónra, amikor a rendek a befagyott Dunán "
+   },
+   {
+    "t": "királlyá",
+    "k": "K"
+   },
+   {
+    "t": " választották, és "
+   },
+   {
+    "t": "1490-ig",
+    "k": "T"
+   },
+   {
+    "t": " uralkodott. Apja, Hunyadi János "
+   },
+   {
+    "t": "1456-ban",
+    "k": "T"
+   },
+   {
+    "t": " a "
+   },
+   {
+    "t": "nándorfehérvári",
+    "k": "T"
+   },
+   {
+    "t": " diadallal hosszú időre megállította az oszmán előrenyomulást, de a török veszély Mátyás idején is megmaradt, ahogy a bárók erős befolyása is. "
+   },
+   {
+    "t": "Mátyás belátta, hogy a török elleni nagy támadó háborúhoz a Magyar Királyság erőforrásai nem elegendőek, ezért délen védekezett",
+    "k": "E"
+   },
+   {
+    "t": ": a "
+   },
+   {
+    "t": "végvárrendszerre",
+    "k": "K"
+   },
+   {
+    "t": " támaszkodott, "
+   },
+   {
+    "t": "1463-ban",
+    "k": "T"
+   },
+   {
+    "t": " visszafoglalta "
+   },
+   {
+    "t": "Jajcát",
+    "k": "T"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "1479-ben",
+    "k": "T"
+   },
+   {
+    "t": " pedig a kenyérmezei csatában Kinizsi Pál és Báthory István győzött. "
+   },
+   {
+    "t": "A térkép szerint ugyanakkor nyugat felé terjeszkedett",
+    "k": "F"
+   },
+   {
+    "t": ": az "
+   },
+   {
+    "t": "1468-tól",
+    "k": "T"
+   },
+   {
+    "t": " vívott cseh háborúkban megszerezte "
+   },
+   {
+    "t": "Morvaországot, Sziléziát és Lausitzot",
+    "k": "T"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "1485-ben",
+    "k": "T"
+   },
+   {
+    "t": " pedig bevonult "
+   },
+   {
+    "t": "Bécsbe",
+    "k": "T"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Célja erőforrásainak és tekintélyének növelése volt.",
+    "k": "E"
+   },
+   {
+    "t": " Ehhez állandó "
+   },
+   {
+    "t": "zsoldos",
+    "k": "K"
+   },
+   {
+    "t": " hadsereg, a nehéz- és könnyűlovasságból, gyalogságból és tüzérségből álló "
+   },
+   {
+    "t": "fekete sereg",
+    "k": "K"
+   },
+   {
+    "t": " kellett, "
+   },
+   {
+    "t": "amely óriási pénzt igényelt",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Mátyás ezért",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "1467-ben",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "adóreformot",
+    "k": "K"
+   },
+   {
+    "t": " hajtott végre: a "
+   },
+   {
+    "t": "kapuadó",
+    "k": "K"
+   },
+   {
+    "t": " helyett a háztartásonként szedett "
+   },
+   {
+    "t": "kincstári adót",
+    "k": "K"
+   },
+   {
+    "t": " vezette be, és szinte évente "
+   },
+   {
+    "t": "rendkívüli hadiadót",
+    "k": "K"
+   },
+   {
+    "t": " szedett. "
+   },
+   {
+    "t": "A diagram szerint jövedelmei többszörösére nőttek.",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "A történetíró beszámolója szerint az adóterhek miatt sokan elégedetlenek voltak",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "1467-ben Erdélyben felkelés is kitört",
+    "k": "E"
+   },
+   {
+    "t": ". A központosítás eredményeként "
+   },
+   {
+    "t": "a király hatalma a bárók rovására megerősödött",
+    "k": "E"
+   },
+   {
+    "t": ", ezt a kormányzási formát "
+   },
+   {
+    "t": "központosított rendi monarchiának",
+    "k": "K"
+   },
+   {
+    "t": " nevezzük. Udvara a "
+   },
+   {
+    "t": "reneszánsz",
+    "k": "K"
+   },
+   {
+    "t": " egyik közép-európai központja lett (Corvina-könyvtár, budai és visegrádi palota). "
+   },
+   {
+    "t": "Halála után azonban a bárók gyenge királyt választottak, a fekete sereget feloszlatták, így a központosítás eredményei elvesztek.",
+    "k": "E"
+   }
+  ],
+  "megjegyzes": "A dolgozat logikai lánca világos: védekezés délen → terjeszkedés nyugaton → ehhez állandó hadsereg → ehhez sok pénz → adóreform → elégedetlenség. Mátyásnál a térbeli elemhez két helyszín is kell (pl. Bécs, Szilézia, Jajca), ezek a térképhez kötve szerepelnek."
+ },
+ {
+  "id": "me10",
+  "tipus": "hosszu",
+  "tema": "Mária Terézia és II. József reformjai Magyarországon",
+  "feladat": "Mutassa be a források és ismeretei segítségével Mária Terézia és II. József magyarországi reformjait! Hasonlítsa össze a két uralkodó módszerét, és térjen ki arra is, miért vonta vissza II. József rendeletei többségét!",
+  "forrasok_leiras": "Egy ábra a kettős vámhatár működéséről (áruáramlás Magyarország és az örökös tartományok között), az úrbéri rendelet jobbágytelekről és jobbágyterhekről szóló részének összefoglalása, valamint II. József nyelvrendeletének rövid összefoglalása.",
+  "magyar": true,
+  "utan1849": false,
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "szegmensek": [
+   {
+    "t": "A Habsburg Birodalom "
+   },
+   {
+    "t": "az osztrák örökösödési háborúban (1740–1748)",
+    "k": "T"
+   },
+   {
+    "t": " elveszítette "
+   },
+   {
+    "t": "Sziléziát",
+    "k": "T"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "ezért az udvar felismerte, hogy a hadsereg fenntartásához több adóbevétel és hatékonyabb, központosított állam kell",
+    "k": "E"
+   },
+   {
+    "t": ". Mária Terézia "
+   },
+   {
+    "t": "(1740–1780)",
+    "k": "T"
+   },
+   {
+    "t": " és fia, II. József "
+   },
+   {
+    "t": "(1780–1790)",
+    "k": "T"
+   },
+   {
+    "t": " ezt a "
+   },
+   {
+    "t": "felvilágosult abszolutizmus",
+    "k": "K"
+   },
+   {
+    "t": " módszereivel akarta elérni: a felvilágosodás egyes eszméit felülről, "
+   },
+   {
+    "t": "rendeletekkel",
+    "k": "K"
+   },
+   {
+    "t": " valósították meg. Mária Terézia óvatosan, a magyar "
+   },
+   {
+    "t": "rendekkel",
+    "k": "K"
+   },
+   {
+    "t": " való nyílt szakítást kerülve reformált. "
+   },
+   {
+    "t": "Az ábra a",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "kettős vámhatárt",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "mutatja: a magyar mezőgazdasági termékek olcsón jutottak az örökös tartományokba, az osztrák és cseh iparcikkek pedig piacot kaptak Magyarországon.",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Ez konzerválta az ország mezőgazdasági szerepét, és akadályozta a magyar ipar fejlődését.",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Az",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "úrbéri rendelet",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "(1767) egységesen szabályozta a jobbágytelek nagyságát és a jobbágyterheket (robot, kilenced)",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "hogy megvédje az állam adóalapját a földesúri önkénnyel szemben",
+    "k": "E"
+   },
+   {
+    "t": ". A Ratio Educationis "
+   },
+   {
+    "t": "(1777)",
+    "k": "T"
+   },
+   {
+    "t": " állami felügyeletű oktatási rendszert hozott létre, "
+   },
+   {
+    "t": "mert az államnak képzett hivatalnokokra volt szüksége",
+    "k": "E"
+   },
+   {
+    "t": ". II. József, a „kalapos király” meg sem koronáztatta magát, és a rendi alkotmányt figyelmen kívül hagyva kormányzott. A "
+   },
+   {
+    "t": "türelmi rendelet",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "(1781)",
+    "k": "T"
+   },
+   {
+    "t": " szabad vallásgyakorlatot adott a protestánsoknak és az ortodoxoknak. "
+   },
+   {
+    "t": "A nyelvrendelet (1784) a latin helyett a németet tette hivatalos nyelvvé",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "mert egységes, németül kormányzott birodalmat akart; ez felerősítette a magyar nemzeti mozgalmat",
+    "k": "E"
+   },
+   {
+    "t": ". A "
+   },
+   {
+    "t": "jobbágyrendelet",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "(1785)",
+    "k": "T"
+   },
+   {
+    "t": " eltörölte az "
+   },
+   {
+    "t": "örökös jobbágyságot",
+    "k": "K"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Az általános ellenállás és a sikertelen török háború miatt",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "1790-ben",
+    "k": "T"
+   },
+   {
+    "t": " halálos ágyán – a türelmi, a jobbágy- és a lelkészségekről szóló rendelet kivételével – visszavonta rendeleteit. "
+   },
+   {
+    "t": "Bukása megmutatta, hogy a rendek akarata ellenére, felülről erőltetett reformok nem tarthatók fenn.",
+    "k": "E"
+   }
+  ],
+  "megjegyzes": "A bevezetés megadja a reformok okát (Szilézia elvesztése, több adó kell), így a rendeletek nem puszta felsorolásként jelennek meg. A két uralkodó módszerének összevetése (óvatos kompromisszum, illetve a rendek megkerülése) és a visszavonás okai a feladat minden kérdésére felelnek."
+ },
+ {
+  "id": "me11",
+  "tipus": "hosszu",
+  "tema": "A kiegyezés létrejötte és a dualista állam",
+  "feladat": "Mutassa be a források és ismeretei segítségével az 1867-es kiegyezés létrejöttének okait és a dualista állam szerkezetét! Térjen ki a kiegyezéssel kapcsolatos eltérő magyar álláspontokra is!",
+  "forrasok_leiras": "Deák Ferenc 1865-ös húsvéti cikkének rövid összefoglalása, Kossuth Lajos 1867-es Kasszandra-levelének egy mondatos összefoglalása, valamint egy ábra az Osztrák–Magyar Monarchia közös ügyeiről és intézményeiről (uralkodó, közös minisztériumok, delegációk).",
+  "magyar": true,
+  "utan1849": true,
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "szegmensek": [
+   {
+    "t": "A szabadságharc leverése után Magyarország elvesztette önállóságát: "
+   },
+   {
+    "t": "a Bach-korszak (1851–1859)",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "neoabszolutizmusa",
+    "k": "K"
+   },
+   {
+    "t": " beolvasztotta az országot az egységes birodalomba. A magyar társadalom "
+   },
+   {
+    "t": "passzív ellenállással",
+    "k": "K"
+   },
+   {
+    "t": " válaszolt: nem vállalt hivatalt, és nem fizetett önként adót. A birodalom "
+   },
+   {
+    "t": "1859-ben Itáliában",
+    "k": "T"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "1866-ban a königgrätzi csatában",
+    "k": "T"
+   },
+   {
+    "t": " Poroszországtól szenvedett vereséget, pénzügyei pedig a csőd szélére kerültek. "
+   },
+   {
+    "t": "Ezért Ferenc József hajlandó lett tárgyalni, a magyar alkupozíció pedig megerősödött.",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Deák Ferenc",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "1865-ös",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "húsvéti cikkében jelezte, hogy a magyarság kész a megegyezésre, ha az alkotmányosság helyreáll, de a birodalom biztonságát is figyelembe veszi.",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Úgy vélte, a nagyhatalmi védelem és a gazdasági gyarapodás a magyar érdek.",
+    "k": "E"
+   },
+   {
+    "t": " Az "
+   },
+   {
+    "t": "1867-es",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "kiegyezés",
+    "k": "K"
+   },
+   {
+    "t": " létrehozta az "
+   },
+   {
+    "t": "Osztrák–Magyar Monarchiát",
+    "k": "T"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Az ábra szerint a két állam belügyeiben önálló volt, de közös uralkodója és",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "közös ügyei",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "voltak: a külügy, a hadügy és az ezekhez szükséges pénzügy",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "amelyeket közös minisztériumok intéztek, költségvetésükről pedig a két parlament által választott",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "delegációk",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "döntöttek",
+    "k": "E"
+   },
+   {
+    "t": ". Magyarország "
+   },
+   {
+    "t": "alkotmányos monarchia",
+    "k": "K"
+   },
+   {
+    "t": " lett "
+   },
+   {
+    "t": "felelős kormánnyal",
+    "k": "K"
+   },
+   {
+    "t": ", első miniszterelnöke Andrássy Gyula volt, aki később közös külügyminiszter lett, "
+   },
+   {
+    "t": "ami jelezte Magyarország megnőtt súlyát a birodalmon belül",
+    "k": "E"
+   },
+   {
+    "t": ". Ferenc Józsefet "
+   },
+   {
+    "t": "1867. június 8-án Budán",
+    "k": "T"
+   },
+   {
+    "t": " magyar királlyá koronázták. "
+   },
+   {
+    "t": "A soknemzetiségű ország rendezése érdekében",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "1868-ban",
+    "k": "T"
+   },
+   {
+    "t": " horvát–magyar kiegyezés és "
+   },
+   {
+    "t": "nemzetiségi törvény",
+    "k": "K"
+   },
+   {
+    "t": " született. "
+   },
+   {
+    "t": "Kossuth Lajos a Kasszandra-levélben elutasította a kiegyezést",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "mert szerinte a nemzet sorsát Ausztriához köti",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A kiegyezés körüli",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "közjogi vita",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "(67-es vagy 48-as alap) a dualizmus egész korszakában meghatározta a pártrendszert.",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "A kiegyezés ugyanakkor helyreállította az alkotmányosságot, és megnyitotta az utat a gazdasági fellendülés előtt.",
+    "k": "E"
+   }
+  ],
+  "megjegyzes": "A szöveg az okokat két oldalról mutatja be (a birodalom kényszerhelyzete és a magyar érdek), az ábrából pedig pontosan kiolvassa a közös ügyeket és a delegációk szerepét. A Deák–Kossuth szembeállítás a feladat harmadik kérdésére felel, és a közjogi vita fogalmával a következményhez is elvezet."
+ },
+ {
+  "id": "me12",
+  "tipus": "hosszu",
+  "tema": "A trianoni békediktátum és következményei",
+  "feladat": "Mutassa be a források és ismeretei segítségével a trianoni békeszerződés létrejöttének körülményeit, legfontosabb rendelkezéseit és Magyarországra gyakorolt következményeit!",
+  "forrasok_leiras": "Egy táblázat a történelmi Magyarország és a trianoni Magyarország területéről és népességéről, egy térkép az új határokról és az elcsatolt területek nemzetiségi viszonyairól, valamint a szerződés katonai rendelkezéseinek rövid összefoglalása.",
+  "magyar": true,
+  "utan1849": true,
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "szegmensek": [
+   {
+    "t": "Az első világháborúban vesztes Osztrák–Magyar Monarchia "
+   },
+   {
+    "t": "1918 őszén",
+    "k": "T"
+   },
+   {
+    "t": " nemzetiségi alapon felbomlott. A cseh, román és szerb csapatok "
+   },
+   {
+    "t": "1918–1919-ben",
+    "k": "T"
+   },
+   {
+    "t": " megszállták a nemzetiségek lakta területeket, Magyarország pedig a forradalmak és a tanácsköztársaság miatt belpolitikailag gyenge volt. A "
+   },
+   {
+    "t": "Párizs környéki békéket",
+    "k": "K"
+   },
+   {
+    "t": " a győztesek diktálták: az Apponyi Albert vezette magyar küldöttséget csak "
+   },
+   {
+    "t": "1920 januárjában",
+    "k": "T"
+   },
+   {
+    "t": " hallgatták meg, amikor a határok lényegében már eldőltek, "
+   },
+   {
+    "t": "így a békekonferencia jórészt a kész helyzetet szentesítette",
+    "k": "E"
+   },
+   {
+    "t": ". A magyar érvek, köztük a Teleki Pál irányításával készült "
+   },
+   {
+    "t": "vörös térkép",
+    "k": "K"
+   },
+   {
+    "t": ", már nem változtattak a döntéseken. A szerződést "
+   },
+   {
+    "t": "1920. június 4-én",
+    "k": "T"
+   },
+   {
+    "t": " írták alá "
+   },
+   {
+    "t": "Versailles-ban, a Nagy-Trianon-palotában",
+    "k": "T"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A táblázat szerint Magyarország elveszítette a történelmi ország területének mintegy kétharmadát és lakosságának több mint felét.",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "A térképen látható, hogy a határ mentén magyar többségű területek is az",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "utódállamokhoz",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "kerültek",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "vagyis a wilsoni",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "önrendelkezési elvet",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "következetlenül alkalmazták: a határokat stratégiai és gazdasági szempontok, például vasútvonalak szerint is meghúzták",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Így több mint 3 millió magyar került",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "kisebbségi",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "sorba.",
+    "k": "E"
+   },
+   {
+    "t": " Népszavazást csak kivételesen, "
+   },
+   {
+    "t": "Sopronban (1921)",
+    "k": "T"
+   },
+   {
+    "t": " tartottak. "
+   },
+   {
+    "t": "A katonai rendelkezések legfeljebb 35 ezer fős zsoldos hadsereget engedélyeztek",
+    "k": "F"
+   },
+   {
+    "t": ", emellett "
+   },
+   {
+    "t": "jóvátételt",
+    "k": "K"
+   },
+   {
+    "t": " is kellett fizetni. "
+   },
+   {
+    "t": "A gazdaság súlyos veszteségeket szenvedett: a nyersanyaglelőhelyek nagy része elveszett, a Budapest-központú vasúthálózat és a piacok szétszakadtak",
+    "k": "E"
+   },
+   {
+    "t": ", az ország Fiume elvesztésével tengeri kijárat nélkül maradt. A magyar közvélemény "
+   },
+   {
+    "t": "békediktátumként",
+    "k": "K"
+   },
+   {
+    "t": " élte meg a szerződést, "
+   },
+   {
+    "t": "ezért a",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "revízió",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "lett a két világháború közötti külpolitika fő célja",
+    "k": "E"
+   },
+   {
+    "t": ". A "
+   },
+   {
+    "t": "kisantant",
+    "k": "K"
+   },
+   {
+    "t": " (Csehszlovákia, Románia, Jugoszlávia) körülzárta az országot, "
+   },
+   {
+    "t": "ami a revízió érdekében később Németország és Olaszország felé sodorta Magyarországot",
+    "k": "E"
+   },
+   {
+    "t": "."
+   }
+  ],
+  "megjegyzes": "A dolgozat a körülményeket (megszállás, belső gyengeség, késői meghallgatás) okként kapcsolja a rendelkezésekhez, a térképből pedig nem csak leír, hanem értelmez is (az önrendelkezési elv következetlen alkalmazása). A következmények több területen (politikai, gazdasági, társadalmi) jelennek meg, ami a hosszú esszében külön E pontot ér."
+ },
+ {
+  "id": "me13",
+  "tipus": "hosszu",
+  "tema": "A Kádár-korszak: a megtorlástól a „kádári alkuig”",
+  "feladat": "Mutassa be a források és ismeretei segítségével a Kádár-rendszer kiépülését és működését! Térjen ki a „kádári alku” lényegére, a gazdaságpolitika fő jellemzőire és a rendszer válságának okaira is!",
+  "forrasok_leiras": "Kádár János „aki nincs ellenünk, az velünk van” jelszavát tartalmazó beszédének rövid összefoglalása, egy korabeli karikatúra az autóra való várakozásról, valamint egy grafikon Magyarország nyugati adósságának alakulásáról az 1970–1980-as években.",
+  "magyar": true,
+  "utan1849": true,
+  "leckek": [
+   "hideghaboru-kadar-korszak",
+   "hideghaboru-1956"
+  ],
+  "szegmensek": [
+   {
+    "t": "Az "
+   },
+   {
+    "t": "1956-os",
+    "k": "T"
+   },
+   {
+    "t": " forradalom leverése után Kádár János a szovjetek támogatásával jutott hatalomra. "
+   },
+   {
+    "t": "Mivel a hatalom szovjet fegyverekre támaszkodott, a társadalom pedig ellenséges volt, az első éveket kemény",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "megtorlás",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "jellemezte",
+    "k": "E"
+   },
+   {
+    "t": ": "
+   },
+   {
+    "t": "1957-ben",
+    "k": "T"
+   },
+   {
+    "t": " létrehozták a "
+   },
+   {
+    "t": "munkásőrséget",
+    "k": "K"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "1958-ban",
+    "k": "T"
+   },
+   {
+    "t": " kivégezték Nagy Imrét és társait. Az állampárt "
+   },
+   {
+    "t": "MSZMP",
+    "k": "K"
+   },
+   {
+    "t": " néven szerveződött újjá. "
+   },
+   {
+    "t": "1959-től",
+    "k": "T"
+   },
+   {
+    "t": " nyomásgyakorlással befejezték a "
+   },
+   {
+    "t": "téeszesítést",
+    "k": "K"
+   },
+   {
+    "t": ", de engedték a "
+   },
+   {
+    "t": "háztáji",
+    "k": "K"
+   },
+   {
+    "t": " gazdálkodást, "
+   },
+   {
+    "t": "így a mezőgazdaság a korszak sikerágazata lett",
+    "k": "E"
+   },
+   {
+    "t": ". Az 1960-as évek elejétől a vezetés, tanulva 1956-ból, új módszerrel kormányzott. "
+   },
+   {
+    "t": "Az",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "1963-as",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "amnesztia és a forrásban szereplő, Kádár által már 1961 decemberében meghirdetett jelszó – „aki nincs ellenünk, az velünk van” – azt jelezte, hogy a rendszer már nem lelkes támogatást, csak a hatalom elfogadását várta.",
+    "k": "F"
+   },
+   {
+    "t": " Ez volt a "
+   },
+   {
+    "t": "kádári alku",
+    "k": "K"
+   },
+   {
+    "t": ": "
+   },
+   {
+    "t": "a társadalom lemondott a politikai szabadságról, cserébe nyugalmat és szerény jólétet kapott",
+    "k": "E"
+   },
+   {
+    "t": ". A merev "
+   },
+   {
+    "t": "tervgazdaság",
+    "k": "K"
+   },
+   {
+    "t": " javítására "
+   },
+   {
+    "t": "1968-ban",
+    "k": "T"
+   },
+   {
+    "t": " bevezették az "
+   },
+   {
+    "t": "új gazdasági mechanizmust",
+    "k": "K"
+   },
+   {
+    "t": ", amely nagyobb vállalati önállóságot és nyereségérdekeltséget hozott, "
+   },
+   {
+    "t": "de az 1970-es években politikai nyomásra fékezték",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A karikatúra az autóra való hosszú várakozást gúnyolja ki",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "ami a",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "hiánygazdaság",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "jellemzője volt",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Az életszínvonalat az olajválságok után nyugati hitelekből tartották fenn",
+    "k": "E"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "ezért a grafikon szerint az adósság gyorsan nőtt",
+    "k": "F"
+   },
+   {
+    "t": "; "
+   },
+   {
+    "t": "1982-ben",
+    "k": "T"
+   },
+   {
+    "t": " Magyarország belépett az IMF-be. Az elnyomás csak finomodott: a III/III. ügyosztály megfigyelte az ellenzéket, a kultúrpolitikát a „"
+   },
+   {
+    "t": "három T",
+    "k": "K"
+   },
+   {
+    "t": "” jellemezte. "
+   },
+   {
+    "t": "Az 1980-as évek csökkenő életszínvonala és Gorbacsov reformjai nyomán",
+    "k": "E"
+   },
+   {
+    "t": " Kádárt "
+   },
+   {
+    "t": "1988-ban",
+    "k": "T"
+   },
+   {
+    "t": " leváltották, "
+   },
+   {
+    "t": "a rendszer válsága pedig a rendszerváltoztatáshoz vezetett",
+    "k": "E"
+   },
+   {
+    "t": "."
+   }
+  ],
+  "megjegyzes": "A szöveg időrendben halad (megtorlás → enyhülés → reform → eladósodás → válság), és minden szakasznál megmondja, miért változott a politika. A „kádári alku” fogalmát nem csak megnevezi, hanem meg is magyarázza – ez egyszerre K és E pont."
+ },
+ {
+  "id": "me14",
+  "tipus": "hosszu",
+  "tema": "Revíziós sikerek és hadba lépés: Magyarország útja a második világháborúba",
+  "feladat": "Mutassa be a források és ismeretei segítségével, hogyan valósultak meg a magyar revíziós törekvések 1938 és 1941 között, és hogyan vezettek Magyarország hadba lépéséhez! Térjen ki a háborús részvétel első következményeire is!",
+  "forrasok_leiras": "Egy térkép a bécsi döntésekkel és 1939–1941 között visszacsatolt területekről, Teleki Pál miniszterelnök 1941. áprilisi búcsúlevelének rövid összefoglalása, valamint egy korabeli hír Kassa 1941. június 26-i bombázásáról.",
+  "magyar": true,
+  "utan1849": true,
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-trianon"
+  ],
+  "szegmensek": [
+   {
+    "t": "A "
+   },
+   {
+    "t": "trianoni békediktátum",
+    "k": "K"
+   },
+   {
+    "t": " után a "
+   },
+   {
+    "t": "revízió",
+    "k": "K"
+   },
+   {
+    "t": " lett a magyar külpolitika fő célja, "
+   },
+   {
+    "t": "de a kisantant és a nyugati hatalmak nem támogatták, ezért Magyarország Olaszországhoz, majd Németországhoz közeledett",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A térkép szerint az",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "1938. november 2-i",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "első bécsi döntés a",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Felvidék déli sávját",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "juttatta vissza",
+    "k": "F"
+   },
+   {
+    "t": ", "
+   },
+   {
+    "t": "1939 márciusában",
+    "k": "T"
+   },
+   {
+    "t": " pedig "
+   },
+   {
+    "t": "Kárpátalja",
+    "k": "T"
+   },
+   {
+    "t": " is visszakerült. "
+   },
+   {
+    "t": "1940. augusztus 30-án",
+    "k": "T"
+   },
+   {
+    "t": " a második bécsi döntés "
+   },
+   {
+    "t": "Észak-Erdélyt",
+    "k": "T"
+   },
+   {
+    "t": " csatolta vissza. "
+   },
+   {
+    "t": "Mivel e döntések német–olasz döntőbíráskodással születtek, az ország elkötelezte magát a",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "tengelyhatalmak",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "mellett",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "Berlin cserébe egyre több engedményt követelt",
+    "k": "E"
+   },
+   {
+    "t": ": Magyarország "
+   },
+   {
+    "t": "1940. november 20-án",
+    "k": "T"
+   },
+   {
+    "t": " csatlakozott a "
+   },
+   {
+    "t": "háromhatalmi egyezményhez",
+    "k": "K"
+   },
+   {
+    "t": ", a német csapatok pedig átvonulhattak az országon. "
+   },
+   {
+    "t": "1941 áprilisában",
+    "k": "T"
+   },
+   {
+    "t": " Hitler Jugoszlávia megtámadásához magyar területen át akart felvonulni, holott Magyarország néhány hónappal korábban "
+   },
+   {
+    "t": "örök barátsági szerződést",
+    "k": "K"
+   },
+   {
+    "t": " kötött Jugoszláviával. "
+   },
+   {
+    "t": "Teleki Pál búcsúleveléből kiderül, hogy a szerződésszegést nem tudta vállalni",
+    "k": "F"
+   },
+   {
+    "t": ", ezért április 3-án öngyilkos lett. Magyarország részt vett a támadásban, és visszakapta a "
+   },
+   {
+    "t": "Délvidék",
+    "k": "T"
+   },
+   {
+    "t": " egy részét, "
+   },
+   {
+    "t": "a nyugati szövetségesek szemében azonban agresszorrá vált",
+    "k": "E"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "A hír szerint",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "1941. június 26-án",
+    "k": "T"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "ismeretlen eredetű repülőgépek bombázták Kassát.",
+    "k": "F"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "Bárdossy László",
+    "k": "E"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "miniszterelnök",
+    "k": "K"
+   },
+   {
+    "t": " "
+   },
+   {
+    "t": "a kormányzóval egyetértésben, a parlament megkérdezése nélkül döntött",
+    "k": "E"
+   },
+   {
+    "t": ": június 27-én bejelentették a "
+   },
+   {
+    "t": "hadiállapot",
+    "k": "K"
+   },
+   {
+    "t": " beálltát a Szovjetunióval, így az ország belépett a világháborúba. "
+   },
+   {
+    "t": "A háborús részvétel súlyos következményekkel járt",
+    "k": "E"
+   },
+   {
+    "t": ": a rosszul felszerelt 2. magyar hadsereg "
+   },
+   {
+    "t": "1943 januárjában a Donnál",
+    "k": "T"
+   },
+   {
+    "t": " összeomlott, mintegy 100 ezer katona halt meg. "
+   },
+   {
+    "t": "A revíziós sikerekért végül az ország német elkötelezettséggel és hatalmas emberveszteséggel fizetett.",
+    "k": "E"
+   }
+  ],
+  "megjegyzes": "A dolgozat végig a revízió és a német elkötelezettség összefüggését bontja ki: minden területi siker újabb engedményt követelt. A sok pontos dátum mellett mindig ott a térbeli elem (Felvidék, Észak-Erdély, Délvidék, Kassa, Don), ami a T1 és a T2 pontot is biztosítja."
+ }
+]

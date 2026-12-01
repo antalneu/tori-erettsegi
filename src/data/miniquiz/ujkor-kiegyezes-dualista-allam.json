@@ -1,0 +1,141 @@
+{
+ "lecke": "ujkor-kiegyezes-dualista-allam",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Októberi diploma",
+     "ev": "1860"
+    },
+    {
+     "t": "Deák húsvéti cikke",
+     "ev": "1865"
+    },
+    {
+     "t": "Königgrätzi csata",
+     "ev": "1866"
+    },
+    {
+     "t": "A kiegyezés és a koronázás",
+     "ev": "1867"
+    }
+   ],
+   "magyarazat": "1860 Októberi diploma, 1865 húsvéti cikk, 1866 Königgrätz, 1867 kiegyezés."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Ki lett az első magyar miniszterelnök a kiegyezés után?",
+   "opciok": [
+    "Andrássy Gyula",
+    "Deák Ferenc",
+    "Tisza Kálmán",
+    "Batthyány Lajos"
+   ],
+   "helyes": 0,
+   "magyarazat": "Andrássy Gyula volt a kiegyezés utáni első miniszterelnök; Deák a kiegyezés kidolgozója, Tisza Kálmán 1875-től volt miniszterelnök."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "kvóta",
+     "a közös költségek megosztásának aránya"
+    ],
+    [
+     "delegáció",
+     "60–60 tagú küldöttség, amely a közös költségvetésről szavazott"
+    ],
+    [
+     "közös ügyek",
+     "külügy, hadügy és az ezekhez szükséges pénzügy"
+    ],
+    [
+     "Cassandra-levél",
+     "Kossuth jóslata a nemzet haláláról"
+    ]
+   ],
+   "magyarazat": "A kvóta az arány, a delegáció a szavazó testület, a közös ügyek a három közös terület, a Cassandra-levél Kossuth tiltakozása."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az 1860. október 20-án kiadott okmány neve ___.",
+   "opciok": [
+    "Októberi diploma",
+    "Februári pátens",
+    "húsvéti cikk",
+    "Cassandra-levél"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az Októberi diplomát 1860 októberében adták ki; a Februári pátens 1861 februárjában követte."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Mikor kellett a gazdasági kiegyezést újra tárgyalni?",
+   "opciok": [
+    "tízévente",
+    "évente",
+    "ötévente",
+    "soha"
+   ],
+   "helyes": 0,
+   "magyarazat": "A vám- és pénzügyi megállapodást tízévente újratárgyalták, ez gyakran válságot okozott."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "Ferenc Józsefet 1867. június 8-án Budán magyar királlyá koronázták.",
+   "helyes": true,
+   "magyarazat": "Igaz, a koronázás a budai Mátyás-templomban volt."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A delegációk a két ország közös parlamentje voltak.",
+   "helyes": false,
+   "magyarazat": "Hamis. A két parlament 60–60 tagú küldöttsége volt, amely nem vitázott, csak szavazott."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Kossuth a kiegyezés híve volt?",
+   "opciok": [
+    "Nem, a Cassandra-levélben elutasította",
+    "Igen, támogatta",
+    "Igen, ő írta",
+    "Nem foglalt állást"
+   ],
+   "helyes": 0,
+   "magyarazat": "Kossuth elutasította a kiegyezést, mert szerinte feladta a függetlenséget."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Melyik állam jött létre 1867-ben?",
+   "opciok": [
+    "Osztrák–Magyar Monarchia",
+    "Német Császárság",
+    "Magyar Köztársaság",
+    "Habsburg Egyesült Királyság"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kiegyezés létrehozta az Osztrák–Magyar Monarchiát, a dualista államot."
+  }
+ ]
+}

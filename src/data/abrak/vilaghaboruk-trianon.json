@@ -1,0 +1,69 @@
+{
+  "lecke": "vilaghaboruk-trianon",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "adat",
+      "cim": "Magyarország területe Trianon előtt és után",
+      "lepes": 1,
+      "magyarazat": "A Horvátország nélkül számolt területnek alig harmada maradt meg. Közel három és fél millió magyar került az utódállamokba, felük közvetlenül a határ túloldalán élt.",
+      "kerdes": "Miért vált a megmaradt Magyarország nemzetállammá (88% magyar), miközben szomszédai soknemzetiségűek lettek?",
+      "forras": "OH-TOR11TB, 142. és 144. o. (PDF-oldal)",
+      "egyseg": "ezer km²",
+      "adatok": [
+        {
+          "nev": "Magyar Királyság Horvátországgal",
+          "ertek": 325
+        },
+        {
+          "nev": "Magyar Királyság Horvátország nélkül",
+          "ertek": 282
+        },
+        {
+          "nev": "Trianon után",
+          "ertek": 93
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Kinek mi jutott? A három nagy nyertes utódállam",
+      "lepes": 4,
+      "magyarazat": "A legnagyobb területeket Csehszlovákia, Románia és a Szerb–Horvát–Szlovén Királyság kapta; Ausztria a nyugati határszélt (Burgenland) szerezte meg. A három nyertes 1920–1921-ben a kisantantban fogott össze Magyarország ellen.",
+      "kerdes": "Miért nem tudta a határ a néprajzi határt követni a Kárpát-medencében?",
+      "forras": "OH-TOR11TB, 137. és 144–145. o. (PDF-oldal)",
+      "oszlopok": [
+        "Csehszlovákia",
+        "Románia",
+        "Szerb–Horvát–Szlovén Királyság"
+      ],
+      "sorok": [
+        {
+          "szempont": "Megszerzett tájak",
+          "ertekek": [
+            "Felvidék (a Kisalföld északi fele is), Kárpátalja",
+            "Erdély, a Bánát keleti fele, az Alföld keleti szegélye",
+            "Horvát-Szlavónország Fiumével, Bácska, a Bánát nyugati fele, Drávaköz, Muraköz, Muravidék"
+          ]
+        },
+        {
+          "szempont": "A magyarság helyzete",
+          "ertekek": [
+            "a csatolt terület népességének kb. harmada",
+            "a csatolt terület népességének kb. harmada",
+            "a Bácskában és a Drávaközben többségben"
+          ]
+        },
+        {
+          "szempont": "Figyelemre méltó",
+          "ertekek": [
+            "a csatolt területen a szlovákok aránya is csak kb. 50%",
+            "egymaga több területet kapott, mint ami Magyarországnak maradt",
+            "Horvátország a dualizmusban széles autonómiát élvezett"
+          ]
+        }
+      ]
+    }
+  ]
+}

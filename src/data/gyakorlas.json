@@ -1,0 +1,527 @@
+{
+ "tipusok": [
+  {
+   "id": "forras",
+   "cim": "Szöveges forrás elemzése",
+   "rovid": "Információ kikeresése, értelmezése és összevetése egy vagy több szövegrészletből – ez az írásbeli leggyakoribb feladata.",
+   "mikor": "A követelmény szerint az I. rész (12 feladat, 50 pont) **minden feladata valamilyen forrás feldolgozására épül**, és a leggyakoribb a rövid szöveges forrásrészlet (törvény, beszéd, krónika, levél, újságcikk). Egy feladat általában 4 pontos, elemenként 1 ponttal; mindegyik feladatsorban van egy **6 pontos komplex tesztfeladat** magyar történelmi témából (pl. K2413-07, K2412-11, K2511-11, K2513-05, K2611-07, K2612-07) – ez nem mindig ugyanazon a helyen áll a feladatsorban.\n\nA kifejtendő feladatok (II. rész) is forrásra épülnek: a javító az **Ismeretszerzés, források használata** szempontnál (F) külön pontozza, hogy mit hasznosítottál a forrásból. A tipikus utasítások: „Oldja meg a feladatokat a források és ismeretei segítségével!”, „Rendelje a forrásokat az állításokhoz!”, „Írja a pontozott vonalra…”.",
+   "lepesek": [
+    "Olvasd el **előbb a kérdéseket**, csak utána a forrást – így tudod, mit keresel.",
+    "Nézd meg a **forrás jelzetét** (szerző, cím, évszám): sokszor már ebből kiderül a korszak és a téma.",
+    "Olvasd el a szöveget, és húzd alá azokat a mondatokat, amelyek a kérdésekre felelnek; a szögletes zárójeles magyarázatok fontos segítségek.",
+    "Döntsd el, hogy a kérdés **a forrásból** (kikeresés) vagy **a forrás + saját tudásod alapján** (következtetés, azonosítás) kér választ.",
+    "Válaszolj pontosan annyi elemmel, amennyit a feladat kér – a többletet a beírás sorrendjében értékelik.",
+    "Ellenőrizd, hogy minden részkérdést (a, b, c, d…) megoldottál-e; a feladatlap külön is figyelmeztet erre."
+   ],
+   "pelda": {
+    "feladat": "**Saját példafeladat** (forrás: a pesti ifjúság 12 pontja, 1848. március 15. – közkincs, részlet, mai helyesírással)\n\n„1. Kívánjuk a sajtó szabadságát, censura eltörlését. 2. Felelős minisztériumot Buda-Pesten. […] 6. Közös teherviselés. 7. Úrbéri viszonyok megszüntetése. […] 12. Unió, vagy is Erdélynek Magyarországgali egyesítése.”\n\na) Melyik pont követeli a nemesi adómentesség megszüntetését?\n\nb) Melyik pont érinti közvetlenül a jobbágyok földesúri terheit?\n\nc) Melyik ponttal akarták elérni, hogy az ország ügyeit az országgyűlésnek felelős hazai kormány intézze?\n\nd) Melyik pontot valósította meg az áprilisi törvények VII. törvénycikke?",
+    "megoldas": "a) **6. pont** – a közteherviselés azt jelenti, hogy a nemesség is adózik.\n\nb) **7. pont** – az úrbéri viszonyok a jobbágy szolgáltatásai (pl. robot, terményjáradék) a földesúrnak; megszüntetésük a jobbágyfelszabadítás.\n\nc) **2. pont** – a felelős minisztérium a törvényhozásnak tartozik felelősséggel.\n\nd) **12. pont** – a VII. törvénycikk kimondta az uniót Erdéllyel.\n\nFigyeld meg: a)–c) a szövegből kikereshető, d)-hez saját tudás is kell (az áprilisi törvények tartalma)."
+   },
+   "hibak": [
+    "Több elemet írsz, mint amennyit a feladat kér – ha az első rossz, hiába jó a második.",
+    "Nem a forrásból, hanem csak emlékezetből válaszolsz, pedig a kérdés a forrásra kérdez rá (pl. „a szerző szerint…”).",
+    "Kihagysz egy részkérdést, mert a feladat két oldalra nyúlik át.",
+    "Egy választós feladatnál minden lehetőséget megjelölsz – az ilyen válasz nem értékelhető.",
+    "Pontatlan szakkifejezést írsz (pl. „adózás” a „közteherviselés” helyett), pedig a kérdés fogalmat kér."
+   ],
+   "gyakorlo": [
+    {
+     "kerdes": "„Magyarország s a kapcsolt részek minden lakosai minden közterheket különbség nélkül egyenlően és aránylagosan viselik.” (az áprilisi törvények VIII. törvénycikke, 1848)\n\na) Milyen elvet mond ki a részlet (egy fogalom)?\n\nb) Melyik társadalmi csoport veszítette el ezzel egy kiváltságát?\n\nc) A 12 pont hányadik pontja fogalmazta meg ugyanezt a követelést?",
+     "tippek": [
+      "A „közterhek” = adók és más állami kötelezettségek. Ki nem fizetett adót a rendi társadalomban?",
+      "A 12 pont fenti példájában keresd a „teherviselés” szót."
+     ],
+     "megoldas": "a) **közteherviselés**\n\nb) a **nemesség** (adómentessége szűnt meg)\n\nc) a **6. pont** („Közös teherviselés”)"
+    },
+    {
+     "kerdes": "Két **kitalált**, de korhű vélemény 1848 tavaszáról:\n\nA) „Atyáink földje szabad lett, nem tartozunk többé robottal az uraságnak.”\n\nB) „Elvesztettük a jobbágyok munkáját; csak az állami kártalanításban bízhatunk.”\n\na) Melyik társadalmi csoport nézőpontját tükrözi az A), illetve a B) vélemény?\n\nb) Melyik törvény(tartalom)ra reagál mindkettő?",
+     "tippek": [
+      "Ki teljesített robotot, és ki kapta?",
+      "Az áprilisi törvények közül melyik szüntette meg az úrbéri szolgáltatásokat állami kárpótlás mellett?"
+     ],
+     "megoldas": "a) A) a (volt) **jobbágyság**, B) a **földbirtokos nemesség** nézőpontja.\n\nb) Az **úrbéri viszonyok megszüntetésére / jobbágyfelszabadításra** (az áprilisi törvények IX. törvénycikke), amely a birtokosok kártalanítását az államra bízta.\n\nA tanulság: forráskritikánál mindig kérdezd meg, **ki beszél és mi az érdeke**."
+    },
+    {
+     "kerdes": "Három forrás jelzete:\n\nA) (Kossuth Lajos újságcikke, Pesti Hírlap, 1841)\n\nB) (az áprilisi törvények, 1848)\n\nC) (Nagy Imre beszéde, 1956. október 23.)\n\na) Melyik keletkezett a reformkorban?\n\nb) Ha egy kifejtendő feladat az A) forrásra épül, 1849 előtti vagy utáni témának számít?\n\nc) Állítsd időrendbe a három forrást!",
+     "tippek": [
+      "A reformkort a javítási útmutatók 1825/1830/1832-től 1848-ig számítják.",
+      "A II. részben a korszakhatár 1849."
+     ],
+     "megoldas": "a) **A)** (1841)\n\nb) **1849 előtti** téma – tehát mellé csak 1849 utáni rövid (egyetemes) feladatot választhatsz.\n\nc) **A) → B) → C)**"
+    }
+   ],
+   "hivatalos_tipus": [
+    "forras",
+    "komplex"
+   ]
+  },
+  {
+   "id": "terkep",
+   "cim": "Térkép és térképvázlat",
+   "rovid": "Helyszínek azonosítása, térképről leolvasható változások és következtetések – atlasszal.",
+   "mikor": "A követelmény I. részes feladattípusai között szerepel a **térképekről információk gyűjtése**, a **térkép alapján egyszerű következtetés** és a **helyszínek azonosítása térképatlasz segítségével**. A térképvázlaton sorszámmal jelölt helyekhez kell állításokat vagy neveket rendelni (pl. K2413-01, K2412-10, K2511-03, K2611-03), vagy egy tematikus térképről kell gazdasági, népességi adatot leolvasni (pl. K2513-08). Gyakran „néhány sorszám kimarad”.\n\nAz írásbelin **a saját középiskolai történelmi atlaszodat használhatod** (az állami kiadású, kronológiai táblázat nélkülit). A kifejtendő feladatokban a térbeli elemekért a **Tájékozódás térben és időben** szempontnál kapsz pontot.",
+   "lepesek": [
+    "Olvasd el a térkép **címét** és **jelmagyarázatát**: milyen korról és milyen jelenségről szól?",
+    "Tájolj: keress biztos pontokat (folyók, tengerek, fővárosok), és nézd meg az égtájakat.",
+    "Nyisd ki az atlaszt az azonos korszak térképénél, és vesd össze a vázlattal.",
+    "A jelölt helyeket egyenként azonosítsd, a biztosakkal kezdd; a maradékot kizárással oldd meg.",
+    "Figyelj a feladat szabályaira: egy mezőbe egy sorszám, hány sorszám marad ki, használható-e egy sorszám kétszer.",
+    "Következtetésnél kösd össze a térképet a tanultakkal (pl. miért ott húzódott a határ, miért fontos egy folyó)."
+   ],
+   "pelda": {
+    "feladat": "**Saját példafeladat.** Egy (szöveggel leírt) térképvázlat az 1920-as trianoni békeszerződés utáni Magyarországot és szomszédait mutatja. A Magyarország körüli területeket számok jelölik:\n\n- 1 – keletre eső nagy terület (Erdély)\n- 2 – északra eső terület, keleti végén Kárpátaljával\n- 3 – délre eső területek\n- 4 – nyugatra eső keskeny sáv (a mai Burgenland nagy része)\n\nMelyik államhoz került az 1., 2., 3. és 4. terület?",
+    "megoldas": "- 1 – **Románia** (egész Erdélyt megkapta)\n- 2 – **Csehszlovákia** (Kárpátalja is hozzá került)\n- 3 – **Szerb–Horvát–Szlovén Királyság**\n- 4 – **Ausztria**\n\nMódszer: az égtájak + az atlasz 1920 utáni Közép-Európa-térképe elég a biztos megoldáshoz. (Lengyelország csak az egykori Árva és Szepes vármegye kis északi részeit kapta.)"
+   },
+   "hibak": [
+    "Nem olvasod el a jelmagyarázatot, és rossz korszak határait nézed.",
+    "Elfelejted, hogy a vázlaton több sorszám van, mint amennyi kell – nem kell mindet felhasználni.",
+    "Egy mezőbe két sorszámot írsz, holott a feladat egyet kér.",
+    "Nem használod az atlaszt, pedig megengedett segédeszköz.",
+    "A kifejtendő feladatban egyetlen helynevet sem írsz – így elveszíted a térbeli pontot."
+   ],
+   "gyakorlo": [
+    {
+     "kerdes": "Egy térképvázlaton a Duna mentén három pont van jelölve:\n\n- A – a Duna-kanyarban, Budától északra\n- B – az ország déli részén, a Dráva torkolatától északra, a Duna jobb partján\n- C – északnyugaton, Bécs közelében\n\na) Melyik betű jelöli Mohácsot?\n\nb) Melyik betű jelöli Pozsonyt, ahol az utolsó rendi országgyűlés (1847–1848) ülésezett?",
+     "tippek": [
+      "Mohács Baranyában fekszik – az ország melyik részén van Baranya?",
+      "Pozsony (ma Pozsony/Bratislava) a nyugati határ közelében van."
+     ],
+     "megoldas": "a) **B** – Mohács Baranya vármegyében, a Duna mellett, a déli határ közelében fekszik (itt zajlott a mohácsi csata 1526. augusztus 29-én).\n\nb) **C** – Pozsony."
+    },
+    {
+     "kerdes": "Egy vázlattérkép a hidegháborús Európát mutatja. Négy országot jelöltek: Német Szövetségi Köztársaság (NSZK), Német Demokratikus Köztársaság (NDK), Lengyelország, Ausztria.\n\na) Melyik kettő volt a Varsói Szerződés tagja?\n\nb) Melyik volt a NATO tagja?\n\nc) Melyik maradt semleges?",
+     "tippek": [
+      "A „vasfüggönytől” keletre eső országok a szovjet blokkhoz tartoztak.",
+      "Ausztria a megszállás végén semlegességet vállalt."
+     ],
+     "megoldas": "a) **NDK** és **Lengyelország**\n\nb) **NSZK**\n\nc) **Ausztria**\n\nTanulság: a térképes feladat sokszor a tanult **szövetségi rendszerekre** kérdez rá, nem csak a helynevekre."
+    },
+    {
+     "kerdes": "Gyakorold az atlaszt! Nyisd ki a saját középiskolai történelmi atlaszodat egy olyan térképnél, amely a 16. századi Magyarországot mutatja (a három részre szakadás kora).\n\na) Mit mutat a jelmagyarázat: milyen színek jelölik a három részt?\n\nb) Melyik rész volt Budától keletre?\n\nc) Írj egy következtetést: mit jelentett a határ menti területek számára az állandó hadszíntér?",
+     "tippek": [
+      "A térkép címe és jelmagyarázata megmondja, hogy melyik évet ábrázolja.",
+      "A három rész: Habsburg uralom alatti Magyar Királyság, oszmán hódoltság, Erdélyi Fejedelemség."
+     ],
+     "megoldas": "a) A színek atlaszonként eltérnek – a lényeg, hogy **mindig a jelmagyarázatból** azonosítsd a Magyar Királyságot, a hódoltságot és Erdélyt.\n\nb) **Erdély** (és a hozzá kapcsolódó Partium) Budától keletre feküdt.\n\nc) Pl. a végvárak és a határvédelem miatt nőtt a katonai terhek súlya, a lakosság egy része elmenekült, a gazdaság hanyatlott. (Bármely helyes, a térképhez kapcsolódó következtetés jó.)"
+    }
+   ],
+   "hivatalos_tipus": [
+    "terkep"
+   ]
+  },
+  {
+   "id": "tablazat",
+   "cim": "Táblázat, diagram, grafikon, ábra",
+   "rovid": "Statisztikai adatok és szerkezeti ábrák leolvasása, összehasonlítása és értelmezése.",
+   "mikor": "A követelmény kompetenciái szerint középszinten értelmezni kell **statisztikai táblázatot, diagramot, grafikont és ábrát**, és pótolni kell bennük a hiányzó információt. A hivatalos feladatokban előfordul népességi táblázat (pl. K2611-07, K2612-12), grafikon nyilakkal jelölt változásokkal (K2413-12), korfa (K2513-12), indexes termelési adatsor (K2611-08), valamint szerkezeti ábra, ahol hiányzó intézményt, pártot, fogalmat kell beírni (pl. K2513-04, K2511-12, K2612-03, K2612-09).\n\nA kifejtendő feladatokhoz is tartozhat adatsor vagy ábra forrásként – ilyenkor a leolvasott adat + a belőle levont megállapítás ér pontot.",
+   "lepesek": [
+    "Olvasd el a **címet, a forrást és a mértékegységet** (fő, ezer fő, %, km², index).",
+    "Nézd meg, mi van a sorokban és mi az oszlopokban, illetve mit jelent a vízszintes és a függőleges tengely.",
+    "Keresd a **szélsőértékeket** (legnagyobb, legkisebb) és a **változás irányát** (nő, csökken, stagnál).",
+    "Különböztesd meg a **számot** és az **arányt**: nőhet a létszám, miközben csökken az arány.",
+    "Ha számolni kell, végezz egyszerű becslést (fele, harmada, kb. hány százalék) – a hivatalos feladatok nem kérnek bonyolult számítást.",
+    "A következtetést kösd egy tanult okhoz vagy következményhez (pl. háború, iparosodás, határváltozás)."
+   ],
+   "pelda": {
+    "feladat": "**Saját példafeladat.** A Magyar Királyság (Horvát–Szlavónországgal együtt) népessége anyanyelv szerint az 1910-es népszámláláskor:\n\n- magyar: 10 050 575 fő – 48,1%\n- román: 2 949 032 fő – 14,1%\n- német: 2 037 435 fő – 9,8%\n- szlovák: 1 967 970 fő – 9,4%\n- horvát: 1 833 162 fő – 8,8%\n- szerb: 1 106 471 fő – 5,3%\n- rutén: 472 587 fő – 2,3%\n- egyéb: 469 255 fő – 2,2%\n- összesen: 20 886 487 fő\n\na) Melyik volt a második legnagyobb anyanyelvi csoport?\n\nb) Abszolút többségben (50% felett) voltak-e a magyar anyanyelvűek?\n\nc) Milyen diagramtípussal ábrázolnád legjobban ezt a megoszlást?",
+    "megoldas": "a) A **román** anyanyelvűek (14,1%).\n\nb) **Nem**: 48,1% – relatív többség, de nem abszolút. (Horvát–Szlavónország nélkül számolva a magyar arány magasabb volt.)\n\nc) **Kördiagrammal** (egy egész részekre bontása), esetleg oszlopdiagrammal.\n\nForrás: Wikipédia – Ethnic and religious composition of Austria-Hungary (1910-es népszámlálás)."
+   },
+   "hibak": [
+    "Figyelmen kívül hagyod a mértékegységet (ezer fő ↔ fő, % ↔ fő).",
+    "Összekevered a létszám változását az arány változásával.",
+    "Indexes adatsornál (pl. 1913 = 100%) azt hiszed, hogy a 100 a tényleges mennyiség.",
+    "A grafikonról nem azt az évet olvasod le, amire a kérdés vonatkozik.",
+    "Ábrás feladatnál nem a megadott listából választasz, pedig a feladat azt kéri."
+   ],
+   "gyakorlo": [
+    {
+     "kerdes": "A trianoni békeszerződés (1920. június 4.) után Magyarország területe **93 073 km²** lett, népessége kb. **7,6 millió** fő. Az 1910-es népszámlálás szerint a Magyar Királyság (Horvát–Szlavónországgal) népessége kb. **20,9 millió** volt. Az elcsatolt területeken kb. **3,3 millió** magyar élt.\n\na) Körülbelül hány százaléka maradt meg a korábbi népességnek?\n\nb) Fogalmazz meg egy következtetést a 3,3 milliós adat alapján!",
+     "tippek": [
+      "7,6 osztva 20,9-cel: a harmadánál valamivel több.",
+      "Mi lett az elcsatolt területeken élő magyarok helyzete az új államokban?"
+     ],
+     "megoldas": "a) Kb. **36%** (7,6 / 20,9 ≈ 0,36).\n\nb) Pl. a magyarság jelentős része **nemzeti kisebbséggé** vált a szomszédos államokban; ezért a két világháború közötti magyar külpolitika fő célja a revízió lett. (Más helyes következtetés is jó.)"
+    },
+    {
+     "kerdes": "**Kitalált, csak a módszer gyakorlására szolgáló** indexsor: egy ország ipari termelése (1913 = 100%): 1913: 100%; 1920: 60%; 1928: 110%; 1932: 180%.\n\na) Mekkora volt a termelés 1920-ban az 1913-ashoz képest?\n\nb) Melyik évben haladta meg először a háború előtti szintet?\n\nc) Igaz-e, hogy 1932-ben 180 egységnyi árut gyártottak?",
+     "tippek": [
+      "Az index mindig egy bázisévhez (itt 1913) viszonyít.",
+      "Az index arányt mutat, nem mennyiséget."
+     ],
+     "megoldas": "a) A bázisév **60%-a**, vagyis 40%-kal kevesebb.\n\nb) **1928-ban** (110%).\n\nc) **Nem** – annyit tudunk, hogy 1,8-szerese volt az 1913-as termelésnek; a tényleges mennyiséget az index nem mutatja."
+    },
+    {
+     "kerdes": "Az athéni államszervezet egyszerű ábráján három „doboz” van: a **népgyűlés**, az **500-ak tanácsa** és a **sztratégoszok**. Az ábrán a dobozok mellé azt kell írni, hogyan kerültek a tagok a testületbe: *választás* vagy *sorsolás*, illetve hogy ki lehetett tagja a népgyűlésnek.\n\nTöltsd ki!",
+     "tippek": [
+      "A tanács tagjait évente sorsolták.",
+      "A hadvezéreket (sztratégoszokat) a szakértelem miatt választották, nem sorsolták."
+     ],
+     "megoldas": "- Népgyűlés: minden **20 év feletti athéni polgárjogú férfi** részt vehetett (nők, rabszolgák, idegenek – metoikoszok – nem).\n- 500-ak tanácsa: **sorsolással**, évente.\n- Sztratégoszok: **választással**.\n\nForrás: en.wikipedia.org – Athenian democracy."
+    }
+   ],
+   "hivatalos_tipus": [
+    "tablazat"
+   ]
+  },
+  {
+   "id": "kep",
+   "cim": "Képi forrás: festmény, épület, plakát, karikatúra",
+   "rovid": "Korstílus, esemény, személy azonosítása kép alapján, és a kép üzenetének (szándékának) értelmezése.",
+   "mikor": "A követelmény szerint fel kell ismerni képről eseményt, személyt, fogalmat, kulturális emléket, korszakot, **korstílust**, és értelmezni kell **karikatúrát, plakátot, mémet**. A hivatalos feladatsorokban gyakori az építészeti stílusok felismerése (pl. K2413-04, K2511-01, K2611-01), a karikatúrák állításokhoz rendelése (K2611-04, K2513-10, K2611-10, K2511-10), a propagandaplakát (K2511-09, K2612-08), a korabeli metszet (K2611-05) és a fénykép datálása (K2612-11).\n\nA képaláírás (cím, évszám, „karikatúra, 1947”) mindig értékes információ – olvasd el elsőként.",
+   "lepesek": [
+    "Olvasd el a **képaláírást** és a feliratok fordítását.",
+    "**Leírás**: mit látsz pontosan? (személyek, tárgyak, jelképek, épületrészek)",
+    "**Azonosítás**: milyen korstílus, esemény, személy, csoport? Építészetnél nézd az íveket, oszlopokat, ablakokat, díszítést.",
+    "**Szándék**: plakátnál és karikatúránál kérdezd meg: ki készítette, kinek szól, mit akar elérni? Mit túloz el?",
+    "**Kapcsolás**: kösd a képet a tanult eseményhez vagy folyamathoz.",
+    "A választ a feladat formája szerint add meg (betűjel, fogalom, állítás sorszáma)."
+   ],
+   "pelda": {
+    "feladat": "**Saját példafeladat** (két épület szöveges leírása).\n\nA) Templom: vastag, tömör falak, félköríves kapu és ablakok, félköríves boltozat.\n\nB) Székesegyház: csúcsíves ablakok és boltívek, bordás boltozat, a falakat kívülről támívek és támpillérek támasztják, hatalmas színes üvegablakok, a homlokzaton kerek rózsaablak.\n\na) Melyik stílusban épült az A) és a B) épület?\n\nb) Melyik stílus a korábbi?\n\nc) Mi tette lehetővé, hogy a B) épület falai vékonyabbak és ablakai nagyobbak legyenek?",
+    "megoldas": "a) A) **román stílus**, B) **gótika**.\n\nb) A **román** stílus a korábbi; a gótika a 12. század közepén Észak-Franciaországban jelent meg (Saint-Denis apátsági temploma).\n\nc) A **támívek, támpillérek** felfogták a boltozat oldalirányú nyomását, így a falak magasabbak, vékonyabbak lehettek, és nagy ablakokat nyithattak.\n\nForrás: en.wikipedia.org – Gothic architecture."
+   },
+   "hibak": [
+    "Kihagyod a képaláírást, pedig benne van az évszám vagy a helyszín.",
+    "A kép **stílusát** és **építési idejét** összekevered (pl. a 19. században is építettek neogótikus épületet).",
+    "Karikatúránál csak leírod, mit látsz, de nem mondod meg az üzenetet.",
+    "Plakátnál nem veszed észre, hogy propaganda: a készítő szándéka nem a valóság objektív ábrázolása.",
+    "Egy jelképet (pl. vörös csillag, horogkereszt, korona) nem kapcsolsz a megfelelő rendszerhez."
+   ],
+   "gyakorlo": [
+    {
+     "kerdes": "**Kitalált karikatúra leírása:** Egy földgömb két oldalán két óriás áll, mindkettő egy-egy atombombát szorongat. Az egyik sapkáján vörös csillag, a másik csillagos-sávos cilindert visel. A földgömbön apró emberek riadtan néznek fel.\n\na) Melyik két nagyhatalmat jelképezik az óriások?\n\nb) Melyik korszakhoz és jelenséghez kapcsolható a kép?\n\nc) Mi a karikaturista üzenete?",
+     "tippek": [
+      "A vörös csillag és a csillagos-sávos zászló jelképeit ismered.",
+      "Melyik korszakban fenyegetett atomháború két szuperhatalom szembenállása miatt?"
+     ],
+     "megoldas": "a) A **Szovjetunió** és az **Amerikai Egyesült Államok**.\n\nb) A **hidegháború**, a **fegyverkezési (atom)verseny**, a kétpólusú világrend.\n\nc) Pl. a két szuperhatalom versengése az egész emberiséget veszélyezteti; a kisemberek kiszolgáltatottak. (Más helyes megfogalmazás is jó.)"
+    },
+    {
+     "kerdes": "**Kitalált 1848-as falragasz leírása:** „Polgárok! A haza veszélyben! Álljatok be a nemzetőrségbe!” A szöveg alatt egy kokárdás, puskás fiatalember áll.\n\na) Melyik intézményhez toboroz a plakát?\n\nb) A 12 pont hányadik pontja követelte ezt az intézményt?\n\nc) Melyik 1848-as törvénycsomag rendelte el létrehozását?",
+     "tippek": [
+      "A 12 pont 5. pontja két szó.",
+      "Az 1848. április 11-én szentesített törvények."
+     ],
+     "megoldas": "a) A **nemzetőrséghez**.\n\nb) Az **5. pont** („Nemzeti őrsereg”).\n\nc) Az **áprilisi törvények** (a XXII. törvénycikk rendelte el a nemzetőrség felállítását)."
+    },
+    {
+     "kerdes": "Egy fényképen egy budapesti épület látható: csúcsíves ablakok, karcsú tornyok, rengeteg csipkés kődísz. A képaláírás: *Az Országház, 1885 és 1904 között épült.*\n\na) Középkori gótikus épület-e?\n\nb) Hogyan nevezzük ezt a stílust, és melyik korszak jellemzője?",
+     "tippek": [
+      "Nézd meg az építés idejét a képaláírásban!",
+      "A 19. században a régi stílusokat újra felhasználták – ennek gyűjtőneve is van."
+     ],
+     "megoldas": "a) **Nem** – 1885 és 1904 között épült, csak a gótikát idézi (Steindl Imre tervezte).\n\nb) **Neogótika**, a 19. századi **historizmus** (a régi stílusokat felelevenítő irányzat) része.\n\nTanulság: a stílusjegyek a stílust mutatják meg, a keletkezés idejét a képaláírás vagy saját tudásod alapján add meg. (Forrás: en.wikipedia.org – Hungarian Parliament Building.)"
+    }
+   ],
+   "hivatalos_tipus": [
+    "kep"
+   ]
+  },
+  {
+   "id": "rovid",
+   "cim": "Rövid válasz: fogalom, évszám, ok-okozat",
+   "rovid": "Egy szóval, egy fogalommal, sorszámmal vagy egy mondattal megválaszolható kérdések – pontosság és a feladat utasításának betartása.",
+   "mikor": "A követelmény I. részes feladattípusai közül ide tartozik a **fogalmak azonosítása, korhoz vagy államhoz rendelése**, a **célok és következmények megkülönböztetése**, az **ok-okozati összefüggés felismerése** és a következtetés megfogalmazása. Tipikus hivatalos példák: idézethez a megfelelő alapelv beírása (K2612-06), szakkifejezés a forrásrészlethez (K2513-11), intézmény vagy vállalkozási forma megnevezése (K2612-04), nemzetiség azonosítása leírás alapján (K2611-12).\n\nA javítás szigorúan az útmutató válaszelemei alapján történik: ahol az útmutató jelzi, más megfogalmazás vagy más helyes válasz is elfogadható, de általában a **pontos szakkifejezés** ér pontot.",
+   "lepesek": [
+    "Húzd alá a kérdés kulcsszavát: **fogalmat, nevet, évszámot, sorszámot vagy mondatot** kér?",
+    "Nézd meg, **hány elemet** kér a feladat (pl. „két”, „egy fogalom”) – annyit írj.",
+    "Ha megadott listából kell választani, csak onnan írj.",
+    "Ok-okozatnál kérdezd meg: ez **előtte** volt (ok, előzmény, cél) vagy **utána** (következmény)?",
+    "Fogalomnál a tanult szakkifejezést írd; a helyesírási pontatlanság nem baj, ha egyértelmű, de a tartalmi pontatlanság igen.",
+    "Ha bizonytalan vagy, akkor is írj valamit – a hibás válaszért nem jár pontlevonás."
+   ],
+   "pelda": {
+    "feladat": "**Saját példafeladat.** Írd a meghatározások mellé a megfelelő fogalmat!\n\na) A jobbágy ingyenes munkája, amellyel a földesúr saját kezelésű földjét (majorságát) művelte.\n\nb) Az elv, hogy az ország minden lakosa különbség nélkül viseli az adókat és más közterheket.\n\nc) Athéni eljárás, amellyel a népgyűlés a város rendjére veszélyesnek tartott polgárt tíz évre száműzhette.\n\nd) A felvilágosodás elve, amely szerint a hatalom forrása a nép.",
+    "megoldas": "a) **robot** (munkajáradék)\n\nb) **közteherviselés**\n\nc) **cserépszavazás** (osztrakiszmosz)\n\nd) **népfelség** / népszuverenitás\n\nMind a négy a hivatalos feladatokban is visszatérő fogalom (pl. a K2612 javítási útmutatójában a robot, a közteherviselés és a népfelség)."
+   },
+   "hibak": [
+    "Körülírást adsz fogalom helyett („amikor a nemesek is fizetnek”) – a feladat egy szakkifejezést kér.",
+    "Két választ írsz egy helyre „hátha az egyik jó” alapon – a sorrendben első számít.",
+    "Okot és következményt felcserélsz.",
+    "Nem a megadott listából választasz.",
+    "Üresen hagysz kérdést – pedig a tippelésért nem jár levonás."
+   ],
+   "gyakorlo": [
+    {
+     "kerdes": "Döntsd el, hogy az állítás a mohácsi csata (1526. augusztus 29.) **előzménye/oka** vagy **következménye**!\n\na) II. Lajos király menekülés közben a Csele-patakba fulladt.\n\nb) I. Szulejmán szultán az Oszmán Birodalom seregével Magyarország ellen vonult.\n\nc) Szapolyai Jánost és Habsburg Ferdinándot is királlyá koronázták (kettős királyválasztás).\n\nd) 1541-re az ország három részre szakadt.",
+     "tippek": [
+      "Mi történt a csata előtt, és mi utána?",
+      "A király halála miatt kellett új királyt választani."
+     ],
+     "megoldas": "a) **következmény** (a csatavesztés után)\n\nb) **előzmény/ok**\n\nc) **következmény** – a király halála után kettős királyválasztás történt.\n\nd) **következmény** (hosszabb távú)"
+    },
+    {
+     "kerdes": "Állítsd időrendbe! Írd melléjük, hogy a II. rész szempontjából 1849 előtti vagy utáni eseményről van-e szó!\n\nA) a trianoni békeszerződés aláírása\n\nB) Kleiszthenész reformjai Athénban\n\nC) az áprilisi törvények szentesítése\n\nD) a mohácsi csata",
+     "tippek": [
+      "Kr. e. évszám mindig korábbi, mint bármelyik Kr. u. évszám.",
+      "A trianoni béke az első világháborút zárta le."
+     ],
+     "megoldas": "**B) Kr. e. 508/507 → D) 1526 → C) 1848 → A) 1920**\n\n1849 előtt: B, D, C; 1849 után: A."
+    },
+    {
+     "kerdes": "Nevezz meg **két** olyan intézkedést az áprilisi törvényekből, amely a nemesi kiváltságokat csökkentette vagy szüntette meg!",
+     "tippek": [
+      "Gondolj az adózásra, a földbirtoklásra és a bíráskodásra.",
+      "Csak kettőt írj – ha hármat írsz, az első kettőt értékelik."
+     ],
+     "megoldas": "Bármely kettő: **közteherviselés** (a nemesség is adózik); **az ősiség eltörlése**; **az úriszék megszüntetése**; **az úrbéri szolgáltatások megszüntetése** (a nemesség elvesztette a jobbágyi szolgáltatásokat).\n\nForrás: hu.wikipedia.org – Áprilisi törvények."
+    }
+   ],
+   "hivatalos_tipus": [
+    "rovid"
+   ],
+   "hivatalos_ids": [
+    "K2513-11",
+    "K2611-12",
+    "K2612-04",
+    "K2612-06"
+   ]
+  },
+  {
+   "id": "kifejtos",
+   "cim": "Kifejtendő feladat (rövid és hosszú esszé)",
+   "rovid": "Forrásra épülő, szerkesztett szöveg: rövid (egyetemes, 100–130 szó, 17 pont) és hosszú (magyar, 210–260 szó, 33 pont).",
+   "mikor": "Az írásbeli **II. része 50 pont**: négy feladatból kettőt kell kidolgoznod – **egy rövid, egyetemes** és **egy hosszú, magyar** feladatot. A két feladatnak **különböző korszakra** kell vonatkoznia: ha a rövid 1849-ig tartó korszakról szól, a hosszú 1849 utáni legyen, és fordítva. A feladatlapon a 13–14. a rövid, a 15–16. a hosszú feladat; a lehetséges párok tehát **13. és 16.**, illetve **14. és 15.** A választást be kell karikázni és a táblázatban X-szel jelölni.\n\nA rövid feladat 17, a hosszú 33 pontot ér, és mindkettőt ugyanazzal a szempontrendszerrel értékelik (feladatmegértés, térbeli-időbeli tájékozódás, szaknyelv és szövegalkotás, forráshasználat, történelmi ismeretek). Az alábbi esszéműhelyben a szempontok részletes, saját szavas magyarázatát is megtalálod.",
+   "lepesek": [
+    "Olvasd el mind a négy feladatot és a forrásaikat, majd válassz **érvényes párt** (13+16 vagy 14+15); jelöld a választást.",
+    "Húzd alá a feladat **kulcsszavait** és kikötéseit (pl. „térjen ki arra is…”, „ne írja le a teljes eseménytörténetet”).",
+    "Írj fel **tájoló adatokat**: rövidhez legalább 1 időbeli és 1 térbeli elemet, hosszúhoz legalább 2 évszámot és 1–2 térbeli elemet.",
+    "Gyűjts **fogalmakat**: rövidhez legalább 3–4-et, hosszúhoz 3–4 általános és 3–4 konkrét fogalmat.",
+    "Forrás: a rövidnél **1**, a hosszúnál **3** lényeges elemet emelj ki, és mindegyikhez írj **megállapítást** (ok, következmény, összefüggés).",
+    "Saját ismeret: a rövidnél **2**, a hosszúnál **3–4** további tény + megállapítás; a hosszúban egy önálló kiegészítés (előzmény, következmény, értékelés) is pontot ér.",
+    "Készíts **vázlatot**, aztán írd meg **egész mondatokban, bekezdésekben**.",
+    "A végén **számold meg a szavakat**, és nézd át a helyesírást (különösen a neveket, a kis-nagy kezdőbetűt)."
+   ],
+   "pelda": {
+    "feladat": "**Saját példafeladat (rövid, egyetemes, 1849-ig).** Mutasd be a forrás és ismereteid segítségével az athéni demokrácia működését a Kr. e. 5. században!\n\nForrás (saját összefoglaló): *„Az 500-ak tanácsának tagjait minden évben sorsolással jelölték ki. A népgyűlésen dőltek el a legfontosabb kérdések.”*",
+    "megoldas": "**Mintamegoldás (kb. 110 szó):**\n\nAz athéni demokrácia Kleiszthenész Kr. e. 508/507-es reformjai után alakult ki, és a Kr. e. 5. században, Periklész idején élte virágkorát Athénban. **[T]** A legfőbb döntéshozó szerv a népgyűlés volt, ahol minden nagykorú, polgárjogú férfi szavazhatott; a nők, a rabszolgák és a metoikoszok azonban kimaradtak. **[E1]** A forrás szerint az 500-ak tanácsának tagjait évente sorsolták, így sok polgár vehetett részt a közügyek intézésében, és a vagyon nem döntötte el, ki kerül hivatalba. **[F]** A hadvezéreket, a sztratégoszokat viszont választották, mert ehhez szakértelem kellett. Periklész napidíjat vezetett be az esküdtbírák számára, így a szegényebb polgárok is vállalhattak tisztséget. **[E2]** A zsarnokság ellen a cserépszavazás védett: a veszélyesnek tartott polgárt tíz évre száműzhették.\n\n**Miért ér pontot?** T: évszám + helyszín. K1: népgyűlés, tanács, sorsolás, sztratégosz, cserépszavazás (legalább 3 szakszerű fogalom). F: a forrás eleme (sorsolás) + megállapítás (széles részvétel). E1, E2: tény + magyarázat. K2: egész mondatok, logikus sorrend.\n\nForrás az adatokhoz: en.wikipedia.org – Athenian democracy; Ostracism."
+   },
+   "hibak": [
+    "Érvénytelen pár: két 1849 előtti (vagy két 1849 utáni) feladatot választasz.",
+    "Csak a forrást foglalod össze, saját ismeret nélkül – az E-pontok elvesznek.",
+    "Tényeket sorolsz megállapítás nélkül: egy elemre így csak 1 pont jár a 3-ból.",
+    "Nincs benne évszám vagy helyszín – a T pontok elvesznek.",
+    "Vázlatpontokban, szavakban írsz egész mondatok helyett – a szövegalkotásra 0 pont jár.",
+    "Elmész a téma mellett, vagy figyelmen kívül hagyod a kikötést (pl. „ne írja le a teljes eseménytörténetet”)."
+   ],
+   "gyakorlo": [
+    {
+     "kerdes": "Olvasd el ezt a (saját) bekezdést egy hosszú esszéből, és jelöld, mi ér benne T, K, F, E pontot! Mi hiányzik?\n\n*„1848. április 11-én V. Ferdinánd szentesítette az áprilisi törvényeket. Kimondták a közteherviselést. Megszüntették az ősiséget. Létrejött a felelős kormány.”*",
+     "tippek": [
+      "Keress évszámot és helyszínt – mindkettő megvan?",
+      "Van-e a tényekhez megállapítás (miért fontos, mi lett a következménye)?"
+     ],
+     "megoldas": "- **T**: van időbeli elem (1848. április 11.), de **nincs térbeli** (pl. Pozsony, ahol az utolsó rendi országgyűlés ülésezett; Pest mint az új országgyűlés székhelye).\n- **K**: szakszerű fogalmak: közteherviselés, ősiség, felelős kormány.\n- **F/E**: csak **tények**, megállapítás nélkül – így elemenként csak 1 pont járna. Pl.: „Kimondták a közteherviselést, így a nemesség is adózott, ami a jogegyenlőség felé tett fontos lépés volt.”\n- Szövegalkotás: a mondatok kötőszó nélkül sorakoznak – legyen bennük ok-okozati kapcsolat."
+    },
+    {
+     "kerdes": "Alakítsd át a csak tényt rögzítő mondatot **tény + megállapítás** mondattá!\n\na) „1848-ban eltörölték az ősiséget.”\n\nb) „A jobbágyfelszabadítás állami kártalanítással történt.”",
+     "tippek": [
+      "Kérdezd meg: és ennek mi lett a következménye? Kinek volt jó?",
+      "A „mert”, „ezért”, „így”, „ennek következtében” kötőszavak segítenek."
+     ],
+     "megoldas": "a) „1848-ban eltörölték az ősiséget, **így a nem nemesek is szerezhettek földet, a nemesek pedig eladhatták vagy jelzálogba adhatták birtokaikat**, ami megkönnyítette a hitelfelvételt.”\n\nb) „A jobbágyfelszabadítás állami kártalanítással történt, **ezért a földbirtokosoknak nem a volt jobbágyok fizettek, hanem az állam vállalta a kárpótlást**.”\n\n(Forrás: hu.wikipedia.org – Áprilisi törvények.)"
+    },
+    {
+     "kerdes": "A feladatlap II. részében ez a négy feladat szerepel: 13. (rövid, egyetemes, 1849-ig), 14. (rövid, egyetemes, 1849 után), 15. (hosszú, magyar, 1849-ig), 16. (hosszú, magyar, 1849 után).\n\na) Mely párok érvényesek?\n\nb) Egy vizsgázó a 13. és a 15. feladatot dolgozza ki. Mi történik?\n\nc) Egy másik vizsgázó három feladatba kezd bele, és nem jelöli a választását. Melyiket értékelik?",
+     "tippek": [
+      "A rövid és a hosszú feladat korszaka mindig eltérő legyen.",
+      "Az útmutató szerint jelölés nélkül a legkisebb sorszámú feladattól indulva, a szabályok szerint értékelnek."
+     ],
+     "megoldas": "a) **13. + 16.** és **14. + 15.**\n\nb) Szabálytalan (azonos korszak). Az útmutatók szerint úgy értékelik, hogy **a legkisebb pontveszteség érje**: mindkettőt kijavítják, és a magasabb pontszámú megoldás számít – a másikért nem kap pontot.\n\nc) A **legkisebb sorszámú megoldott feladattól** indulva, a jó választás szabályai szerint, emelkedő sorrendben értékelnek (pl. ha a 13.-at megoldotta, mellé a 16.-at). Tanács: mindig jelöld egyértelműen a választásod, a meg nem választott kezdeményt pedig húzd át."
+    }
+   ],
+   "hivatalos_tipus": [
+    "kifejtos-rovid",
+    "kifejtos-hosszu"
+   ]
+  }
+ ],
+ "kifejtos": {
+  "szoterjedelem": "**Rövid feladat:** egyetemes történelem, **100–130 szó**, 17 pont. **Hosszú feladat:** magyar történelem, **210–260 szó**, 33 pont. (Forrás: részletes vizsgakövetelmény, C) Vizsgaleírás.)\n\n**Választás:** a négy feladatból **kettőt** kell kidolgozni – egyet a két egyetemes (rövid) és egyet a két magyar (hosszú) közül; ha a rövid az 1849-ig tartó korszakokról szól, a hosszú az 1849 utániakról, és fordítva. A választást a feladatlapon jelölni kell; csak a választott és jelölt két feladat értékelhető.\n\n**Ha túlírod a helyet:** a 2026-os útmutatók (K2611, K2612) szerint a kipontozott sorokon túli szöveg csak a megoldás teljes terjedelmét tekintve **rövidnél legfeljebb 130, hosszúnál legfeljebb 260 szóig** értékelhető; a korábbi útmutatók (2024–2025) szerint a megkezdett gondolat rövidnél 2–3, hosszúnál 4–5 sorban fejezhető be. Számítógéppel írva a 2026. októberi feladatlap 13, illetve 26 sort ad meg.",
+  "sablon": [
+   {
+    "resz": "Tájolás (1–2 mondat)",
+    "mit": "Hol és mikor? Évszám/korszak + helyszín/térség. Ez hozza a **T** pontokat – hosszúnál legalább két kronológiai és egy-két térbeli elem kell."
+   },
+   {
+    "resz": "Fókusz (1 mondat)",
+    "mit": "Mondd ki, mit fogsz bemutatni – a feladat szavaival. Így a javító látja, hogy **érted a feladatot**, és nem csúszol el a téma mellett."
+   },
+   {
+    "resz": "Forrás-bekezdés",
+    "mit": "Emelj ki a forrásból egy lényeges elemet (rövid: 1, hosszú: 3), és mindegyikhez fűzz **megállapítást** (ok, következmény, összefüggés). Ez az **F** szempont."
+   },
+   {
+    "resz": "Ismeret-bekezdés(ek)",
+    "mit": "Saját tudásodból további tények, mindegyik után magyarázattal: rövidnél 2, hosszúnál 3 elem (**E1–E3**). Ide sűrítsd a **szakfogalmakat** is (K)."
+   },
+   {
+    "resz": "Kiegészítés (hosszúnál)",
+    "mit": "Önálló, helyes ismeret, amely alátámasztja az elemzést: előzmény, következmény, összehasonlítás, értékelés (**E4**)."
+   },
+   {
+    "resz": "Zárás (1 mondat)",
+    "mit": "Rövid összegzés vagy a jelentőség megfogalmazása. Külön pont nem jár érte, de a szöveg így lesz kerek, ami a szövegalkotási (K2/K3) pontot segíti."
+   }
+  ],
+  "vazlat_minta": {
+   "tema": "Az áprilisi törvények és a polgári átalakulás (saját példatéma: hosszú, magyar, 1849-ig)",
+   "pontok": [
+    "**T1 (idő):** 1848. március 15. (a 12 pont); 1848. április 11. – V. Ferdinánd szentesíti a törvényeket.",
+    "**T2 (tér):** Pozsony – az utolsó rendi országgyűlés (1847–1848); Pest – az új, évenkénti országgyűlés székhelye; unió Erdéllyel.",
+    "**K1 (általános fogalmak):** polgári átalakulás, jogegyenlőség, kiváltság, törvény.",
+    "**K2 (konkrét fogalmak):** felelős kormány, közteherviselés, ősiség, úriszék, népképviselet, cenzus.",
+    "**F1:** a 12 pont 2. pontja (felelős minisztérium) → III. tc.: független, felelős magyar kormány; miniszterelnök Batthyány Lajos (kinevezése 1848. március 17.).",
+    "**F2:** 6. pont (közteherviselés) → VIII. tc.: minden lakos egyenlően és arányosan adózik → a nemesi adómentesség vége.",
+    "**F3:** 7. pont (úrbéri viszonyok megszüntetése) → IX. tc.: jobbágyfelszabadítás, a földesurak kártalanítását az állam vállalja.",
+    "**E1:** népképviseleti választójog: 20. évüket betöltött, vagyoni (vagy műveltségi) feltételnek megfelelő férfiak; a választók száma kb. 200 ezerről mintegy 800 ezerre nőtt → még cenzusos és szűk, de a rendi országgyűléshez képest jóval szélesebb.",
+    "**E2:** az ősiség eltörlése (XV. tc.) → a föld szabadon adható-vehető, jelzálogként használható.",
+    "**E3:** sajtószabadság (XVIII. tc.), nemzetőrség (XXII. tc.) → a 12 pont 1. és 5. pontjának megvalósulása.",
+    "**E4 (értékelés):** rendezetlen maradt a hadsereg és a nemzetiségek kérdése – ez később konfliktusokhoz vezetett.",
+    "Forrás az adatokhoz: hu.wikipedia.org – Áprilisi törvények. A választók száma: Balogh-tanulmány az áprilisi törvényekről, real.mtak.hu/218186."
+   ]
+  },
+  "szempontok": [
+   {
+    "nev": "Feladatmegértés",
+    "pont_rovid": 2,
+    "pont_hosszu": 2,
+    "mit_jelent": "Nem külön olvassák ki a szövegből, hanem a forráshasználati (F) és ismereti (E) pontjaidból számolják: ha ezeknek legalább a felét megszerezted, 2 pont; ha kevesebbet, de legalább 1 pontot, 1 pont; ha egyet sem, 0 pont – és ekkor **az egész feladat 0 pontos**."
+   },
+   {
+    "nev": "Tájékozódás térben és időben (T; hosszúnál T1, T2)",
+    "pont_rovid": 2,
+    "pont_hosszu": 4,
+    "mit_jelent": "Rövidnél egy időbeli és egy térbeli elemre 1-1 pont (együtt pontozzák). Hosszúnál külön: T1 a kronológiai elemek (általában két évszám kell), T2 a térbeli elemek, 2-2 ponttal; ha a kért számú elemből legalább egy hiányzik, de egy megvan, 1 pont. Az útmutató példái helyett más helyes adat is jó; a korszakot határoló, kötőjellel összekapcsolt évszámpár egy időbeli elemnek számít."
+   },
+   {
+    "nev": "Kommunikáció – fogalomhasználat (K1; hosszúnál K1 és K2)",
+    "pont_rovid": 2,
+    "pont_hosszu": 4,
+    "mit_jelent": "Az útmutató négy példafogalmat ad meg. Legalább három szakszerűen használt fogalom: 2 pont; egy-kettő: 1 pont; egy sem: 0. Hosszúnál külön pontozzák az **általános** (pl. reform, országgyűlés, ipar) és a **konkrét**, korhoz kötött fogalmakat (pl. közteherviselés, örökváltság). A felsorolt fogalmak csak példák – más szakszerű fogalom is jó."
+   },
+   {
+    "nev": "Kommunikáció – szövegalkotás, nyelvhelyesség (rövidnél K2, hosszúnál K3)",
+    "pont_rovid": 2,
+    "pont_hosszu": 2,
+    "mit_jelent": "2 pont: értelmes mondatokból álló, logikusan felépített szöveg, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával. 1 pont: rosszul szerkesztett, aránytalan, hiányos szöveg vagy több hiba. 0 pont: csak szavakból álló vázlat, összefüggő mondatok nélkül, vagy sok súlyos hiba."
+   },
+   {
+    "nev": "Ismeretszerzés, források használata (F; hosszúnál F1–F3)",
+    "pont_rovid": 3,
+    "pont_hosszu": 9,
+    "mit_jelent": "Elemenként 3 pont: a forrásból kiemelt helyes tény 1 pont, a hozzá kapcsolt helyes megállapítás (ok, következmény, összefüggés) 2 pont. Sematikus, pontatlan megállapításért csak 1 pont jár. Rövidnél egy, hosszúnál három ilyen elemet várnak."
+   },
+   {
+    "nev": "Történelmi gondolkodás és történelmi ismeretek (E; rövidnél E1–E2, hosszúnál E1–E4)",
+    "pont_rovid": 6,
+    "pont_hosszu": 12,
+    "mit_jelent": "Ugyanaz a tény + megállapítás logika, mint a forrásnál, csak saját tudásból; elemenként 3 pont. A hosszú esszé E4 eleme: önálló, helyes ismeretekkel kiegészíted és alátámasztod az elemzést. Ugyanazért a gondolatért nem kaphatsz pontot az F-nél és az E-nél is."
+   },
+   {
+    "nev": "Összesen",
+    "pont_rovid": 17,
+    "pont_hosszu": 33,
+    "mit_jelent": "A két választott feladat együtt 50 pont (17 + 33) – ez az írásbeli II. része. Középszinten nincs átváltás: az elért pontszám maga a vizsgapont."
+   }
+  ],
+  "pontvesztesek": [
+   "**Feladatmegértés 0 → minden 0:** ha egyetlen forrás- vagy ismereti elemért sem kapsz pontot, a teljes feladat 0 pontos, hiába szép a szöveg.",
+   "**Tény megállapítás nélkül:** a puszta adatközlésért elemenként 1 pont jár a 3-ból – a „miért?” és „mi lett belőle?” hozza a 2 pontot.",
+   "**Csak a forrás átírása:** a forrás idézgetése vagy összefoglalása önmagában nem megállapítás; és saját ismeret nélkül az E-pontok (rövid: 6, hosszú: 12) elvesznek.",
+   "**Hiányzó tájolás:** évszám és helyszín nélkül a T pontok (rövid: 2, hosszú: 4) elvesznek.",
+   "**Kevés szakfogalom:** háromnál kevesebb szakszerű fogalommal már csak 1 pont jár a fogalmi szempontra.",
+   "**Vázlat esszé helyett:** szavakból, címszavakból álló szövegre a szövegalkotásra 0 pont jár.",
+   "**Terjedelem:** a túlírt rész a megengedett határon (130/260 szó, illetve a korábbi útmutatók szerint néhány sor) túl nem értékelhető – oda hiába írsz jó elemet.",
+   "**Ugyanaz kétszer:** ugyanazért a gondolatért nem kapsz pontot a forráshasználatnál és az ismereteknél is – hozz új tényeket.",
+   "**Érvénytelen vagy jelöletlen választás:** szabálytalan párnál csak az egyik feladat számít; jelölés nélküli többletfeladatnál a legkisebb sorszámútól értékelnek, nem a legjobbtól.",
+   "**Kikötés figyelmen kívül hagyása:** ha a feladat azt kéri, hogy ne a teljes eseménytörténetet írd le, vagy hogy térj ki valamire, a téma mellé írt szöveg nem ér pontot."
+  ],
+  "checklist": [
+   "A választott két feladat érvényes pár (13+16 vagy 14+15), és bekarikáztam a sorszámokat, valamint X-szel jelöltem a táblázatban?",
+   "A feladat sorszámát beírtam a kidolgozás fölé?",
+   "Van legalább egy évszám és egy helyszín (hosszúnál legalább két évszám és egy-két térbeli elem)?",
+   "Szerepel legalább 3–4 szakszerűen használt fogalom (hosszúnál általános és konkrét is)?",
+   "Felhasználtam a forrást (rövidnél legalább 1, hosszúnál 3 eleme), és mindegyikhez írtam megállapítást?",
+   "Írtam saját ismeretet is (rövidnél 2, hosszúnál 3–4 tény), mindegyik mellett ok, következmény vagy összefüggés?",
+   "Minden tény után ott van a „miért fontos / mi lett a következménye” rész?",
+   "Válaszoltam a feladat minden kérdésére és kikötésére („térjen ki arra is…”)?",
+   "Egész mondatokban, bekezdésekben írtam, nem vázlatpontokban?",
+   "A szöveg terjedelme rendben van (rövid: 100–130, hosszú: 210–260 szó), és nem lóg ki a kijelölt helyről?",
+   "Nem ismételtem ugyanazt a gondolatot két helyen?",
+   "Átnéztem a helyesírást: tulajdonnevek, kis-nagy kezdőbetű, egybe- és különírás, ly–j?",
+   "A piszkozatot és a meg nem választott feladat kezdeményét egyértelműen áthúztam?"
+  ]
+ },
+ "diagnozis": [
+  {
+   "id": "fogalom",
+   "cim": "Nem ismertem egy fogalmat",
+   "tanacs": "A fogalom a rövid válaszos feladatokban közvetlenül pont, a kifejtendőkben pedig a szaknyelvi szempont alapja. Keresd ki a fogalomtárban, írd le saját szavaiddal egy mondatban, és tegyél hozzá egy példát (kor + helyszín). Tedd be a kártyaismétlőbe, és két nap múlva kérdezd ki magad újra.",
+   "link": "#/fogalomtar"
+  },
+  {
+   "id": "evszam",
+   "cim": "Nem tudtam az évszámot vagy az időrendet",
+   "tanacs": "Az időrend a térbeli-időbeli tájékozódás alapja, és a II. részben a választásnál is számít, hogy egy téma 1849 előtti vagy utáni. Gyakorolj az évszám-gyakorlóval, és kösd az évszámokat egymáshoz („előtte–utána”), ne külön-külön magold őket. Ha bizonytalan vagy, legalább a századot és a korszakot tudd.",
+   "link": "#/gyakorlas/evszam"
+  },
+  {
+   "id": "szemely",
+   "cim": "Nem ismertem fel egy személyt",
+   "tanacs": "A forrásokban a személyeket gyakran csak körülírják (cím, tisztség, tett). Nézd meg a személyek listáját: kinél tudod a kort, a szerepet és egy jellemző tettet? Tanuld párban: személy + egy kulcsesemény + egy évszám.",
+   "link": "#/szemelyek"
+  },
+  {
+   "id": "forras",
+   "cim": "Nem értettem a szöveges forrást",
+   "tanacs": "Olvasd el előbb a kérdéseket, majd a forrás jelzetét (szerző, év) – sokszor már ez eldönti a témát. A szögletes zárójeles magyarázatokat ne ugord át. Gyakorold a lépéseket a forráselemző modulban, és jegyezd fel, melyik régies szó akasztott meg.",
+   "link": "#/gyakorlas/forras"
+  },
+  {
+   "id": "terkep",
+   "cim": "Nem igazodtam el a térképen",
+   "tanacs": "Kezdd a címmel és a jelmagyarázattal, majd keress biztos pontokat (folyók, fővárosok). Az írásbelin a saját atlaszodat használhatod: gyakorolj vele otthon, hogy tudd, hol vannak benne az egyes korszakok térképei.",
+   "link": "#/gyakorlas/terkep"
+  },
+  {
+   "id": "tablazat",
+   "cim": "Elakadtam a táblázatnál vagy a diagramnál",
+   "tanacs": "Mindig nézd meg a mértékegységet és a bázist (fő vagy ezer fő, százalék vagy index). Különítsd el a létszámot és az arányt, keresd a szélsőértékeket és a változás irányát. A táblázatos modul gyakorlói pont ezekre a csapdákra épülnek.",
+   "link": "#/gyakorlas/tablazat"
+  },
+  {
+   "id": "kep",
+   "cim": "Nem ismertem fel, mit ábrázol a kép",
+   "tanacs": "Olvasd el a képaláírást, írd le magadnak, mit látsz, és csak utána azonosíts. Építészetnél az ívek, oszlopok és ablakok, plakátnál és karikatúránál a jelképek és a feliratok a kulcs. Kérdezd meg: ki készítette és mit akart elérni?",
+   "link": "#/gyakorlas/kep"
+  },
+  {
+   "id": "kerdes",
+   "cim": "Félreértettem, mit kér a kérdés",
+   "tanacs": "Húzd alá a kérdés kulcsszavát (fogalmat, nevet, sorszámot, mondatot kér?) és a számot („két”, „egy fogalom”). Írj pontosan annyi elemet, amennyit kér – a többletet a beírás sorrendjében értékelik. Ok-okozati kérdésnél tisztázd, hogy előzményt vagy következményt kérnek.",
+   "link": "#/gyakorlas/rovid"
+  },
+  {
+   "id": "kifejtos",
+   "cim": "Nem tudtam felépíteni a kifejtendő választ",
+   "tanacs": "Használd a hatlépéses sablont: tájolás → fókusz → forrás + megállapítás → ismeretek + megállapítás → (hosszúnál) kiegészítés → zárás. Minden tény mellé írd oda, miért fontos. Ellenőrizd a kész szöveget az önértékelő checklisttel.",
+   "link": "#/gyakorlas/kifejtos"
+  },
+  {
+   "id": "ido",
+   "cim": "Kifutottam az időből",
+   "tanacs": "A 180 percet szabadon osztod be, ezért előre tervezz: az I. résznél egy-egy feladatra kb. 5–6 perc jut, a nehezet jelöld meg és hagyd későbbre. A hosszú feladat 33 pontot ér, ezért ne hagyd a végére kapkodva. Próbaérettségin mérd az idődet, és nézd meg a javasolt időbeosztást.",
+   "link": "#/vizsga"
+  }
+ ],
+ "forrasok": [
+  "Történelem részletes vizsgakövetelmény (2021), C) Vizsgaleírás – kovetelmeny_2024.pdf",
+  "Javítási-értékelési útmutatók (K2413, K2412, K2511, K2513, K2611, K2612), általános rész: az egyszerű, rövid választ igénylő és a szöveges feladatok értékelése",
+  "Feladatlapok (2024–2026) első oldalai: Fontos tudnivalók, javaslatok a szöveges feladatokhoz, a választás táblázata és az értékelési táblázat",
+  "hu.wikipedia.org – Áprilisi törvények; Mohácsi csata",
+  "en.wikipedia.org – Athenian democracy; Ostracism; Gothic architecture; Treaty of Trianon; Ethnic and religious composition of Austria-Hungary",
+  "magyarmuzeum.org – a 12 pont szövege (közkincs)"
+ ],
+ "ellenorizetlen": []
+}

@@ -1,0 +1,38 @@
+{
+  "lecke": "koraujkor-reformacio-katolikus-megujulas",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Katolikusok, evangélikusok, reformátusok – mi a különbség?",
+      "lepes": 2,
+      "magyarazat": "Luther és Kálvin is a Bibliához nyúlt vissza, de Kálvin radikálisabban szakított a katolikus hagyománnyal. Figyeld meg, hogyan változik az egyház szerepe az üdvözülésben!",
+      "kerdes": "Miért tetszett a magyar nemességnek a református egyház önkormányzati felépítése?",
+      "forras": "OH-TOR10TB, 25–29., 33. o. (PDF-oldal)",
+      "oszlopok": ["Katolikus", "Evangélikus (Luther)", "Református (Kálvin)"],
+      "sorok": [
+        { "szempont": "Üdvözülés", "ertekek": ["az egyház közvetít: bűnbocsánat, hét szentség", "egyedül a hit által, Isten kegyelméből", "eleve elrendelés: Isten előre eldöntötte"] },
+        { "szempont": "Egyházszervezet", "ertekek": ["hierarchia a pápával az élen", "tagadja a pápa különleges hatalmát", "nincs hierarchia: önálló gyülekezetek, presbiterek"] },
+        { "szempont": "Hitélet, templom", "ertekek": ["pompa, szentek tisztelete, latin mise", "anyanyelvű istentisztelet, két szentség", "egyszerű templom, tilos a képi ábrázolás"] },
+        { "szempont": "Hol terjedt el?", "ertekek": ["rekatolizálás: Franciaország, Csehország, Lengyelország, Ausztria", "német területek, Skandinávia; nálunk szászok, Felvidék", "Svájc, Németalföld, Skócia, Magyarország"] }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "A katolikus egyház válasza a reformációra",
+      "lepes": 1,
+      "magyarazat": "A katolikus egyház egyszerre élt a meggyőzéssel (iskolák, prédikáció, látványos barokk) és az erőszakkal (inkvizíció, tiltott könyvek). Magyarországon Pázmány Péter vezette a megújulást.",
+      "kerdes": "Mely lépések jelentették a meggyőzést, és melyek az erőszakot?",
+      "forras": "OH-TOR10TB, 33–34., 39. o. (PDF-oldal)",
+      "lepesek": [
+        { "ev": "1540", "nev": "A jezsuita rend", "leiras": "Loyolai Ignác rendje: iskolák, prédikációk, hitviták, rekatolizálás" },
+        { "ev": "1542", "nev": "Az inkvizíció újjászervezése", "leiras": "fellépés az új tanok hirdetői ellen a katolikus országokban" },
+        { "ev": "1545–1563", "nev": "Tridenti zsinat", "leiras": "tilos a búcsúcédula-árusítás; erősödik a pápa hatalma, a szentek tisztelete" },
+        { "ev": "1559", "nev": "Index", "leiras": "a tiltott könyvek jegyzéke" },
+        { "nev": "A barokk születése", "leiras": "érzelmekre ható, pompás művészet; minta a jezsuiták római Il Gesù temploma" },
+        { "ev": "1616, 1635", "nev": "Pázmány Péter", "leiras": "esztergomi érsek lesz (1616), megalapítja a nagyszombati egyetemet (1635)" }
+      ]
+    }
+  ]
+}

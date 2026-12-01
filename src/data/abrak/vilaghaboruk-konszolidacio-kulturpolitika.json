@@ -1,0 +1,48 @@
+{
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Bethlen korlátozott parlamentáris rendszere",
+      "lepes": 1,
+      "magyarazat": "Formálisan működött a parlament és a többpártrendszer, de a szűkített választójog és a nyílt szavazás miatt a kormánypárt mindig biztos többséget kapott.",
+      "kerdes": "Melyik szinten dőlt el valójában, hogy a kormánypárt nyer?",
+      "forras": "OH-TOR11TB, 130., 183–185. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Horthy Miklós kormányzó", "leiras": "államfő a király helyett"}]},
+        {"elemek": [{"nev": "Bethlen-kormány (1921–1931)", "leiras": "Bethlen István miniszterelnök", "kiemel": true}]},
+        {"elemek": [
+          {"nev": "Egységes Párt (1922)", "leiras": "kormánypárt: Bethlen hívei és a kisgazdák; mindig többségben"},
+          {"nev": "Ellenzék", "leiras": "pl. a szociáldemokraták: legálisak (Bethlen–Peyer, 1921), de gyengék"}
+        ]},
+        {"elemek": [
+          {"nev": "Szűkített választójog", "leiras": "1922-es rendelet; a nőknél 30 éves korhatár"},
+          {"nev": "Nyílt szavazás", "leiras": "vidéken nyílt, csak Budapesten és néhány nagyvárosban titkos"}
+        ]}
+      ],
+      "kotok": [
+        {"felirat": "kinevezi a miniszterelnököt", "irany": "le"},
+        {"felirat": "biztos parlamenti többségre támaszkodik", "irany": "le"},
+        {"felirat": "a választók juttatják be a parlamentbe", "irany": "fel"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Bethlen István és Gömbös Gyula politikája",
+      "lepes": 6,
+      "magyarazat": "Bethlen a stabilitásra és a nyugati kapcsolatokra épített, Gömbös a világválság után erősebb államot és olasz–német közeledést akart.",
+      "kerdes": "Miért erősödött meg a világválság után a német kapcsolat?",
+      "forras": "OH-TOR11TB, 184–185., 188–189., 201–202. o. (PDF-oldal)",
+      "oszlopok": ["Bethlen István", "Gömbös Gyula"],
+      "sorok": [
+        {"szempont": "Miniszterelnök", "ertekek": ["1921–1931", "1932–1936"]},
+        {"szempont": "Politikai cél", "ertekek": ["stabilitás, korlátozott parlamentarizmus", "erős államhatalom, Nemzeti Munkaterv (95 pont)"]},
+        {"szempont": "Munkásság", "ertekek": ["megegyezés a szociáldemokratákkal (1921)", "korporatív rendszer kísérlete olasz mintára"]},
+        {"szempont": "Gazdaság", "ertekek": ["népszövetségi kölcsön, Nemzeti Bank (1924), pengő (1927)", "kereskedelmi szerződések: olasz, osztrák, német piac"]},
+        {"szempont": "Külpolitika", "ertekek": ["olasz–magyar barátsági szerződés (1927)", "olasz közeledés, látogatás Hitlernél"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "lecke": "kozepkor-iszlam-arab-hoditas",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Iszlám és kereszténység – két egyistenhívő vallás",
+      "lepes": 2,
+      "magyarazat": "Az iszlám sokat átvett a zsidó és a keresztény hagyományból, de istenképe egyszerűbb: nincs Szentháromság, Jézus csak próféta.",
+      "kerdes": "Mit jelent az, hogy az iszlámban a vallás és az állam összeolvadt?",
+      "forras": "OH-TOR09TB, 75–76., 62. o. (PDF-oldal)",
+      "oszlopok": [
+        "Iszlám",
+        "Kereszténység"
+      ],
+      "sorok": [
+        {
+          "szempont": "Istenkép",
+          "ertekek": [
+            "szigorú egyistenhit: Allah, Szentháromság nélkül",
+            "egy Isten három személyben: Szentháromság"
+          ]
+        },
+        {
+          "szempont": "Jézus szerepe",
+          "ertekek": [
+            "a próféták egyike",
+            "Isten fia, a Messiás"
+          ]
+        },
+        {
+          "szempont": "Szent könyv",
+          "ertekek": [
+            "Korán",
+            "Biblia"
+          ]
+        },
+        {
+          "szempont": "Fő kötelességek",
+          "ertekek": [
+            "az öt pillér: hitvallás, ima, alamizsna, böjt, zarándoklat",
+            "szentségek, pl. keresztség és úrvacsora"
+          ]
+        },
+        {
+          "szempont": "Vallás és hatalom",
+          "ertekek": [
+            "a kalifa egyszerre vallási és állami vezető",
+            "külön egyházi szervezet püspökökkel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "Mekkától Poitiers-ig – az arab hódítás szakaszai",
+      "lepes": 1,
+      "magyarazat": "Az iszlám egyesítette a széttagolt arab törzseket, és ez az erő alig egy évszázad alatt Hispániától Indiáig terjedő birodalmat hozott létre.",
+      "kerdes": "Miért nem tudtak ellenállni az araboknak a Közel-Kelet régi nagyhatalmai?",
+      "forras": "OH-TOR09TB, 75–77. o. (PDF-oldal)",
+      "lepesek": [
+        {
+          "ev": "622",
+          "nev": "Hidzsra",
+          "leiras": "Mohamed Mekkából Medinába távozik – az iszlám időszámítás kezdete"
+        },
+        {
+          "nev": "Az arab törzsek egyesülése",
+          "leiras": "a közös hit erősebb a vérségi kötelékeknél, megszűnnek a törzsi harcok"
+        },
+        {
+          "ev": "7. század",
+          "nev": "Hódítás a Közel-Keleten",
+          "leiras": "a kimerült Bizánc és Perzsia nem tud ellenállni, a városok kaput nyitnak"
+        },
+        {
+          "ev": "7. sz. vége",
+          "nev": "Kelet felé az Indusig",
+          "leiras": "az arab seregek eljutnak az Indus völgyéig"
+        },
+        {
+          "ev": "711",
+          "nev": "Átkelés Hispániába",
+          "leiras": "Tárik átkel a Gibraltári-szoroson, Hispánia nagy része arab uralom alá kerül"
+        },
+        {
+          "ev": "732",
+          "nev": "Megállás Poitiers-nél",
+          "leiras": "a frankok nyugaton megállítják az arab előretörést"
+        }
+      ]
+    }
+  ]
+}

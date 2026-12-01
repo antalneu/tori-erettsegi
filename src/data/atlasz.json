@@ -1,0 +1,970 @@
+{
+ "forras": "Történelmi atlasz középiskolásoknak (Oktatási Hivatal, OH-TOR912ATL, 1. javított kiadás, 2025) – tartalomjegyzék",
+ "terkepek": [
+  {
+   "oldal": "3a",
+   "cim": "Az ember elterjedése a Földön. A földművelés és állattartás elterjedése",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "3b",
+   "cim": "Őskőkori lelőhelyek Európában, Kr. e. 80 000–8000",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "3c",
+   "cim": "Fontosabb őskori lelőhelyek Magyarországon",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "4",
+   "cim": "Az ókori Kelet, Kr. e. 3–1. évezred",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "5",
+   "cim": "Az ókori Közel-Kelet, Kr. e. 25–6. század",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "6a",
+   "cim": "Az Óperzsa Birodalom, Kr. e. 560–330",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "6b",
+   "cim": "Az ókori Hellász, Kr. e. 16–6. század",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "6c",
+   "cim": "Az ókori Athén",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "7a",
+   "cim": "Görög–perzsa háborúk, Kr. e. 499–478",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "7b",
+   "cim": "Nagy Sándor hódításai (Kr. e. 336–323), hellenisztikus államok, Kr. e. 200 körül",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "7c",
+   "cim": "Hellenisztikus városalapítások, Kr. e. 3–2. század",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "8a",
+   "cim": "Itália meghódítása, Kr. e. 5–3. század",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "8b",
+   "cim": "A pun háborúk, Kr. e. 264–146",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "8c",
+   "cim": "Az ókori Róma",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "8d",
+   "cim": "A Földközi-tenger medencéjének meghódítása, Kr. e. 218–30",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "9a",
+   "cim": "Az ókori görög kultúra , Kr. e. 8–5. század",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "9b",
+   "cim": "A Római Birodalom gazdasága és kultúrája, Kr. u. 2. század",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "10a",
+   "cim": "A Római Birodalom Augustustól Hadrianusig, Kr. e. 30 – Kr. u. 138",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "10b",
+   "cim": "A Szentföld Jézus korában",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "10c",
+   "cim": "A kereszténység elterjedése az 1–11. században",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "11a",
+   "cim": "A Római Birodalom a népvándorlás korában, 4–6. század",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "11b",
+   "cim": "Pannónia és Dacia, Kr. u. 1–4. század",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "12",
+   "cim": "A Hun Birodalom az 5. század közepén",
+   "korszak": "ŐSKOR–ÓKOR (Kr. u. 476-ig)"
+  },
+  {
+   "oldal": "13a",
+   "cim": "Európa Nagy Károly korában, 768–814",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "13b",
+   "cim": "Európa a 9–10. században",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "14a",
+   "cim": "Korábbi szállásterületek és a honfoglalás",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "14b",
+   "cim": "A Kárpát-medence a honfoglalás idején",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "15a",
+   "cim": "Az iszlám világ az első ezredfordulóig, 7–10. század",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "15b",
+   "cim": "Európa a 11–13. században és a keresztes hadjáratok",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "16a",
+   "cim": "A Magyar Királyság a 11. században",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "16b",
+   "cim": "A keresztény egyház központjai az Árpád-korban",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "17a",
+   "cim": "Az 1347–1353 közötti pestisjárvány",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "17b",
+   "cim": "Közép-Európa és Kelet-Európa a 14. században",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "17c",
+   "cim": "A Mongol Birodalom a 13–14. században",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "18a",
+   "cim": "Az Árpád-házi királyok külpolitikai kapcsolatai, 1000–1301",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "18b",
+   "cim": "A Magyar Királyság a 13. században és a tatárjárás",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "19a",
+   "cim": "A bizánci építészeti stílus elterjedése, 6–15. század",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "19b",
+   "cim": "A román építészeti stílus elterjedése, 8–13. század",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "19c",
+   "cim": "A gótikus építészeti stílus elterjedése, 12–15. század",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "19d",
+   "cim": "A reneszánsz építészeti stílus elterjedése, 14–16. század",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "20a",
+   "cim": "Tartományurak hatalmi területei 1310 körül",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "20b",
+   "cim": "I. (Nagy) Lajos (1342–1382) kettős királysága, 1370–1382",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "20c",
+   "cim": "A Magyar Királyság Luxemburgi Zsigmond korában, 1387–1437",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "21a",
+   "cim": "Európa a 15. században",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "21b",
+   "cim": "Az oszmán-török állam terjeszkedése, 1300–1683",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "22a",
+   "cim": "Hunyadi János törökellenes harcai, 1441–1456",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "22b",
+   "cim": "Kelet-Közép-Európa Hunyadi Mátyás korában, 1458–1490",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "23a",
+   "cim": "Európa gazdasága és kereskedelme, 14–15. század",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "23b",
+   "cim": "Művelődés Európában a 11–16. században",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "24a",
+   "cim": "A Magyar Királyság népei a 15. század végén",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "24b",
+   "cim": "A Magyar Királyság népsűrűsége a 15. század végén",
+   "korszak": "KÖZÉPKOR (476–1492)"
+  },
+  {
+   "oldal": "25a",
+   "cim": "A nagy földrajzi felfedezések és a korai gyarmatosítás a 15. század végétől a 17. század végéig",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "25b",
+   "cim": "A világ megismerése",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "25c",
+   "cim": "A világkereskedelem kialakulása",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "26a",
+   "cim": "A Magyar Királyság kultúrája a 13–16. században",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "26b",
+   "cim": "A Magyar Királyság a Jagelló-korban, 1490–1526",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "27",
+   "cim": "Európa a 16. században",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "28a",
+   "cim": "Török hadjáratok és belháború, 1526–1541",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "28b",
+   "cim": "A három részre szakadó ország, 1541–1590",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "29a",
+   "cim": "Európa vallási térképe a 16. század végén",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "29b",
+   "cim": "Európa vallási térképe a 17. század végén",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "30a",
+   "cim": "A három részre szakadt ország, 1590",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "30b",
+   "cim": "Felekezeti és kulturális viszonyok a 16. század végén",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "31a",
+   "cim": "A Habsburg Monarchia a 16. század végén",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "31b",
+   "cim": "A tizenöt éves háború és a Bocskai-szabadságharc, 1591–1606",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "32a",
+   "cim": "Erdély gazdasága a 17. század első felében",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "32b",
+   "cim": "Az erdélyi fejedelmek hadjáratai, 1619–1645 és az erdélyi–török háború, 1658–1662",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "33a",
+   "cim": "A harmincéves háború és a vesztfáliai békék, 1618–1648",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "33b",
+   "cim": "A Brit-szigetek a 17. században",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "34a",
+   "cim": "Vallás és kultúra az Erdélyi Fejedelemségben a 17. században",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "34b",
+   "cim": "Habsburg–török háború és Zrínyi Miklós hadjárata, 1663–1664",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "34c",
+   "cim": "A három részre szakadt ország gazdasága és kereskedelme a 16–17. században",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "35a",
+   "cim": "Szövetségi rendszerek a 18. század elején",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "35b",
+   "cim": "Oroszország terjeszkedése Kelet-Európában, 1533–1830",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "36a",
+   "cim": "A törökök kiűzése Magyarországról, 1683–1699",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "36b",
+   "cim": "A Rákóczi-szabadságharc, 1703–1711",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "36c",
+   "cim": "Rákóczi kuruc államának nemzetközi kapcsolatai",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "37a",
+   "cim": "Poroszország és a Habsburg Birodalom, 1713–1789",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "37b",
+   "cim": "Itália a 18. században",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "37c",
+   "cim": "Ázsia a 17–18. században",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "38a",
+   "cim": "Etnikai változások a Kárpát-medencében a 16–18. században",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "38b",
+   "cim": "A Magyar Királyság etnikai térképe a 18. század végén",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "39a",
+   "cim": "Észak-Amerika a 18. század közepén",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "39b",
+   "cim": "Az észak-amerikai függetlenségi háború, 1775–1783",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "39c",
+   "cim": "Európa a 18. század második felében",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "40a",
+   "cim": "A Magyar Királyság közigazgatása és közlekedése a 18. század végén",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "40b",
+   "cim": "A Magyar Királyság kultúrája és oktatása a 18. század végén",
+   "korszak": "KORA ÚJKOR (1492–1789)"
+  },
+  {
+   "oldal": "41a",
+   "cim": "A francia forradalom, 1789–1794",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "41b",
+   "cim": "A francia forradalmi háborúk, 1792–1799",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "41c",
+   "cim": "Európa a napóleoni háborúk korában, 1799–1815",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "42a",
+   "cim": "Európa a Szent Szövetség korában, 1815–1849",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "42b",
+   "cim": "Az ipari forradalom Európában 1851-ig",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "43a",
+   "cim": "A Magyar Királyság a reformkorban",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "43b",
+   "cim": "A Habsburg Birodalom 1848 tavaszán–nyarán",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "44a",
+   "cim": "Szabadságharc 1., 1848. nyár–ősz",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "44b",
+   "cim": "Szabadságharc 2., 1848–1849. tél",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "45a",
+   "cim": "Szabadságharc 3., 1849. tavasz",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "45b",
+   "cim": "Szabadságharc 4., 1849. nyár",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "46a",
+   "cim": "A krími háború, 1853–1856. – Az egységes Olaszország és Németország kialakulása, 1859–1871",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "46b",
+   "cim": "A Balkán-félsziget, 1815–1885",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "46c",
+   "cim": "A Balkán-félsziget, 1885–1913",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "47a",
+   "cim": "A Magyar Királyság közigazgatása, 1886–1918",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "47b",
+   "cim": "A Magyar Királyság közigazgatása, 1849–1860",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "48a",
+   "cim": "Az Amerikai Egyesült Államok kialakulása",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "48b",
+   "cim": "Az amerikai polgárháború, 1861–1865",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "48c",
+   "cim": "Ázsia politikai térképe, 1830–1914",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "49a",
+   "cim": "A hazai zsidóság 1910-ben",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "49b",
+   "cim": "A vasúthálózat fejlődése, 1846–1913",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "50a",
+   "cim": "Budapest fejlődése",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "50b",
+   "cim": "Írni-olvasni tudók aránya, 1890",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "50c",
+   "cim": "Kivándorlók aránya a lakosságban, 1901–1910",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "51a",
+   "cim": "Szövetségi rendszerek a 19. század második felében",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "51b",
+   "cim": "Szövetségi rendszerek az első világháború előtt",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "51c",
+   "cim": "Afrika gyarmatosítása 1914-ig",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "51d",
+   "cim": "Európa 1914-ben",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "52a",
+   "cim": "Az Osztrák–Magyar Monarchia etnikai képe, 1910",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "52b",
+   "cim": "A Magyar Királyság ipara és bányászata 1910 körül",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "52c",
+   "cim": "Az Osztrák–Magyar Monarchia, 1867–1918",
+   "korszak": "ÚJKOR (1789–1914)"
+  },
+  {
+   "oldal": "53a",
+   "cim": "Az első világháború Európában, 1914–1918",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "53b",
+   "cim": "Forradalom, bolsevik hatalomátvétel Oroszországban, polgárháború és intervenció Szovjet- Oroszországban, 1917–1922",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "54a",
+   "cim": "A történelmi Magyarország felbomlása, 1918. november – 1919. március",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "54b",
+   "cim": "A Magyarországi Tanácsköztársaság (1919. március 21. – augusztus 1.) harcai, 1919. április–július",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "55a",
+   "cim": "Az Osztrák–Magyar Monarchia szétesése és az új közép-európai államhatárok, 1924",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "55b",
+   "cim": "Európa a Párizs környéki békék után, 1919–1924",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "56",
+   "cim": "Teleki Pál „vörös térképe” (A Hadtörténeti Múzeum tulajdonában levő eredeti térkép kicsinyített változata)",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "57a",
+   "cim": "A trianoni békeszerződés, 1920. június 4",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "57b",
+   "cim": "A trianoni békeszerződés gazdasági következményei",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "58a",
+   "cim": "Gyarmattartó országok gyarmatai és mandátumterületei az 1920-as években",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "58b",
+   "cim": "A nagy gazdasági világválság, 1929–1933",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "59a",
+   "cim": "Csonka-Magyarország területének megszállása, 1919–1921",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "59b",
+   "cim": "Nemzetgyűlési választások, 1920. január",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "59c",
+   "cim": "Magyarország közigazgatása, 1923–1938",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "59d",
+   "cim": "A katolikus egyházmegyék és a római katolikusok, 1920",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "59e",
+   "cim": "Magyarország ipara és bányászata, 1930",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "60a",
+   "cim": "Területi átrendeződés Közép-Európában, 1918–1921",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "60b",
+   "cim": "Területi átrendeződés Közép-Európában, 1938–1941",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "60c",
+   "cim": "A náci Németország területi terjeszkedése, 1935–1942",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "60d",
+   "cim": "Polgárháború és japán megszállás Kínában, 1921–1945",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "61a",
+   "cim": "A II. világháború Európában és Észak-Afrikában, 1939. szeptember – 1942. október",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "61b",
+   "cim": "A II. világháború Európában és Észak-Afrikában, 1942. november – 1945. május 9",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "62a",
+   "cim": "Az európai zsidóság holokausztja, 1933–1945",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "62b",
+   "cim": "és deportálása, 1944*",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "63a",
+   "cim": "Területek visszacsatolása Magyarországhoz, 1938–1941",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "63b",
+   "cim": "Magyarország német megszállása, 1944. március 19",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "64a",
+   "cim": "A csendes-óceáni háború, 1941. december – 1945. augusztus",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "64b",
+   "cim": "A II. világháború veszteségei Európában, 1939–1945",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "65a",
+   "cim": "Hadműveletek a Kárpát-medencében, 1944. augusztus – 1945. április",
+   "korszak": "JELENKOR I. (1914–1945)"
+  },
+  {
+   "oldal": "65b",
+   "cim": "Területi változások Európában 1945 után",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "65c",
+   "cim": "Németország és Ausztria, 1945–1949",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "66a",
+   "cim": "A megosztott Európa, 1945–1989",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "66b",
+   "cim": "A megosztott Berlin",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "67a",
+   "cim": "Csehszlovák–magyar lakosságcsere, 1946–1947",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "67b",
+   "cim": "A magyarországi németek kitelepítése, 1946–1948",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "67c",
+   "cim": "Népmozgások és kitelepítések Közép-Európában, 1944–1952",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "68",
+   "cim": "A kétpólusú világ és konﬂiktusai, 1945–1989",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "69a",
+   "cim": "Forradalom Budapesten, 1956. október 23",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "69b",
+   "cim": "Harcok a Corvin köz környékén, 1956. október 24–29",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "69c",
+   "cim": "Harcok Budapesten, 1956. november 4–11",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "69d",
+   "cim": "Sortüzek és rádióadók Magyarországon, 1956",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "70a",
+   "cim": "A gyarmatok függetlenné válása Afrikában és Ázsiában",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "70b",
+   "cim": "A koreai háború, 1950–1953",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "70c",
+   "cim": "Az Egyesült Államok és a Szovjetunió katonai szembenállása a hidegháború idején",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "70d",
+   "cim": "A vietnámi háború, 1954–1973",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "70e",
+   "cim": "Az ENSZ terve Palesztina felosztására, 1947",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "70f",
+   "cim": "Jeruzsálem, az óváros",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "70g",
+   "cim": "Izrael a hatnapos háború után, 1967",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "71a",
+   "cim": "Magyarország közigazgatása és gazdasága, 1950–1990",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "71b",
+   "cim": "Szovjet csapatok Magyarországon, 1989",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "72a",
+   "cim": "Az európai integráció, 1951–2016",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "72b",
+   "cim": "A Szovjetunió szétesése, 1991",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "72c",
+   "cim": "Az ukrán válság, 2014–2016",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "73a",
+   "cim": "Magyarok a világban",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "73b",
+   "cim": "Magyarok Európában",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "74a",
+   "cim": "A magyarságot ért atrocitások a 20. század első felében",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "74b",
+   "cim": "A Kárpát-medencei magyarság a második ezredfordulón",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "75a",
+   "cim": "Jugoszlávia szétesése, 1991–2008",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "75b",
+   "cim": "Koszovó napjainkban",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "75c",
+   "cim": "A Közel-Kelet, 1988–2016",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "76a",
+   "cim": "A cigányság vándorlása",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "76b",
+   "cim": "A magyarországi cigányság, 1893",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "76c",
+   "cim": "Az európai cigányság, 2007",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "76d",
+   "cim": "A magyarországi cigányság, 2003",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "76e",
+   "cim": "A Föld vallási kultúrái a második ezredfordulón",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "77",
+   "cim": "A globalizálódó világ és konﬂiktusai, 1990-től napjainkig",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "78",
+   "cim": "Magyarország felekezeti megoszlása, 2011",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "79a",
+   "cim": "Magyarország közigazgatási térképe, 2021",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "79b",
+   "cim": "A magyarországi nemzettségek, 2011",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "80",
+   "cim": "KÉPES TÉRKÉPKERESÕ ÉVSZÁMOKHOZ",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "84",
+   "cim": "MAGYARORSZÁG TERÜLETI VÁLTOZÁSAI",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "86",
+   "cim": "A TÖRTÉNELMI MAGYARORSZÁG VÁRMEGYÉINEK CÍMEREI (1910)",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "88",
+   "cim": "CÍMEREK A MAGYAR ÁLLAM TÖRTÉNETÉBÕL",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "89",
+   "cim": "HELYNÉVMUTATÓ",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  },
+  {
+   "oldal": "92",
+   "cim": "TARTALOM",
+   "korszak": "JELENKOR II. (1945–napjainkig)"
+  }
+ ]
+}

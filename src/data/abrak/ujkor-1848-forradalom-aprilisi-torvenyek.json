@@ -1,0 +1,43 @@
+{
+  "lecke": "ujkor-1848-forradalom-aprilisi-torvenyek",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Magyarország államszervezete az áprilisi törvények után",
+      "lepes": 1,
+      "magyarazat": "Magyarország alkotmányos monarchia lett: a kormány már nem az uralkodónak, hanem a választott országgyűlésnek felelt. Az Ausztriához fűződő viszony (hadügy, külügy, pénzügy) tisztázatlan maradt.",
+      "kerdes": "Mit jelent az, hogy az uralkodó rendelete csak miniszteri ellenjegyzéssel érvényes?",
+      "forras": "OH-TOR10TB, 167–169. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Uralkodó (V. Ferdinánd)", "leiras": "rendeletei csak miniszteri ellenjegyzéssel érvényesek; összehívja és feloszlathatja az országgyűlést"}]},
+        {"elemek": [{"nev": "Felelős kormány", "leiras": "Batthyány Lajos miniszterelnök és miniszterei (pl. Kossuth – pénzügy, Deák – igazságügy)", "kiemel": true}]},
+        {"elemek": [{"nev": "Népképviseleti országgyűlés", "leiras": "évente Pesten; a felsőtábla régi összetételű, az alsótábla képviselőit választják"}]},
+        {"elemek": [{"nev": "Választópolgárok", "leiras": "20 éves férfiak vagyoni vagy műveltségi cenzussal – a lakosság kb. 5–10%-a"}]}
+      ],
+      "kotok": [
+        {"felirat": "kinevezi a miniszterelnököt", "irany": "le"},
+        {"felirat": "a kormány felelős az országgyűlésnek", "irany": "fel"},
+        {"felirat": "három évre választják a képviselőket", "irany": "fel"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Rendi és polgári Magyarország: mit változtattak az áprilisi törvények?",
+      "lepes": 6,
+      "magyarazat": "Az áprilisi törvények békés, törvényes úton számolták fel a rendi berendezkedést. Hasonlítsd össze a két oszlopot szempontonként!",
+      "kerdes": "Miért nevezhető a magyar jobbágyfelszabadítás nemzetközi összehasonlításban is kedvezőnek a jobbágyok számára?",
+      "forras": "OH-TOR10TB, 142., 165., 168–170. o. (PDF-oldal)",
+      "oszlopok": ["1848 előtt (rendi)", "Áprilisi törvények után (polgári)"],
+      "sorok": [
+        {"szempont": "Törvényhozás", "ertekek": ["rendi országgyűlés Pozsonyban, követutasítással", "népképviseleti országgyűlés Pesten"]},
+        {"szempont": "Végrehajtó hatalom", "ertekek": ["az uralkodó és a bécsi kormányzat", "az országgyűlésnek felelős magyar kormány"]},
+        {"szempont": "Választójog", "ertekek": ["születés alapján: a nemesség", "vagyon vagy műveltség alapján (cenzus), nem nemesek is"]},
+        {"szempont": "Jobbágyok", "ertekek": ["robot, dézsma, úriszék", "jobbágytelkük tulajdonosai; a földesurat az állam kárpótolja"]},
+        {"szempont": "Kiváltságok", "ertekek": ["nemesi adómentesség, egyházi tized", "közteherviselés, a tized megszűnik"]},
+        {"szempont": "Erdély", "ertekek": ["külön kormányzott terület", "unió: egyesül Magyarországgal"]}
+      ]
+    }
+  ]
+}

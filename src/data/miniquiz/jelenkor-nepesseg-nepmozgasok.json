@@ -1,0 +1,145 @@
+{
+ "lecke": "jelenkor-nepesseg-nepmozgasok",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mikor érte el a Föld népessége a 8 milliárdot az ENSZ szerint?",
+   "opciok": [
+    "2022. november 15.",
+    "1987",
+    "1950",
+    "2050"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az ENSZ szerint 2022. november 15-én. 1987-ben ért el az 5 milliárdot."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A világ népessége ma csökken.",
+   "helyes": false,
+   "magyarazat": "Hamis. A növekedés üteme lassul, de a világ népessége még nő; egyes fejlett országokban viszont fogy a népesség."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "információs társadalom",
+     "az információ és tudás központi szerepű"
+    ],
+    [
+     "multinacionális vállalat",
+     "tulajdonosi köre több országból kerül ki"
+    ],
+    [
+     "regionalizmus",
+     "országcsoportok gazdasági és politikai integrációja"
+    ],
+    [
+     "természetes fogyás",
+     "a halálozás meghaladja a születések számát"
+    ]
+   ],
+   "magyarazat": "A természetes fogyás a halálozási és a születési szám különbsége; a regionalizmus példája az Európai Unió."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az 1991-es öbölháborúban a nemzetközi koalíció ___ felszabadítását érte el.",
+   "opciok": [
+    "Kuvait",
+    "Irak",
+    "Irán",
+    "Szaúd-Arábia"
+   ],
+   "helyes": 0,
+   "magyarazat": "Irak 1990-ben megszállta Kuvaitot; az USA vezette koalíció 1991-ben felszabadította."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "Tienanmeni tüntetések leverése",
+     "ev": "1989"
+    },
+    {
+     "t": "Öbölháború",
+     "ev": "1991"
+    },
+    {
+     "t": "Szeptember 11-i terrortámadás",
+     "ev": "2001"
+    },
+    {
+     "t": "Iraki háború kezdete",
+     "ev": "2003"
+    },
+    {
+     "t": "Arab tavasz",
+     "ev": "2011"
+    }
+   ],
+   "magyarazat": "1989 Tienanmen → 1991 öbölháború → 2001 szeptember 11. → 2003 Irak → 2011 arab tavasz."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik terrorszervezet vezetőjét, Oszama bin Ladent tartják a 2001. szeptember 11-i támadás megszervezőjének?",
+   "opciok": [
+    "al-Kaida",
+    "Boko Haram",
+    "PKK",
+    "IRA"
+   ],
+   "helyes": 0,
+   "magyarazat": "A támadást az al-Kaida hajtotta végre."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Mi volt az arab tavasz követelése?",
+   "opciok": [
+    "Demokrácia, munka és a korrupció megszüntetése",
+    "Az olaj államosítása",
+    "A Szovjetunió helyreállítása",
+    "A gyarmati rendszer visszaállítása"
+   ],
+   "helyes": 0,
+   "magyarazat": "A tiltakozók demokráciát, munkát és a korrupció, rendőri önkény megszüntetését követelték."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Szaddám Huszeint 2003-ban kivégezték.",
+   "helyes": false,
+   "magyarazat": "Hamis. 2003 decemberében elfogták, 2006 decemberében végezték ki."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Melyik ország a világ legnépesebb országa az ENSZ 2023-as adatai szerint?",
+   "opciok": [
+    "India",
+    "Kína",
+    "USA",
+    "Indonézia"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az ENSZ adatai szerint India megelőzte Kínát, 2023-ban is ő volt a legnépesebb."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "lecke": "kozepkor-allamalapitas",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "István államszervezete a 11. században",
+      "lepes": 1,
+      "magyarazat": "A hatalom csúcsán a király állt, akinek erejét a hatalmas királyi birtok adta. A vérségi alapú rendet területi alapú közigazgatás, a vármegyék rendszere váltotta fel.",
+      "kerdes": "Miért volt fontos, hogy az ispánt a király nevezte ki, és nem a nemzetség választotta?",
+      "forras": "OH-TOR09TB, 128–130. o. (PDF-oldal)",
+      "szintek": [
+        {
+          "elemek": [
+            { "nev": "Király", "leiras": "a föld kb. kétharmada királyi birtok – ez hatalmának alapja", "kiemel": true }
+          ]
+        },
+        {
+          "elemek": [
+            { "nev": "Nádorispán", "leiras": "a királyi udvar ispánja, a legmagasabb világi méltóság" },
+            { "nev": "Főpapok", "leiras": "érsekek (Esztergom, Kalocsa) és püspökök; a királyi tanács tagjai" },
+            { "nev": "Ispánok", "leiras": "a vármegyék élén: bíráskodnak, kezelik a királyi jövedelmet, vezetik a hadat" }
+          ]
+        },
+        {
+          "elemek": [
+            { "nev": "Várjobbágyok", "leiras": "korlátozott szabadságú harcosok az ispán alatt" },
+            { "nev": "Várnépek", "leiras": "szolgaállapotúak: ellátják a várat, katonai feladatuk is van" }
+          ]
+        }
+      ],
+      "kotok": [
+        { "felirat": "kinevezi őket, rájuk támaszkodik", "irany": "le" },
+        { "felirat": "az ispán irányítja a vár népét", "irany": "le" }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "Fejedelemségből királyság – Géza és István lépései",
+      "lepes": 1,
+      "magyarazat": "Géza a nyugati kapcsolatokkal és kemény kézzel készítette elő, István a belső ellenfelek legyőzésével és a koronázással fejezte be az átalakulást.",
+      "kerdes": "Melyik lépés szolgálta a külső elismerést, és melyik a belső hatalom megszilárdítását?",
+      "forras": "OH-TOR09TB, 127–128. o. (PDF-oldal)",
+      "lepesek": [
+        { "ev": "972", "nev": "Géza nagyfejedelem lesz", "leiras": "kemény kézzel erősíti hatalmát; feleségül veszi az erdélyi Gyula lányát, Saroltot" },
+        { "ev": "973", "nev": "Követek Quedlinburgban", "leiras": "Géza hittérítőket kér I. Ottó császártól" },
+        { "ev": "995", "nev": "István és Gizella házassága", "leiras": "az Árpádok rokonságba kerülnek a császári családdal" },
+        { "ev": "997", "nev": "Győzelem Koppány felett", "leiras": "István idegen lovagok segítségével legyőzi a régi öröklési rend hívét" },
+        { "ev": "1000/1001", "nev": "Koronázás", "leiras": "a pápától kapott koronával – Magyarország keresztény királyság lesz" },
+        { "ev": "1003–1004 körül", "nev": "Gyula és Ajtony legyőzése", "leiras": "a királyi hatalom kiterjed az egész országra" }
+      ]
+    }
+  ]
+}

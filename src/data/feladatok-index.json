@@ -1,0 +1,2754 @@
+{
+ "feladatsorok": [
+  {
+   "sor": "24maj",
+   "kod": "K2413",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf"
+  },
+  {
+   "sor": "24okt",
+   "kod": "K2412",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf"
+  },
+  {
+   "sor": "25maj",
+   "kod": "K2511",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf"
+  },
+  {
+   "sor": "25okt",
+   "kod": "K2513",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf"
+  },
+  {
+   "sor": "26maj",
+   "kod": "K2611",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf"
+  },
+  {
+   "sor": "26okt",
+   "kod": "K2612",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf"
+  }
+ ],
+ "feladatok": [
+  {
+   "id": "K2413-01",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 1,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    3
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-01-1.webp",
+     "w": 1326,
+     "h": 1898,
+     "oldal": 3
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "1. A feladat a kereszténység elterjedésével kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) Döntse el, melyik helyszínre igaz az állítás! Írja a táblázatba a megfelelő helyszín térképvázlaton jelölt sorszámát! Egy mezőbe egy sorszámot írjon! Két sorszám kimarad. Állítások Helyszín sorszáma a) Ebben a városban a hagyomány szerint Szent Péter volt az első püspök. b) Jézus halálának és az első keresztény közösség kialakulásának helyszíne. c) A város a nevét alapítójáról, a keresztény vallás gyakorlását engedélyező császárról kapta. d) Nevezze meg azt a történelmi személyt, akitől a következő idézet származik! „Mi azt valljuk, hogy az ember a hit által válik igazzá, a törvény szerint tettektől függetlenül. Vajon csak a zsidóké az Isten, s nem a pogányoké is? Bizony a pogányoké is.” (Egy apostoli levélből) 4 pont"
+  },
+  {
+   "id": "K2413-02",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 2,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    4
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-02-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 4
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "2. A feladat az iszlám vallással és az arab terjeszkedéssel kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) Az arab hódítás a) „Ki is vonultak [az arabok] Abdirama nevű királyuk vezetése alatt. […] [Martell] Károly [frank] vezér bátran felsorakoztatta ellenük seregét és fegyverrel szállt velük szembe. Krisztus segítségével ledöntötte sátraikat, megvívta a véres ütközetet, leterítette és megölte királyukat Abdiramát.” (Egy 8. századi frank történetíró műve) b) „Omar [kalifa] előtt kinyitották a város kapuit, mire bevonult és a Feltámadás templomának [a Jézus sírja helyén épített templomnak] udvarán telepedett meg.” (Egy 8. századi arab történetíró műve) c) „[Mohamed] mielőtt házába ment volna, körüljárta hétszer vagy ahányszor Isten akarta, a Kábát, és csak azután indult a házába. Amikor eljött küldetésének éve, a ramadán havában szokás szerint elment családjával Hírába [a városhoz közeli barlangba]. Azon az éjjelen, amikor Isten, szolgái iránti könyörületből megtisztelte őt üzenetével, Gábriel elhozta neki Isten parancsát.” (Egy 8. századi arab történetíró műve) Nevezze meg azokat a településeket, ahol a forrásokban leírt események történtek! A térképen szereplő települések közül válasszon! a) b) c) d) Tegye időrendbe a forrásokat a térképvázlat és ismeretei segítségével az azokban leírt események alapján! Írja a források betűjelét a táblázat megfelelő mezőjébe! Kezdje a leg- korábbival! 1. 2. 3. 4 pont"
+  },
+  {
+   "id": "K2413-03",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 3,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    5
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-03-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 5
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "3. A feladat Hunyadi Mátyás uralkodásához kapcsolódik. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „Azt az egy, igen fontos dolgot […] fejtsétek ki [a pápának], hogy manapság vesze- delmes [a)] az egész kereszténység ügye iránt tanúsított hanyagság. És ezt úgy fejtsétek ki, hogy a pápa s a többiek megértsék, mi következhetik ebből. És ha […] valami baj történik, azt ne róhassák fel Magyarország királyának, akin egyáltalán nem múlott a kereszténység megvédése, sőt a mohamedi babona kiirtása. Mi ezentúl szükségképpen azt tesszük, ami helyzetünk szempontjából kevéssé tűnik veszélyes- nek.” (Mátyás király levele a pápai udvarba küldött követének, 1462) a) Mire utal Mátyás az A) betűjelű forrásban aláhúzott és a) betűvel jelölt részben? Magyarázza meg saját szavaival! b) Karikázza be annak az egyetlen állításnak a sorszámát, amely alátámasztható az A) betűjelű forrásrészletben leírtakkal! 1. Mátyás figyelmeztette a pápát, hogy a keresztény egyházszervezet reformokra szorul. 2. Mátyás a déli határokon inkább védekezésre rendezkedett be. 3. Mátyás hittérítőket kért a pápától. B) „Minthogy Mátyás abban az időben súlyos háborút viselt a csehek ellen, követei nehezen találtak meghallgatásra. Elmondották, hogy bár a királyi címet Corvinusnak már megadta Pál pápa, […] Mátyásnak mégis az az óhaja, hogy apósa, [Podjebrád] György halála után a cseh főurak is válasszák meg őt szavazatukkal. Azt is előadták, hogy ez az ország már gyakran volt összekötve Magyarországgal.”(Bonfini krónikájából, 15. század vége) c) Mátyás követei megpróbálták meggyőzni a cseh főurakat. Melyik szempont nem jelent meg érvelésükben? Karikázza be az egyetlen helyes válasz sorszámát! 1. közös múlt 2. egyház tekintélye 3. katonai erő 4. rokoni kapcsolatok d) A felsoroltak közül melyik lehetett Mátyás nyugati hadjáratainak végső politikai célja? Karikázza be az egyetlen helyes válasz sorszámát! 1. A német-római császári korona elnyerése. 2. Az esztergomi érsek pápává választatása. 3. Magyarország hűbéri függőségének megszüntetése. 4 pont"
+  },
+  {
+   "id": "K2413-04",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 4,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    6
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-04-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 6
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "4. A feladat a barokk stílushoz kapcsolódik. Oldja meg a feladatokat a képek és ismeretei segítségével! (Elemenként 1 pont.) A) B) Il Gesù, a jezsuita rend első temploma, Róma első barokk temploma Sant’Agnese in Agone templom, Róma a) Melyik állítás jellemző a barokk templomokra a képek alapján? Karikázza be az egyetlen helyes válasz sorszámát! 1. A díszes épületek ünnepélyességet sugároztak. 2. Az egyszerű, letisztult épületek nyugalmat árasztottak. 3. A zömök, erődszerű épületek védelmet nyújtottak. b) Melyik volt a térhatás növelésének egyik jellemző eszköze a barokk templomokban a képek alapján? Karikázza be az egyetlen helyes válasz sorszámát! 1. Az ókori görög templomok mintájára lépcsős talapzatra építették őket. 2. A templomok falait fehérre meszelték, így világosabbnak tűnt a belső tér. 3. Kupolát építettek, amelynek nyílásain fény áramlott be. c) Az A) és B) képeken látható templomok két egymást követő évszázadban épültek. Melyek voltak ezek? Karikázza be az egyetlen helyes válasz sorszámát! 1. 14–15. század 2. 15–16. század 3. 16–17. század d) Nevezze meg szakkifejezéssel az egyháztörténetnek azt a folyamatát, amellyel szorosan összefüggött a barokk stílus kibontakozása! 4 pont"
+  },
+  {
+   "id": "K2413-05",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 5,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    7
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-05-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 7
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "5. A feladat a Rákóczi-szabadságharchoz kapcsolódik. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „Az említett jeles Rákóczi Ferenc életének […] kegyelmet adunk, […] beleértve az országban való nyugodt megmaradást is, háza népével, szolgáló nemeseivel vagy szolgáival együtt; ennek végső határidejéül – ha ő a kegyelmet elfogadja, de a hűségeskü letételét el akarja halasztani – három hetet engedélyezünk, az előbb említett megegyezés keltétől számítva.” (Egy korabeli dokumentumból) B) „Régi dicső szabadságunknak és legfelső törvényes jussunknak [jogunknak] erejével, [ ] szabad akaratunkból Hazánkban interregnumot lenni vallunk, tudniillik: Országunkat király nélkül lenni jelentjük és hirdetjük.” (Országgyűlési határozatból) C) „Ebben a királyságban [Magyarországon] akkoriban nem voltak császári csapatok, a helyőrségeket hiányosan látták el, a várakat és erődöket rosszul őrizték, s így könnyen biztathattam magam azzal, hogy a nép és a nemesség megmozdul majd, és segítségükkel megszerezhetem az erősségeket.” (II. Rákóczi Ferenc: Emlékiratok) a) Állítsa időrendbe a forrásokat a bennük leírt események alapján! Írja a források betűjelét a táblázatba! Kezdje a legkorábbival! 1. 2. 3. b) Mi táplálta II. Rákóczi Ferenc reményét a szabadságharc megindításakor a mozgalom sikerével kapcsolatban? Karikázza be az egyetlen helyes válasz sorszámát! 1. A Habsburg Birodalom nem rendelkezett jól felszerelt hadsereggel. 2. Több társadalmi réteg is elégedetlen volt. 3. Az uralkodócsalád férfiágon kihalt. c) Nevezze meg szakkifejezéssel az B) betűjelű forrásban leírt jogi lépést! d) Miért nem élt II. Rákóczi Ferenc az A) betűjelű forrásban leírt lehetőséggel? Válaszát indokolja! 4 pont"
+  },
+  {
+   "id": "K2413-06",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 6,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    8
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-06-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 8
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "6. A feladat az első ipari forradalomhoz kapcsolódik. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) Szövőgépek a 19. század elején a) Nevezze meg a forrás által ábrázolt üzemformát! b) Mely tényezők járultak hozzá a korszak Angliájában annak az iparágnak a fejlődésé- hez, amelynek egyik üzemét ábrázolja a kép? Karikázza be a két helyes válasz sorszámát! 1. Nagy mennyiségben állt rendelkezésre alapanyag, amely részben a gyarmatokról érkezett. 2. Egyáltalán nem igényelt tőkét, ezért sokan tudtak vállalkozást indítani. 3. Nem szennyezte a környezetet, ezért nem korlátozták jogszabályokkal. 4. A növekvő kereslet újításokra ösztönözte a vállalkozókat. 5. A futószalagnak köszönhetően hatékonyabbá tudták tenni a termelést. c) Nevezze meg azt az erőgépet, amelyik meghajtotta a képen látható szövőgépeket! 4 pont"
+  },
+  {
+   "id": "K2413-07",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 7,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    9,
+    10
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-07-1.webp",
+     "w": 1326,
+     "h": 1976,
+     "oldal": 9
+    },
+    {
+     "src": "img/feladat/K2413-07-2.webp",
+     "w": 1326,
+     "h": 378,
+     "oldal": 10
+    }
+   ],
+   "pont_jelolesek": [
+    6.0
+   ],
+   "kereso": "7. A feladat a reformkori Magyarország gazdaságával kapcsolatos. (komplex tesztfeladat) Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) Magyarország gazdasága a reformkorban A) „Nincs más hátra, mint reménykedni, hogy a Duna vize, amely kicsit megduzzadt, újból leapad, és a […] a sziklákba utat tudok vágni. […] Az ottomán [török] porta kedvezően viseltetik a Dunán végzett munkálataink irányában.” (Széchenyi István levele a havasalföldi fejedelemnek, 1834) B) „Ha egyszer honunk belsejét könnyű, biztos és olcsó közlekedési eszközök által a magyar tengerparttal összekötöttük, […] virágzása Magyarhon gyarapodásának fok- mérője lesz; mert hiszen […] csak azáltal lehet virágzóvá, ha az ország […] tengeri kapujává lesz.” (Kossuth Lajos újságcikke, 1842) a) Nevezze meg a térképvázlat segítségével azt a szorost, amelyről az A) betűjelű forrás szól! A térképvázlaton szereplő földrajzi nevek közül válasszon! b) Nevezze meg azt a várost, amelyről a B) betűjelű forrás szól! A térképvázlaton szereplő földrajzi helyek közül válasszon! c) A forrásokban megjelenő tervezett fejlesztések a közlekedés két újonnan megjelenő eszközével függtek össze. Nevezze meg ezeket! d) Fogalmazza meg, mi volt a gazdasági jelentősége annak, hogy kifejezetten a források- ban szereplő útvonalakon lendítsék fel a közlekedést és a kereskedelmet! e) Fogalmazza meg, mi volt a politikai jelentősége annak, hogy kifejezetten a forrásokban szereplő útvonalakon lendítsék fel a közlekedést és a kereskedelmet! 6 pont"
+  },
+  {
+   "id": "K2413-08",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 8,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    10
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-08-1.webp",
+     "w": 1326,
+     "h": 1605,
+     "oldal": 10
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "8. A feladat a Horthy-korszakhoz kapcsolódik. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) „Álmunkból fel-felriadva kérdezzük: lehetséges-e? Csakugyan megtörtént-e mindez? […] Igaz az, hogy Szent István birodalma romokban hever? Hogy történeti tradícióinktól [hagyományainktól] megfosztva, természetes földrajzi kereteinkből kiforgatva, gazdaságilag életképtelenül meredünk, mint a leégett ember, a romok közé? […] Mindenekelőtt nyíltan s határozottan el kell ismernünk, hogy nemzetünk belső életének erkölcsi alapjául, s irányító elvéül a keresztény világnézetet és erkölcsöt kell elfogadnunk, s hogy aki ezt az elvet megtámadja vagy mellőzi, nemzetünk erkölcsi újjászületését s egészséges fejlődését veszélyezteti. Nem fogadhatjuk el […] [a] liberalizmus elvét. […] Éppúgy nem fogadhatjuk el s nem részesíthetjük semmiféle jogban vagy védelemben azt az álszocializmust, mely az osztálygyűlölet alapján áll. […] Minthogy egészséges nemzeti, erkölcsi és kulturális életről ott lehet szó, ahol a társadalom túlnyomó része általános anyagi jólétnek örvend […], azért a keresztény és nemzeti reformmunkának mindenekelőtt erős és egészséges szociálpolitikában kell megnyilatkoznia.” (Bangha Béla szerzetes, író, újságíró, 1920) a) Mi az az esemény, amelyre a szerző az idézett forrásrészlet első bekezdésében utal? b) Nevezze meg azt a politikai eszmét, amelyet a szerző „álszocializmusnak” nevez! c) Az új ellenforradalmi vezetés mely intézkedése feleltethető meg a szöveg aláhúzott mondatának? Karikázza be az egyetlen helyes válasz sorszámát! 1. Nyugdíjbiztosítás bevezetése a teljes társadalom számára. 2. Lakótelepi (házgyári) lakások tömeges építése. 3. Országos földreform megvalósítása. d) Melyik állítás igaz az idézett forrásrészlet szerzőjére? Karikázza be az egyetlen helyes válasz sorszámát! 1. Fontosnak tartja a nacionalizmus eszméjét. 2. Az egyéni szabadságjogok megerősítését tekinti elsődleges feladatnak. 3. A teljes egyenlőség megteremtésére buzdít. 6 po 4 pont"
+  },
+  {
+   "id": "K2413-09",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 9,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    11
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-09-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 11
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "9. A feladat az első világháborúval kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „A szerb királyságot makacsul oltalmazza Ferenc József király ellen […]. Azért szabadítja föl, azért pártolja, azért hizlalja föl a Balkán-népeket, hogy mikor majd maga Konstantinápolyba beült, fölfalja őket.” (Budapesti Hírlap, 1914. augusztus 1.) a) Nevezze meg azt a nagyhatalmat, amelyikről az A) betűjelű forrás szól! B) „Véres csaták egész sorában verték meg [a németek ennek az országnak a sere- geit].[…] Leterítették hozzájuk a belgákat, és hogy a komikum se hiányozzék a tragédi- ából, egy partra tett angol lovasdandár is jelentkezik a harctéren, hogy veretlen ne maradjon.” (Budapesti Hírlap, 1914. augusztus 25.) b) Nevezze meg azt a nagyhatalmat, amelynek területe ellen irányult a B) betűjelű forrásban leírt német támadás! C) „Ez az ország negyedfél évtizede él szövetségben velünk és Németországgal és megszámlálhatatlan javait élvezte ennek a frigynek [szövetségnek]. És most az álnok Anglia titkos ajánlatot tesz neki, hogy adjon módot a brit flottának az Adriai-tengeren való operációra [hadműveletre].” (Budapesti Hírlap, 1914. augusztus 26.) c) Nevezze meg azt a hatalmat, amelyikről az C) betűjelű forrás szól! d) Melyik szövetségi rendszer tagjaként vettek részt a háborúban azok az államok, amelyek együttműködését említi mindhárom forrás? Nevezze meg a szövetségi rendszert! 4 pont"
+  },
+  {
+   "id": "K2413-10",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 10,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    12
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-10-1.webp",
+     "w": 1326,
+     "h": 1555,
+     "oldal": 12
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "10. A feladat Németország újraegyesítésével kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) „Mindenekelőtt azonnali intézkedésekre van szükség, melyeket az elmúlt hetek eseményei [a berlini fal lebontása], [és] különösen a menekültáradat […] indokol. […] [Továbbá] felajánlottam, hogy átfogóan bővítjük segítségünket és együttműködé- sünket, ha az NDK kötelezi magát arra, hogy politikai és gazdasági rendszerében alapvető és visszafordíthatatlan átalakulást indít el. […] A gazdasági segítség csak akkor lehet hatásos, ha a gazdasági rendszerben alapvető reformokat indítanak el. Ezt mutatják a tapasztalatok valamennyi […a)…]-tagállamban. […] Európa megosztottságának és Németország megosztottságának leküzdése messze- ható és lendületes lépéseket tesz szükségessé a leszerelésben és fegyverzet- ellenőrzésben. […] A […b)…] tagállamaival – beleértve az NDK-t is – folytatott kétoldalú eszmecseréken azon fáradozunk, hogy támogassuk ezt a folyamatot.” (Helmuth Kohl beszéde) Mely intézmények megnevezése hiányzik az idézett forrás betűjelekkel jelzett részeiből? Írja a megfelelő intézményneveket a pontozott sorokra! A felsorolt megnevezések közül válasszon! Két megnevezés kimarad. Intézménynevek: Európai Unió, KGST, NATO, Varsói Szerződés a) b) c) Mikor hangzott el az idézett beszéd? Karikázza be az egyetlen helyes válasz sorszámát! 1. 1988. április 2. 1989. november 3. 1990. december 4. 1991. július d) Melyik állítás igaz az idézett részletre? Karikázza be az egyetlen helyes befejezés sorszámát! Helmuth Kohl beszédének idézett részében … 1. bejelentette Németország újraegyesítését. 2. megfogalmazta a Németország újraegyesítéséhez vezető folyamat lépéseit. 3. aggályait fejezte ki Németország újraegyesítésének várható következményeire vonatkozóan. 4 pont"
+  },
+  {
+   "id": "K2413-11",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 11,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    12,
+    13,
+    14
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-11-1.webp",
+     "w": 1326,
+     "h": 424,
+     "oldal": 12
+    },
+    {
+     "src": "img/feladat/K2413-11-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 13
+    },
+    {
+     "src": "img/feladat/K2413-11-3.webp",
+     "w": 1326,
+     "h": 286,
+     "oldal": 14
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "11. A feladat a Kádár-korszakkal kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „Szeretném, ha kijönnének Jászárokszállás községbe, ahol [a népnevelő csoportok] a parasztokat félholtra verik, addig, míg alá nem írják a belépési nyilatkozatot: erről meggyőződtem sajnos, bár ez inkább anarchia, mint kommunizmus. […] [Aláírás:] Jászárokszállás dolgozó népe nevében egy valódi kommunista.” (Egy a pártbizottságnak küldött levél, 1959) B) „A megyeszékhelyen mondták, hogy volt falu, ahol a helyi vezetők levelet írtak az egyik pesti egyetemre, hogy az ott tanuló falubéli fiának ne adjanak jó bizonyítványt, mert az apja nem akar belépni a tsz-be. Olyasmi is előfordult, hogy egyik-másik ipari üzem túlbuzgó vezetői elbocsátottak néhány embert a munkából, mert nem lépett tsz- be [termelőszövetkezetbe] a rokonságuk. Az efféle vakbuzgóság ellen azonban komoly szigorral lép fel a kormányzat.” (Csák Gyula író, 1971) C) „A mai helyzetben és még nagyon sokáig a jövedelemelosztás módja, az ösztönző premizálás jelentős mértékben meghatározza a tagok részvételét a közös munkában. […] Mezőgazdaságunk fejlesztésére sokat fordít az állam. Helyes, ha a technika, a gép, a műtrágya, a szakszerű vezetés találkozik a másikkal, a tagok jó munkakedvével.” (Losonczi Pál fölművelésügyi miniszter beszéde, 1961) D) Egy termelőszövetkezeti nyári óvoda, 1960-as évek a) Melyik állítás igaz a feladat összes (szöveges és képi) forrására? Karikázza be az egyetlen helyes állítás sorszámát! 1. A források szerzői elítélték a téeszesítést. 2. A források szerzői nem kérdőjelezték meg a kommunista ideológiát. 3. A források szerzői támogatták a téeszesítés erőszakos módját. b) Mely módszerekkel érték el a termelőszövetkezetbe való belépést a források alapján? Karikázza be a két helyes állítás sorszámát! 1. A parasztoktól piaci áron vették meg földjeiket. 2. A népnevelő csoportok fizikai erőszakot alkalmaztak. 3. Az óvodás gyermekeket is nyári munkára kötelezték. 4. Akadályozták a rokonok előmenetelét. 5. A népnevelő csoportok tevékenyen hozzájárultak a mezőgazdaság modernizációjához. c) Fogalmazzon meg egy korabeli – a forrásokban megjelenő – gazdasági érvet a téeszesí- tés mellett! 4 pont"
+  },
+  {
+   "id": "K2413-12",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 12,
+   "resz": "I",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    14
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-12-1.webp",
+     "w": 1326,
+     "h": 1668,
+     "oldal": 14
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "12. A feladat Magyarország 1945 utáni demográfiai viszonyaival kapcsolatos. Adja meg a grafikonon szereplő nyilak közül annak a sorszámát, amely az állítást alátámasztó változásra mutat! Írja a nyilak sorszámát a táblázat megfelelő mezőibe! Egy mezőbe egy sorszámot írjon! Egy sorszám kimarad. (Elemenként 1 pont.) Élveszületések és halálozások Magyarországon (1000 lakosra) Állítás A nyíl sorszáma a) Az egyre inkább terjedő dohányzás, alkoholizmus és az öngyilkosságok számának növekedése elkezdett hatást gyakorolni a népesedési adatokra. b) A szigorú abortusztilalom és a gyermektelenek megadóztatása éreztette hatását. c) Csökkenni kezdett a népesség. d) Egy nagy létszámú nemzedék tagjai váltak ekkor szülőkké. 4 pont"
+  },
+  {
+   "id": "K2413-13",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 13,
+   "resz": "II",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    16
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-13-1.webp",
+     "w": 1326,
+     "h": 451,
+     "oldal": 16
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "13. A feladat a kora újkori Anglia történetéhez kapcsolódik. (rövid) Mutassa be a forrás és ismeretei segítségével a parlament szerepét az angol alkotmányos monarchia működésében! „Az egyházi és világi főrendek és a közrendűek meghívólevelükből, illetve megválasz- tásukból következően, a nemzet egészének szabad képviseletében összegyűlvén, komoly megfontolás tárgyává tették az említett cél eléréséhez a legalkalmasabbnak tetsző eszközöket, s először is (ahogy hasonló esetekben azt őseik rendszerint csele- kedték) ősi jogaik és szabadságaik megvédése és megerősítése érdekében kijelentik, […] hogy a parlament tagjainak megválasztása szabadon kell hogy történjék.” (Jognyilatkozat)"
+  },
+  {
+   "id": "K2413-14",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 14,
+   "resz": "II",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    16
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-14-1.webp",
+     "w": 1326,
+     "h": 1437,
+     "oldal": 16
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "14. A feladat a második világháború kirobbanásával kapcsolatos. Mutassa be a forrás és ismeretei segítségével Lengyelország megtámadásának körülményeit! Válaszában térjen ki a nyugat-európai nagyhatalmak magatartására is! Brit karikatúra, 1939. szeptember 20. A címe: „Randevú”. A bal oldalon látható alak Hitler, mellette a felirat: „A világ söpredéke, ha jól sejtem.” A jobb oldalon látható alak Sztálin, mellette a felirat: „A munkások véres kezű gyilkosa, feltételezem.”"
+  },
+  {
+   "id": "K2413-15",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 15,
+   "resz": "II",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    18
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-15-1.webp",
+     "w": 1326,
+     "h": 800,
+     "oldal": 18
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "15. A feladat a kora újkori magyar történelemmel kapcsolatos. (hosszú) Mutassa be a források és ismeretei segítségével az önálló Erdélyi Fejedelemség etnikai és vallási viszonyainak fő jellemzőit! Használja a középiskolai történelmi atlaszt! „[A székely nép] ma körülbelül 30 000 embert tud fegyverbe állítani […]. Többnyire lovon harcolnak; semmi hadifelszerelésük, semmi fényes fegyverzetük, semmi katonai pompájuk nem tűnik fel, hanem számukban és ősi lelki erényeikben bízva, keményen harcolnak. […] Törvényeikben és életmódjukban különböznek a magyaroktól.” „[A szászok] igen szorgalmasak, dolgosak, leginkább kereskedéssel és mindenfajta iparral foglalkoznak. […] Olyan buzgók az épületek emelésében, a földmívelésben és a szőlőművelésben, hogy Erdélynek annál a részénél, amelyet a szászok laknak, nincs ma szebb vagy termékenyebb.” „A magyarok, akik elsősorban számítanak nemeseknek Erdélyben, […] földjüket kitű- nően művelik, nem városokban laknak, hanem faluszerűen, várakban és házakban. Akiknek jobban megy a sora, ha nem is kimagasló emberek, tágas és szép házat építenek, egyesek kőből, mások fából. Az állami életben részt vesznek, műveltebb erkölcsökre törekszenek, bőségesen étkeznek.” (Részletek Verancsics Antal katolikus püspök, író Erdélyről szóló művéből, 16. század)"
+  },
+  {
+   "id": "K2413-16",
+   "kod": "K2413",
+   "sor": "24maj",
+   "idoszak": "2024. május–június",
+   "rend": 1,
+   "sorszam": 16,
+   "resz": "II",
+   "fl": "pdf/k_tort_24maj_fl.pdf",
+   "ut": "pdf/k_tort_24maj_ut.pdf",
+   "fl_oldalak": [
+    18,
+    19
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2413-16-1.webp",
+     "w": 1326,
+     "h": 1129,
+     "oldal": 18
+    },
+    {
+     "src": "img/feladat/K2413-16-2.webp",
+     "w": 1326,
+     "h": 808,
+     "oldal": 19
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "16. A feladat a rendszerváltoztatáshoz kapcsolódik. (hosszú) Mutassa be a források és ismeretei segítségével a gazdasági rendszerváltoztatás fő eredményeit és nehézségeit! Válaszában térjen ki a külkereskedelem átalakítására is! „E törvény alapján kárpótlás illeti meg azokat […], akiknek magántulajdona az 1949. június 8-át követően alkotott […] jogszabályok alkalmazása által sérelmet szenvedett. […] Az állam biztosítja, hogy a kárpótlási jegyet annak birtokosa az e törvényben foglalt feltételekkel a) az állami tulajdon privatizációja során értékesítésre kerülő vagyontárgyak, részvények, üzletrészek megvásárlására felhasználhatja.” (1991. évi XXV. törvény a kár- pótlásról) Az éves infláció alakulása 1988 és 1998 között 15,5 17 28,9 35 23 22,5 18,8 28,2 23,6 18,3 14,3 0 5 10 15 20 25 30 35 40 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 Százalék Privatizációs bevételek 1990 és 2000 között (milliárd forint)"
+  },
+  {
+   "id": "K2412-01",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 1,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    3
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-01-1.webp",
+     "w": 1326,
+     "h": 1224,
+     "oldal": 3
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "1. A feladat a kereszténység főbb tanításaihoz kapcsolódik. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) „Hallottátok, hogy a régiek ezt a parancsot kapták: Ne ölj! Aki öl, állítsák a törvényszék elé. Én pedig azt mondom nektek: Már azt is állítsák a törvényszék elé, aki haragot tart embertársával. […] Hallottátok a parancsot: Szemet szemért és fogat fogért. Én pedig azt mondom nektek, ne álljatok ellent a gonosznak. Aki megüti a jobb arcodat, annak tartsd oda a másikat is! […] Hallottátok a parancsot: Szeresd felebarátodat, és gyűlöld ellenségedet! Én pedig azt mondom nektek: Szeressétek ellenségeiteket, és imádkozzatok üldözőitekért! Így lesztek fiai mennyei Atyátoknak, aki fölkelti napját jókra is, gonoszokra is, esőt ad igazaknak is, bűnösöknek is. Ha csupán azokat szeretitek, akik szeretnek benneteket, mi lesz a jutalmatok?” (Részletek Jézus hegyi beszédéből, Máté evangéliuma) a) Mely vallás követőire vonatkozik az idézett forrásban aláhúzott szó? b) Válassza ki a következő mondatok közül azt a hármat, amelyek tükrözik Jézusnak az idézett szövegrészletben megfogalmazott tanításait! Karikázza be a három megfelelő mondat sorszámát! 1. Csak az minősül igaz szeretetnek, ami önzetlen. 2. A hívők kötelessége a hit terjesztése. 3. Az ember célja a földi javak helyett az üdvösség legyen. 4. Bűnnek számít nemcsak a tett, hanem a gonosz vagy ártó szándék is. 5. Az üdvösséget csak a napi rendszeres imádkozással lehet elérni. 6. Jézus Isten fiaként az emberiség megváltója. 7. Az erőszakot semmi nem igazolhatja. 4 pont"
+  },
+  {
+   "id": "K2412-02",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 2,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    3,
+    4
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-02-1.webp",
+     "w": 1326,
+     "h": 677,
+     "oldal": 3
+    },
+    {
+     "src": "img/feladat/K2412-02-2.webp",
+     "w": 1326,
+     "h": 1398,
+     "oldal": 4
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "2. A feladat az iszlám vallással kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) „Aludtam, […] amikor egy teleírott leplet hozott nekem [Gábriel angyal], és ezt mondta: »Olvasd!« Erre én így szóltam: »Nem tudom elolvasni.« Ekkor úgy beleszorított engem a lepelbe, hogy azt hittem, meg kell halnom, azután elengedett, s megint azt mondta: »Olvasd!« […] Megkérdeztem, hogy mit kell elolvasnom; erre azt felelte: »Olvass a te Urad nevében, aki az embert egyetlen vérrögből alkotta, olvass, mert a te Urad, a legkegyelmesebb, aki a tollak által tanította meg az embert arra, amit az nem tudott!« – És ekkor én olvastam, és Gábriel ismét elhagyott engem. Erre felébredtem, s úgy éreztem, mintha ezek a szavak a szívembe lennének beleírva. Kiléptem a barlangból, s […] az ég felé emeltem fejemet, hogy a beszélő után nézzek, és megláttam Gábrielt szárnyas férfiként, lábai a látóhatáron nyugodtak.” (Ibn Hisám által írt életrajz, 9. század) a) Nevezze meg azt a személyt, akit a szerző – egyes szám első személyt használva – idéz! b) Karikázza be a forrásban leírt eseményt ábrázoló kép betűjelét! Egyetlen betűjelet karikázzon be! A) B) C) Középkori muszlim ábrázolások c) Nevezze meg azt az írásművet, amely ezen esemény következtében született meg! d) A vallás megszületésének mely mozzanatát mutatja be a szöveges forrás? Karikázza be az egyetlen helyes állítás sorszámát! 1. A mű főszereplője próféta lett. 2. Kezdetét vette az iszlám időszámítás. 3. A mű főszereplője mennybe ment. 4 pont"
+  },
+  {
+   "id": "K2412-03",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 3,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    4,
+    5
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-03-1.webp",
+     "w": 1326,
+     "h": 552,
+     "oldal": 4
+    },
+    {
+     "src": "img/feladat/K2412-03-2.webp",
+     "w": 1326,
+     "h": 1010,
+     "oldal": 5
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "3. A feladat a tatárjárással kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) a) Karikázza be annak a két forrásrészletnek a betűjelét, amelyek IV. Béla tatárjárás előtti politikájával kapcsolatosak! A) „Ez pedig nemcsak nem adott nekik semmit, hanem a már odaadományozott birtokokat is visszavette a saját jogkörébe és tulajdonába anélkül, hogy az illető polgári jogainak valamilyen fokú elvesztésére ítéltetett volna. Ez az a fájdalom, ez az a kard, amely átjárta a magyarok lelkét.” (Rogerius itáliai származású főpap krónikájából) B) „Magyarország királya […] semmiféle segítséget nem kapott, […] futásnak eredt, és mivel a tengerparti várakat nem tartotta alkalmasnak, átkelt a [dalmáciai] szigetekre, és […] [ott] tartózkodott.” (Rogerius) C) „Inkább tartozik az uralkodó visszaadni azt, amit talán kevésbé méltányosan elvettek valakitől. […] megfontoltuk kedvelt hívünk, Simon ispán sok dicséretes szolgálatát, melyet […] nekünk, valamint az országnak teljesített. Ezért […] Csenke földet szigettel, réttel és más tartozékaival együtt, amelyet Simon ispán […] atyánk adományából szolgálataival kiérdemelt valaha, […] visszaadtuk.” (IV. Béla okleveléből) D) „Elkezdtük bejárni a puszta és elhagyott földet, amelyet elmenetelükkor pusztítot- tak el. Az egyházak tornyai voltak útmutató jeleink egyik helységből a másikba, […] az utak és ösvények el voltak törölve, fű meg tüskés bozót lepte be őket.” (Rogerius) E) „Amikor pedig a kunok királya nemeseivel és közembereivel együtt kóborolni kezdett Magyarországon, végtelen sok marhacsordájuk lévén, súlyos károkat okoztak a magyaroknak legelőkben. […] Ha egy kun okozott kárt egy magyarnak, a magyarnak nem szolgáltattak igazságot, és ha sürgetni merte, a pofázásért pofonokat kapott cserébe. És így a nép és a [magyar] király között gyűlölködés keletkezett.” (Rogerius) b) Milyen érdeke fűződött a királynak ahhoz, hogy befogadja Magyarországra az E) betűjelű forrásrészletben szereplő népet? c) A C) betűjelű forrásrészletben szereplő intézkedését IV. Béla egy – az idézett forrásrészletben nem szereplő – feltételhez kötötte. Mi volt ez a feltétel? 4 pont"
+  },
+  {
+   "id": "K2412-04",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 4,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    5
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-04-1.webp",
+     "w": 1326,
+     "h": 973,
+     "oldal": 5
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "4. A feladat az angol alkotmányos monarchia történetéhez kapcsolódik. Válassza ki a forrás betűvel jelölt részletei közül azokat, amelyek az igazságszolgáltatást szabályozzák, illetve azokat, amelyek a végrehajtó hatalom ellenőrzéséről szólnak! Írja a betűjeleket a táblázat megfelelő mezőibe! Egy mezőbe egy betűjelet írjon! Két betűjel kimarad. (Elemenként 1 pont.) „[A] Az Egyházügyi Biztosok Bíróságának felállítására vonatkozó utasítás és vala- mennyi egyéb hasonló utasítás és törvényszék törvényellenes és káros; […] [B] a felségjogra hivatkozva a korona részére adót beszedni a parlament jóváhagyása nélkül, vagy hosszabb időre, vagy más módon, mint az jóváhagyatott, törvényellenes; [C] békeidőben a királyság területén állandó hadsereget gyűjteni vagy fenntartani, hacsak a parlament nem adja hozzájárulását, törvényellenes; […] [D] a parlament tagjainak megválasztása szabadon kell, hogy történjék; […] [E] az esküdteket [esküdtbíróság tagjait] annak rendje-módja szerint kell […] kiválasztani; […] [F] a törvények megjavítása […] érdekében gyakran kell parlamentet tartani.” (Jognyilatkozat, 1689) Betűjelek Igazságszolgáltatás szabályozása Végrehajtás ellenőrzése 4 pont"
+  },
+  {
+   "id": "K2412-05",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 5,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    6
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-05-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 6
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "5. A feladat a mohácsi csatához kapcsolódik. Oldja meg a feladatot a forrás és ismeretei segítségével! (Elemenként 1 pont.) „Az egész győzedelmes hadsereg lóra ülvén megindult, [… és] megérkezett a mohácsi mezőre a haszontalan gyaurok [hitetlenek] tábora elé. […] Mikor [a mieink] éppen azt határozták el, hogy majd [másnap] reggel kezdődjön a harc: a délutáni ima idején [16 óra körül] az alávaló hitetlenek egyszerre megmozdultak, és errefelé jöttek. Ekkor a mieink is megindultak, és tüzelni kezdtek az ágyúkkal, de nem tudtak ártani. Amazok seregüket három részre osztották. Az egyik tömeg […] az ellőtt puska- és ágyúgolyókkal teljességgel nem törődve, a legkisebb félelem nélkül vágtatott Ibrahim pasa ruméliai beglerbég [az európai területekről kiállított csapatok vezetője] felé. Mivel pedig a ruméliai hadtest még szét volt szóródva, nem bírt ellenállni, s egy része az uralkodó felé futott. A másik csapat Jahja pasa […] és a boszniai bég [török katonai vezető] ellen intézett támadást, és kettészakította csatarendjüket. A [a)] gonosz mívű király pedig […] a felséges uralkodóra […] rohant. A janicsárok hadosztálya összesen háromszor-négyszer támadta meg puskatűzzel, és igyekezett visszaszorítani az alávaló gyaurokat. Végre a felséges Isten és a próféta segélyével erőt vevén az iszlám népe, visszafordította a gonoszokat, […] [b)]A győztes szultán csaknem éjfélig lóháton maradt összes szolgáival, azután pedig sátorába tért pihenni, míg a győztes katonák […] leszálltak lovaikról, de reggelig kezükben tartották a kantárszárat.” (Egy török naplóból) a) Fogalmazza meg, mit akartak kihasználni magyarok a csata kezdetén! b) Nevezze meg a forrásban a) betűvel és aláhúzással jelölt személyt! c) Magyarázza meg a forrásban b) betűvel és aláhúzással jelölt részben leírtak okát! d) Válassza ki a mohácsi csatához kapcsolódó egyetlen helyes állítást a felsoroltak közül! Karikázza be a sorszámát! 1. A törökök a csata folyamán végig fölényben voltak. 2. Szulejmán szultán meghalt a csatában. 3. A törökök elsősorban túlerejüknek köszönhették a győzelmet. 4 pont"
+  },
+  {
+   "id": "K2412-06",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 6,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    7
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-06-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 7
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "6. A feladat az 1848-as forradalommal kapcsolatos. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) „[a)] A hozott törvényeket és azok következményeit tekintve fontosabbat, nevezete- sebbet törvényhozásunk […] [évszázadai] nem ismernek. Törvényeinknek, mellyek e jelen országgyűlésen szentesítettek, kis kötege állodalmunk [államunk] majd minden viszonyainak lényeges megváltoztatását foglalja magában. [b)] Országgyűlésünk ez alakban utószor van együtt; [c)] hazatértünkkor a régi viszonyokkal többé nem találkozunk.” (Zarka Jánosnak, az alsótábla elnökének zárszava az országgyűlésen, 1848. április) a) Melyik állítás támasztja alá az idézett beszéd a) betűvel jelzett, aláhúzott részét? Karikázza be az egyetlen helyes állítás sorszámát! 1. A „hozott törvények” kimondták Magyarország elszakadását a Habsburg Birodalomtól, ami a szabadságharc kirobbanásához vezetett. 2. A „hozott törvényekkel” a forradalom elérte fő céljait, megteremtődtek a polgári átalakulás feltételei. 3. A „hozott törvények” megteremtették Magyarország és Ausztria kiegyezését, ami lehetővé tette a gyors gazdasági fejlődést. b) Mire utal az idézett beszéd b) betűvel jelzett, aláhúzott része? Karikázza be az egyetlen helyes válasz sorszámát! 1. A felsőtábla megszüntetésével egykamarás országgyűlést hoztak létre. 2. Általános választójogot vezettek be. 3. Népképviseleti országgyűlés váltotta fel az eddigi rendi országgyűlést. c) A forrás szerzője a jellemzően a birtokos nemesek közé tartozó követtársaihoz beszélt. Melyik intézkedés volt a legjelentősebb oka annak a változásnak, amelyre az idézett beszéd c) betűvel jelzett, aláhúzott része utal? Nevezze meg szakkifejezéssel! d) Mely városban hangzott el az idézett beszéd? Nevezze meg a várost! 4 pont"
+  },
+  {
+   "id": "K2412-07",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 7,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    8
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-07-1.webp",
+     "w": 1326,
+     "h": 1324,
+     "oldal": 8
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "7. A feladat a polgári állam jellemzőivel kapcsolatos. Rendelje a következő forrásokat a táblázatban szereplő állítások közül ahhoz, amelyet közvetlenül alátámasztanak! Írja a források betűjelét a táblázat megfelelő mezőjébe! Egy mezőbe egy betűjelet írjon! Egy betűjel kétszer is szerepelhet. (Elemenként 1 pont.) A) „Az Egyesült Államok polgárainak szavazati jogát sem az Egyesült Államok, sem annak egyik állama nem vonhatja meg vagy korlátozhatja fajra, színre vagy korábbi szolgaságra való hivatkozással.” (Az Amerikai Egyesült Államok alkotmányának kiegészítése, 1870) B) „A Német Birodalom területén házasságot jogszerűen csak anyakönyvvezető előtt lehet kötni.” (Német törvény, 1875) C) „A vármegyék és a törvényhatósági joggal bíró városok élén a főispán áll, kit a belügyminiszter előterjesztésére a király nevez ki és ment fel. A főispán a végrehajtó hatalom képviselője. […] A főispán a nem engedelmeskedő tisztviselőket s közegeket vizsgálat alá vonhatja, hivataluktól fölfüggesztheti vagy elmozdíthatja.” (Magyar törvény, 1886) Állítás A forrás betűjele a) Az állam az egyházaktól átvett feladatokkal is növelte szerepét. b) Az állam lépéseket tett az állampolgárok jogegyenlőségének megteremtése érdekében. c) Az állam törekedett a népfelség elvének minél szélesebb körű érvényesítésére. d) Az állam a kormány szerepét növelte a helyi önkormányzatokkal szemben. 4 pont"
+  },
+  {
+   "id": "K2412-08",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 8,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    8,
+    9
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-08-1.webp",
+     "w": 1326,
+     "h": 650,
+     "oldal": 8
+    },
+    {
+     "src": "img/feladat/K2412-08-2.webp",
+     "w": 1326,
+     "h": 832,
+     "oldal": 9
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "8. A feladat a Horthy-korszakkal kapcsolatos. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) „A költségvetésnek egészséges és tartós alapokon nyugvó egyensúlya a jelen jegyzőkönyv értelmében csak akkor tekinthető elértnek, ha […] lehetséges lesz a kiadások sorába felvenni a kölcsönszolgálat [a hitel] terheit és a trianoni szerződésből folyó terheket. […] A programnak ki kell zárnia [más] kölcsönök igénybevételét, […] és a bankjegyinfláció mindennemű igénybevétele ki lesz zárva. […] Magyarország hozzájárul ahhoz, hogy a Nemzetek Szövetségének Tanácsa főbiztost nevezzen ki. […] A főbiztosnak hivatása, hogy felügyeljen a reformprogram teljes végrehajtására, és […] biztosítsa […], hogy a költségvetés egyensúlya […] eléressék. […] A magyar kormány a […] kölcsön biztosítékául leköti a vámjövedék, a cukoradó és a dohányjövedék nyers bevételét, valamint a sójövedék tiszta bevételét.” (A népszövetségi kölcsönről aláírt jegyzőkönyv, 1924) a) Karikázza be a jegyzőkönyv idézett részlete alapján igazolható két helyes állítás sorszámát! 1. A pénzügyi stabilitás megteremtéséhez a nagyszabású földreform is hozzájárult. 2. A kormány ígéretet tett arra, hogy bizonyos jövedelmeket a hitel törlesztésére fordít. 3. A befolyt összeget a hadsereg fejlesztésére fordították. 4. A költségvetési kiadásoknál figyelembe kellett venni a hiteltörlesztést is. 5. A költségvetési egyensúlyt újabb hitelek felvétele is segíthette. b) Az infláció megszüntetése után új pénznemet vezettek be a Horthy-korszakban. Nevezze meg ezt a pénznemet! c) Mit ír körül a forrás aláhúzott része? Nevezze meg szakkifejezéssel! 4 pont"
+  },
+  {
+   "id": "K2412-09",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 9,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    9,
+    10
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-09-1.webp",
+     "w": 1326,
+     "h": 1113,
+     "oldal": 9
+    },
+    {
+     "src": "img/feladat/K2412-09-2.webp",
+     "w": 1326,
+     "h": 398,
+     "oldal": 10
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "9. A feladat a holokauszt történetéhez kapcsolódik. Döntse el, melyik forrásrészletekben leírtakra vonatkoznak a táblázatban szereplő állítások! Írja a forrásrészlet betűjelét a táblázat megfelelő mezőjébe! Egy mezőbe egy betűjelet írjon! Egy betűjelet többször is felhasználhat. (Elemenként 1 pont.) A) „A Szovjetunió megtámadása után [1941-ben] Románia hozzákezdett saját végleges megoldási programjának végrehajtásához. A román hadsereg és csendőrség egységei, […] súlyos tömeggyilkosságokban vettek részt. Antonescu marsall [a Romániát vezető diktátor] parancsára majdnem 150 000 zsidót deportáltak […] Transznisztriába [a Szovjetuniótól meghódított és Romániához csatolt területre].” B) „A horvátok már akkor »megoldották« a maguk zsidókérdésének jó részét […], amikor függetlenségük elnyerése után [értsd: a Jugoszláviától való elszakadás után] nyomban felléptek a szerb és cigány [és zsidó] lakosság ellen. 1941 októberében, majd 1942 májusában is a horvátok azt kérelmezték a német Külügyminisztériumnál, hogy a németek deportálják a megmaradt zsidókat [és az meg is történt].” C) „A szlovákok […] teljesítették a zsidósággal kapcsolatos német kéréseket. Szlovákia zsidósága elsőként esett áldozatául a [németországi] wannsee-i konferencián elhatározott végleges megoldásnak. 1942 februárjának elején Szlovákia vállalta, hogy »20 000 fiatal, erős szlovák zsidót« ad át a németeknek. […] A zsidó családok együtt- maradása érdekében az átadott férfiak családtagjait is deportálásra javasolták.” (Randolph L. Braham történész, 1997) Állítás Betűjel a) A holokauszt már a német igények megfogalmazása előtt, önálló akció keretében megkezdődött. b) Az adott állam területéről jellemzően nem deportáltak zsidókat német megsemmisítő táborokba. c) Az adott állam területén jellemzően nem gyilkoltak meg tömegesen zsidókat. 4 pont"
+  },
+  {
+   "id": "K2412-10",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 10,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    10
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-10-1.webp",
+     "w": 1326,
+     "h": 1585,
+     "oldal": 10
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "10. A feladat a hidegháború korához kapcsolódik. Döntse el, hogy a leírások melyik, a térképvázlaton sorszámmal jelölt országra igazak! Írja a megfelelő sorszámokat a táblázat mezőibe! Egy mezőbe egy sorszámot írjon! Négy sorszám kimarad. (Elemenként 1 pont.) Leírások Sorszám a) Három megszállási övezet egyesítéséből létrehozott új ország. b) Vezetőjének Sztálinnal való konfliktusa miatt nem a szovjet tömb részét képező kommunista diktatúra. c) Fővárosában volt található a vasfüggöny leghíresebb szakasza. d) A világháború után ezt az országot a megszálló győztes hatalom által elcsatolt keleti területeiért nyugaton, a legyőzött vesztes nagyhatalom területeiből kárpótolták. 4 pont"
+  },
+  {
+   "id": "K2412-11",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 11,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    11,
+    12
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-11-1.webp",
+     "w": 1326,
+     "h": 1976,
+     "oldal": 11
+    },
+    {
+     "src": "img/feladat/K2412-11-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 12
+    }
+   ],
+   "pont_jelolesek": [
+    6.0
+   ],
+   "kereso": "11. A feladat a magyarországi rendszerváltoztatás eseményeivel kapcsolatos. (komplex tesztfeladat) Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) Korabeli választási plakát (Az orosz nyelvű felirat fordítása: Elvtársak, vége!) B) „Mit kíván a magyar nemzet? Szabad, független, demokratikus Magyarországot. 1. Valódi népképviseletet és többpártrendszert. Biztosítsák a választások szabadságát és tisztaságát. 2. […] Érvényesüljenek az emberi jogok, legyen bírói függetlenség. 3. Szólás-, sajtó-, lelkiismereti és oktatási szabadságot. […] 4. Jogot a sztrájkra. Ne korlátozzák az érdekvédelem, a követelés és a szolidaritás szabadságát. 5. Méltányos közteherviselést, a közkiadások társadalmi ellenőrzését. […] 6. Észszerű gazdálkodást, működő piacot, a tulajdonformák egyenjogúságát. […] 9. Semleges, független Magyarországot. Vonják ki a szovjet csapatokat hazánk területéről. […] 12. Igazságot '56-nak, tisztességet a forradalom mártírjainak. Nyilvánítsák nemzeti ünneppé október 23-át.” (A kommunista diktatúra ellenzékének követelései) C) „A Magyar Köztársaságban minden hatalom a népé, amely [ezt] a […] választott képviselői útján, valamint közvetlenül gyakorolja. […] A Magyar Köztársaságban a pártok az Alkotmány és az alkotmányos jogszabályok tiszteletben tartása mellett szabadon alakulhatnak és szabadon tevékenykedhetnek.” (Részlet az Alkotmány módosított szövegéből) a) Tegye időrendbe a forrásokat keletkezésük alapján! Írja a táblázat megfelelő mezőibe a források betűjelét! A legkorábbival kezdje! 1. 2. 3. Rendelje a B) betűjelű forrás megfelelő pontjait a táblázatban szereplő állításokhoz! Írja a táblázatba az állításhoz tartozó pont sorszámát! Egy mezőbe egy sorszámot írjon! Négy sorszám kimarad. Állítás Sorszám b) Közvetlenül megfeleltethető az A) betűjelű plakát üzenetének. c) Megjelenik benne a hatalmi ágak megosztására irányuló követelés. d) Érvényesítése a tervgazdaság felszámolásához vezetett. e) Nagy Imre újratemetése megfelelt ennek a követelésnek. D) A parlamenti mandátumok (képviselői helyek) százalékos megoszlása az első szabad választásokat követően f) Milyen eredménnyel zárult az országgyűlési választás az A) betűjelű plakátot kiadó párt számára? Karikázza be az egyetlen helyes válasz sorszámát a D) betűjelű kördiagram és ismeretei segítségével! 1. A legtöbb képviselői helyet megszerezve egyedül kormányt tudott alakítani. 2. Más pártokkal szövetségre lépve alakított többpárti kormányt. 3. A legnagyobb ellenzéki párt lett, nélküle nem lehetett kétharmados törvényeket elfogadni. 6 pont"
+  },
+  {
+   "id": "K2412-12",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 12,
+   "resz": "I",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    13,
+    14
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-12-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 13
+    },
+    {
+     "src": "img/feladat/K2412-12-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 14
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "12. A feladat a mai magyar állam intézményrendszerével kapcsolatos. Állapítsa meg a források és ismeretei segítségével, hogy a felsoroltak közül melyik tisztségviselő, testület vagy szervezet adta ki – feladatkörét ellátva – az idézett dokumentumokat! Rendelje a dokumentumok betűjeléhez a megfelelő tisztségviselő, testület vagy szervezet sorszámát! Írja a sorszámot a táblázat megfelelő mezőjébe! Egy mezőbe egy sorszámot írjon! Két sorszám kimarad. (Elemenként 1 pont.) Magyarország államszervezete „A helyi önkormányzat – a helyi képviselő-testület vagy a helyi népszavazás döntésével – önként vállalhatja minden olyan helyi közügy önálló megoldását, amelyet jogszabály nem utal más szerv kizárólagos hatáskörébe. Az önként vállalt helyi közügyekben az önkormányzat mindent megtehet, ami jogszabállyal nem ellentétes.” (2011. évi CLXXXIX. törvény) Dokumentumok: A) „[…] megállapítja, hogy az Országgyűlés 2020. december 15-i ülésnapján elfoga- dott, az egyes energetikai és hulladékgazdálkodási tárgyú törvények módosításáról szóló törvény […] alaptörvény-ellenes.” (Határozat) B) „[…] az Alaptörvény […] alapján Haszonicsné dr. Ádám Máriát, Dr. Lomnici Zoltánt, Prof. Dr. Patyi Andrást és Dr. Varga Rékát az Alkotmánybíróság tagjává 2023. szeptember 2-i hatállyal megválasztja.” (Határozat) C) „[…] a közoktatásról szóló – többször módosított – 1993. évi LXXIX. törvény […] [egyik pontjában] kapott felhatalmazás alapján a következőket rendeli el: […] Az érettségi vizsga egyes vizsgatárgyaiból középszinten vagy emelt szinten tehető érettségi vizsga.” (Rendelet) D) „[…] a jogellenes magatartások megelőzése, illetve ezen magatartások kiszűrése, a közbiztonság növelése, a közterületi rend biztosítása céljából a város közigazgatási területén közterületi térfigyelő rendszert működtet.” (Rendelet) Tisztségviselők / testületek / szervezetek: 1. kormány 4. köztársasági elnök 2. Alkotmánybíróság 5. Magyar Nemzeti Bank 3. helyi önkormányzat 6. Országgyűlés A dokumentum betűjele Tisztségviselő / testület / szervezet sorszáma A) B) C) D) 4 pont"
+  },
+  {
+   "id": "K2412-13",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 13,
+   "resz": "II",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    16
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-13-1.webp",
+     "w": 1326,
+     "h": 431,
+     "oldal": 16
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "13. A feladat a 19. századi politikai eszmékhez kapcsolódik. (rövid) Mutassa be a forrás és ismeretei alapján a liberalizmus fő jellemzőit! Röviden térjen ki a gazdasági liberalizmusra is! „Az államközösségben egyesített, észjogilag teljes jogú tagokból álló nép szuverenitásának eszméjén alapuló irányzat […] célja mind a közösséget illető politikai jogokból, mind az összesség által szavatolt általános polgári és emberi jogokból való egyenlő részesedés. Ennek eleget tesz, ha a jogot megadják minden polgárnak egyenlő mértékben, tehát amennyiben a kiváltságokkal szemben az azonos jog alapelvét juttatják uralomra.” (Rotteck–Welcker német politikusok és lexikonírók, 1830)"
+  },
+  {
+   "id": "K2412-14",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 14,
+   "resz": "II",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    16
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-14-1.webp",
+     "w": 1326,
+     "h": 1454,
+     "oldal": 16
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "14. A feladat az első világháborúhoz kapcsolódik. (rövid) Mutassa be a forrás és ismeretei segítségével az első világháborús hadviselés jellemzőit! Első világháborús fénykép"
+  },
+  {
+   "id": "K2412-15",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 15,
+   "resz": "II",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    18
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-15-1.webp",
+     "w": 1326,
+     "h": 993,
+     "oldal": 18
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "15. A feladat Magyarország kora újkori történelméhez kapcsolódik. (hosszú) Mutassa be a források és ismereti segítségével Magyarország népesedési viszonyait és folyamatait a 18. század során! Röviden térjen ki az udvar ezzel kapcsolatos politikai céljaira is! Használja a középiskolai történelmi atlaszt! „De ez a békességet tűrő úr [báró Harruckern János György] tudott utat és módot találni, hogy Magyarországnak minden tartományiból […] ide [alföldi birtokára] embereket hívott. A vallásnak szabad gyakorlása megengedtetvén az új lakóknak; mindenféle nemzet […] barátságosan fel- s bevétetett. […] A paraszt […] szánthatott és kaszálhatott, hol neki a legjobban tetszett; mert szántóföld, rét és mező elég volt.” (Tessedik Sámuel: A parasztember Magyarországon, 1786) „Ez a jövevény és idegen nép annyira elszaporodott, ugyannyira elárasztotta szinte egész Erdélyt, hogy úgy látszik, három bevett nemzete közül kettőt, ha nem is múl felül, de már felér vele. […] Számos falu látható, amelynek csak templomai és az őket körülvevő falak és tornyok árulják el, hogy valamikor magyarok és szászok birtokában voltak: mai lakosaik valamennyien idegen oláhok [románok].” (Az erdélyi magyar nemesség beadványa, 1744) „Aratás után két héttel nincs német, kinek gabonája ki nem volna nyomtatva [csépelve]. Kitűnő szorgalommal űzi a német a szőlőmívelést. Valóban álmélkodik az ember, ha azt a szőlőt, mit tegnap még szedetlen látott, ma már bekapálva szemléli. Ritka német, ki írni, még ritkább, ki olvasni nem tudna.” (Höbling Miksa orvos leírása, 1845)"
+  },
+  {
+   "id": "K2412-16",
+   "kod": "K2412",
+   "sor": "24okt",
+   "idoszak": "2024. október–november",
+   "rend": 2,
+   "sorszam": 16,
+   "resz": "II",
+   "fl": "pdf/k_tort_24okt_fl.pdf",
+   "ut": "pdf/k_tort_24okt_ut.pdf",
+   "fl_oldalak": [
+    18,
+    19
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2412-16-1.webp",
+     "w": 1326,
+     "h": 969,
+     "oldal": 18
+    },
+    {
+     "src": "img/feladat/K2412-16-2.webp",
+     "w": 1326,
+     "h": 705,
+     "oldal": 19
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "16. A feladat a Rákosi-korszakhoz kapcsolódik. (hosszú) Mutassa be a források és ismeretei segítségével a Rákosi-korszak gazdaságpolitikáját! Fénykép az 1940-es évek végéről (A fényképen olvasható felirat: „A Szovjetuniónak és nagy tanítónknak, Sztálin elvtársnak köszönhetjük, hogy a gyár most már a mi tulajdonunk!”) Egyes termények éves termésátlagai 1931–1940 és 1946–1955 között (mázsa / hold) Időszak 1931–1940 1946–1955 Búza 7,9 7,6 Kukorica 10,8 10,3 Cukorrépa 117,1 92,2 Magyarország külkereskedelmi forgalmának megoszlása néhány partnerország vonatkozásában (1938–1957) (%) Behozatal (összes: 100%) Kivitel (összes: 100%) 1938 1949 1957 1938 1949 1957 Csehszlovákia 6,7 10,3 11,5 4,1 10,1 15,5 Egyesült Államok 5,3 1,6 0,4 2,4 0,7 0,2 Németország NSZK 30,1 5,6 4,3 27,4 7,3 6,1 NDK 0,8 10,3 1,9 10,2 Szovjetunió 0,1 21,4 34,7 0,1 24,9 21,7"
+  },
+  {
+   "id": "K2511-01",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 1,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    3,
+    4
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-01-1.webp",
+     "w": 1326,
+     "h": 1898,
+     "oldal": 3
+    },
+    {
+     "src": "img/feladat/K2511-01-2.webp",
+     "w": 1326,
+     "h": 436,
+     "oldal": 4
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "1. A feladat az ókori görög és a római építészettel kapcsolatos. Oldja meg a templomépítészetre vonatkozó feladatokat a képek és ismeretei segítségével! (Elemenként 1 pont.) A) Pallasz Athéné temploma az Akropoliszon (A kép rekonstrukció, amely részben belülről mutatja a templomot.) B) A Pantheon (vagyis minden isten temploma) Rómában (A képek rekonstrukciók.) C) A Santa Sabina templom Rómában (fényképek) Döntse el, hogy a képeken szereplő templomok közül melyikre vonatkozik az állítás! Tegyen X jelet a táblázat megfelelő oszlopába! Egy sorban egy X jel szerepelhet. Állítás A) B) C) a) Az épület bejárati része a görög templomok mintáját követte, de a tér befedésének módja római újítás volt. b) A kereskedő- és bíráskodási csarnokok mintájára épült épület bejárattal szembeni végét félköríves szentély zárta le. c) Döntse el a képek és ismeretei segítségével, hogy a következő állítások közül melyek fogalmaznak meg római építészeti újítást! Karikázza be a két helyes állítás sorszámát! 1. A templomok belső terét alkalmassá tették a hívek tömegeinek befogadására. 2. A templomokat lépcsős talapzat segítségével emelték ki környezetükből. 3. A templomokban is megjelent a boltív. 4. A templomokat oszlopokkal vették körül, különböző faragású oszlopfők jelentek meg. 5. A templomok falait kívülről támpillérekkel támasztották meg. 4 pont"
+  },
+  {
+   "id": "K2511-02",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 2,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    4
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-02-1.webp",
+     "w": 1326,
+     "h": 1547,
+     "oldal": 4
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "2. A feladat az iszlám vallással kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) „Az emberek között az ostobák majd mondani fogják: »Mi fordította el őket a kiblától [ima iránya], amely felé eddig fordultak?« Mondd: »Allahé a Napkelet és a Napnyugat. Azt vezeti Ő az egyenes úton, akit akar.« […] A kiblát, amely felé fordultál, csak azért rendeltük el, hogy megtudjuk, ki követi a küldöttet és ki tántorodik vissza. Bizony, súlyos próba ez az emberek számára, kivéve azoknak, akiket Allah vezet a helyes úton. […] Fordítsd hát orcádat [arcodat] a Szent Mecset felé!” (Korán) a) Nevezze meg azt a személyt, akit a forrásban „küldöttnek” neveznek! b) Melyik város lett az ima új iránya? c) Az ima eredeti iránya az iszlám vallás egyik forrásául szolgáló zsidó vallás hagyományain alapult. Nevezze meg azt a várost, amely felé az ima eredeti iránya volt! d) Karikázza be annak a képnek a betűjelét, amely egy iszlám templom belsejét ábrázolja! A) B) C) 4 pont"
+  },
+  {
+   "id": "K2511-03",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 3,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    5,
+    6
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-03-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 5
+    },
+    {
+     "src": "img/feladat/K2511-03-2.webp",
+     "w": 1326,
+     "h": 583,
+     "oldal": 6
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "3. A feladat Hunyadi Mátyás háborúival kapcsolatos. Oldja meg a feladatokat a források és ismeretei alapján! (Elemenként 1 pont.) A Magyar Királyság Hunyadi Mátyás korában Döntse el, hogy a térképvázlaton található helyszínek (csatahelyszínek / meghódított területek) közül melyek köthetők Antonio Bonfini 15. századi történetíró leírásaihoz! Írja a helyszín sorszámát a leírás utáni pontozott vonalra. Egy leíráshoz egy sorszám tartozik, három sorszám kimarad. a) „Így küszködtek [Báthory István vajda seregei] s már vissza sem vonulhattak a tartalékhoz, egyszerre megjelent a hegytetőn, […] [az Erdélybe betörő ellenség] hátában Kinizsi Pál [a fekete sereg vezére] négyszögbe állított vérteseivel s a szárnyakon könnyű lovassággal. […] Hátulról oly hatalmas támadást intézett ellenük, hogy már az első rohamra sokan elestek.” Helyszín sorszáma: b) „Éjnek idején az egyik külvárost elfoglalják, nagy részét felgyújtják; mondják, hogy a köznépből itt sokan odavesztek […] a város fontos része esett el. Kérték a császárt, küldjön segítséget. […] A kapukat is naponta támadták a magyarok, kiváltképpen azok, kik a szigeten állomásoztak. A Duna partján változó szerencsével folyt a harc. […] Végül […] minden segítség híján, kibírhatatlan éhségtől gyötörve, a császár örök gyalázatára, június elsején meghódoltak Mátyásnak.” Helyszín sorszáma: c) „Mátyásról [a pápa] ebben az időben azt hitte, hogy […] az ő [Mátyás] vezérlete és fősége alatt méltó módon megfenyítheti a pogányt [is] és az eretneket [is]. Podjebrád Györgyöt [egy szomszédos állam királyát] […], ki nyíltan behódolt a kárhozatos eretnekségnek, közhírré tett súlyos rendelettel megfosztotta országától és méltóságától. […] Ez időtől fogva a pápa számos levelében buzdítja Mátyást a két háborúra. Mátyás vonakodott, […], ám ekkor a római császár levelei és követei környékezték meg számos ígérettel, s ez végre az eretnekség kiirtására indította.” Helyszín sorszáma: d) A c) betűjelű forrás pogányoknak nevezi azokat, akikkel az a) betűjelű forrásban leírt csatát megvívták a magyarok. Kik ők? 4 pont"
+  },
+  {
+   "id": "K2511-04",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 4,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    6,
+    7
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-04-1.webp",
+     "w": 1326,
+     "h": 1379,
+     "oldal": 6
+    },
+    {
+     "src": "img/feladat/K2511-04-2.webp",
+     "w": 1326,
+     "h": 350,
+     "oldal": 7
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "4. A feladat a korai kapitalizmussal kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „A fent megnevezett személyek [a jegyzőkönyv aláírói] az általuk jegyzett és saját kezűleg aláírt pénzösszegeknek megfelelően vállalják, hogy a jelen esztendőben hajót indítanak Kelet-Indiába [értsd: Indiába] és más, hozzá közel fekvő szigetekre és országokba, és ott kereskednek olyan árukkal, amelyekre ezekben az országokban szükség van, illetve olyan árukat vásárolnak, amelyekben ezek az országok bővelked- nek.” (Az angol Kelet-indiai Társaság jegyzőkönyvéből, 1601) B) „Napjainkban […] a gabonabőség apadni kezd [Angliában], hiszen sok tulajdonos- nak […] [előnyösebb] a juhok és szarvasmarhák tenyésztése, mint a sok munkáskezet igénylő szántás-vetés, és semmilyen törvény nem tartja vissza őket attól, hogy a szántóföldeket bekerített legelőkké alakítsák, különösen mivel az ország nagyjai voltak az elsők eme jogsértésben.” (Fynes Moryson angol utazó, 1617) a) Mit vásároltak az A) betűjelű forrásban említett személyek a jegyzőkönyv aláírásával saját maguk számára? Karikázza be az egyetlen helyes válasz sorszámát! 1. hajót 2. birtokokat Indiában 3. luxuscikkeket 4. részvényt b) Miért vett részt több ember közösen az A) betűjelű forrásban említett vállalkozásban? Karikázza be az egyetlen helyes magyarázat sorszámát! 1. Igyekeztek a város minden kereskedőjének megélhetést biztosítani. 2. Sok fegyveresre volt szükség a hajókon az esetleges támadások miatt. 3. A távolsági kereskedelem nagy tőkét igénylő, kockázatos vállalkozás volt. c) Melyik társadalmi réteg tagjait ért jogsérelemre utal a B) betűjelű forrás? Karikázza be az egyetlen helyes válasz sorszámát! 1. földbirtokosok 2. iparosok 3. kereskedők 4. parasztok d) Melyik következtetést lehet levonni a források alapján a bennük szereplő vállalkozókra vonatkozóan? Karikázza be az egyetlen helyes válasz sorszámát! 1. Vállakozásaik célja a haszon elérése volt. 2. Az Újvilágból beáramló nemesfémet fényűző életmódjukra fordították. 3. A versenyt korlátozó szabályzatokat fogadtak el. 4 pont"
+  },
+  {
+   "id": "K2511-05",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 5,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    7
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-05-1.webp",
+     "w": 1326,
+     "h": 1633,
+     "oldal": 7
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "5. A feladat a magyarországi katolikus megújuláshoz kapcsolódik. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „Mi …(a)…, Isten kegyelméből a Szent Római Egyháznak […] bíborosa, a(z) …(b)…-i főegyházmegye érseke és ugyanezen helynek örökös grófja, a magyar birodalom prímása [értsd: a magyar katolikus egyház feje], […] stb., gyakran aggódva fontolgattuk magunkban, hogyan tudnánk a katolikus hitet Magyarországon el- terjeszteni és a nemes magyar nemzet méltóságának is szolgálni. Minden más eszköznél előbbrevalónak tűnt föl előttünk, hogy Tudományos Egyetem emeltessék, ahol a harcias nemzet lelkülete megszelidüljön és az egyházkormányzásra és az állam szolgálatára alkalmas emberek képeztessenek. […] Elvégeztük azért […] a jezsuita rend főnökével, hogy beleegyezzék […] …(c)…-i kollégiumában egyetem emelésébe.” (Egy egyetem alapítólevele) Adja meg a szövegből kihagyott és betűvel jelölt szavakat! a) (név) (Keresztnevet is írjon!) b) (helyszín) c) (helyszín) B) A Pécsi Tudományegyetem, a Budapesti Eötvös Loránd Tudományegyetem és a budapesti Semmelweis Egyetem címerei d) Mikor történt a forrásban említett egyetemalapítás? Adja meg az évszámot a címerek tanulmányozása alapján! 4 pont"
+  },
+  {
+   "id": "K2511-06",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 6,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    8
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-06-1.webp",
+     "w": 1326,
+     "h": 1249,
+     "oldal": 8
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "6. A feladat az első ipari forradalomhoz kapcsolódik. Milyen tényezők segítették elő az angol ipar fejlődését Szemere Bertalan szerint? Karikázza be a forrás alapján a négy helyes válasz sorszámát! (Elemenként 1 pont.) „Erkölcsi [értsd: jogi] és physicai [értsd: földrajzi] több kedvező körülmények emelték a brit ipart jelen magas fokára. Amazok [az erkölcsi körülmények] közé tartozik a) a birtok bátorsága [értsd: biztonsága] és szabadon forgása [értsd: adása-vétele], amaz, mert munkásságban senki nem fejti ki sem lelki, sem testi erejét, ha nem bizonyos, hogy jutalmát is ő fogja aratni; […] b) az egyedáruság [kizárólagos kereskedelmi jog] nemléte s a kormánynak iparvállalatokba nem-avatkozása, – a kormány vigyázzon csak a rendre s csöndre, a polgárok magok tudják legjobban, mi nekik leghasznosabb; […] c) a közértelmesség terjesztése a népben, könyvek, lapok. […] A physicai kedvező körülmények közé tartozik a) hogy több nemű nyersanyagokkal nagy mennyiségben bír, milyen a gyapjú, vas, cin, ón, réz, bőr, kender, és mi hiányzik, azt a tengeren könnyen s olcsón összeszerezheti; b) hogy kimeríthetetlen kőszénbányái vannak.” (Szemere Bertalan útinaplója, 1837) 1. egyéni érdekeltség 2. polgári tulajdon 3. alkotmányos monarchia 4. konzervativizmus 5. szabad verseny 6. győztes háborúk 7. olcsó energiaforrás 8. találmányok 9. vasút 4 pont"
+  },
+  {
+   "id": "K2511-07",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 7,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    8,
+    9
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-07-1.webp",
+     "w": 1326,
+     "h": 692,
+     "oldal": 8
+    },
+    {
+     "src": "img/feladat/K2511-07-2.webp",
+     "w": 1326,
+     "h": 1106,
+     "oldal": 9
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "7. A feladat a zsidó emancipációhoz kapcsolódik. Döntse el a források és ismeretei segítségével, hogy a táblázatban felsorolt esetek melyik évtől váltak jogszerűen lehetővé vagy kötelezővé! Írjon X jelet a táblázat megfelelő mezőibe! Egy sorba csak egy X jelet írjon! (Elemenként 1 pont.) A) „2. § E hazában törvényesen bevett minden vallásfelekezetekre nézve különbség nélkül tökéletes egyenlőség […] állapíttatik meg. 3. § Minden bevett vallásfelekezetek egyházi és iskolai szükségei közálladalmi költségek által [értsd: az állami költségvetésből] fedeztessenek […]. 5. § A minisztérium rendelkezni fog, hogy a bevett vallásokat követő katonák saját vallású tábori lelkészekkel láttassanak el.” (1848. évi XX. törvény) B) „1. § Az ország izraelita lakosai a keresztény lakosokkal minden polgári és politikai jog gyakorlására egyaránt jogosítottaknak nyilváníttatnak.” (1867. évi XVII. törvény) C) „19. § Egyik [bevett] vallásfelekezetnek tagjai sem kötelezhetők arra, hogy más vallásfelekezetbeliek egyházi szertartásait és ünnepeit megtartsák, vagy hogy ezen napokon bárminemű munkától is tartózkodjanak. Vasárnapokon azonban minden nyilvános és nem elkerülhetlenül szükséges munka felfüggesztendő. […] 21. § A hadseregnél […] minden [bevett] vallásfelekezet tagjai saját egyházuk lelkészei által részesítendők a vallásos tanításban és minden lelkészi szolgálatban.” (1868. évi LIII. törvény) D) „1. § Az izraelita vallás törvényesen bevett vallásnak nyilváníttatik. 2. § Az 1868. évi LIII. törvény […] rendelkezései az izraelita vallásúakra is kiterjesztetnek.” (1895. évi XLII. törvény) Esetek 1848 1867 1868 1895 egyik sem a) Zsidó többségű településeken a szombat kötelező munkaszüneti napnak nyilvánítható. b) A honvédség köteles zsidó tábori rabbikat (lelké- szeket) alkalmazni. c) Egy zsidó vallású személy – ha az egyéb feltételek- nek megfelel – szavazhat az országgyűlési válasz- tásokon. d) A zsidó hitközség iskolája állami támogatásban részesül. 4 pont"
+  },
+  {
+   "id": "K2511-08",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 8,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    9,
+    10,
+    11
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-08-1.webp",
+     "w": 1326,
+     "h": 876,
+     "oldal": 9
+    },
+    {
+     "src": "img/feladat/K2511-08-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 10
+    },
+    {
+     "src": "img/feladat/K2511-08-3.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 11
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "8. A feladat a második világháborúhoz kapcsolódik. Rendelje a hágai hadijogi egyezmények azon pontját a képekhez / térképvázlathoz, amelyek megsértésére a kép / térképvázlat utal! Egy betűjelet két helyre is írhat. Egy betűjel kimarad. (Elemenként 1 pont.) A) „7. cikk A semleges hatalom nem köteles megakadályozni fegyvereknek, lőszereknek és általában a hadsereg vagy a hajóhad céljaira felhasználható dolgoknak kivitelét vagy átvitelét a hadviselő felek valamelyike számára. […] 9. cikk A semleges Hatalomnak a hadviselő felekkel szemben egyformán kell alkalmaznia mindazokat a megszorító vagy tiltó rendelkezéseket, amelyeket a 7. […] cikkben érintett irányban kibocsátott.” B) „A szerződő hatalmak elismerik, hogy közöttük az ellenségeskedéseknek nem szabad megkezdődniük előzetes és minden kétséget kizáró értesítés nélkül, amely akár megokolt hadüzenetnek, akár ultimátumba foglalt feltételes hadüzenetnek alakjába foglalható.” C) „A hadifoglyok az ellenséges kormány, nem pedig az őket foglyul ejtő egyének vagy csapattestek hatalma alatt állnak. A hadifoglyokkal emberiesen kell bánni.” D) „Nem védelmezett városokat, falvakat, lakott helyeket vagy épületeket megtámadni vagy bombázni mindenképpen tilos.” (A hágai egyezményekből 1899–1907) Drezda (korabeli fotó) a) A forrás betűjele: … Pearl Harbour (korabeli fotó) b) A forrás betűjele: … Egy lengyel és két szovjet katona korabeli ábrázolása c) A forrás betűjele: … Nyugati front, 1940 d) A forrás betűjele:… 4 pont"
+  },
+  {
+   "id": "K2511-09",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 9,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    12
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-09-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 12
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "9. A feladat a Tanácsköztársaság korával kapcsolatos. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) A) Propagandaplakát, 1919 a) Nevezze meg azt a két társadalmi csoportot, amelynek tagjai megjelennek a plakáton! b) Melyik állítás igaz a plakátra? Karikázza be az egyetlen helyes válasz sorszámát! 1. Azt hangsúlyozza, hogy a két réteg együttműködésének köszönhetően virágzik az ország. 2. Utal arra, hogy az osztályharc során az egyik társadalmi csoport le fogja győzni a másikat. 3. Alkalmas arra, hogy bűnbaknak állítsa be az egyik társadalmi csoportot. c) Melyik intézkedést kívánták elviselhetőbbé tenni a Tanácsköztársaság vezetői a propa- gandaplakáttal? Karikázza be az egyetlen helyes válasz sorszámát! 1. államosítás 2. beszolgáltatási kötelezettség 3. a hadsereg ellátása 4 pont"
+  },
+  {
+   "id": "K2511-10",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 10,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    13
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-10-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 13
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "10. A feladat a hidegháború időszakához kapcsolódik. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) A) Karikatúra, 1947 (A feliratok: bal felső sarokban: Balkán és térsége vasútállomás bal oldali kocsi: Szabadság Hotel; kényelmes elhelyezés; jobb oldali kocsi: Orosz Panzió; rögzített feltételek; a bal oldali kocsiban: Görögország és Törökország; a jobb oldaliban Magyarország; A hintók előtt háttal álló két alak: Ausztria és Bulgária) a) Nevezze meg a karikatúrán 1. sorszámmal jelölt állami vezetőt! b) Támassza alá egy érvvel, hogy a karikatúra a nyugati álláspontot jeleníti meg! c) Melyik történelmi folyamatot ábrázolja a karikatúra? Karikázza be az egyetlen helyes válasz sorszámát! 1. Az ENSZ létrehozása. 2. A határok meghatározása a párizsi béketárgyaláson. 3. A kétpólusú világ kialakulása. d) Melyik – a karikatúrán szereplő – országra igaz a következő leírás? Négyhatalmi megszállás alá került, de később demokratikus politikai berendezkedést tudott kialakítani. A korszakban egyik katonai tömbbe sem lépett be. 4 pont"
+  },
+  {
+   "id": "K2511-11",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 11,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    14,
+    15
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-11-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 14
+    },
+    {
+     "src": "img/feladat/K2511-11-2.webp",
+     "w": 1326,
+     "h": 429,
+     "oldal": 15
+    }
+   ],
+   "pont_jelolesek": [
+    6.0
+   ],
+   "kereso": "11. A feladat a Rákosi-korszak gazdaságpolitikájához kapcsolódik. (komplex tesztfeladat) Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) „Egy egyénileg dolgozó paraszt 95 kg rozsot vetett. Aratás után 1140 kg-ot csépelt belőle. Hányszoros a termése? A szomszédos tszcs-ben [termelőszövetkezeti csoport] ugyanolyan földön 16-szoros termés volt. Hány mázsás termésnek felel meg? Miért volt itt nagyobb a termés?” (Az általános iskola negyedik osztályosainak készült matematika- tankönyv egy példája, 1952) a) Melyik fogalomhoz kapcsolódó propaganda jelenik meg a szövegben? Karikázza be az egyetlen helyes megoldás sorszámát! 1. államosítás 2. beszolgáltatás 3. kollektivizálás b) Nevezze meg szakkifejezéssel, milyen elítélő gúnynévvel illette a korabeli propaganda a szövegben is említett „egyénileg dolgozó parasztot”! c) Melyik válasz felelt volna meg a matematikapélda utolsó kérdésére a korabeli politikai elvárások szerint? Karikázza be az egyetlen helyes megoldás sorszámát! 1. A nagyüzemi módszerek miatt hatékonyabb a termelés. 2. Az egyéni érdekeltség miatt termeltek többet. 3. A terrortól való félelem miatt volt több a termés. d) Melyik propagandakép kapcsolódik a matematikapéldában említett üzem- szervezethez? Karikázza be az egyetlen helyes megoldás sorszámát! 1. 2. 3. (Népfront: a kommunista diktatúra idején a választásokon egyedül induló szervezet, amelybe a többi pártot beolvasztották.) e) Válassza ki az állítások közül azt a kettőt, amely valóban igaz volt a Rákosi-korszakra! Karikázza be a két helyes válasz sorszámát! 1. A parasztoknak engedélyezték a háztáji gazdaságot a termelőszövetkezetek mellett. 2. Felgyorsult a vidéki lakosság városokba költözése. 3. Nyomásgyakorlással sikerült a parasztság egészét bekényszeríteni a termelőszövetkezetekbe. 4. Az elhibázott iparosítás miatt nőtt a mezőgazdaságban dolgozók aránya. 5. Az élelmiszerhiány miatt újra be kellett vezetni a jegyrendszert. 6 pont"
+  },
+  {
+   "id": "K2511-12",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 12,
+   "resz": "I",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    15,
+    16
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-12-1.webp",
+     "w": 1326,
+     "h": 1553,
+     "oldal": 15
+    },
+    {
+     "src": "img/feladat/K2511-12-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 16
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "12. A feladat a mai Magyarországon élő nemzetiségekkel kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! A nemzetiségek jogainak fő összetevői a mai Magyarországon Adja meg, hogy a nemzetiségek jogainak az ábrán számozással jelölt összetevői közül melyikre vonatkozik az idézet! Írja az idézet után a megfelelő összetevő sorszámát! Egy helyre egy sorszámot írjon! Nyolc sorszám kimarad. (Elemenként 1 pont.) a) „Demokratikus választások útján e törvény alapján létrehozott szervezet, amely a nemzetiségi közösséget megillető jogosultságok érvényesítésére, a […] nemzetiségi közügyek települési, területi vagy országos szinten történő önálló intézésére jön létre.” (2011. évi CLXXIX. törvény) Sorszám: b) „Magyarország tilalmaz minden olyan politikát, magatartást, amely […] a nemze- tiségnek […] a többségi nemzetből történő kirekesztését, elkülönítését célozza, vagy ezt eredményezi, […] nemzetiséget vagy nemzetiséghez tartozó személyt hova- tartozása miatt üldözi, megfélemlíti, életkörülményeit nehezíti, jogai gyakorlásában akadályozza.” (2011. évi CLXXIX. törvény) Sorszám: c) „Külön szavazólap szolgál az egyéni választókerületi, az országos pártlistás és – nemzetiségenként – a nemzetiségi listás szavazásra.” (2013. évi XXXVI. törvény) Sorszám: d) Nevezze meg a két legnagyobb létszámú nemzetiséget a mai Magyarországon! (Elemenként 0,5 pont.) 4 pont"
+  },
+  {
+   "id": "K2511-13",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 13,
+   "resz": "II",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    18
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-13-1.webp",
+     "w": 1326,
+     "h": 552,
+     "oldal": 18
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "13. A feladat a 19. századi politikai eszmékhez kapcsolódik. (rövid) Mutassa be a forrás és ismeretei segítségével a liberalizmus legfőbb politikai és gazdasági célkitűzéseit! Térjen ki röviden a liberalizmus és a nacionalizmus korabeli közös céljára is! „Húsz-huszonötmilliós nép vagyunk, melyet emberemlékezet óta ugyanazzal a név- vel illetnek, az olasz névvel, melyet az Isten által valaha húzott legpontosabb természetes határok zárnak körül, mely ugyanazon nyelvet beszéli, ugyanazon hitet vallja, melynek ugyanazok a szokásai és hagyományai, amely büszke Európa-szerte ismert politikai, tudományos és művészeti múltjára. […] Nincs zászlónk, nincs állami nevünk, nincs rangunk az európai nemzetek között. Nincs közös központunk, közös [társadalmi] szerződésünk, közös piacunk. Hét államra vagyunk feldarabolva.” (Giuseppe Mazzini politikus, 1845)"
+  },
+  {
+   "id": "K2511-14",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 14,
+   "resz": "II",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    18
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-14-1.webp",
+     "w": 1326,
+     "h": 615,
+     "oldal": 18
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "14. A feladat a világban 1945 után zajló demográfiai változásokkal kapcsolatos. (rövid) Mutassa a be a forrás és ismeretei segítségével, hogyan változott Európa népessége a 20. század második felétől! Tárja fel a változások fő okait és következményeit is! A világ és Európa népességének változása (1960–2020) Év A világ Európa népesség (millió fő) A növekedés mértéke a 20 évvel korábbi adathoz képest (%) népesség (millió fő) A növekedés mértéke a 20 évvel korábbi adathoz képest (%) 1960 3 015 – 606 – 1980 4 448 48 694 15,0 2000 6 172 39 728 4,9 2020 7 787 26 750 3,0"
+  },
+  {
+   "id": "K2511-15",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 15,
+   "resz": "II",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    20
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-15-1.webp",
+     "w": 1326,
+     "h": 968,
+     "oldal": 20
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "15. A feladat a Rákóczi-szabadságharccal kapcsolatos. (hosszú) Mutassa be a források és ismeretei segítségével a kuruc állam kiépítésének kísérletét, annak nehézségeit és bukásának okait! Térjen ki II. Rákóczi Ferenc szerepére! „Ez a hirtelen és lelkes parasztfelkelés [a szabadságharc kirobbanásakor] megdöbben- tette a nemességet. Visszavonultak váraikba és védett házaikba. A parasztokat benső- séges gyűlölet vezette uraik ellen, és elhajtották nyájaikat és gulyáikat azzal az ürüggyel, hogy a nemesek csupán azért vonultak vissza váraikba, mert a németekhez szítanak. Így hát a megyék nemessége nem tudta, melyik pártra álljon, mert egyformán félt a néptől és a németektől, s ezért visszavonult a főurak váraiba, de csak kevesen zárkóztak be németek őrizte helyekre.” (II. Rákóczi Ferenc emlékirataiból, 1717) „[A rendek] végül megegyeztek abban, hogy a vezér címe az ország nyelvének szellemében olyan fejedelmet jelöljön, aki vezérel, jobban mondva a szövetkezett rendek vezérlő fejedelmét, amit a latin Dux szóval jelöl. Ezt a tervet helyeseltem. Megegyeztek abban, hogy a szenátorok száma huszonnégy legyen, de feltétlenül azt akarták, hogy én nevezzem ki őket. […] Ezek után kikiáltottak a szövetkezett rendek vezérlő fejedelmévé.” (II. Rákóczi Ferenc emlékirataiból, 1717) „Mostani hadakozásunknak tovább való folytatásához, régi szabadságink [kiváltságaink] helyrehozása kedvéért, […] mindnyájan […], senkit ki nem vévén, két millió [forint] pénzbéli segítség adást rendeltünk közöttünk.” (Az ónodi országgyűlés határozata, 1707)"
+  },
+  {
+   "id": "K2511-16",
+   "kod": "K2511",
+   "sor": "25maj",
+   "idoszak": "2025. május–június",
+   "rend": 3,
+   "sorszam": 16,
+   "resz": "II",
+   "fl": "pdf/k_tort_25maj_fl.pdf",
+   "ut": "pdf/k_tort_25maj_ut.pdf",
+   "fl_oldalak": [
+    20,
+    21
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2511-16-1.webp",
+     "w": 1326,
+     "h": 880,
+     "oldal": 20
+    },
+    {
+     "src": "img/feladat/K2511-16-2.webp",
+     "w": 1326,
+     "h": 844,
+     "oldal": 21
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "16. A feladat Magyarország két világháború közötti történelmével kapcsolatos. (hosszú) Mutassa be a források és ismeretei segítségével a Bethlen István miniszterelnöksége idején lezajlott konszolidáció legfontosabb belpolitikai és gazdasági lépéseit! Válaszában térjen ki a konszolidáció fogalmára és jelentőségére! „Az értekezlet megállapodik abban, hogy […] a politikai gyülekezési jogot valamennyi pártra nézve egyenlő elbánás mellett a kormány visszaállítja. […] A kibocsátandó rendeletben e politikai gyűlések tartása engedélyhez köttetik. Az engedély csakis zárt vagy elkerített helyen tartandó gyűlésekre szólhat; utcai tüntető felvonulások, szabad ég alatti gyűlések a mai viszonyokra tekintettel egyelőre nem engedélyezhetők. […] Az értekezlet egyetértőleg megállapodik abban, hogy a szakszervezetek […] jóváhagyott alapszabályaikban körülírt működésüket akadálytalanul folytathatják. […] Ezzel szemben azonban a szociáldemokrata munkásság kiküldöttei tudomásul veszik […] hogy [a kormány] a nagy vasutak (M.Á.V. stb.) zökkenés nélküli munkájával összekapcsolt nagy érdekekre tekintettel ezek személyzetének körében semmiféle szakszervezeti mozgalmat nem engedélyez.” (Jegyzőkönyv a kormány és a szociáldemokrata küldöttek megbeszéléséről, a Bethlen–Peyer-paktum, 1921) „Az általános titkos választójog cédulákkal szavaz. Szeretném látni, hogyan lehet szavazólapokkal dolgozni egymillió körül járó analfabéta [írni-olvasni nem tudó] választónál? Bárki olyan cédulát nyomhat ezeknek az analfabétáknak a kezébe, amely- ről nem is tudják, hogy mi áll rajta.” (Klebelsberg Kunó, 1928) Egy 1926-os felülbélyegzett papírpénz"
+  },
+  {
+   "id": "K2513-01",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 1,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    3
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-01-1.webp",
+     "w": 1326,
+     "h": 1898,
+     "oldal": 3
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "1. A feladat az ókori Athén történetéhez kapcsolódik. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „Periklész kétségtelenül nagyon óvatos volt szónoklataiban; valahányszor felment a szószékre, imádkozott az istenekhez, hogy a beszéd tárgyához nem illő szó ki ne jöjjön a száján. Írott műveket nem hagyott hátra, néhány általa megfogalmazott törvényjavaslat szövegén kívül. […] Ezenfelül Kimónt mint Spárta barátját és a nép ellenségét, osztrakiszmosszal száműzette, hiába volt vagyonos és előkelő származású, hiába aratott oly sok győzelmet a barbárok felett […]. A törvény az osztrakiszmosszal kimondott száműzetés idejét tíz évben szabta meg.” (Plutarkhosz ókori történetíró, Kr. u. 1–2. század) a) Adja meg az A) betűjelű forrásban „osztrakiszmosznak” nevezett intézkedés magyar elnevezését! b) Nevezze meg azt az intézményt, ahol Periklész az A) betűjelű forrásban említett szónoklatait tartotta, és ahol az osztrakiszmosz zajlott! B) „És itt nemcsak rövid ideig tartó virágzásról volt szó: [Periklész] negyven éven át tartotta az első helyet olyan emberek között, mint Ephialtész, Leókratész, Mürónidész, Kimón, Tolmidész és Thuküdidész [athéni politikusok]. Thuküdidész bukása és száműzetése után nem kevesebb, mint tizenöt éven át megszakítás nélkül övé volt az uralom, és minden évben újra vezérnek választották.” (Plutarkhosz ókori történetíró, Kr. u. 1–2. század) c) Nevezze meg a B) betűjelű forrásban említett vezéri tisztséget idegen eredetű szakkifejezéssel! d) A B) betűjelű forrásban említetten kívül a legtöbb athéni politikai tisztséget sorsolással töltötték be. Fogalmazza meg röviden, miért tarthatták ezt az athéniak a demokráciával összeegyeztethetőnek! 4 pont"
+  },
+  {
+   "id": "K2513-02",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 2,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    4
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-02-1.webp",
+     "w": 1326,
+     "h": 1218,
+     "oldal": 4
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "2. A feladat az arab hódításhoz kapcsolódik. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) „Az Úr sírját […] a szaracénok [értsd: arabok] elpusztították. […] [Al-Hakim] nagy keresztényüldözést hajtott végre, és olyan törvényt alkotott, amely megkövetelte, hogy minden keresztény […] térjen […a)…] hitre, máskülönben elkobozzák a javait, vagy megölik őket. Így történt, hogy számtalan keresztény tért át […], és senki sem volt méltó a halálra Krisztusban, csak a […] pátriárka, akit a legkülönfélébb kínzásokkal öltek meg […]. A Szent Sír-bazilikát szintén lerombolták az alapjaiig.” (Ademarus Cabannensis 11. századi francia történetíró) a) Nevezze meg azt a vallást, melynek nevét az [a)] betűjel helyettesíti a szövegben! b) A forrásban említett Al-Hakim a Közel-Keletet és Észak-Afrikát elfoglaló birodalom teljhatalommal bíró vallási és világi vezetője volt. Nevezze meg tisztségét! c) Nevezze meg azt a várost, ahol a forrásban leírt események zajlottak! d) Miért volt kiemelkedően fontos a forrásban leírtak helyszíne a keresztény szerző számára? Említsen egy eseményt! 4 pont"
+  },
+  {
+   "id": "K2513-03",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 3,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    4,
+    5,
+    6
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-03-1.webp",
+     "w": 1326,
+     "h": 760,
+     "oldal": 4
+    },
+    {
+     "src": "img/feladat/K2513-03-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 5
+    },
+    {
+     "src": "img/feladat/K2513-03-3.webp",
+     "w": 1326,
+     "h": 487,
+     "oldal": 6
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "3. A feladat a 10. századi magyar támadó hadjáratokhoz / kalandozásokhoz kapcsolódik. Oldja meg a feladatot a források és ismeretei segítségével! Elemenként 1 pont. A) B) C) D) a) Válassza ki a képi források közül a 10. századi magyarok legjellemzőbb fegyverét! Írja a pontozott vonalra az egyetlen megfelelő kép betűjelét! A 10. századi magyar támadó hadjáratok (A támadó hadjáratokat a térképen nyilak jelölik.) b) Melyik területet támadták meg legtöbbször a magyarok? Karikázza be az egyetlen helyes válasz sorszámát! 1. a Bizánci Birodalmat 2. a későbbi Franciaország területét 3. német területeket c) Fogalmazza meg a támadó hadjáratok egy lényeges célját! d) Melyik állítás írja le a nyugati irányú támadó hadjáratok befejezésének egy okát? Karikázza be az egyetlen helyes válasz sorszámát! 1. Belviszály alakult ki a magyar törzsek között. 2. Az ellenség kiismerte a magyarok harcmodorát. 3. A csehek és a bajorok a magyar fejedelem hűbéresei lettek. 4 pont"
+  },
+  {
+   "id": "K2513-04",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 4,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    6
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-04-1.webp",
+     "w": 1326,
+     "h": 1496,
+     "oldal": 6
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "4. A feladat a felvilágosodás korának államelméleteihez kapcsolódik. Oldja meg a feladatokat az ábra és ismeretei segítségével! (Elemenként 1 pont.) Montesquieu elképzelése az ideális államszervezetről Nevezze meg az ábrán betűvel jelölt három hatalmi ágat! Írja a válaszokat a pontozott vonalakra! a) hatalmi ág b) hatalmi ág c) hatalmi ág d) Mit akart elkerülni Montesquieu azzal, hogy a három hatalmi ág egymástól való elválasztását javasolta? 4 pont"
+  },
+  {
+   "id": "K2513-05",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 5,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    7
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-05-1.webp",
+     "w": 1326,
+     "h": 1976,
+     "oldal": 7
+    }
+   ],
+   "pont_jelolesek": [
+    6.0
+   ],
+   "kereso": "5. A feladat a mohácsi csatához kapcsolódik. (komplex tesztfeladat) Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) „Felséged azt írta […], hogy a gázlókat [a folyók sekély vizű átkelőhelyeit] úgy őriztessem, hogy az ellenség ne kelhessen át a Száván ezekre a részekre. Ez mindenki véleménye szerint valóban így is lehetett volna, ha azok az urak, akiket a felséged ideküldött, nem rákháton [mintha háttal előre mennének] haladtak volna ide lejövet, és ha szent felséged vissza nem hívta volna őket más helyekre. […] Így hát arra kényszerülünk, hogy nemcsak a Száván, hanem még a Dunán is kénytelen-kelletlen átengedjük az ellenséget. Nincs ugyanis kivel ellenállnom. […] Felséged gyalogosainak is, akik a várban [Péterváradon] vannak, lejár a hónapjuk; egyben nagyon félek is attól, hogy valamennyien elszöknek, és üresen hagyják ezt a várat. Mert Isten a tanúm, hogy nekem nincs mit adnom nekik. Az egyházak ezüst felszerelési tárgyait pedig ne adja nekem Felséged, […] hiszen itt nincsenek pénzverők, sem olyan emberek, akiknek elzálogosíthatnám őket. […] Értesültem róla, hogy [a szultán] egyelőre nem vonja össze a hajóhadát, míg ezt a várat, ahogy ígérte, be nem veszi.” (Tomori Pál kalocsai érsek, fővezér levele a mohácsi csata előtt, 1526. július) a) Kinek írta a levelet Tomori Pál? Nevezze meg a személyt! b) Mely, a török elleni védekezést megnehezítő körülményeket említ a forrás? Nevezzen meg saját szavaival hármat közülük! 1. 2. 3. c) A déli határ védelmét elősegítő tényezők közül melyek igazolhatók a forrás alapján? Karikázza be a két helyes válasz sorszámát! 1. a Kárpátok hegyláncai 2. a végvárrendszer megmaradt várai 3. a területen húzódó hatalmas mocsarak 4. a határon futó nagyobb folyók 5. a határtól délre állomásozó keresztény seregek 6 pont"
+  },
+  {
+   "id": "K2513-06",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 6,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    8
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-06-1.webp",
+     "w": 1326,
+     "h": 1438,
+     "oldal": 8
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "6. A feladat az első ipari forradalommal kapcsolatos. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) „A liverpooli és manchesteri vasútvonal […] a liverpooli Crown Street állomástól a manchesteri Water Street állomásig tart, ami harmincegy mérföldet jelent. Elsődleges célja az volt, hogy jobb összeköttetést biztosítson a fontos kereskedelmi város, Liverpool és a nagy manchesteri gyárnegyed, valamint […] Warrington és Newton-le- Willows városok között. […] Korábban a postakocsikkal történő utazás csaknem egy teljes napot vett igénybe, míg a vasúton alig több mint egy óra alatt megtehető. A mozdonyok zaja és füstje panaszok tárgyát képezte azok körében, akik a vasút- vonalak közelében éltek, de ezeket a kellemetlenségeket nagyrészt figyelmen kívül hagyták a gyors közlekedés és a kereskedelmi fellendülés által biztosított hatalmas előnyök miatt. (Francis Whishaw mérnök leírása, 1842) a) A vasútépítés mely előnyei jelennek meg a forrás szövegében? Karikázza be a két helyes állítás sorszámát! 1. A vasút fellendítette az áruszállítást. 2. A vasútépítés hatására a lakosság a falvakból a városokba áramlott. 3. A vasút csökkentette a menetidőt. 4. A vasútépítés fellendítette a nehézipart. 5. A vasút hozzájárult a népességrobbanáshoz. b) Fogalmazza meg saját szavaival, hogy a vasút mely hátrányára utal a szöveg! c) Fogalmazza meg, mi volt Liverpool kikötőjének jelentősége a manchesteri textilipar szempontjából! 4 pont"
+  },
+  {
+   "id": "K2513-07",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 7,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    8,
+    9,
+    10
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-07-1.webp",
+     "w": 1326,
+     "h": 504,
+     "oldal": 8
+    },
+    {
+     "src": "img/feladat/K2513-07-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 9
+    },
+    {
+     "src": "img/feladat/K2513-07-3.webp",
+     "w": 1326,
+     "h": 501,
+     "oldal": 10
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "7. A feladat a dualizmus nemzetiségeivel kapcsolatos. Oldja meg a feladatokat a források és ismeretei alapján! (Elemenként 1 pont.) A) „A Székelyföld és a Nagyalföld kompakt [egy tömbben élő] magyarsága közötti összeköttetés megszakadt, illetve megszakadóban van. […] »Ezen vidék [értsd: a Székelyföld és a Nagyalföld közötti terület] át van szőve magyar többségű szigetekkel, és majdnem minden községben találunk kisebb-nagyobb magyar kisebbségeket. Ezek azok a pontok, melyekre támaszkodva egy céltudatos nemzeti politika […] még kiköszörülheti a múlt századok csapásait.«” (Bethlen István országgyűlési képviselő 1907- es véleményét idézi Romsics Ignác történész) a) Mely nemzetiség növekvő lélekszámával szemben sürgetett „céltudatos nemzeti politikát” Bethlen István? b) Mely intézkedést érthette a „céltudatos nemzeti politika” kifejezés alatt Bethlen István? Karikázza be az egyetlen helyes válasz sorszámát! 1. A magyar nyelv államnyelvvé nyilvánítása. 2. A magyar nyelvű ügyintézés lehetőségének biztosítása a hivatalokban. 3. Magyar parasztok földhöz juttatása az említett területeken. B) „Hat éve már hogy a földmívelésügyi miniszter a haladás mécsével bevilágított a kárpátmenti hegyvidék félreeső völgyeibe. […] A hazafias […] [helyi] klérus [papság] önzetlen közreműködése […] nagyban elősegíti a kitűzött nagy cél megközelítését, felépíteni a szegény hegyvidéki nép jobb jövendőjét.” (Az északkárpátmenti hegyvidéki nép gazdasági helyzetének javítására irányuló állami segítő akciók évi működésének ismertetése, 1904) A dualizmus kori Magyarország etnikai térképe c) Mely nemzetiséghez tartozott a forrásban említett „hegyvidéki nép”? Döntse el a térkép segítségével! Karikázza be az egyetlen helyes válasz sorszámát! 1. német 2. ruszin 3. szerb d) A forrásban említett „hegyvidéki nép” körében nem jelent meg erős elszakadási törekvés a korszakban. Döntse el, mi lehetett ennek az oka! Karikázza be az egyetlen helyes válasz sorszámát! 1. A magyar hatóságok durva fellépése miatt, ugyanis nem biztosították a nemzeti nyelven zajló alapfokú oktatást. 2. A forrásban bemutatott akció eredményeként olyan gyorsan asszimilálódtak a többségi magyarsághoz, hogy a korszak végére lényegében elfogyott ez a nemzetiség. 3. Az évszázados gazdasági nehézségek és hagyományosabb társadalmi szerkezet miatt nem alakult ki erős, a nemzetiségi célokat képviselő polgári-értelmiségi réteg. 4 pont"
+  },
+  {
+   "id": "K2513-08",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 8,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    10
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-08-1.webp",
+     "w": 1326,
+     "h": 1482,
+     "oldal": 10
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "8. A feladat a trianoni békeszerződés gazdasági következményeivel kapcsolatos. Oldja meg a feladatot a források és ismeretei segítségével! (Elemenként 1 pont.) A trianoni békeszerződés gazdasági vonatkozásai Válassza ki a térkép és ismeretei segítségével a helyes állításokat! Karikázza be a négy helyes állítás sorszámát! 1. A nyersanyagban leggazdagabb elcsatolt terület Kárpátalja volt. 2. A trianoni Magyarországon visszaesett a nehézipari termelés. 3. A trianoni Magyarországon a barnaszén jelentősége felértékelődött. 4. A malomipart nem érintették a trianoni határváltozások. 5. A magyar vasúthálózat Budapest-központúsága megszűnt. 6. Voltak olyan nyersanyagok, amelyek lelőhelyeit kivétel nélkül elcsatolták. 7. A hazai földgázkitermelés kielégítette a trianoni Magyarország energiaigényét. 8. A határok kijelölésében szerepet játszott a vasútvonalak elhelyezkedése is. 4 pont"
+  },
+  {
+   "id": "K2513-09",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 9,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    11
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-09-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 11
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "9. A feladat a második világháború jellemzőihez kapcsolódik. Oldja meg a feladatokat a források és ismeretei alapján! (Elemenként 1 pont.) A) „1. Minden olyan települést el kell pusztítani és fel kell égetni, amelyben német csapatok tartózkodnak. A megadott kiterjedésen belül a települések megsemmisítésé- re széleskörűen alkalmazni kell a légierőt, a tüzérségi és aknavetőtüzet […] és partizáncsoportokat. 2. E célból minden ezredben 20–30 fős vadászkülönítmények állítandók fel azzal a fel- adattal, hogy a települések felrobbantását és felgyújtását végrehajtsák. […] A lakosság soraiban azt kell terjeszteni, hogy a falvakat és helységeket a németek gyújtották fel.” (Sztálin 1941. november 17-én kiadott parancsa) B) „Általánosságban az ellenségre mért csapásaink erejét nagyban fokozta a partizán- hadsereg tevékenysége, amelyet a helyi illegális pártszervezetek állandó és fáradhatat- lan munkája mellett a központból szerveztek és irányítottak. Erősödött a partizánok és a reguláris hadsereg együttműködése. A partizánok megszerezték az ellenségre vonat- kozó adatokat, pusztították tartalékaikat, elvágták közlekedési útjait, meghiúsították csapat- és fegyverszállításait.” (Zsukov marsall visszaemlékezése) C) „[Május 7.] Amikor megközelítettük a falut, a partizánok a templomtoronyból ránk lőttek. Visszafordultunk, és azt a parancsot kaptam Házas századostól, hogy gyújtsam fel a falut foszforgránátokkal. Ezután az égő falun vonult a zászlóalj tovább. […] [Május 26.] Este a kivezető útnál lévő katonáknál menekülő asszonyok akartak kimenni szamarakkal, hátukon zsákokkal. Egyik katona megfogta a zsákot, és az csörömpölt. Megvizsgálták a zsákokat: teli volt fegyverrel, lőszerrel, kézigránáttal. Átadták a németeknek őket.” (Tóth István őrmester visszaemlékezése) Állapítsa meg, melyik állítások helyesek és igazolhatók a források alapján! Karikázza be a négy megfelelő állítás sorszámát! 1. A megszálló csapatok esetenként aránytalanul reagáltak a partizántevékenységre. 2. A partizánok jól elkülöníthetők voltak a civil lakosságtól. 3. A partizánok a reguláris hadseregtől teljesen függetlenül tevékenykedtek. 4. A partizánok felderítő feladatokat is elláttak. 5. A partizánmozgalom kizárólag a megszállók kegyetlensége miatt működött. 6. A megszálló alakulatok kegyetlenségét félelmük is előidézte. 7. A partizánok szerepe elhanyagolható volt a keleti fronton. 8. A partizánok sokszor a közlekedési vonalakat és a megszállók utánpótlását pusztították el. 9. A partizánok nem működtek együtt politikai szervezetekkel. 4 pont"
+  },
+  {
+   "id": "K2513-10",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 10,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    12,
+    13
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-10-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 12
+    },
+    {
+     "src": "img/feladat/K2513-10-2.webp",
+     "w": 1326,
+     "h": 426,
+     "oldal": 13
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "10. A feladat a Kádár-korszakkal kapcsolatos. Válassza ki a korabeli karikatúrák közül azokat, amelyek alátámasztják a táblázatban szereplő állításokat! Írja a karikatúrák betűjeleit a táblázat megfelelő mezőibe! Egy mezőbe egy betűjelet írjon! Egy betűjel kimarad. (Elemenként 1 pont.) A) B) „Felduzzasztott adminisztráció. – Ha bevezetnénk a teljesítménybért, ellopnák egymástól az ügyiratokat.” „Szabad árak. Ugyanaz az anyag.” C) D) „Vegyétek tudomásul, hogy kimaradok a suliból! Engem nem fog mindenki gúnyolni, hogy közönséges magyar farmerban járok! „Ma is ötig hajtunk?” E) „Optimizmus. – Már nem sokáig ácsorgunk itt az aluljáróban, tegnap beadtuk a lakáskérvényt.” Állítás Betűjel(ek) a) Az állami munkahelyeken sok esetben nem volt hatékony a munkavégzés. b) A tervgazdálkodás rugalmatlansága miatt bizonyos javak megszerzésére hosszú ideig kellett várni. c) A nyugati divatot az ideológiai ellentétek ellenére is másolták. 4 pont"
+  },
+  {
+   "id": "K2513-11",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 11,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    13
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-11-1.webp",
+     "w": 1326,
+     "h": 1557,
+     "oldal": 13
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "11. A feladat a magyarországi gazdasági rendszerváltoztatáshoz kapcsolódik. Mely problémákat vagy célokat írják körül a következő, az 1990-ben elfogadott kormány- programból származó részletek? Írja a megfelelő szakkifejezéseket a forrásrészleteket követő pontozott vonalakra! A felsorolt szakkifejezések közül válasszon! Egy forrásrészlethez egy szakkifejezést írjon! Két szakkifejezés kimarad. (Elemenként 1 pont.) Szakkifejezések: államadósság, infláció, jóvátétel, kárpótlás, munkanélküliség, privatizáció a) „Nem élhetünk együtt egy olyan […] [folyamattal], amely állandóan gyorsul, ami- kor a lakosság és gazdaság szereplői folyamatosan azzal számolnak, hogy hónapról hónapra, évről évre az áremelkedések felülmúlják a korábbiakat. […] Stratégiai célunk az erős és biztos forint megteremtése.” b) „A gazdasági program számol […] [ennek] átmenetileg jelentős növekedésével, amely területileg súlyos […] nehézségeket okozhat. […] A rugalmas piacgazdaság eredményeként hatékonyan működhet az átképzés, a bérből és fizetésből élők nagy számban válhatnak vállalkozókká.” c) „Célunk igazságot szolgáltatni a parasztságnak az elszenvedett sérelmekért. E tekin- tetben az 1947-es esztendő meghatározó kiindulópont lehet, amikor kialakultak az 1945-ös földreformot követő tulajdonviszonyok, és még nem kezdődött el az erőszakos kollektivizálás.” d) „A program eredményeként olyan piaci struktúra alakul ki, amelyben döntő súllyal szerepelnek a kis- és középméretű vállalkozások, nagymértékben átvéve a pazarló, mesterségesen létrehozott és fenntartott állami nagyvállalatok helyét. […] Ennek kere- tében számítunk a külföldi működő és pénztőkére. A magyar gazdaságban szerepet vállaló külföldi tőke részaránya a program végére többszörösére nőhet.” 4 pont"
+  },
+  {
+   "id": "K2513-12",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 12,
+   "resz": "I",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    14
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-12-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 14
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "12. A feladat a jelenkori világ demográfiai változásaihoz kapcsolódik. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) B) C) D) Korfák*, 2024 *A korfa a népesség nemenkénti koreloszlását ábrázoló szalagdiagram. A grafikon bal oldalán a férfiak, jobb oldalán a nők százalékos eloszlásának megfelelő hosszúságú vízszintes sávok mutatják az adott életkorú népesség százalékos eloszlását, ötéves korcsoportonként. A korfán alul helyezkednek el a legfiatalabb, majd felfelé haladva az egyre idősebb korosztályok. a) Döntse el, melyik korfa jeleníti meg a táblázatban felsorolt földrészek lakosságának jelenlegi összetételét! Írja a korfák betűjeleit a táblázat megfelelő mezőibe! Egy mezőbe egy betűjelet írjon! Egy betűjel kimarad. Földrész Korfa betűjele Európa Afrika Ázsia b) Állapítsa meg, melyik grafikon ábrázolja a világ népességének tényleges és valószínű- síthető alakulását 1950–2100 között! Karikázza be az egyetlen megfelelő grafikon sorszámát! 1. 2. 3. 4 pont"
+  },
+  {
+   "id": "K2513-13",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 13,
+   "resz": "II",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    16
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-13-1.webp",
+     "w": 1326,
+     "h": 485,
+     "oldal": 16
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "13. A feladat a korai kapitalizmus társadalmi hatásaihoz kapcsolódik. (rövid) Mutassa be a forrás és ismeretei alapján a korai kapitalizmus kialakulásakor bekövetkező társadalmi változásokat! Válaszában a nyugat-európai folyamatok mellett térjen ki a közép-európai parasztságot érintő változásokra is! Ne magukról a gazdasági jelenségekről írjon! „Anglia bővében van a gabonának. […] De be kell vallanom, hogy napjainkban ez a gabonabőség apadni kezd, hiszen sok tulajdonosnak nagyobb hasznot hajt a juhok és szarvasmarhák tenyésztése, mint a sok munkáskezet igénylő szántás-vetés, és semmi- lyen törvény nem tartja vissza őket attól, hogy a szántóföldeket bekerített legelőkké alakítsák, különösen mivel az ország nagyjai voltak az elsők eme jogsértésben.” (Fynes Moryson angol utazó, 1617)"
+  },
+  {
+   "id": "K2513-14",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 14,
+   "resz": "II",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    16
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-14-1.webp",
+     "w": 1326,
+     "h": 408,
+     "oldal": 16
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "14. A feladat a két világháború közötti Európa történetéhez kapcsolódik. (rövid) Mutassa be a forrás és ismeretei segítségével a nemzetiszocialista fajelmélet jellemző vonásait! „Nekünk, nemzetiszocialistáknak ezen tovább kell lépnünk, s tántoríthatatlanul ki kell tartanunk külpolitikai céljaink mellett, amelyek pedig azt követelik, hogy biztosítsuk a földön a német nép számára az őt megillető területet és termőföldet. Mi, nemzeti- szocialisták tudatosan elhatárolódunk Németország háború előtti külpolitikájától. Ott folytatjuk, ahol hat évszázaddal ezelőtt abbahagytuk: pillantásunkat a keleti élettér felé vetjük.” (Hitler: Harcom, 1925)"
+  },
+  {
+   "id": "K2513-15",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 15,
+   "resz": "II",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    17
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-15-1.webp",
+     "w": 1326,
+     "h": 1155,
+     "oldal": 17
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "15. A feladat IV. Béla uralkodásával kapcsolatos. (hosszú) Mutassa be a források és ismeretei segítségével IV. Béla tatárjárás utáni intézkedéseit! Válaszában térjen ki a tatárjárás közvetlen következményeire is! „A kereszténység érdekében megalázva királyi méltóságunkat, két leányunkat a [Ma- gyarországtól északkeletre élő] rutének két hercegéhez, a harmadikat pedig Lengyelország hercegéhez adtuk nőül, hogy tőlük […] megtudhassuk a tatárok gondo- san titkolt terveit, s így szándékaikkal s csalárd furfangjaikkal alkalmatosabban szembeszállhassunk.” (IV. Béla levele IV. Ince pápához, 1250) „[IV. Béla] kiemelt figyelmet fordított az ország központi részén […] lévő királyi köz- pontok erődítésére, így Esztergom és Fehérvár mellett Budára is, különösen az 1247 utáni években, amikor egy újabb mongol támadás később alaptalannak bizonyult híre fenyegette az országot. Ekkor jött létre Budán a falakkal és tornyokkal körbevett castrum [vár].” (Végh András történész, 2015) „[Elrendeljük, hogy a hospesek, azaz a nyugatról betelepülők] közös akarattal válasszanak maguk közül bírót, és […] bírájukat minden év letelte után újra kell választaniuk. […] Ezenkívül elrendeltük, hogy minden telek […] [évente egyszer] 12-12 dénárt tartozik fizetni census, vagyis terragium [adó] fejében. Ezenkívül engedélyezzük nekik, hogy csütörtökön vásárt tarthassanak.” (Komári hospesek kiváltságlevele, 1263)"
+  },
+  {
+   "id": "K2513-16",
+   "kod": "K2513",
+   "sor": "25okt",
+   "idoszak": "2025. október–november",
+   "rend": 4,
+   "sorszam": 16,
+   "resz": "II",
+   "fl": "pdf/k_tort_25okt_fl.pdf",
+   "ut": "pdf/k_tort_25okt_ut.pdf",
+   "fl_oldalak": [
+    18
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2513-16-1.webp",
+     "w": 1326,
+     "h": 1976,
+     "oldal": 18
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "16. A feladat a Rákosi-korszakkal kapcsolatos. (hosszú) Mutassa be a források és ismeretei segítségével a Rákosi-korszak gazdaságpolitikájának fő jellemzőit! Válaszában világítson rá a gazdaságpolitika ideológiai hátterére is! „A magyar munkásosztály a dolgozó parasztsággal szövetségben és a Szovjetunió támogatásával, nehéz harcok után győzött a régi renddel szemben, hatalomra jutott, és rálépett a szocializmus építésének útjára. Ennek eredményeképpen az ipar túlnyomó részéből kiszorította a kapitalistákat, megszüntette a kizsákmányolást […]. Számszerűen ez abban mutatkozik, hogy az ipar 91,1%-a már az államosított, illetve társadalmasított szektorhoz tartozik, és csak nem egészen 9%-a a kapitalistáké.” (Rákosi Mátyás országgyűlési beszéde, 1949) Az Útonállók című karikatúra, 1949 Felirata: Kulák: – Álljanak meg, hé! Merre mennek? Csala: – A szocializmus felé. Kulák: – Az nekünk nem jó! Mi éppen az ellenkező irányba megyünk. (A lovaskocsin elöl ülő két alak Dobi István miniszterelnök és Csala István földművelésügyi miniszter.) „Tíz hónappal ezelőtt indult meg a békekölcsön jegyzése. A Rákosi Művek dolgozói nagy lelkesedéssel, közel 27 millió forint békekölcsönt jegyeztek. Az Országos Takarékpénztár központja előtt hosszú sorban állnak a Magyar Posta kocsijai, hogy mindenkihez eljuttassák a békekötvényeket […] [A] dolgozó népünk megtakarított forintjaiból adott kölcsön […] nemcsak több gyár, több város felépítését szolgálja, de kifejezi népünk békevágyát is.” (A Filmhíradó tudósításának szövege, 1951)"
+  },
+  {
+   "id": "K2611-01",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 1,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    3
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-01-1.webp",
+     "w": 1326,
+     "h": 1898,
+     "oldal": 3
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "1. A feladat a görög és a római építészethez kapcsolódik. Döntse el, hogy a képeken ábrázolt építészeti megoldások a görög vagy a római építészet- ben jelentek-e meg először! Írja a képek betűjelét a táblázat megfelelő mezőjébe! (Elemenként 1 pont.) A) B) C) D) A görög építészetben jelent meg először A római építészetben jelent meg először A képek betűjelei 4 pont"
+  },
+  {
+   "id": "K2611-02",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 2,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    4
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-02-1.webp",
+     "w": 1326,
+     "h": 1056,
+     "oldal": 4
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "2. A feladat a középkori egyházhoz kapcsolódik. Nevezze meg szakkifejezéssel az egyházi hierarchiának az ábrán jelölt elemeit! (Elemenként 1 pont.) A katolikus egyház szervezeti felépítése a középkorban a) Az 1. sorszámmal jelölt egyházfő: b) A 2. sorszámmal jelölt egység élén álló főpap: c) A 3. sorszámmal jelölt egységek élén álló főpapok: d) A 4. sorszámmal jelölt épületegyüttes és intézmény: 4 pont"
+  },
+  {
+   "id": "K2611-03",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 3,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    4,
+    5
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-03-1.webp",
+     "w": 1326,
+     "h": 912,
+     "oldal": 4
+    },
+    {
+     "src": "img/feladat/K2611-03-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 5
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "3. A feladat a honfoglalással kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A Kárpát-medence a honfoglalás idején A) „Germánia és a bajorok királya, Lajos [IV. Lajos keleti frank király] [és] […] a püspökök, a szerzetesek elöljárói, a bajorok előkelői […] hadat üzennek a magyarok- nak, a Duna mindkét partján megindulnak a bajor előkelők harcra kész és támadó sereggel. […] A magyarok éjjel a Dunán titkon átúsztatnak, Lajos [hadvezérét] […] egész csapatával, tizenöt vezérrel együtt a táborban megölik.” (Aventinus bajor történetíró krónikája, 16. század) a) Adja meg az A) betűjelű forrásban leírt esemény helyszínének a térképvázlaton jelölt sorszámát: …… B) „Akkor […] [a legyőzöttek] vezére elrendelte, hogy kétezer nyilas és három-ezer paraszt járjon előttük s a Havas-erdőn át a hungi [a későbbi magyar] határig utat készítsen nekik [értsd: a magyaroknak]. […] Akkor a hét fejedelmi személy, akit hétmagyarnak mondanak […], útra keltek Pannónia [értsd: a Kárpát-medence] földjére. S így a Havas-erdőn áthaladva, a hungi részekre szálltak. Midőn pedig oda megérkeztek, azt a helyet, amelyet először foglaltak el, Munkácsnak nevezték el.” (Anonymus, 13. századi krónikás) b) Adja meg a B) betűjelű forrásban aláhúzással jelölt esemény helyszínének a térkép- vázlaton jelölt sorszámát: …… C) „Amikor a türkök [értsd: a magyarok] és a […] besenyők közt háború ütött ki, a türkök hadserege vereséget szenvedett és két részre szakadt. Az egyik rész kelet felé, Perzsia vidékén telepedett le, a másik pedig vajdájukkal és vezérükkel, […] [Levédiából] nyugatra ment lakni.” (VII. Bíborbanszületett Konstantin bizánci császár, 10. század) c) Nevezze meg azt a szálláshelyet, amelyet a magyarok a C) betűjelű forrás szerint lakhelyül választottak! d) Állítsa időrendi sorrendbe a forrásokat tartalmuk alapján! Írja a források betűjelét a táblázatba! Kezdje a legkorábbival! 1. 2. 3. 4 pont"
+  },
+  {
+   "id": "K2611-04",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 4,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    6
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-04-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 6
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "4. A feladat a reformációval kapcsolatos. Döntse el, hogy a következő 16. századi karikatúrák közül melyikre igazak a táblázatban szereplő állítások! Írja a karikatúrák betűjelét a táblázat megfelelő mezőibe! Egy mezőbe egy betűjelet írjon! Egy betűjel kétszer is szerepelhet. (Elemenként 1 pont.) A) B) „Az egyház hajója” című karikatúra, 1508 „Most menekülnöm kell\" című karikatúra, 1620-as évek (A kép Luthert és feleségét ábrázolja.) C) „A Biblia súlya” című karikatúra, 1560 körül (A kép középpontjától kissé jobbra álló fekete ruhás alak Kálvin.) Állítás Karikatúra betűjele a) Szembeállítja a reformátusokat és a katolikus egyházat. b) A reformáció előtti helyzetet jeleníti meg. c) Katolikus nézőpontot jelenít meg a reformációval kapcsolatban. d) Egy protestáns tant helyez középpontba. 4 pont"
+  },
+  {
+   "id": "K2611-05",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 5,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    7
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-05-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 7
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "5. A feladat a várháborúk korához kapcsolódik. Oldja meg a feladatot a forrás és ismeretei segítségével! (Elemenként 1 pont.) Szigetvár 1566. évi ostroma (korabeli metszet) a) Melyek azok a – képről leolvasható – tényezők, amelyek segítették a várvédelmet? Karikázza be a két helyes válasz sorszámát! 1. A vár mocsárban helyezkedett el. 2. A vár alatt kiterjedt alagúthálózat volt. 3. A vár több védelmi körzetre tagolódott. 4. A törököknek nem voltak ágyúi. 5. A várat magas hegyek vették körbe. 6. A török sereg kizárólag lovasokból állt. b) Nevezze meg a várvédők vezetőjét! Keresztnevet is írjon! c) Melyik állítás igaz Szigetvárnak a képen látható ostromával kapcsolatban? Karikázza be az egyetlen helyes válasz sorszámát! 1. Először szenvedtek a törökök vereséget várostromnál Magyarországon. 2. Az ostrom alatt meghalt a szultán. 3. A vár elfoglalásával megnyílt az út Bécs felé. 4 pont"
+  },
+  {
+   "id": "K2611-06",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 6,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    8
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-06-1.webp",
+     "w": 1326,
+     "h": 1147,
+     "oldal": 8
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "6. A feladat a 19. századi eszmetörténethez kapcsolódik. Oldja meg a feladatot a forrás és ismeretei segítségével! (Elemenként 1 pont.) „Eddig honunk a közelebbi időkig azon boldogságot élvezte, miszerint ámbár több különféle ajkú nemzetek és nemzetiségek lakják azt, mégis mindnyájan magyaroknak tartattak. Ha azonban az történik, hogy az ország nemzetének ily különféle töredékei külön nemzetiséget [nemzeti jogokat] követelnek, az eddig élvezett közboldogsága e hazának veszélyeztetni és megzavartatni fog. Én tehát azokhoz tartozom, kik azt hiszik, hogy az, ki Magyarhonban lakik, akármilyen ajkú legyen is, miután ugyanazon jogokkal és kiváltságokkal él, melyeket az ország nyújt, az magyar.” (József nádor, 1843) a) Karikázza be annak a három igaz állításnak a sorszámát, amelyek az idézett forrás alapján igazolhatók! 1. A szerző szerint Magyarországon az emberek csak magyarul beszéltek. 2. A szerző szerint nem a nyelv határozza meg az emberek nemzethez tartozását. 3. A szerző liberális reformokat javasolt. 4. A szerző szerint káros lenne, ha az országban élő népek jogokat követelnének maguknak. 5. A szerző az egy politikai nemzet elvét vallja. 6. A szerző szerint a kiváltságokat meg kell szüntetni. 7. A szerző támogatja a nemzetiségek önállósodási törekvéseit. b) Nevezze meg azt az eszmét, amelynek elterjedésétől tartott a szerző! 4 pont"
+  },
+  {
+   "id": "K2611-07",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 7,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    8,
+    9
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-07-1.webp",
+     "w": 1326,
+     "h": 785,
+     "oldal": 8
+    },
+    {
+     "src": "img/feladat/K2611-07-2.webp",
+     "w": 1326,
+     "h": 594,
+     "oldal": 9
+    }
+   ],
+   "pont_jelolesek": [
+    6.0
+   ],
+   "kereso": "7. A feladat a dualizmus kori etnikai viszonyokhoz kapcsolódik. (komplex tesztfeladat) Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) Az egyes nemzetiségek létszáma és aránya a Magyar Királyság lakosságán belül (Horvátország nélkül) 1900–1910 1900 1910 fő % fő % magyar 8 651 000 51,4 9 944 627 54,5 német 1 999 000 11,9 1 903 357 10,4 szlovák 2 002 000 11,9 1 946 357 10,9 román 2 798 000 16,6 2 948 186 16,1 ruszin 424 000 2,5 464 270 2,5 horvát 196 000 1,2 198 000 1,1 szerb 520 000 3,1 545 000 3,0 a) Nevezze meg azt a két nemzetiséget, amelyet nagyon hasonló nyelvük miatt gyakran egy statisztikai kategóriaként kezeltek, bár az egyik a nyugati, míg a másik a keleti kereszténységhez tartozott! b) Magyarázza meg, mi lehetett a közös oka a magyarok és a románok létszámában bekövetkezett változásnak! c) Nevezzen meg szakkifejezéssel két közvetlen okot, amelyek magyarázhatják a szlovákok létszámának változását! 1. 2. d) Nevezze meg szakkifejezéssel azt a korabeli településszerkezeti változást, amely elősegíthette a magyarok arányában bekövetkező változást! 6 pont"
+  },
+  {
+   "id": "K2611-08",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 8,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    9,
+    10
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-08-1.webp",
+     "w": 1326,
+     "h": 1324,
+     "oldal": 9
+    },
+    {
+     "src": "img/feladat/K2611-08-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 10
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "8. A feladat a két világháború közötti Szovjetunióhoz kapcsolódik. Oldja meg a feladatokat a források és ismeretei alapján! (Elemenként 1 pont.) A) A szovjet ipar termelési értékének változása (1913 = 100%) Fogyasztási cikkek Termelőeszközök Teljes ipar 1928 120 150 130 1932 190 420 270 1937 370 1010 380 B) A Dnyeper Vízerőmű építése, 1931 C) Gyermekek a Szovjetunióban, 1932 a) Hogyan függ össze egymással az A) és a B) betűjelű forrás tartalma? Karikázza be az egyetlen helyes válasz sorszámát! 1. A vízerőmű tette lehetővé az életszínvonal gyors emelkedését. 2. Az ipari termelés növekedéséhez szükség volt az energiatermelés növelésére. 3. A termelőeszközök mennyiségének növekedése tette lehetővé kis mértékű emberi erőforrás igénybevételével a folyók szabályozását. b) Mi az ellentmondás az A) és a C) betűjelű forrás között? Karikázza be az egyetlen helyes válasz sorszámát! 1. A ipari termelés értékének növekedése ellenére az életszínvonal csökkent. 2. Annak ellenére, hogy a termelőeszközök mennyisége nagyobb mértékben növekedett, mint a fogyasztási cikkeké, mégis lett ruhájuk a gyerekeknek. 3. A termelőeszközök mennyiségének növekedése ellenére nem kezdődött meg a demográfiai robbanás. c) Hogyan függ össze egymással a B) és a C) betűjelű forrás? Karikázza be az egyetlen helyes válasz sorszámát! 1. A villamosenergia elterjedése tette lehetővé a mezőgazdasági termelés gépesítését. 2. Az erőművek építésénél a munkaerőhiány miatt elsősorban gyermekeket dolgoztattak. 3. A mezőgazdaságból vonták ki az iparosításhoz szükséges tőkét. d) Nevezze meg szakkifejezéssel a Szovjetunióban a korszakban fennálló gazdasági rendszert! 4 pont"
+  },
+  {
+   "id": "K2611-09",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 9,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    11,
+    12
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-09-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 11
+    },
+    {
+     "src": "img/feladat/K2611-09-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 12
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "9. A feladat a magyarországi holokauszttal kapcsolatos. Oldja meg a feladatot a források és ismeretei segítségével! (Elemenként 1 pont.) Mit ábrázolnak a képek? Írja a megfelelő fogalmakat a képek alatti pontozott vonalra! A felsorolt fogalmak közül válasszon! Két fogalom kimarad. Fogalmak: gettó, munkaszolgálat, numerus clausus, deportálás, malenkij robot A) Korabeli fénykép a) A fogalom megnevezése: B) Korabeli fénykép b) A fogalom megnevezése: C) Korabeli fénykép c) A fogalom megnevezése: d) Melyik állítás igaz a magyarországi holokauszttal kapcsolatos felelősségre vonatkozó- an? Karikázza be az egyetlen helyes állítás sorszámát! 1. A zsidóellenes intézkedéseket a német megszálló erők hajtották végre a magyar lakosság tömeges ellenállása ellenére. 2. A zsidóellenes intézkedések a magyar kormány külföldi befolyástól mentes, önálló döntésein alapultak. 3. A zsidóellenes intézkedésekben szerepe volt a német és a magyar hatóságok együtt- működésének. 4 pont"
+  },
+  {
+   "id": "K2611-10",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 10,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    13
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-10-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 13
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "10. A feladat a második világháború utáni német kérdéssel kapcsolatos. Oldja meg a feladatot a forrás és ismeretei segítségével! (Elemenként 1 pont.) „Ez majd felnöveszti.” (német karikatúra, 1949) a) Mely állítások magyarázzák a karikatúrát a következők közül? Karikázza be a három megfelelő állítás sorszámát! 1. A sas egyik karmában látható szerszámok a háború utáni újjáépítésre utalnak. 2. A kétfejű sas egyik oldalának táplálása utal az életszínvonal növelésére. 3. A karikatúra utal a Szovjetunió fegyveres jelenlétére Kelet-Németországban. 4. A karikatúra megmutatja, hogy a Szovjetunió gazdaságilag is támogatja a saját befolyási övezetét. 5. A karikatúra szerint a Szovjetunió ki akarja terjeszteni a befolyását az NSZK-ra. 6. A karikatúra utal arra, hogy Németországot négy hatalom szállta meg. b) Hogyan viszonyult a karikatúra szerzője az ábrázolt helyzethez? Karikázza be az egyetlen helyes válasz sorszámát! 1. A kommunista propaganda álláspontját jelenítette meg. 2. Nyugatbarát szemszögből mutatta be a kialakult helyzetet. 3. Németellenes álláspontot jelenített meg. 4 pont"
+  },
+  {
+   "id": "K2611-11",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 11,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    14
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-11-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 14
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "11. A feladat a Kádár-korszak kultúrpolitikájával kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „[1.] Proletár és burzsoá ideológia között nincs, nem lehet békés egymás mellett élés. [ ] Ellenkezőleg: [ ] rendkívül fontos harci tereppé [ ] a nyílt ideológiai ütközetek területévé válik a kulturális élet. […] Azt hozzuk be [külföldről] [ ], ami valóban jó, értékes, művészi alkotás, ne pedig a humánumot megtagadó vagy támadó műveket, [2.] ne az ízlésrontó, értéktelen irodalmat, filmet, a szórakoztató ipar bulvártermékeit [hozzuk be].” (Aczél György kultúrpolitikus, 1968) B) „[3.] Nálunk nincs cenzúra, [ ] de szelekció [válogatás] van. […] Elsősorban a szocialista művek alkotását, terjesztését támogatjuk, de megbecsülünk minden humanista [emberközpontú] művészi értéket is. [ ] [4.] Teret adunk nem realista [nem a valóságot ábrázoló] alkotásoknak is, ha azok rangos művészi értéket képviselnek.” (Aczél György kultúrpolitikus, 1972) Rendelje a táblázatban szereplő állításokhoz az idézett forrásoknak az azokat alátámasz- tó, sorszámmal és aláhúzással jelölt részleteit! Írja a sorszámokat a táblázat megfelelő mezőibe! Egy mezőbe egy sorszámot írjon! Két sorszám kimarad. Állítás Részlet sorszáma a) A kádári kultúrpolitika bizonyos műveket a „tűrt” kategóriába sorolt. b) A kultúrpolitika terén is jelen volt az osztályharcos személet. c) Az A) és a B) betűjelű források sorszámokkal és aláhúzással jelölt részletei közül melyiknek mond ellent a következő idézet? Írja a részlet sorszámát az idézet utáni pontozott vonalra! „A [Gandhi halála című általam írt] dráma a következő nyáron, a hindu [indiai]–kínai határviszály idején jelent meg, s a szerkesztőnek a külügyminiszterig kellett mennie, hogy a közlésre engedélyt kapjon.” (Németh László író, 1965) Részlet sorszáma: d) Nevezze meg szakkifejezéssel az A) és B) betűjelű forrásokban megjelenő kultúr- politikai elvet! 4 pont"
+  },
+  {
+   "id": "K2611-12",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 12,
+   "resz": "I",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    15
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-12-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 15
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "12. A feladat a jelenkori Magyarország nemzetiségeivel kapcsolatos. Nevezze meg azt a nemzetiséget, amelyikről a leírás szól! Egy nemzetiség kétszer is szerepelhet. (Elemenként 1 pont.) a) „A 2001-es népszámlálás során […] Magyarországon 190 046 fő vallotta magát […] [ehhez a nemzetiséghez tartozónak], azonban a magyarországi szociológiai kutatások szerint, a […] [lélekszámuk] ennél jóval nagyobb, egyes becslések szerint 600 000– 800 000 fő közé tehető. […] A magyarországi nemzetiségek közül ők az egyedüliek, akik nem rendelkeznek anyaországgal.” b) „A mai Magyarország területén élő[k] […] elődei a 17. század végétől, több hullámban érkeztek a török hódoltság idején elpusztított, elnéptelenedett területekre a felső-magyarországi [felvidéki] túlnépesedett, éhínségtől és vallási villongásoktól sújtott vármegyékből. […] A második világháborút követő […] lakosságcsere [amelynek során sokan anyaországukba költöztek] […] nemcsak számbeli veszteséget jelentett, hanem a korábbi zártabb […] közösségek megbontását is. […] [Országos önkormányzatuk] az ezredfordulón kezdte meg intézményrendszerének létrehozását. […] Fokozatosan kerültek […] fenntartásába a szarvasi, békéscsabai és sátoraljaújhelyi két tanítási nyelvű iskolák.” c) „A 20. században a tömeggyártású iparcikkek elterjedése a hagyományos […] [fog- lalkozásaikat] faluhelyen is feleslegessé tette. […] A szocializmus évtizedeiben a párt- állam politikai felfogása nem etnikai, hanem kizárólag szociális problémának tekintette […] [helyzetüket]. […] A legutóbbi, országos lefedettséggel rendelkező kutatás alapján jelenleg 1633 szegregátum [lakóhelyi szegregáció által sújtott terület] létezik, az ország mintegy 823 településén és 10 fővárosi kerületben.” d) „A [második legnépesebb magyarországi nemzetiség] […] nevelési-oktatási intézményhálózata kiépült, az elmúlt évtizedben jelentős fejlődést mutat. A 2008/2009-es tanévben 198 kétnyelvű óvoda, 270 […] nemzetiségi általános iskola, 21 […] nemzetiségi középiskola […] működött. […] [Egyesületeik] száma több százra tehető. […] A […] [nemzetiség] szórványos elhelyezkedése miatt igen nagy a tájelőadásaik jelentősége. […] A Magyarországon élő […] [nemzetiségi közösség] nagyobbrészt római katolikus vallású […]. [Anyaországuk] […] rendszeresen támogatja […] őket.” (A Közigazgatási és Igazságügyi Minisztérium által kiadott jelentések, 2012–2014) 4 pont"
+  },
+  {
+   "id": "K2611-13",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 13,
+   "resz": "II",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    17
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-13-1.webp",
+     "w": 1326,
+     "h": 496,
+     "oldal": 17
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "13. A feladat a középkori európai városokkal kapcsolatos. (rövid) Mutassa be a forrás és ismeretei segítségével a céhek működését! Válaszában térjen ki a céheknek a városi társadalomban betöltött szerepére is! „3. Minden párizsi takács két széles és egy keskeny szövőszéket tarthat a házában, de házán kívül egyet sem. […] 8. Minden takácsmester csak egy tanulót tarthat a házában. […] 23. Párizsban egy takács sem szőhet teljes [vég] posztót, csak úgy, hogy egyformán erősek a hosszanti és a vetülékfonalak, ha a szövet teljes szélességében legalább 1600 fonál van. […] 32. Minden posztónak tiszta gyapjúból kell lennie, és ugyanolyan jónak az elején, mint a közepén.” (A párizsi takácsok határozatai, 1260)"
+  },
+  {
+   "id": "K2611-14",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 14,
+   "resz": "II",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    17
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-14-1.webp",
+     "w": 1326,
+     "h": 347,
+     "oldal": 17
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "14. A feladat a nemzetiszocialista Németországhoz kapcsolódik. (rövid) Mutassa be a forrás és ismeretei segítségével Németország terjeszkedését 1938-ban! Térjen ki a terjeszkedés ideológiai hátterére is! Használja a középiskolai történelmi atlaszt! „A birodalom határai 1914-ben minden voltak, csak logikusak nem. Nem fogták egybe teljesen a német nemzetet […]. Nem átgondolt cselekvés eredményei voltak, hanem egy le nem zárt küzdelem pillanatnyi határai, sőt részben véletlenszerűek.” (Adolf Hitler, 1925)"
+  },
+  {
+   "id": "K2611-15",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 15,
+   "resz": "II",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    18
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-15-1.webp",
+     "w": 1326,
+     "h": 1238,
+     "oldal": 18
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "15. A feladat I. Károly uralkodásához kapcsolódik. (hosszú) Mutassa be a források és ismeretei segítségével I. Károly hatalmának megszilárdítását, valamint bánya- és pénzreformját! „Mi pedig, miután a fentiekről testvéreinkkel [a bíborosokkal] szokásos vizsgálatot tartottunk, szerfelett alapos megfontolás nyomán a nevezett magyar királyság helyzetét siralmasnak, kétségbeejtőnek […] ítéltük meg. […] A már mondott Magyarország főpapjai […] bárói, vitézei, polgárai, lakosai bármilyen legyen is állásuk, tisztségük, méltóságuk és helyzetük, kötelesek [I. Károlynak] buzgón engedelmeskedni.” (VIII. Bonifác pápa, 1303) „Károly Róbert [I. Károly] új arisztokráciája a tartományúri hatalom kárvallottja volt. […] Hiába voltak patinás családok leszármazottai, igazi felemelkedésüket Károly Róbertnek köszönhették. […] Ez az új arisztokrácia mindenét (hivatalát, birtokait, presztízsét) Károly királynak köszönhette, érthető, ha az uralkodó minden kezdeményezésnél és reformnál bizton számíthatott támogatásukra.” (Engel Pál történész, 1998) „Elrendeljük örökre szólóan, hogy ha a főpapok, szerzetesek és világi papok vagy a nemesek bármelyikének földjein és birtokán arany-, illetve ezüstbányát fognak találni, s amennyiben nem tagadják le azok létezését, és nem tagadják meg a feltárásukat, akkor ugyanők örökre élvezzék örvendezve azon földjeik változatlan birtoklását, amelyeken ezek az arany- és ezüstbányák találhatók, sőt a földjükön talált arany-, illetve ezüstbányákból származó, a bányászok szokása szerint befolyó királyi jövedelmek harmadrészét is kapják meg teljességgel örök időkre.” (I. Károly rendelkezése, 1327)"
+  },
+  {
+   "id": "K2611-16",
+   "kod": "K2611",
+   "sor": "26maj",
+   "idoszak": "2026. május–június",
+   "rend": 5,
+   "sorszam": 16,
+   "resz": "II",
+   "fl": "pdf/k_tort_26maj_fl.pdf",
+   "ut": "pdf/k_tort_26maj_ut.pdf",
+   "fl_oldalak": [
+    19
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2611-16-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 19
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "16. A feladat a Rákosi-diktatúrával kapcsolatos. (hosszú) Mutassa be a források és ismeretei segítségével az elnyomás és a terror eszközeit, műkö- dését és ideológiai hátterét! A tőkés lidércálma, karikatúra, 1950 Felirata: „Borzasztó álmom volt az éjszaka. Azt álmodtam, hogy magamnál voltam munkás, és abból kellett megélnem, amit magamnak fizettem.” „A felkelés során a budapesti Belügyminisztérium épületében talált […] anyagok között hat acélszekrényben magnószalagok [hangfelvételek] voltak, többnyire […] telefonbeszélgetésekről. Naplókat is találtak, amelyekben beszélgetések részleteit rögzítették. Az anyagok [azt is] bizonyították, hogy a kémhálózat [besúgóhálózat] a magyar lakosság nagyon jelentős részét foglalta magában, a magas rangú kormánytisztviselőktől az egyszerű gyári munkásokig.” (Az 1956-os forradalom és szabadságharc után felállított ENSZ-különbizottság jelentése, 1957) „Dr. Bárcziházy Bárczy Pál, eredeti foglalkozása fasiszta ügyvéd, […] és a vele egy háztartásban élő feleségét: B.B. Pálnét, 3 gyermekét a […] rendelet alapján Budapest területéről azonnali hatállyal kitiltom és lakhelyéül Szabolcs-Szatmár megye Dombrád, Vasút út 31. községet jelölöm ki.” (A Belügyminisztérium határozata, 1951)"
+  },
+  {
+   "id": "K2612-01",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 1,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    4,
+    5
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-01-1.webp",
+     "w": 1326,
+     "h": 1860,
+     "oldal": 4
+    },
+    {
+     "src": "img/feladat/K2612-01-2.webp",
+     "w": 1326,
+     "h": 1238,
+     "oldal": 5
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "1. A feladat a kereszténységhez kapcsolódik. Oldja meg a feladatokat a források és ismeretei segítségével! (Feladatrészenként 1 pont.) A) „Akkor Jézus eljött […] a Jordán [folyó] mellé [Keresztelő] Jánoshoz, hogy az megkeresztelje őt. […] Miután Jézus megkeresztelkedett, mindjárt feljött a vízből, és íme, az ég megnyílt neki, és látta az Isten Lelkét, mint galambot leereszkedni és rászállni. És íme, egy hang hangzott az égből: »Ez az én szeretett fiam, akiben kedvem telik.«” (Máté evangéliuma) B) Bibliai ábrázolás a) Az A) jelű forrásban leírtakat a B) betűjelű kép ábrázolja. Nevezze meg a képen látható – 1. és 2. sorszámmal jelölt – személyeket! 1. sorszámú személy: 2. sorszámú személy: C) „Azok [a nép] pedig megragadták Jézust és elvitték Kaifáshoz, a főpaphoz, ahol az írástudók és vének összegyűltek. […] A főpap […] így szólt hozzá: »Esküdj meg az élő Istenre: mondd meg nekünk, te vagy-e a Krisztus, az Isten Fia?« Jézus azt felelte neki: »Te mondtad. De mondom nektek: most már látni fogjátok az Emberfiát [Jézust], amint a Hatalmas jobbján ül, és eljön az ég felhőin.« Ekkor a főpap megszaggatta [saját] ruháit. […] Azok ezt felelték: »Méltó [Jézus] a halálra!«” (Máté evangéliuma) b) Mely vallás főpapja volt a C) betűjelű forrásban szereplő Kaifás? c) Miért szaggatta meg ruháit Kaifás? Karikázza be az egyetlen helyes válasz sorszámát! 1. Kaifás bűnösnek érezte magát. 2. Kaifás istenkáromlásnak tartotta Jézus válaszát. 3. Kaifás ezzel fejezte ki, hogy nem akar dönteni Jézus ügyében. D) Középkori ábrázolás d) A D) betűjelű forrás kapcsolódik az A) betűjelű forráshoz. Mit ábrázol a D) betűjelű kép? Karikázza be az egyetlen helyes válasz sorszámát! 1. Mózes megkapja a Tízparancsolatot. 2. Jézus tanítványaival elkölti az utolsó vacsorát. 3. A Szentlélek leszáll az apostolokra. 4 pont"
+  },
+  {
+   "id": "K2612-02",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 2,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    5,
+    6
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-02-1.webp",
+     "w": 1326,
+     "h": 699,
+     "oldal": 5
+    },
+    {
+     "src": "img/feladat/K2612-02-2.webp",
+     "w": 1326,
+     "h": 1047,
+     "oldal": 6
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "2. A feladat az iszlám vallással kapcsolatos. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) „[Mohamed, említsd meg azt az embereknek], amikor a Házat az emberek számára, a látogatás és a biztonság helyévé tettük. És mondtuk: »Tegyétek a magatok számára Ábrahám szent helyét imahellyé!« És megállapodtunk Ábrahámmal és Ismáellel [Ábrahám egyik fiával] mondván: »Tisztítsátok meg a Házamat azok számára, akik elvégzik a körmenetet.«” (Korán) a) Nevezze meg azt a várost, amelyben a forrásban szereplő „Ház” található! b) Ki volt a forrásban szereplő Ábrahám? Karikázza be az egyetlen helyes válasz sorszámát! 1. Mohamed próféta rokona és utóda. 2. Egy keresztény apostol. 3. A zsidó és az arab nép ősatyja. c) Az iszlám vallás melyik előírására utalnak a forrás aláhúzott részei? d) Karikázza be annak a képnek a betűjelét, amelyik a forrásban leírt előírás helyszínét ábrázolja! Egyetlen betűjelet karikázzon be! A) B) C) Kora újkori török ábrázolások 4 pont"
+  },
+  {
+   "id": "K2612-03",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 3,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    6,
+    7
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-03-1.webp",
+     "w": 1326,
+     "h": 936,
+     "oldal": 6
+    },
+    {
+     "src": "img/feladat/K2612-03-2.webp",
+     "w": 1326,
+     "h": 1254,
+     "oldal": 7
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "3. A feladat I. (Anjou) Károly uralkodásával kapcsolatos. Oldja meg a feladatokat az ábra és ismeretei segítségével! (Elemenként 1 pont.) I. Károly uralkodói jövedelmei Írja a pontozott vonalakra az ábrán szereplő szakkifejezések közül azt, amelyikre az állítás vonatkozik! a) Bevezetése pénzügyi stabilitást (kiszámíthatóságot) hozott a gazdaságba, és hozzájárult a kereskedelem fellendüléséhez. b) Bevezetésével I. Károly a jobbágyok államnak fizetendő kötelezettségeit szabályozta. c) Mi volt a célja I. Károlynak az urbura (bányabér) megosztásával? Karikázza be az egyetlen helyes válasz sorszámát! 1. Az uralkodó ezzel akarta elnyerni az egyház támogatását a trónharcok során. 2. Az uralkodó ezzel igyekezett a külföldi bányászok számára vonzóvá tenni a Magyarországra történő betelepülést. 3. Az uralkodó ezzel tette érdekeltté a nemeseket a birtokaikon található bányák feltárásában. d) Melyik volt igaz I. Károly gazdasági reformjaira? Karikázza be az egyetlen helyes válasz sorszámát! 1. A városi polgárság gazdasági tevékenységének erősödése is hozzájárult jövedelmeinek növekedéséhez. 2. Jövedelmeinek növekedését a nemesség megadóztatásával érte el. 3. Elsősorban a királyi birtokok visszaszerzésének köszönhette jövedelmei növekedését. 4 pont"
+  },
+  {
+   "id": "K2612-04",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 4,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    7,
+    8
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-04-1.webp",
+     "w": 1326,
+     "h": 725,
+     "oldal": 7
+    },
+    {
+     "src": "img/feladat/K2612-04-2.webp",
+     "w": 1326,
+     "h": 1050,
+     "oldal": 8
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "4. A feladat a korai kapitalizmussal kapcsolatos. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) Mely intézmények / vállalkozási formák tevékenységéről tanúskodnak a források? Írja válaszait a források után a pontozott vonalra! A felsorolt szakkifejezések közül válasszon! Két szakkifejezés kimarad. Szakkifejezések: bank, céh, manufaktúra, részvénytársaság, tőzsde. a) „Az […] [idegen és hazai] kereskedők reggel és este megállapított órákban […] alkuszok [közvetítők] útján, akik ott nagy számban vannak, a legkülönbözőbb nyelveken üzleteket kötnek, főképpen a különböző árucikkek adása és vétele dolgában. Ezt követően […] hasonlóképpen az alkuszok útján egy óra hosszat váltókkal és záloglevelekkel [vagyis értékpapírokkal] kereskednek.” (Egy itáliai kereskedő leírása a mai Belgium területén található Antwerpen városáról, 1567) b) „A kormányzó, az alkormányzó és az igazgatók […] irányítsák és intézzék a Társaság minden ügyét a pénzkölcsönzés és a pénz befogadása, […] a kölcsönadott pénzért letétbe helyezett áruk eladása […] terén.” (Egy Londonban kiadott szabályzat, 1695) c) „Tapasztalatból tudjuk, hogy […] [együttműködésünk] nélkül azok az embereink, akik távoli tájakra utaznak, nem védhetők meg […] a kalózokkal […] és más efféle veszélyekkel szemben, amelyek egy ilyen hosszú utazás során óhatatlanul előfordulnak. Ezért […] jónak találtuk, hogy a Nyugat-Indiákon [Amerikában], Afrikában és az alább részletezendő más helyeken folyó hajózás, kereskedelem és üzletvitel ezentúl ne történjék másképpen, mint a kereskedők egyesített, közös ereje által.” (Holland kereskedőknek adott kiváltságlevél, 1629) d) A kapitalizmus kibontakozásának mely jellemzőjét támasztják alá az a) és b) betűjelű források? Karikázza be a mondat egyetlen megfelelő folytatásának sorszámát! Fontossá vált … 1. az ipari termelés hatékonyabbá tétele. 2. a Nyugat- és Kelet-Európa közötti árucsere felgyorsítása. 3. a pénz áramlásának biztosítása a gazdaságban. 4 pont"
+  },
+  {
+   "id": "K2612-05",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 5,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    8,
+    9
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-05-1.webp",
+     "w": 1326,
+     "h": 850,
+     "oldal": 8
+    },
+    {
+     "src": "img/feladat/K2612-05-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 9
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "5. A feladat a mohácsi csatához kapcsolódik. Válassza ki az állítások helyes befejezését Brodarics István Igaz leírás című művének részletei alapján! Karikázza be feladatrészenként az egyetlen helyes megoldás sorszámát! (Elemenként 1 pont.) A) „Azokat az országrészeket, melyek a Száva és a Dráva között fekszenek a Duna partjai mellett, […] a kalocsai érsek kormányozta. […] Mikor azután a kalocsai érsek- ség megürült, birtokainak éppen úgy volt szükségük védelmezőre, mint papra, mivel Nándorfehérvár kevéssel előbb elesett. Ezért mindenki követelte az országgyűlésen, hogy [a neves hadvezért, Tomori] Pált még erőszakkal is kényszerítsék a római pápa tekintélyének latba vetésével, ha vonakodnék otthagyni a szerzetet [értsd: szerzetesrendet], és őt tegyék annak az egyházmegyének és azoknak az ellenségtől megvédendő területeknek az élére.” a) Tomorit azért nevezték ki kalocsai érseknek, … 1. mert a pápa saját hívét akarta ebbe a méltóságba kinevezni. 2. mert az érseki birtokok jövedelme segíthette a védekezést. 3. mert a püspököket és érsekeket mindig a szerzetesek közül választották ki. B) „Először is érkeztek hozzá [Szapolyai János erdélyi vajdához] királyi levelek, majd többszörönte hírnökök is […], akik mind a királyhoz szólították. Aztán jött hozzá Batthyány Orbán [magyar főúr] valami olyasféle tervezettel, hogy az ellenséget a román vajdával együtt támadják hátba, legutoljára pedig hozzáérkezett somlyói Báthory István [nádor], aki ismét az előbbi parancsot ismételte meg […]. Ő mindenre kész, amit a királyi felség parancsol.” b) Szapolyai János serege azért nem érkezett meg időben a mohácsi csatába, mert … 1. egymásnak ellentmondó parancsokat kapott a királytól. 2. félt, hogy a törökhöz pártolt havasalföldi (román) vajda hátba támadja. 3. ő maga is a királyi címre pályázott. C) „Az első kérdésre azt felelte [Tomori], hogy a királyi táborban […] véleménye szerint nincs több húszezer fegyveresnél. Biztos forrásból tudja, hogy az ellenség táborában viszont – mondotta – körülbelül háromszázezer ember van. S mivel ez a körülmény: a mieinknek az ellenséghez viszonyított óriási hátránya mindenkit meg- döbbentett, sietve hozzáfűzte, hogy azért nem kell nagyon tartani tőlük, mert ez a sokaság nagyrészt tehetetlen és nem harcképes. Erre a király újból sürgetve meg- kérdezte, mit gondol, az ellenségből hány ezer a harcra kész, a válogatott katonaság? Azt felelte, hogy hetvenezer.” c) Tomori … 1. be akarta várni a csata előtt a király húszezer katonájának megérkezését. 2. a csata elhalasztását tanácsolta az ellenség túlereje miatt. 3. tisztában volt azzal, hogy az ellenség létszámfölényben van. D) „Ezen a helyen óriási, széles síkság terül el, sem erdő, sem cserjék, sem víz, sem domb nem bontotta meg […]. Velünk szemben hosszan elnyúló domb feküdt […]. Itt állította fel az ellenség az ágyúkat. […] Az ágyúkat úgy helyezték el, mintha valami völgyben lettek volna, és emiatt sokkal kevésbé tudtak ártani a mieinknek, mint a síkságon lehetett volna, és inkább rémületet, mint kárt okoztak.” d) A leírás szerint a csatatér kiválasztása … 1. biztosította a török tüzérség fölényét a magyar sereggel szemben. 2. alkalmas volt a magyar hadsereg legfontosabb fegyvernemének hadmozdulataihoz. 3. a védekezésre alkalmas építmények miatt történt Mohácsnál. 4 pont"
+  },
+  {
+   "id": "K2612-06",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 6,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    10
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-06-1.webp",
+     "w": 1326,
+     "h": 882,
+     "oldal": 10
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "6. A feladat az Emberi és polgári jogok nyilatkozatához kapcsolódik. Írja az Emberi és polgári jogok nyilatkozatának részletei mellé a felvilágosodás állam- elméletének azt az alapelvét (egy fogalmat), amelyet az adott idézet egésze körülír! (Elemenként 1 pont.) a) „A törvény egyformán törvény mindenki számára, akár védelmez, akár büntet.” b) „Minden politikai társulás célja az ember természetes és elévülhetetlen jogainak megőrzése.” c) „Sem testület, sem egyén nem gyakorolhat hatalmat, ha [az] nem határozottan tőle [a nemzettől] ered.” d) „A karhatalom és a közigazgatás költségeinek fedezésére nélkülözhetetlenül szükséges mindenkinek közös hozzájárulása.” 4 pont"
+  },
+  {
+   "id": "K2612-07",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 7,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    10,
+    11
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-07-1.webp",
+     "w": 1326,
+     "h": 1022,
+     "oldal": 10
+    },
+    {
+     "src": "img/feladat/K2612-07-2.webp",
+     "w": 1326,
+     "h": 1979,
+     "oldal": 11
+    }
+   ],
+   "pont_jelolesek": [
+    6.0
+   ],
+   "kereso": "7. A feladat a kiegyezéssel kapcsolatos. (komplex tesztfeladat) Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „Én helyzetünkben a békés kiegyenlítést [kiegyezést] üdvösebbnek tartom, mint oly politikát, mely bizonytalan ígéretek mellett várakozásra, további szenvedésre utalva, […] talán forradalomtól […], külföldi segélytől [segítségtől] függesztené föl [tenné függővé] sorsunk jövendőjét.” (Deák Ferenc nyilatkozata, 1867) B) „A Duna völgyében külön egyik nemzet sem elég erős arra, hogy nagy szomszédainak vagy bilincsét, vagy legalább pórázát állandóan ne érezze. Minket […] az önfenntartás ösztöne buzdított arra, hogy egyenlítsük ki viszonyainkat Ausztriával.” (Kemény Zsigmond író, újságíró, 1867) C) „Nem festem azon helyzetet, melyben hazánk 1849-től fogva egész a kiegyenlítésig […] szenvedett. […] Csak annyit mondok, hogy az ország […] anyagi fejlődése lehetetlenné volt téve; ipar, kereskedelem s a polgárok vagyoni állapota naponkint alább szállott.” (Deák Ferenc, 1869) D) „A magyar hadsereg az osztrák birodalmi hadsereg kiegészítő részévé decretáltatik [rendeltetik], s annak nemcsak szervezete s vezénylete, de még alkalmazása is a magyar miniszteri felelősség alól elvonatik, és a magyar országgyűlésnek nem felelős birodalmi kormány rendelkezése alá bocsáttatik. […] Ezáltal elveszti nemzetünk az alkotmányos állami élet legfőbb, legpratikusabb életbiztosítékát.” (Kossuth Lajos, 1867) Döntse el, melyik szöveg támasztja alá a következő állításokat! Írjon X jelet a táblázat megfelelő oszlopába! Egy sorban csak egy X jel szerepelhet. Állítás A) B) C) D) a) A szerző a gazdasági gyarapodás lehetőségét látta a kiegyezésben. b) A szerző számolt a nagyhatalmak fenyegetésével. c) A szerző elutasította a kiegyezést. d) A szerző elutasította az újabb fegyveres harcot. e) Nevezzen meg egy – a forrásban nem szereplő – államot, amelyre a B) betűjelű forrás szerzője a „nagy szomszédaink” kifejezéssel utalhatott! E) Gazdasági mutatók Magyarországon (1850–1867) Év Vasút (km) Széntermelés (tonna) Nyersvastermelés (tonna) 1850 176 209 000 51 000 1860 1616 349 000 85 000 1867 2285 600 000 120 000 f) Adja meg annak a szöveges forrásnak a betűjelét, amelyiknek ellentmondanak az E) betűjelű táblázat adatai! …… 6 pont"
+  },
+  {
+   "id": "K2612-08",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 8,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    12
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-08-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 12
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "8. A feladat a nemzetiszocialista Németország gazdaságával kapcsolatos. Döntse el, melyik plakát támasztja alá a következő állításokat! Tegyen X jelet a táblázat megfelelő mezőjébe! Egy sorban csak egy X jel szerepelhet. (Elemenként 1 pont.) A) B) Német plakát, 1935. A plakát felirata magyarul: „Hitler épít. Segíts neki! Vásárolj német árut!” Német plakát, 1935 körül. A plakát felirata magyarul: „Birodalmi munkaszolgálat. Megerősítjük a testet és a lelket.” (A birodalmi munkaszolgálat 1935-től a 18 és 25 év közötti férfiak kötelező, 6 hónapos munkaszolgálata volt Németországban, ame- lyért fizetést kaptak.) Állítások A) B) Mind- kettő Egyik sem a) A gazdaságpolitika célja volt a kilábalás a növekvő munkanélküliséggel és a fogyasztás visszaesésével járó gazdasági világválságból. b) A gazdaságpolitika célja volt, hogy csökkentse a német gazdaság kiszolgáltatottságát más országoknak, ezért jellemző volt rá a hazai termelés támogatása. c) A gazdaságpolitika célja volt az ideológia terjesztése, a nemzeti öntudat megerősítése. d) A gazdaságpolitika célja volt a háborúra való felkészülés, ezért egyes intézkedések a katonai kiképzést is segítették. 4 pont"
+  },
+  {
+   "id": "K2612-09",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 9,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    13
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-09-1.webp",
+     "w": 1326,
+     "h": 886,
+     "oldal": 13
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "9. A feladat a Horthy-korszak Magyarországához kapcsolódik. Nevezze meg az ábrán kihagyott, betűvel jelölt pártokat! Írja a pártok nevét a betűjelek utáni pontozott vonalakra! A felsorolt lehetőségek közül válasszon! (Elemenként 1 pont.) Pártviszonyok Magyarországon az 1920-as években Pártok: Egységes Párt, Függetlenségi Párt, Kisgazdapárt, Kommunisták Magyarországi Pártja, Nyilaskeresztes Párt, Szabadelvű Párt, Magyarországi Szociáldemokrata Párt a) b) c) d) 4 pont"
+  },
+  {
+   "id": "K2612-10",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 10,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    13
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-10-1.webp",
+     "w": 1326,
+     "h": 1058,
+     "oldal": 13
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "10. A feladat a keleti tömb felbomlásához kapcsolódik. Oldja meg a feladatokat a források és ismeretei segítségével! (Elemenként 1 pont.) A) „Ha valakit a világ szovjet, kommunista részéből választanak a katolikus egyház élére, és ezt megengedték, akkor nem mindenhatók. Valami változni fog.” (Ukrán visszaemlékezés, 1978) a) Nevezze meg azt a személyt, akire a forrás „valakit” szava utal! b) Magyarázza meg saját szavaival, miért lepődött meg a forrásban leírtakon az A) betűjelű forrás szerzője! B) „Ebben a [nehéz] helyzetben érkezett – mintegy az égből – egy lengyel pápa. Egy pápa, aki segíthette és védelmezhette [hazájában] ezt az utat és a változás utáni sóvárgást. A küldetés megvalósítását a Szolidaritásra [egy szakszervezeti mozgalomra] bízta. […]. Ezzel erősítette meg bennünk a reményt.” (Részlet egy interjúból, 2013) c) Ki mondta a B) betűjelű forrásban szereplő mondatokat? Karikázza be az egyetlen helyes válasz sorszámát! 1. Ceauşescu 2. Gorbacsov 3. Wałȩsa d) Fogalmazza meg saját szavaival, mi volt a B) betűjelű forrásban említett „küldetés”! 4 pont"
+  },
+  {
+   "id": "K2612-11",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 11,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    14
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-11-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 14
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "11. A feladat a második világháború utáni magyar történelemhez kapcsolódik. Oldja meg a feladatokat a forrás és ismeretei segítségével! (Elemenként 1 pont.) 20. századi vidéki utcakép Magyarországon a) Mikor terjedtek el a képen látható házak? Karikázza be az egyetlen helyes válasz sorszámát! 1. A Rákosi-korszakban. 2. A Kádár-korszakban. 3. A rendszerváltoztatás után. b) Miért terjedtek el ezek a házak? Karikázza be a két helyes válasz sorszámát! 1. Az állam támogatta az építésüket. 2. Az országban lezajlott szabadságharc alatt sok ház elpusztult. 3. A falusi lakosság aránya jelentősen növekedett. 4. Egyszerű szerkezetű házak voltak. 5. Népszerűek voltak a nagy üvegfelületek. c) Milyen új helyiség terjedt el az ilyen típusú házak építésének köszönhetően? Karikázza be az egyetlen helyes válasz sorszámát! 1. konyha 2. kamra 3. fürdőszoba 4 pont"
+  },
+  {
+   "id": "K2612-12",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 12,
+   "resz": "I",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    15
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-12-1.webp",
+     "w": 1326,
+     "h": 1975,
+     "oldal": 15
+    }
+   ],
+   "pont_jelolesek": [
+    4.0
+   ],
+   "kereso": "12. A feladat a határon túli magyarokkal kapcsolatos. Válaszoljon a kérdésekre ismeretei és a táblázat segítségével! (Elemenként 1 pont.) Magyarországgal szomszédos államok lakossága és az ott élő magyar lakosság száma Ország Össznépesség 2001-ben Össznépesség 2022-ben Magyarok száma 2001-ben Magyarok száma 2022-ben Szlovákia 5 379 455 5 450 421 520 528 458 467 Ukrajna 48 240 902 nincs adat 156 566 nincs adat Horvátország 4 437 460 3 871 833 16 595 10 315 Románia 21 698 181 19 053 815 1 434 377 1 002 151 Szerbia 7 498 001 6 647 003 253 899 184 442 Szlovénia 1 964 036 2 115 228 6 609 4000–5000 (becsült adat) a) Nevezze meg azt az országot, ahol a legnagyobb volt a határon túl élő magyarok aránya az adott ország teljes lakosságához képest 2001-ben! A táblázatban szereplő országok közül válasszon! b) Karikázza be annak a történelmi területnek a sorszámát, ahol a tárgyalt időszakban a legtöbb magyar élt! 1. Délvidék 2. Erdély 3. Felvidék c) Mely okok miatt csökkent a magyarok, illetve több állam esetében a többségi lakosság létszáma is a tárgyalt időszakban? Nevezzen meg egy ilyen okot! d) Nevezzen meg egy, kizárólag a magyarok létszámának változását magyarázó okot! 4 pont"
+  },
+  {
+   "id": "K2612-13",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 13,
+   "resz": "II",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    17
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-13-1.webp",
+     "w": 1326,
+     "h": 487,
+     "oldal": 17
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "13. A feladat a középkori társadalommal kapcsolatos. (rövid) Mutassa be a forrás és ismeretei segítségével a jobbágyok jogait és kötelezettségeit egy középkori uradalomban! „Gilbert, Richard fia 5 shillinget fizet azért az engedélyért, hogy megházasodhassék. Kezes: Seaman. […] Jelentették, hogy Robert Carter fia éjjel megtámadta Peter Burgess házát, és gonoszul köveket vágott a kapujához, úgyhogy a mondott Peter riadót kiáltott. Ezért a mondott Robertet börtönbe kell vetni. […] A törvényszék jelenti, hogy William, Noah fia, az úr örökös jobbágya megszökött, és Dordfurdban tartózkodik. Ezért meg kell keresni.” (Középkori földesúri ítéletek gyűjteménye, 8. század)"
+  },
+  {
+   "id": "K2612-14",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 14,
+   "resz": "II",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    17
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-14-1.webp",
+     "w": 1326,
+     "h": 777,
+     "oldal": 17
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "14. A feladat a második ipari forradalomhoz kapcsolódik. (rövid) Mutassa be a forrás és ismeretei segítségével a villamos energia szerepét a második ipari forradalom korában! generátor: áramfejlesztő gép transzformátor: feszültségátalakító turbina: forgó erőgép Az áram útja a vízierőműtől a fogyasztóig"
+  },
+  {
+   "id": "K2612-15",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 15,
+   "resz": "II",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    19
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-15-1.webp",
+     "w": 1326,
+     "h": 1008,
+     "oldal": 19
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "15. A feladat a reformkori Magyarország történetével kapcsolatos. (hosszú) Mutassa be a források és ismeretei segítségével Kossuth Lajos reformkori politikai programját! Válaszában térjen ki arra is, miért vált Kossuth a korszak meghatározó politikusává, és világítson rá programjának eszmetörténeti hátterére! „Az akarjuk, hogy a magyar hazában […] [a nemzetiségeknek] [ugyan]úgy, mint nekünk [ne egy] holt és idegen [nyelv legyen a hivatalos]. Hanem a magyar [nyelv legyen a hivatalos] – mely Magyarhonban nekünk nemzeti és anyai, nekik [a nemzeti- ségeknek] pedig nem anyai bár, de nem is idegen, ha ők honunk, alkotmányunk s törvényeink jóvoltiban [jóvoltából] nem idegenek. Azt akarjuk, hogy a kormányzás és közigazgatás nyelve a magyar legyen.” (Kossuth Lajos újságcikke, 1841) „Ezt jósolám, […] hogy adózni fogunk. […] Én mondom nektek: teljesülni fog [a jósla- tom]: osztozni fogtok a népnek minden terheiben. […] Adózzunk, urak, különben megadóztatunk. Menjünk, különben menettetünk [meneszteni fognak bennünket].” (Kossuth Lajos újságcikke, 1846) „Ma már, midőn – legalább[is] Európában – nincs nemzet, mely szükség[let]ei közé ne számítaná mindazon élvezetet, mit a találékony ipar s a fürge szorgalom […] kielégíte- nek; ma már politikai függetlenség industriális [ipari] függetlenség nélkül nem egyéb, mint ábránd […]. Távol vagyunk a képzelettől, azt kívánni, hogy nemzetünk mindent, mit a civilizáció szükségessé tett, maga termesszen, maga gyártson, és zárkózzék el a világtól. […] Hanem termessze és gyártsa mindazt, amit haszonnal gyárthat, […] hogy más nemzetekkeli viszonyaiban ne az […] alárendeltség, hanem a kölcsönös haszonnal cserélő egyenlőség fokára lépjen.” (Kossuth Lajos újságcikke, 1842)"
+  },
+  {
+   "id": "K2612-16",
+   "kod": "K2612",
+   "sor": "26okt",
+   "idoszak": "2026. október–november",
+   "rend": 6,
+   "sorszam": 16,
+   "resz": "II",
+   "fl": "pdf/k_tort_26okt_fl.pdf",
+   "ut": "pdf/k_tort_26okt_ut.pdf",
+   "fl_oldalak": [
+    19,
+    20
+   ],
+   "kepek": [
+    {
+     "src": "img/feladat/K2612-16-1.webp",
+     "w": 1326,
+     "h": 920,
+     "oldal": 19
+    },
+    {
+     "src": "img/feladat/K2612-16-2.webp",
+     "w": 1326,
+     "h": 322,
+     "oldal": 20
+    }
+   ],
+   "pont_jelolesek": [],
+   "kereso": "16. A feladat az 1956-os forradalom és szabadságharc történetéhez kapcsolódik. (hosszú) Mutassa be Nagy Imre szerepét és álláspontjának változását a forradalom és szabadságharc során! Térjen ki Nagy Imre forradalom utáni sorsára is! Válaszában ne írja le a forradalom és szabadságharc teljes eseménytörténetét! „Elvtársak! (A tömeg válasza: Nem vagyunk mi elvtársak!) Barátaim! Ezen az úton előre akarunk és előre is fogunk menni. A Központi Vezetőség a közeli napokban meghozza idevonatkozó, megfelelő határozatait. Meghozza döntéseit, amelyek szilárd alapot teremtenek… (A tömeg kórusban kiáltja: Most vagy soha!) Barátaim! Ha én azt mondom, hogy ezek a döntések meg fognak születni, akkor bízzanak ebben a szóban! (Éljenzés.) Meg fognak születni azok a döntések, amelyek szilárd alapot teremtenek szabad, független, szocialista hazánk felvirágoztatásához (Éljenzés.), népünk boldog jövendőjéhez. […] Most pedig kérlek benneteket, hallgassatok szavamra! Rendben és fegyelmezetten vegyünk búcsút egymástól, bízva abban, hogy… (Zaj. Kórusban kiáltják: Most vagy soha!)” (Nagy Imre beszéde, 1956. október 23.) „A nemzeti kormány az MDP elnökségével egyetértésben a nemzet életében sorsdöntő elhatározásra jutott, amelyet a következőkben kívánok Magyarország dolgozó népével tudatni. Az […] egypártrendszer megszüntetésével a kormányzást az 1945- ben újjászületett koalíciós pártok […] együttműködésének alapjaira helyezi.” (Nagy Imre beszéde 1956. október 30.) „A magyar nemzeti kormány a magyar nép és a történelem előtti mély felelősség- érzettől áthatva, a magyar nép millióinak osztatlan akaratát kifejezve kinyilvánítja a Magyar Népköztársaság semlegességét. A magyar nép, a függetlenség és egyenjogú- ság alapján az ENSZ alapokmánya szellemének megfelelően igaz barátságban kíván élni szomszédaival, a Szovjetunióval és a világ valamennyi népével. Nemzeti forradal- ma vívmányainak megszilárdítását és továbbfejlesztését óhajtja anélkül, hogy bár- melyik hatalmi csoportosuláshoz csatlakoznék.” (Nagy Imre beszéde, 1956. november 1.)"
+  }
+ ]
+}

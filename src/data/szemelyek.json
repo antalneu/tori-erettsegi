@@ -1,0 +1,2108 @@
+[
+ {
+  "id": "hammurapi",
+  "nev": "Hammurapi",
+  "evek": "ur. Kr. e. 1792 k. – Kr. e. 1750 k.",
+  "szerep": "Babilon királya, nevéhez fűződik az egyik legkorábbi írott törvénygyűjtemény; a „szemet szemért” elvű, társadalmi helyzet szerint különböző büntetések jó példák a korai jogra.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Hammurabi"
+ },
+ {
+  "id": "kleiszthenesz",
+  "nev": "Kleiszthenész",
+  "evek": "Kr. e. 570 k. – Kr. e. 508 k.",
+  "szerep": "Athéni államférfi, Kr. e. 508 körüli reformjaival (lakóhely szerinti phülék, ötszázak tanácsa, cserépszavazás) megalapozta az athéni demokráciát.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Cleisthenes"
+ },
+ {
+  "id": "periklesz",
+  "nev": "Periklész",
+  "evek": "Kr. e. 495 k. – Kr. e. 429",
+  "szerep": "Az athéni demokrácia virágkorának vezetője: a tisztségviselők fizetésével a szegényebbek számára is lehetővé tette a politizálást, és az építkezések (Akropolisz) fűződnek hozzá.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia",
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Pericles"
+ },
+ {
+  "id": "platon",
+  "nev": "Platón",
+  "evek": "Kr. e. 428 k. – Kr. e. 348 k.",
+  "szerep": "Athéni filozófus, Szókratész tanítványa, az Akadémia alapítója; az eszményi államról írt művében a demokráciát bírálta.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Plato"
+ },
+ {
+  "id": "arisztotelesz",
+  "nev": "Arisztotelész",
+  "evek": "Kr. e. 384 – Kr. e. 322",
+  "szerep": "Görög filozófus és polihisztor, Platón tanítványa, Nagy Sándor nevelője; a politika és a tudományok rendszerező tanára, az államformák elemzője.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Aristotle"
+ },
+ {
+  "id": "herodotosz",
+  "nev": "Hérodotosz",
+  "evek": "Kr. e. 484 k. – Kr. e. 425 k.",
+  "szerep": "Görög író, a „történetírás atyja”; a görög–perzsa háborúkról írt művében forrásokat gyűjtött és megkísérelte az események okait feltárni.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Herodotus"
+ },
+ {
+  "id": "nagy-sandor",
+  "nev": "Nagy Sándor",
+  "evek": "Kr. e. 356 – Kr. e. 323",
+  "szerep": "Makedón király (ur. Kr. e. 336–323), meghódította a Perzsa Birodalmat, birodalma a hellenizmus korának kiindulópontja lett, a görög kultúra keletre terjedt.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+ },
+ {
+  "id": "julius-caesar",
+  "nev": "Julius Caesar",
+  "evek": "Kr. e. 100 – Kr. e. 44",
+  "szerep": "Római hadvezér és államférfi, meghódította Galliát, a polgárháborúban győzött, majd diktátorként egyeduralmat épített ki; Kr. e. 44-ben összeesküvők megölték.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Julius_Caesar"
+ },
+ {
+  "id": "augustus",
+  "nev": "Augustus",
+  "evek": "Kr. e. 63 – Kr. u. 14",
+  "szerep": "Caesar fogadott fia, Kr. e. 27-től Róma első császára: a köztársasági formák megtartásával egyeduralmat teremtett, a principátus megalapítója.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Augustus"
+ },
+ {
+  "id": "kheopsz",
+  "nev": "Kheopsz",
+  "szerep": "Az óegyiptomi IV. dinasztia fáraója, a gízai Nagy Piramis építtetője; a fáraó hatalmát és a hatalmas építkezésekre szervezett munkaerőt szemlélteti.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Khufu"
+ },
+ {
+  "id": "zeusz",
+  "nev": "Zeusz",
+  "szerep": "A görög istenek királya, az olümposzi istenek feje; a görög vallás sokistenhitének legfontosabb alakja.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet",
+   "okor-athen-demokracia"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "pallasz-athene",
+  "nev": "Pallasz Athéné",
+  "szerep": "A bölcsesség és a hadviselés istennője, Athén védőistene; tiszteletére épült az Akropolisz Parthenón temploma.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet",
+   "okor-athen-demokracia"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "abraham",
+  "nev": "Ábrahám",
+  "szerep": "A Biblia szerint a zsidó nép ősatyja, az első, aki egyetlen Istenben hitt; az egyistenhit kezdeteit jelképezi.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "mozes",
+  "nev": "Mózes",
+  "szerep": "A Biblia szerint ő vezette ki a zsidókat Egyiptomból, és a Sínai-hegyen megkapta a tízparancsolatot; a zsidó vallás és törvény alapítója.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "jezus",
+  "nev": "Jézus",
+  "szerep": "A kereszténység központi alakja, az újszövetségi hagyomány szerint Isten fia; tanítása (szeretet, bűnbocsánat) és keresztre feszítése a keresztény vallás alapja.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "peter-es-pal",
+  "nev": "Szent Péter és Szent Pál apostolok",
+  "szerep": "Jézus követői: Péter a hagyomány szerint az első római püspök, Pál a pogányok apostola, aki a kereszténységet a zsidóságon túl is elterjesztette.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "constantinus",
+  "nev": "Constantinus",
+  "evek": "ur. 306–337",
+  "szerep": "Római császár, a keresztényüldözések megszüntetésének és a vallásszabadságnak (milánói rendelet) a híve; Bizáncot (Konstantinápoly) tette meg új fővárossá.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Constantine_the_Great"
+ },
+ {
+  "id": "attila",
+  "nev": "Attila",
+  "evek": "ur. 434–453",
+  "szerep": "A hunok királya, a Római Birodalom rettegett ellenfele; a népvándorlás korának egyik legismertebb alakja, a magyar hagyomány is őrzi emlékét.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Attila"
+ },
+ {
+  "id": "romulus",
+  "nev": "Romulus",
+  "szerep": "A monda szerint Róma alapítója és első királya; Róma eredetmondájának főszereplője.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "hannibal",
+  "nev": "Hannibál",
+  "evek": "Kr. e. 247 – Kr. e. 183 k.",
+  "szerep": "Karthágói hadvezér, a második pún háborúban az Alpokon át Itáliába vonult, és Cannae-nál megsemmisítő győzelmet aratott a rómaiak felett, de Róma végül legyőzte.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Hannibal"
+ },
+ {
+  "id": "david",
+  "nev": "Dávid",
+  "szerep": "A Biblia szerint Izrael második királya, Jeruzsálem fővárossá tevője; a zsidó királyság fénykorának megalapozója.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "salamon",
+  "nev": "Salamon",
+  "szerep": "A Biblia szerint Dávid fia, Izrael királya, aki felépítette a jeruzsálemi templomot; a bölcsesség jelképe.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "maria",
+  "nev": "Mária",
+  "szerep": "Jézus édesanyja a keresztény hagyományban; a katolikus vallásosságban és a művészetben kiemelt tisztelet övezi.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "jozsef-nazareti",
+  "nev": "József",
+  "szerep": "Az evangéliumok szerint Mária jegyese, Jézus nevelőapja, ács mesterséget űzött; a Szent Család tagja.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "justinianus",
+  "nev": "Justinianus",
+  "evek": "ur. 527–565",
+  "szerep": "Bizánci császár, aki újra egyesíteni próbálta a Római Birodalmat, és törvénygyűjteményt (Corpus Iuris Civilis) készíttetett; uralkodása alatt épült a Hagia Szophia.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-epiteszeti-stilusok",
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Justinian_I"
+ },
+ {
+  "id": "mohamed",
+  "nev": "Mohamed",
+  "evek": "570 k. – 632",
+  "szerep": "Az iszlám vallás megalapítója, a muszlimok prófétája; Mekkából Medinába költözése (hidzsra) az iszlám időszámítás kezdete, tanításait a Korán őrzi.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-iszlam-arab-hoditas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Muhammad"
+ },
+ {
+  "id": "nagy-karoly",
+  "nev": "Nagy Károly",
+  "evek": "ur. 768–814",
+  "szerep": "Frank király, 800-ban a pápa császárrá koronázta; birodalma a nyugat-európai feudális rend és a keresztény császárság alapja lett.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg",
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Charlemagne"
+ },
+ {
+  "id": "i-otto",
+  "nev": "I. Ottó",
+  "evek": "ur. 936–973",
+  "szerep": "Német király, 955-ben a Lech-mezei csatában legyőzte a magyarokat, 962-ben császárrá koronázták; a Német-római Császárság megalapítójának tekintik.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Otto_I,_Holy_Roman_Emperor"
+ },
+ {
+  "id": "szent-benedek",
+  "nev": "Szent Benedek",
+  "evek": "480 k. – 547",
+  "szerep": "A nyugati szerzetesség atyja, a bencés rend megalapítója; regulája (ora et labora, azaz imádkozz és dolgozz) szabályozta a szerzetesek életét.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Benedict_of_Nursia"
+ },
+ {
+  "id": "vii-gergely",
+  "nev": "VII. Gergely",
+  "evek": "pápa 1073–1085",
+  "szerep": "Reformpápa, aki a világi hatalom fölé akarta emelni az egyházat; az invesztitúraharcban összeütközött IV. Henrik német-római császárral.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Pope_Gregory_VII"
+ },
+ {
+  "id": "assisi-szent-ferenc",
+  "nev": "Assisi Szent Ferenc",
+  "evek": "1181 k. – 1226",
+  "szerep": "A ferences rend alapítója, a szegénység és az alázat hirdetője; a koldulórendek közé tartozó ferencesek a városi lakosság körében tevékenykedtek.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Francis_of_Assisi"
+ },
+ {
+  "id": "aquinoi-szent-tamas",
+  "nev": "Aquinói Szent Tamás",
+  "evek": "1225 k. – 1274",
+  "szerep": "Domonkos rendi szerzetes, a skolasztika legnagyobb gondolkodója; Arisztotelész filozófiáját igyekezett összeegyeztetni a keresztény hittel.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Thomas_Aquinas"
+ },
+ {
+  "id": "leonardo-da-vinci",
+  "nev": "Leonardo da Vinci",
+  "evek": "1452–1519",
+  "szerep": "Itáliai reneszánsz festő, tudós és feltaláló (Mona Lisa, Utolsó vacsora); az „univerzális ember” eszményének megtestesítője.",
+  "temakor": "t2",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus",
+   "kozepkor-epiteszeti-stilusok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+ },
+ {
+  "id": "gutenberg",
+  "nev": "Gutenberg",
+  "evek": "1400 k. – 1468",
+  "szerep": "Mainzi nyomdász, a mozgatható betűkkel való könyvnyomtatás európai feltalálója; találmánya meggyorsította a tudás és az új eszmék terjedését.",
+  "temakor": "t2",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus",
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+ },
+ {
+  "id": "dozsa-gyorgy",
+  "nev": "Dózsa György",
+  "evek": "1470 k. – 1514",
+  "szerep": "Székely származású katona, az 1514-es parasztháború vezére; a keresztes hadjáratnak szánt sereg a földesurak ellen fordult, a felkelést leverték, Dózsát kivégezték.",
+  "temakor": "t2",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas",
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/György_Dózsa"
+ },
+ {
+  "id": "almos",
+  "nev": "Álmos",
+  "evek": "820 k. – 895 k.",
+  "szerep": "A magyar törzsszövetség első fejedelme a hagyomány szerint, Árpád apja; a honfoglalás előtti időszak vezetője.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Álmos"
+ },
+ {
+  "id": "arpad",
+  "nev": "Árpád",
+  "evek": "ur. 895 k. – 907 k.",
+  "szerep": "Álmos fia, a honfoglaló magyarok fejedelme, az Árpád-ház névadója; vezetésével a magyarok a Kárpát-medencében telepedtek le.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Árpád"
+ },
+ {
+  "id": "arpad-haz",
+  "nev": "Az Árpád-ház",
+  "szerep": "A honfoglalástól 1301-ig uralkodó magyar királyi dinasztia; tagjai (Géza, István, László, Kálmán, III. Béla, II. András, IV. Béla) alakították ki és építették újjá a magyar államot.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok",
+   "kozepkor-allamalapitas",
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "geza",
+  "nev": "Géza",
+  "evek": "ur. 972 k. – 997",
+  "szerep": "Magyar fejedelem, István apja; abbahagyta a kalandozásokat, kapcsolatot keresett a Nyugattal, a keresztény hit felvétele felé vezette az országot.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas",
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Géza,_Grand_Prince_of_the_Hungarians"
+ },
+ {
+  "id": "szent-istvan",
+  "nev": "I. (Szent) István",
+  "evek": "ur. 997–1038",
+  "szerep": "Az első magyar király (koronázás: 1000/1001 fordulóján), megalapította a keresztény magyar államot: egyházszervezet, vármegyék, törvények.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary"
+ },
+ {
+  "id": "koppany",
+  "nev": "Koppány",
+  "szerep": "A Somogy vezére, aki a régi rend (törzsi, pogány) híveként István ellen lázadt, a trónért és Géza özvegyéért; 997 körül elesett, a keresztény királyság győzelmét hozta.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Koppány"
+ },
+ {
+  "id": "szent-gellert",
+  "nev": "Szent Gellért",
+  "evek": "megh. 1046",
+  "szerep": "Velencei származású bencés szerzetes, István király meghívására a csanádi egyházmegye első püspöke, Imre herceg nevelője; 1046-ban a pogánylázadás idején halt vértanúhalált.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas",
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gerard_of_Csanád"
+ },
+ {
+  "id": "szent-imre",
+  "nev": "Szent Imre",
+  "evek": "1007 k. – 1031",
+  "szerep": "István király fia és trónörököse, akit Gellért nevelt; vadászbalesetben meghalt, a katolikus egyház szentként tiszteli (1083).",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Saint_Emeric_of_Hungary"
+ },
+ {
+  "id": "szent-laszlo",
+  "nev": "I. (Szent) László",
+  "evek": "ur. 1077–1095",
+  "szerep": "Árpád-házi király, megszilárdította a királyi hatalmat és az országot: törvényei a tulajdont védték, elfoglalta Horvátország egy részét; szentté avatták.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas",
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ladislaus_I_of_Hungary"
+ },
+ {
+  "id": "konyves-kalman",
+  "nev": "Könyves Kálmán",
+  "evek": "ur. 1095–1116",
+  "szerep": "Árpád-házi király, uralkodása alatt Horvátország a magyar korona része lett; törvényei megszüntették a boszorkányüldözést, műveltsége miatt kapta mellékét.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas",
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Coloman,_King_of_Hungary"
+ },
+ {
+  "id": "iii-bela",
+  "nev": "III. Béla",
+  "evek": "ur. 1172–1196",
+  "szerep": "Bizánci neveltetésű Árpád-házi király, aki a kor leggazdagabb uralkodói közé tartozott; a királyi kancellária fejlődése és az írásbeliség terjedése fűződik hozzá.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Béla_III_of_Hungary"
+ },
+ {
+  "id": "ii-andras",
+  "nev": "II. András",
+  "evek": "ur. 1205–1235",
+  "szerep": "Árpád-házi király, aki a birtokadományozások miatt a nemesség ellenállásába ütközött; 1222-ben kiadta az Aranybullát, a nemesi jogok első nagy összefoglalását.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Andrew_II_of_Hungary"
+ },
+ {
+  "id": "iv-bela",
+  "nev": "IV. Béla",
+  "evek": "ur. 1235–1270",
+  "szerep": "A tatárjárás (1241–1242) után újjáépítette az országot (kővárak, városok, kunok betelepítése), ezért „második honalapítónak” is nevezik.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Béla_IV_of_Hungary"
+ },
+ {
+  "id": "szent-margit",
+  "nev": "Szent Margit",
+  "evek": "1242–1270",
+  "szerep": "IV. Béla lánya, akit a tatárjárás idején tett fogadalom miatt szüleik apácának szántak; a Nyulak-szigeti kolostorban élt, később szentté avatták.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras",
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Margaret_of_Hungary_(saint)"
+ },
+ {
+  "id": "karoly-robert",
+  "nev": "I. (Anjou) Károly",
+  "evek": "ur. 1308–1342 (trónigény 1301-től)",
+  "szerep": "Az első Anjou-házi magyar király, hosszú harcok után megerősítette a királyi hatalmat a kiskirályok ellen; pénzügyi reformjai (aranyforint, regálék) gazdasági fellendülést hoztak.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Charles_I_of_Hungary (1301 ideiglenes korona, 1308 Pest, 1310 Szent Korona, †1342)"
+ },
+ {
+  "id": "nagy-lajos",
+  "nev": "I. (Nagy) Lajos",
+  "evek": "ur. 1342–1382",
+  "szerep": "Anjou-házi király, uralkodása alatt Magyarország területe a legnagyobb volt; nápolyi hadjáratokat vezetett, később Lengyelország királya is lett.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Louis_I_of_Hungary"
+ },
+ {
+  "id": "zsigmond",
+  "nev": "Luxemburgi Zsigmond",
+  "evek": "ur. 1387–1437",
+  "szerep": "Magyar király, később német-római császár; a török fenyegetés ellen déli védelmi rendszert építtetett.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Sigismund,_Holy_Roman_Emperor"
+ },
+ {
+  "id": "hunyadi-janos",
+  "nev": "Hunyadi János",
+  "evek": "1406 k. – 1456",
+  "szerep": "Erdélyi származású hadvezér, kormányzó; 1456-ban Nándorfehérvárnál visszaverte a török ostromot, a győzelem emlékére harangoznak délben.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/John_Hunyadi"
+ },
+ {
+  "id": "hunyadi-matyas",
+  "nev": "I. (Hunyadi) Mátyás",
+  "evek": "ur. 1458–1490",
+  "szerep": "Hunyadi János fia, a magyar reneszánsz uralkodója: állandó zsoldosserege (fekete sereg), központosított kormányzat és igazságszolgáltatás jellemezte; meghódította Morvaországot és Bécset is.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Matthias_Corvinus"
+ },
+ {
+  "id": "szent-erzsebet",
+  "nev": "Szent Erzsébet",
+  "evek": "1207–1231",
+  "szerep": "II. András lánya, thüringiai tartományúrné; özvegyként betegeket ápolt és szegényeket segített, a keresztény felebaráti szeretet jelképe.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg",
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Elizabeth_of_Hungary"
+ },
+ {
+  "id": "kolumbusz",
+  "nev": "Kolumbusz Kristóf",
+  "evek": "1451–1506",
+  "szerep": "Genovai származású tengerész, spanyol megbízásból nyugat felé indulva 1492-ben elért Amerikába (Karib-térség); felfedezése a gyarmatosítás korszakát nyitotta meg.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+ },
+ {
+  "id": "vasco-da-gama",
+  "nev": "Vasco da Gama",
+  "evek": "1460 k. – 1524",
+  "szerep": "Portugál hajós, 1498-ban Afrika megkerülésével eljutott Indiába; megnyitotta a közvetlen tengeri kereskedelmi utat Ázsiával.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+ },
+ {
+  "id": "magellan",
+  "nev": "Ferdinánd Magellán",
+  "evek": "1480 k. – 1521",
+  "szerep": "Portugál származású tengerész spanyol szolgálatban; expedíciója (1519–1522) bebizonyította a Föld gömb alakját, bár ő maga a Fülöp-szigeteken meghalt.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+ },
+ {
+  "id": "luther",
+  "nev": "Luther Márton",
+  "evek": "1483–1546",
+  "szerep": "Német szerzetes és teológus, 1517-ben közzétette 95 tételét a búcsúcédulák ellen; ő indította el a reformációt, tanítása a lutheri (evangélikus) egyház alapja.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Martin_Luther"
+ },
+ {
+  "id": "kalvin",
+  "nev": "Kálvin János",
+  "evek": "1509–1564",
+  "szerep": "Francia származású genfi reformátor, a predestináció tanának hirdetője; követőiből alakult a református egyház, amely Magyarországon is elterjedt.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/John_Calvin"
+ },
+ {
+  "id": "karoli-gaspar",
+  "nev": "Károli Gáspár",
+  "evek": "1529 k. – 1591",
+  "szerep": "Református lelkész, a Biblia első teljes magyar fordításának (Vizsolyi Biblia, 1590) elkészítője.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gaspar_Karoli"
+ },
+ {
+  "id": "pazmany-peter",
+  "nev": "Pázmány Péter",
+  "evek": "1570–1637",
+  "szerep": "Esztergomi érsek, a magyarországi katolikus megújulás vezéralakja; iskolákat alapított, megalapította a nagyszombati egyetemet (az ELTE elődjét).",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Péter_Pázmány"
+ },
+ {
+  "id": "apaczai",
+  "nev": "Apáczai Csere János",
+  "evek": "1625–1659",
+  "szerep": "Református tudós és tanár, az első magyar nyelvű enciklopédia (Magyar Enciklopédia) szerzője; a magyar nyelvű tudományosság úttörője.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas",
+   "koraujkor-erdely"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/János_Apáczai_Csere"
+ },
+ {
+  "id": "habsburg-dinasztia",
+  "nev": "Habsburg-dinasztia",
+  "szerep": "A Habsburgok osztrák uralkodóház, 1526-tól a magyar királyi cím is náluk volt; birodalmuk (Habsburg Birodalom) a magyar történelmet 1918-ig meghatározta.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas",
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "v-karoly",
+  "nev": "V. Károly",
+  "evek": "ur. 1519–1556",
+  "szerep": "Német-római császár és spanyol király, birodalmában „nem nyugodott le a nap”; a reformáció ellen lépett fel, ezért Luthert a wormsi birodalmi gyűlésre idézte.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas",
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+ },
+ {
+  "id": "loyolai-ignac",
+  "nev": "Loyolai (Szent) Ignác",
+  "evek": "1491 k. – 1556",
+  "szerep": "Spanyol katonatiszt, a jezsuita rend megalapítója (1540-ben engedélyezte a pápa); a rend a katolikus megújulás egyik fő erőssége lett.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"
+ },
+ {
+  "id": "xiv-lajos",
+  "nev": "XIV. Lajos",
+  "evek": "ur. 1643–1715",
+  "szerep": "A „Napkirály”, a francia abszolutizmus jelképe; híres mondása szerint „Az állam én vagyok”, versailles-i udvara példa lett Európában.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Louis_XIV"
+ },
+ {
+  "id": "szulejman",
+  "nev": "I. Szulejmán",
+  "evek": "ur. 1520–1566",
+  "szerep": "Oszmán szultán, az Oszmán Birodalom fénykorának uralkodója; elfoglalta Nándorfehérvárt, megnyerte a mohácsi csatát (1526), 1566-ban Szigetvár ostrománál halt meg.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+ },
+ {
+  "id": "ii-lajos",
+  "nev": "II. Lajos",
+  "evek": "ur. 1516–1526",
+  "szerep": "Jagelló-házi magyar király, 1526-ban a mohácsi csatában a törökök ellen elesett, ezzel a középkori Magyar Királyság bukásához vezető folyamat lezárult.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Louis_II_of_Hungary"
+ },
+ {
+  "id": "szapolyai",
+  "nev": "(Szapolyai) János",
+  "evek": "ur. 1526–1540",
+  "szerep": "Erdélyi vajda, Mohács után magyar királlyá választották; a Habsburgokkal szemben a törökkel szövetkezett, halála után fia nevében az ország keleti része Erdélyi Fejedelemséggé alakult.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas",
+   "koraujkor-erdely"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/John_Zápolya"
+ },
+ {
+  "id": "i-ferdinand",
+  "nev": "I. Ferdinánd",
+  "evek": "ur. 1526–1564",
+  "szerep": "Habsburg-házi főherceg, 1526-ban magyar királlyá is választották; trónja Szapolyaival szemben csak az ország nyugati és északi részén érvényesült.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ferdinand_I,_Holy_Roman_Emperor"
+ },
+ {
+  "id": "dobo-istvan",
+  "nev": "Dobó István",
+  "evek": "1502 k. – 1572",
+  "szerep": "Egri várkapitány, 1552-ben a vár védői élén visszaverte a török ostromát; győzelme erősítette a törökellenes harcok hitét.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/István_Dobó"
+ },
+ {
+  "id": "zrinyi-szigeti",
+  "nev": "Zrínyi Miklós (a szigetvári hős)",
+  "evek": "1508 k. – 1566",
+  "szerep": "Horvát származású főúr, Szigetvár várkapitánya; 1566-ban a vár védői élén kitört az ostromló törökök ellen és elesett, hősi halála a költő dédunokáját is megihlette.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Nikola_IV_Zrinski"
+ },
+ {
+  "id": "bathory-istvan",
+  "nev": "Báthory István",
+  "evek": "ur. 1571–1586",
+  "szerep": "Erdélyi fejedelem, 1576-tól lengyel király is; megerősítette a fejedelemséget, szívélyesen bánt a különböző vallásokkal.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-erdely"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Stephen_Báthory"
+ },
+ {
+  "id": "bocskai",
+  "nev": "Bocskai István",
+  "evek": "ur. 1605–1606",
+  "szerep": "Erdélyi fejedelem, a Habsburgok ellen szabadságharcot vezetett; a bécsi béke biztosította a vallásszabadságot és a rendi jogokat.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-erdely"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Stephen_Bocskai"
+ },
+ {
+  "id": "bethlen-gabor",
+  "nev": "Bethlen Gábor",
+  "evek": "ur. 1613–1629",
+  "szerep": "Erdélyi fejedelem, a fejedelemség aranykorának uralkodója; gazdaságpolitikájával (monopóliumok), a tudományok és a művészetek támogatásával, valamint a harmincéves háborúban a protestánsok oldalán folytatott harcával híres.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-erdely"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gabriel_Bethlen"
+ },
+ {
+  "id": "zrinyi-kolto",
+  "nev": "Zrínyi Miklós (a költő és hadvezér)",
+  "evek": "1620–1664",
+  "szerep": "Horvát bán, hadvezér és költő, a Szigeti veszedelem szerzője; a török kiűzését tervezte, 1664-ben téli hadjáratot vezetett, majd vadászbalesetben meghalt.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules",
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Miklós_Zrínyi"
+ },
+ {
+  "id": "i-lipot",
+  "nev": "I. Lipót",
+  "evek": "ur. 1655–1705",
+  "szerep": "Habsburg-házi magyar király és német-római császár; uralkodása alatt kiűzték a törököt Magyarországról, de a Habsburg-hatalom megerősödésével kitört Rákóczi szabadságharca.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Leopold_I,_Holy_Roman_Emperor"
+ },
+ {
+  "id": "savoyai-jeno",
+  "nev": "Savoyai Jenő",
+  "evek": "1663–1736",
+  "szerep": "Habsburg szolgálatban álló hadvezér, a törökök elleni háborúk győztese (zentai csata, Belgrád).",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Prince_Eugene_of_Savoy"
+ },
+ {
+  "id": "kopernikusz",
+  "nev": "Nikolausz Kopernikusz",
+  "evek": "1473–1543",
+  "szerep": "Lengyel csillagász, a heliocentrikus világkép megalkotója: szerinte a Föld és a bolygók a Nap körül keringenek.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas",
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+ },
+ {
+  "id": "newton",
+  "nev": "Isaac Newton",
+  "evek": "1643–1727",
+  "szerep": "Angol fizikus és matematikus, a tömegvonzás törvényének és a klasszikus mechanikának megalkotója; a felvilágosodás tudományos gondolkodásának példaképe.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Isaac_Newton"
+ },
+ {
+  "id": "montesquieu",
+  "nev": "Charles Louis Montesquieu",
+  "evek": "1689–1755",
+  "szerep": "Francia felvilágosodás-kori gondolkodó, a hatalmi ágak szétválasztásának (törvényhozó, végrehajtó, bírói) elméletét dolgozta ki.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Montesquieu"
+ },
+ {
+  "id": "rousseau",
+  "nev": "Jean-Jacques Rousseau",
+  "evek": "1712–1778",
+  "szerep": "Francia–svájci felvilágosodás-kori filozófus, a népszuverenitás elvének hirdetője (Társadalmi szerződés): a hatalom forrása a nép akarata.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+ },
+ {
+  "id": "adam-smith",
+  "nev": "Adam Smith",
+  "evek": "1723–1790",
+  "szerep": "Skót közgazdász, a szabad verseny és a „láthatatlan kéz” hirdetője (A nemzetek gazdagsága); a gazdasági liberalizmus megalapítója.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas",
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Adam_Smith"
+ },
+ {
+  "id": "washington",
+  "nev": "George Washington",
+  "evek": "1732–1799",
+  "szerep": "Az amerikai függetlenségi háború főparancsnoka, az Egyesült Államok első elnöke (1789–1797).",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/George_Washington"
+ },
+ {
+  "id": "robespierre",
+  "nev": "Maximilien Robespierre",
+  "evek": "1758–1794",
+  "szerep": "A francia forradalom jakobinus vezetője; a rémuralom (1793–1794) irányítója, végül őt magát is kivégezték.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Maximilien_Robespierre"
+ },
+ {
+  "id": "napoleon",
+  "nev": "Bonaparte Napóleon",
+  "evek": "1769–1821",
+  "szerep": "Francia hadvezér, 1799-ben hatalomra jutott, 1804-től császár; polgári törvénykönyve (Code civil) a forradalom vívmányait törvénybe foglalta, háborúival átalakította Európát.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Napoleon"
+ },
+ {
+  "id": "ii-rakoczi-ferenc",
+  "nev": "II. Rákóczi Ferenc",
+  "evek": "1676–1735",
+  "szerep": "Erdélyi fejedelem, a Habsburg-ellenes szabadságharc (1703–1711) vezére; a szatmári béke (1711) után emigrációban halt meg.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Francis_II_Rákóczi"
+ },
+ {
+  "id": "maria-terezia",
+  "nev": "Mária Terézia",
+  "evek": "ur. 1740–1780",
+  "szerep": "Habsburg uralkodó, a felvilágosult abszolutizmus korában reformokat vezetett be: úrbérrendezés, Ratio Educationis, a magyar rendek kímélése.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Maria_Theresa"
+ },
+ {
+  "id": "ii-jozsef",
+  "nev": "II. József",
+  "evek": "ur. 1780–1790",
+  "szerep": "Mária Terézia fia, a „kalapos király” (nem koronáztatta meg magát), felvilágosult reformjai (türelmi rendelet, jobbágyrendelet) egy része ellenállásba ütközött és visszavonásra került.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Joseph_II,_Holy_Roman_Emperor"
+ },
+ {
+  "id": "james-watt",
+  "nev": "James Watt",
+  "evek": "1736–1819",
+  "szerep": "Skót feltaláló, a gőzgép tökéletesítője; találmánya (az 1760–70-es években) az ipari forradalom egyik legfontosabb hajtóereje lett.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/James_Watt"
+ },
+ {
+  "id": "edison",
+  "nev": "Thomas Edison",
+  "evek": "1847–1931",
+  "szerep": "Amerikai feltaláló, az izzólámpa gyakorlati használhatóvá tevője és sok más találmány (fonográf) szerzője; a második ipari forradalom elektromos korszakának egyik jelképe.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Thomas_Edison"
+ },
+ {
+  "id": "henry-ford",
+  "nev": "Henry Ford",
+  "evek": "1863–1947",
+  "szerep": "Amerikai gyáros, a futószalagos tömeggyártás bevezetője az autóiparban; a T-modell révén az autó a középosztály számára is elérhetővé vált.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Henry_Ford"
+ },
+ {
+  "id": "jozsef-nador",
+  "nev": "József nádor",
+  "evek": "1776–1847",
+  "szerep": "Habsburg főherceg, 1796-tól Magyarország nádora; a reformkorban közvetítő volt a magyar rendek és Bécs között, a pesti városfejlesztés támogatója.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Archduke_Joseph,_Palatine_of_Hungary"
+ },
+ {
+  "id": "metternich",
+  "nev": "Klemens Metternich",
+  "evek": "1773–1859",
+  "szerep": "Osztrák államkancellár, a bécsi kongresszus után kialakult európai rend (a Szent Szövetség) egyik irányítója; a liberális és nemzeti mozgalmak ellenfele, 1848-ban megbukott.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-uj-eszmek",
+   "ujkor-reformkor"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Klemens_von_Metternich"
+ },
+ {
+  "id": "wesselenyi",
+  "nev": "Wesselényi Miklós",
+  "evek": "1796–1850",
+  "szerep": "Erdélyi báró, a reformellenzék vezéralakja; a jobbágyok helyzetének javításáért és a sajtószabadságért lépett fel, a Habsburgok perbe fogták.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Miklós_Wesselényi"
+ },
+ {
+  "id": "szechenyi",
+  "nev": "Széchenyi István",
+  "evek": "1791–1860",
+  "szerep": "„A legnagyobb magyar”: a reformkor kezdeményezője (Hitel, 1830; Akadémia, Lánchíd, gőzhajózás); a gazdasági-társadalmi megújulást békés úton, a nemesség önkéntes áldozatával akarta elérni.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor",
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/István_Széchenyi"
+ },
+ {
+  "id": "kolcsey",
+  "nev": "Kölcsey Ferenc",
+  "evek": "1790–1838",
+  "szerep": "Költő és politikus, a Himnusz szerzője; a reformellenzék egyik vezére, a jobbágyfelszabadítás és a nemzeti művelődés híve.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ferenc_Kölcsey"
+ },
+ {
+  "id": "deak",
+  "nev": "Deák Ferenc",
+  "evek": "1803–1876",
+  "szerep": "A „haza bölcse”, a reformkori ellenzék vezetője, 1848-ban igazságügy-miniszter; az 1860-as években a passzív ellenállás, majd az 1867-es kiegyezés szellemi atyja.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor",
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ferenc_Deák"
+ },
+ {
+  "id": "kossuth",
+  "nev": "Kossuth Lajos",
+  "evek": "1802–1894",
+  "szerep": "A reformkor radikális vezetője (Pesti Hírlap), 1848-ban pénzügyminiszter, majd a Honvédelmi Bizottmány elnöke; 1849-ben kormányzó-elnök, a bukás után emigrált.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor",
+   "ujkor-szabadsagharc",
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Lajos_Kossuth"
+ },
+ {
+  "id": "ganz-abraham",
+  "nev": "Ganz Ábrahám",
+  "evek": "1814–1867",
+  "szerep": "Svájci származású vasöntő, Budán gyárat alapított; a keményöntésű vasúti kerekek feltalálója, a magyar gépipar úttörője.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom",
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ábrahám_Ganz"
+ },
+ {
+  "id": "petofi",
+  "nev": "Petőfi Sándor",
+  "evek": "1823–1849",
+  "szerep": "A magyar romantika legnagyobb költője, 1848. március 15-én a pesti forradalom egyik vezéralakja (Nemzeti dal, 12 pont); a szabadságharcban honvédtisztként elesett (valószínűleg a segesvári csatában).",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Sándor_Petőfi"
+ },
+ {
+  "id": "batthyany-lajos",
+  "nev": "Batthyány Lajos",
+  "evek": "1807–1849",
+  "szerep": "Az első felelős magyar kormány miniszterelnöke 1848-ban; a szabadságharc leverése után az osztrák hatóság Pesten kivégeztette.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Lajos_Batthyány"
+ },
+ {
+  "id": "gorgei",
+  "nev": "Görgei Artúr",
+  "evek": "1818–1916",
+  "szerep": "A magyar honvédsereg főparancsnoka, a tavaszi hadjárat (1849) irányítója; Kossuth lemondása után diktátorként 1849. augusztus 13-án Világosnál letette a fegyvert az oroszok előtt.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Artúr_Görgei"
+ },
+ {
+  "id": "bem",
+  "nev": "Bem József",
+  "evek": "1794–1850",
+  "szerep": "Lengyel származású tábornok, az erdélyi hadsereg parancsnoka 1848–1849-ben; sikeres hadjáratot vezetett Erdélyben, a magyarok nemzeti hősként tisztelik.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Józef_Bem"
+ },
+ {
+  "id": "klapka",
+  "nev": "Klapka György",
+  "evek": "1820–1892",
+  "szerep": "Honvédtábornok, a szabadságharcban hadügyminiszter is; a komáromi vár védője, amely 1849 októberében szabad elvonulás feltételével adta meg magát.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/György_Klapka"
+ },
+ {
+  "id": "ferenc-jozsef",
+  "nev": "Ferenc József",
+  "evek": "ur. 1848–1916",
+  "szerep": "Osztrák császár, 1867-től magyar király; hosszú uralkodása alatt az abszolutizmusból a dualizmusba lépett a birodalom, 1914-ben hadat üzent Szerbiának.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc",
+   "ujkor-kiegyezes-dualista-allam",
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria"
+ },
+ {
+  "id": "haynau",
+  "nev": "Julius Haynau",
+  "evek": "1786–1853",
+  "szerep": "Osztrák táborszernagy, a szabadságharc leverése után a magyarországi megtorlás irányítója; nevéhez fűződik az aradi vértanúk kivégzése.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Julius_Jacob_von_Haynau"
+ },
+ {
+  "id": "lincoln",
+  "nev": "Abraham Lincoln",
+  "evek": "1809–1865",
+  "szerep": "Az Egyesült Államok 16. elnöke (1861–1865), a rabszolgaság eltörlésének híve; az északiak vezetője a polgárháborúban, 1865-ben merénylet áldozata lett.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+ },
+ {
+  "id": "bismarck",
+  "nev": "Otto von Bismarck",
+  "evek": "1815–1898",
+  "szerep": "Porosz miniszterelnök, majd német birodalmi kancellár (1871–1890); „vas és vér” politikájával háborúkon át létrehozta az egységes Német Birodalmat.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Otto_von_Bismarck"
+ },
+ {
+  "id": "marx",
+  "nev": "Karl Marx",
+  "evek": "1818–1883",
+  "szerep": "Német filozófus és közgazdász, a marxizmus megalapítója (A tőke, Kommunista Kiáltvány); szerinte a történelem hajtóereje az osztályharc, és a proletariátus forradalma felszámolja a kapitalizmust.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Karl_Marx"
+ },
+ {
+  "id": "andrassy-gyula",
+  "nev": "Andrássy Gyula",
+  "evek": "1823–1890",
+  "szerep": "Az első magyar miniszterelnök a kiegyezés után (1867–1871), majd az Osztrák–Magyar Monarchia közös külügyminisztere; a monarchia külpolitikájának irányítója.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gyula_Andrássy"
+ },
+ {
+  "id": "eotvos-jozsef",
+  "nev": "Eötvös József",
+  "evek": "1813–1871",
+  "szerep": "Író és politikus, 1848-ban és 1867-ben vallás- és közoktatásügyi miniszter; ő hozta meg az első népiskolai törvényt és a nemzetiségi törvény előkészítője.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam",
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/József_Eötvös"
+ },
+ {
+  "id": "baross-gabor",
+  "nev": "Baross Gábor",
+  "evek": "1848–1892",
+  "szerep": "Közlekedési és kereskedelmi miniszter, a vasúti hálózat államosítója és a magyar vasút fejlesztője („vasminiszter”); bevezette a zónatarifát.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gábor_Baross"
+ },
+ {
+  "id": "tisza-kalman",
+  "nev": "Tisza Kálmán",
+  "evek": "1830–1902",
+  "szerep": "Magyar miniszterelnök 1875–1890 között, a Szabadelvű Párt vezetője; a hosszú kormányzással a dualista rendszer stabilitását biztosította.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Kálmán_Tisza"
+ },
+ {
+  "id": "wekerle",
+  "nev": "Wekerle Sándor",
+  "evek": "1848–1921",
+  "szerep": "Többször is miniszterelnök, pénzügyminiszter, a dualizmus kori magyar politika meghatározó alakja; nevéhez fűződik a polgári házasság bevezetése.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Sándor_Wekerle"
+ },
+ {
+  "id": "tisza-istvan",
+  "nev": "Tisza István",
+  "evek": "1861–1918",
+  "szerep": "Tisza Kálmán fia, kétszer is miniszterelnök, a dualizmus kései korszakának meghatározó politikusa; az első világháború idején a háború kirobbanása körüli vitában szerepet játszott, 1918 októberében meggyilkolták.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam",
+   "vilaghaboruk-elso-vilaghaboru",
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/István_Tisza"
+ },
+ {
+  "id": "semmelweis",
+  "nev": "Semmelweis Ignác",
+  "evek": "1818–1865",
+  "szerep": "Magyar orvos, a gyermekágyi láz okának felismerője; a kézmosás és a fertőtlenítés bevezetésével az „anyák megmentője”, elismerése csak halála után jött.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom",
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+ },
+ {
+  "id": "weiss-manfred",
+  "nev": "Weiss Manfréd",
+  "szerep": "Magyar nagyiparos, a csepeli Weiss Manfréd Művek megalapítója; a hadiipar és a magyar nehézipar jelentős alakja (konzervgyárból kiinduló vállalkozás).",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Manfréd_Weiss_Steel_and_Metal_Works"
+ },
+ {
+  "id": "ii-vilmos",
+  "nev": "II. Vilmos",
+  "evek": "ur. 1888–1918",
+  "szerep": "Német császár és porosz király, az első világháború kitörésekor a Központi Hatalmak egyik vezetője; 1918 novemberében lemondott.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor"
+ },
+ {
+  "id": "ii-miklos",
+  "nev": "II. Miklós",
+  "evek": "ur. 1894–1917",
+  "szerep": "Az utolsó orosz cár, az első világháborúban az antant oldalán állt; az 1917-es februári forradalom megfosztotta trónjától, 1918-ban kivégezték.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru",
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Nicholas_II"
+ },
+ {
+  "id": "iv-karoly",
+  "nev": "IV. Károly",
+  "evek": "ur. 1916–1918",
+  "szerep": "Az utolsó Habsburg uralkodó, osztrák császár és magyar király; 1918 novemberében visszavonult az államügyek vitelétől, később két sikertelen visszatérési kísérletet tett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru",
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Charles_I_of_Austria"
+ },
+ {
+  "id": "ataturk",
+  "nev": "Kemal Atatürk",
+  "evek": "1881 k. – 1938",
+  "szerep": "A modern Törökország megalapítója és első elnöke (1923–1938); világi, nyugati mintájú reformokat vezetett be.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+ },
+ {
+  "id": "lenin",
+  "nev": "Vlagyimir I. Lenin",
+  "evek": "1870–1924",
+  "szerep": "Az orosz bolsevikok vezére, az 1917. novemberi (októberi) forradalom irányítója, a Szovjet-Oroszország első vezetője; a kommunista diktatúra megalapozója.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Vladimir_Lenin"
+ },
+ {
+  "id": "wilson",
+  "nev": "Woodrow Wilson",
+  "evek": "1856–1924",
+  "szerep": "Az Egyesült Államok 28. elnöke (1913–1921); a párizsi békekonferencián a nemzeti önrendelkezés elvét hirdette (14 pont), a Népszövetség alapításának támogatója.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru",
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Woodrow_Wilson"
+ },
+ {
+  "id": "clemenceau",
+  "nev": "Georges Clemenceau",
+  "evek": "1841–1929",
+  "szerep": "Francia miniszterelnök az első világháború végén, a párizsi békekonferencia kemény hangú résztvevője; Franciaország biztonságát és Németország meggyengítését követelte.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru",
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Georges_Clemenceau"
+ },
+ {
+  "id": "mussolini",
+  "nev": "Benito Mussolini",
+  "evek": "1883–1945",
+  "szerep": "Olasz fasiszta diktátor, a „Duce”; 1922-ben jutott hatalomra, a második világháborúban Hitler szövetségese, 1945-ben partizánok kivégezték.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Benito_Mussolini"
+ },
+ {
+  "id": "karolyi-mihaly",
+  "nev": "Károlyi Mihály",
+  "evek": "1875–1955",
+  "szerep": "Az 1918-as őszirózsás forradalom után miniszterelnök, majd köztársasági elnök; a demokratikus Magyar Népköztársaság vezetője, a Tanácsköztársaság kikiáltása után emigrált.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Mihály_Károlyi"
+ },
+ {
+  "id": "kun-bela",
+  "nev": "Kun Béla",
+  "evek": "1886–1938",
+  "szerep": "A magyar kommunisták vezére, a Tanácsköztársaság (1919) tényleges irányítója; bukása után a Szovjetunióba menekült, ott a sztálini terror áldozata lett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Béla_Kun"
+ },
+ {
+  "id": "horthy",
+  "nev": "Horthy Miklós",
+  "evek": "1868–1957",
+  "szerep": "Az Osztrák–Magyar Monarchia utolsó flottaparancsnoka, 1920-tól 1944-ig Magyarország kormányzója; a Horthy-korszak államfője, a háborúból való kiugrási kísérlete (1944) után a németek elmozdították.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920",
+   "vilaghaboruk-konszolidacio-kulturpolitika",
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Miklós_Horthy"
+ },
+ {
+  "id": "apponyi",
+  "nev": "Apponyi Albert",
+  "evek": "1846–1933",
+  "szerep": "Arisztokrata politikus és szónok, a magyar küldöttség vezetője a trianoni béketárgyaláson (1920), ahol a magyar érveket mutatta be.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Albert_Apponyi"
+ },
+ {
+  "id": "sztalin",
+  "nev": "Joszif V. Sztálin",
+  "evek": "1878–1953",
+  "szerep": "Szovjet diktátor Lenin halála után, a kényszerű iparosítás, a kollektivizálás és a terror (nagy tisztogatás) irányítója; a második világháborúban a győztes nagyhatalom vezetője.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+ },
+ {
+  "id": "hitler",
+  "nev": "Adolf Hitler",
+  "evek": "1889–1945",
+  "szerep": "A náci Németország vezére (Führer), 1933-tól hatalmon; rasszista, antiszemita ideológiája a második világháború és a holokauszt kiindulópontja.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-masodik-vilaghaboru",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+ },
+ {
+  "id": "bethlen-istvan",
+  "nev": "Bethlen István",
+  "evek": "1874–1946",
+  "szerep": "Miniszterelnök 1921–1931 között, a Horthy-korszak konszolidációjának irányítója (bethleni konszolidáció); a külpolitikai elszigeteltségből kivezette az országot (Népszövetség, olasz–magyar barátsági szerződés).",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/István_Bethlen"
+ },
+ {
+  "id": "teleki-pal",
+  "nev": "Teleki Pál",
+  "evek": "1879–1941",
+  "szerep": "Földrajztudós és politikus, kétszer miniszterelnök; 1941 áprilisában, a Jugoszlávia elleni német támadáshoz való magyar csatlakozás miatt öngyilkos lett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Pál_Teleki"
+ },
+ {
+  "id": "klebelsberg",
+  "nev": "Klebelsberg Kuno",
+  "evek": "1875–1932",
+  "szerep": "A Horthy-korszak kultuszminisztere (1922–1931); a népiskolai hálózat bővítése és a külföldi magyar kutatóintézetek („Collegium Hungaricum”) alapítása fűződik hozzá.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Kuno_von_Klebelsberg"
+ },
+ {
+  "id": "gombos",
+  "nev": "Gömbös Gyula",
+  "evek": "1886–1936",
+  "szerep": "Miniszterelnök 1932–1936 között, a „nemzeti munkaterv” és a fasiszta mintájú, jobboldali radikális politika híve; külpolitikában a német és olasz kapcsolatokra támaszkodott.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika",
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gyula_Gömbös"
+ },
+ {
+  "id": "szent-gyorgyi",
+  "nev": "Szent-Györgyi Albert",
+  "evek": "1893–1986",
+  "szerep": "Magyar biokémikus, 1937-ben orvosi Nobel-díjat kapott a C-vitamin felfedezéséért és az biológiai oxidáció kutatásáért; a magyar tudomány világszínvonalú képviselője.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Albert_Szent-Györgyi"
+ },
+ {
+  "id": "roosevelt",
+  "nev": "Franklin D. Roosevelt",
+  "evek": "1882–1945",
+  "szerep": "Az Egyesült Államok elnöke 1933-tól haláláig; a New Deal politikával küzdött a gazdasági világválság ellen, a második világháborúban a szövetségesek egyik vezetője.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+ },
+ {
+  "id": "churchill",
+  "nev": "Winston Churchill",
+  "evek": "1874–1965",
+  "szerep": "Brit miniszterelnök a második világháború idején (1940–1945), a Hitler elleni ellenállás szimbóluma; 1946-os fultoni beszédében a „vasfüggönyről” beszélt.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru",
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Winston_Churchill"
+ },
+ {
+  "id": "de-gaulle",
+  "nev": "Charles de Gaulle",
+  "evek": "1890–1970",
+  "szerep": "Francia tábornok, a második világháborúban a Szabad Franciaország vezetője, később az V. Köztársaság elnöke.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+ },
+ {
+  "id": "bardossy",
+  "nev": "Bárdossy László",
+  "evek": "1890–1946",
+  "szerep": "Magyar miniszterelnök 1941–1942-ben; kormánya idején lépett hadba Magyarország a Szovjetunió ellen, háborús bűnösként kivégezték.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/László_Bárdossy"
+ },
+ {
+  "id": "kallay",
+  "nev": "Kállay Miklós",
+  "evek": "1887–1967",
+  "szerep": "Magyar miniszterelnök 1942–1944-ben, titokban kapcsolatot keresett a nyugati szövetségesekkel a háborúból való kiugrás érdekében; a német megszállás után menekülnie kellett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Miklós_Kállay"
+ },
+ {
+  "id": "bajcsy-zsilinszky",
+  "nev": "Bajcsy-Zsilinszky Endre",
+  "evek": "1886–1944",
+  "szerep": "Politikus, a Horthy-korszak hitleri Németországgal szembeni ellenzékének egyik vezéralakja, az ellenállási mozgalom tagja; a nyilasok kivégezték.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Endre_Bajcsy-Zsilinszky"
+ },
+ {
+  "id": "veesenmayer",
+  "nev": "Edmund Veesenmayer",
+  "evek": "1904–1977",
+  "szerep": "Német diplomata, 1944-ben a német megszállás után Magyarországon a Reich teljhatalmú megbízottja; a zsidók deportálásának egyik szervezője.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Edmund_Veesenmayer"
+ },
+ {
+  "id": "szalasi",
+  "nev": "Szálasi Ferenc",
+  "evek": "1897–1946",
+  "szerep": "A nyilaskeresztes mozgalom vezére; 1944. október 15-e után a németek támogatásával átvette a hatalmat („nemzetvezető”), uralmát terror jellemezte, háborús bűnösként kivégezték.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ferenc_Szálasi"
+ },
+ {
+  "id": "wallenberg",
+  "nev": "Raoul Wallenberg",
+  "evek": "1912 – ? (1945-ben eltűnt)",
+  "szerep": "Svéd diplomata, 1944-ben védleveleket adott ki budapesti zsidóknak és védett házakat szervezett, így több ezer embert mentett meg; 1945-ben a szovjetek elhurcolták, további sorsa ismeretlen.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt",
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Raoul_Wallenberg"
+ },
+ {
+  "id": "salkahazi",
+  "nev": "Salkaházi Sára",
+  "evek": "1899–1944",
+  "szerep": "A Szociális Testvérek Társaságának nővére; 1944-ben mintegy száz zsidót bújtatott, ezért a nyilasok 1944. december 27-én a Duna-parton kivégezték; 2006-ban boldoggá avatták.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Sára_Salkaházi"
+ },
+ {
+  "id": "apor-vilmos",
+  "nev": "Apor Vilmos",
+  "evek": "1892–1945",
+  "szerep": "Győri püspök, a zsidók és a háború üldözötteinek védelmezője; 1945-ben a püspökségen menedéket nyújtott nőknek, a megszálló szovjet katonák megsebesítették, belehalt a sebébe.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt",
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Vilmos_Apor"
+ },
+ {
+  "id": "sztehlo-gabor",
+  "nev": "Sztehlo Gábor",
+  "evek": "1909–1974",
+  "szerep": "Evangélikus lelkész, aki 1944–1945-ben a Gaudiopolis gyermekotthonok megszervezésével zsidó és más üldözött gyerekeket mentett; a Világ Igaza címet kapta.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gábor_Sztehlo"
+ },
+ {
+  "id": "richter-gedeon",
+  "nev": "Richter Gedeon",
+  "evek": "1872–1944",
+  "szerep": "Magyar gyógyszerész és gyáros, a Richter Gedeon gyógyszergyár megalapítója; a magyar gyógyszeripar úttörője.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gedeon_Richter_(pharmacist)"
+ },
+ {
+  "id": "vorosilov",
+  "nev": "Kliment J. Vorosilov",
+  "evek": "1881–1969",
+  "szerep": "Szovjet marsall és politikus, 1945–1947-ben a magyarországi Szövetséges Ellenőrző Bizottság elnöke; ő képviselte a szovjet érdekeket a háború utáni Magyarországon.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura",
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Kliment_Voroshilov"
+ },
+ {
+  "id": "truman",
+  "nev": "Harry S. Truman",
+  "evek": "1884–1972",
+  "szerep": "Az Egyesült Államok elnöke 1945–1953; a hidegháború kezdetén a „feltartóztatás” politikáját követte (Truman-doktrína, Marshall-terv).",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Harry_S._Truman"
+ },
+ {
+  "id": "hruscsov",
+  "nev": "Nyikita Sz. Hruscsov",
+  "evek": "1894–1971",
+  "szerep": "Szovjet pártvezér Sztálin halála után, a 20. pártkongresszuson leleplezte Sztálin bűneit; 1956-ban a magyar forradalom leverése mellett döntött, a kubai rakétaválság idején is vezető volt.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag",
+   "hideghaboru-1956"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Nikita_Khrushchev"
+ },
+ {
+  "id": "kennedy",
+  "nev": "John F. Kennedy",
+  "evek": "1917–1963",
+  "szerep": "Az Egyesült Államok elnöke (1961–1963), a kubai rakétaválság idején a fegyveres összecsapás elkerülésén dolgozott; 1963-ban merénylet áldozata lett.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+ },
+ {
+  "id": "gandhi",
+  "nev": "Mahátma Gandhi",
+  "evek": "1869–1948",
+  "szerep": "Indiai szabadságharcos, az erőszakmentes ellenállás hirdetője; vezetésével India elnyerte függetlenségét Nagy-Britanniától, ezzel a gyarmati rendszer felbomlása kezdődött.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+ },
+ {
+  "id": "mao",
+  "nev": "Mao Ce-tung",
+  "evek": "1893–1976",
+  "szerep": "Kínai kommunista vezető, a Kínai Népköztársaság megalapítója és irányítója; diktatórikus uralma (nagy ugrás, kulturális forradalom) milliók életébe került.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Mao_Zedong"
+ },
+ {
+  "id": "tildy",
+  "nev": "Tildy Zoltán",
+  "evek": "1889–1961",
+  "szerep": "Kisgazdapárti politikus, 1945–1946-ban miniszterelnök, majd 1946-tól 1948-ig a Magyar Köztársaság első elnöke.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Zoltán_Tildy"
+ },
+ {
+  "id": "kovacs-bela",
+  "nev": "Kovács Béla",
+  "evek": "1908–1959",
+  "szerep": "A Független Kisgazdapárt főtitkára, a kommunisták ellenfele; a szovjet hatóságok 1947-ben letartóztatták és elhurcolták, a kisgazdák megtörésének jelképe.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Béla_Kovács"
+ },
+ {
+  "id": "mindszenty",
+  "nev": "Mindszenty József",
+  "evek": "1892–1975",
+  "szerep": "Esztergomi érsek, hercegprímás, a kommunista egyházüldözés ellen fellépő vezető; 1949-ben koholt perben életfogytiglanra ítélték, 1956-ban kiszabadult, majd a követségen élt.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura",
+   "hideghaboru-1956"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/József_Mindszenty"
+ },
+ {
+  "id": "rakosi",
+  "nev": "Rákosi Mátyás",
+  "evek": "1892–1971",
+  "szerep": "A magyar kommunista párt vezetője, 1948–1956 között Magyarország diktátora („Sztálin legjobb magyar tanítványa”); a szalámitaktikával kiszorította az ellenzéket, terrorral kormányzott.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Mátyás_Rákosi"
+ },
+ {
+  "id": "rajk",
+  "nev": "Rajk László",
+  "evek": "1909–1949",
+  "szerep": "Kommunista belügyminiszter, majd külügyminiszter; 1949-ben koncepciós perben kivégezték, a Rákosi-féle tisztogatások első nagy áldozata.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/László_Rajk"
+ },
+ {
+  "id": "sulyok",
+  "nev": "Sulyok Dezső",
+  "szerep": "Kisgazda politikus, az 1946. március 15-én alakult Magyar Szabadság Párt vezetője – a kommunistákkal szembeni első nyílt ellenzéki párt; a párt 1947 júliusában az új választójogi törvény elleni tiltakozásul feloszlatta magát, Sulyok emigrált.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Hungarian_Freedom_Party"
+ },
+ {
+  "id": "slachta",
+  "nev": "Slachta Margit",
+  "evek": "1884–1974",
+  "szerep": "Szociális testvér, a női politika úttörője, az első magyar női országgyűlési képviselő (1920); az ötvenes években is kiállt az üldözöttekért, majd emigrált.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Margit_Slachta"
+ },
+ {
+  "id": "gero",
+  "nev": "Gerő Ernő",
+  "evek": "1898–1980",
+  "szerep": "Rákosi helyettese, 1956 nyarán a Magyar Dolgozók Pártjának első titkára; október 23-i rádióbeszéde a forradalom kirobbanását gyorsította.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura",
+   "hideghaboru-1956"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ernő_Gerő"
+ },
+ {
+  "id": "maleter",
+  "nev": "Maléter Pál",
+  "evek": "1917–1958",
+  "szerep": "Honvédtiszt, a Kilián laktanya parancsnoka, a forradalom alatt Nagy Imre kormányának honvédelmi minisztere; 1958-ban kivégezték.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Pál_Maléter"
+ },
+ {
+  "id": "nagy-imre",
+  "nev": "Nagy Imre",
+  "evek": "1896–1958",
+  "szerep": "Kommunista politikus, 1953–1955 és 1956 során miniszterelnök; a forradalom alatt a nép mellé állt (a Varsói Szerződésből való kilépés), 1958-ban kivégezték.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956",
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Imre_Nagy"
+ },
+ {
+  "id": "ivan-kovacs-laszlo",
+  "nev": "Iván Kovács László",
+  "szerep": "A Corvin köz egyik parancsnoka az 1956-os forradalomban; a pesti felkelők legismertebb csoportjának vezetője.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956"
+  ],
+  "forras": "kovetelmeny"
+ },
+ {
+  "id": "pongratz",
+  "nev": "Pongrátz Gergely",
+  "evek": "1932–2005",
+  "szerep": "A Corvin köz egyik parancsnoka 1956-ban; a forradalom után emigrált, később hazatért, a felkelők emléke ápolója.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gergely_Pongrátz"
+ },
+ {
+  "id": "kadar",
+  "nev": "Kádár János",
+  "evek": "1912–1989",
+  "szerep": "A magyar kommunista vezető, 1956 novemberétől 1988-ig a rendszer első embere; a forradalom leverése után a „kádári alku” (a politikai hallgatás fejében anyagi jólét) rendszerét építette ki.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak",
+   "hideghaboru-1956"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/János_Kádár"
+ },
+ {
+  "id": "ceausescu",
+  "nev": "Nicolae Ceaușescu",
+  "evek": "1918–1989",
+  "szerep": "Román kommunista diktátor (1965–1989), személyi kultuszt épített, kegyetlenül elnyomta a magyar kisebbséget is; 1989 decemberében megbuktatták és kivégezték.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa",
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Nicolae_Ceaușescu"
+ },
+ {
+  "id": "gorbacsov",
+  "nev": "Mihail Sz. Gorbacsov",
+  "evek": "1931–2022",
+  "szerep": "Szovjet pártfőtitkár 1985-től, a peresztrojka és a glasznoszty meghirdetője; a hidegháború lezárása és a szovjet blokk felbomlása idején vezette a Szovjetuniót.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+ },
+ {
+  "id": "walesa",
+  "nev": "Lech Wałęsa",
+  "evek": "1943–",
+  "szerep": "A lengyel Szolidaritás szakszervezet vezetője, béke Nobel-díjas; 1990–1995-ben Lengyelország elnöke, a kelet-európai rendszerváltoztatás jelképe.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Lech_Wałęsa"
+ },
+ {
+  "id": "vi-pal",
+  "nev": "VI. Pál",
+  "evek": "1897–1978",
+  "szerep": "Pápa a második vatikáni zsinat idején; a hidegháborúban a kelet-európai egyházakkal való kapcsolat enyhítésére törekedett.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Pope_Paul_VI"
+ },
+ {
+  "id": "ii-janos-pal",
+  "nev": "II. János Pál",
+  "evek": "1920–2005",
+  "szerep": "Lengyel származású pápa (1978–2005), a kommunizmus elleni lelki ellenállás erősítője; lengyelországi látogatásai a Szolidaritás megerősödéséhez vezettek.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Pope_John_Paul_II"
+ },
+ {
+  "id": "reagan",
+  "nev": "Ronald Reagan",
+  "evek": "1911–2004",
+  "szerep": "Az Egyesült Államok elnöke 1981–1989 között, a Szovjetunióval szembeni keményebb politika (fegyverkezési verseny) képviselője; elnöksége alatt a hidegháború vége felé haladt a világ.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ronald_Reagan"
+ },
+ {
+  "id": "kohl",
+  "nev": "Helmut Kohl",
+  "evek": "1930–2017",
+  "szerep": "Nyugatnémet kancellár, a német újraegyesítés (1990) politikai irányítója, az Európai Unió egyik meghatározó alakja.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa",
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Helmut_Kohl"
+ },
+ {
+  "id": "pozsgay",
+  "nev": "Pozsgay Imre",
+  "evek": "1933–2016",
+  "szerep": "Reformpárti MSZMP-politikus, 1989-ben az 1956-os eseményeket „népfelkelésnek” minősítette; a rendszerváltoztatás egyik kezdeményezője az MSZMP-n belül.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Imre_Pozsgay"
+ },
+ {
+  "id": "nemeth-miklos",
+  "nev": "Németh Miklós",
+  "evek": "1948–",
+  "szerep": "A Magyar Népköztársaság utolsó (reformer) miniszterelnöke 1988–1990; kormánya idején nyílt meg az osztrák–magyar határ és kezdődtek a rendszerváltoztató tárgyalások.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Miklós_Németh"
+ },
+ {
+  "id": "horn-gyula",
+  "nev": "Horn Gyula",
+  "evek": "1932–2013",
+  "szerep": "Külügyminiszterként 1989. június 27-én Alois Mock osztrák külügyminiszterrel jelképesen átvágta a határzárat, szeptemberben bejelentette a határ megnyitását a keletnémet menekültek előtt; 1994–1998 között szocialista miniszterelnök.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas",
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Gyula_Horn"
+ },
+ {
+  "id": "antall",
+  "nev": "Antall József",
+  "evek": "1932–1993",
+  "szerep": "A rendszerváltozás utáni első szabadon választott kormány miniszterelnöke (1990–1993), a Magyar Demokrata Fórum vezetője; a szovjet csapatok kivonása és a nyugati integráció fűződik nevéhez.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/József_Antall"
+ },
+ {
+  "id": "goncz",
+  "nev": "Göncz Árpád",
+  "evek": "1922–2015",
+  "szerep": "Író és politikus, a rendszerváltozás utáni első köztársasági elnök (1990–2000).",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas",
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Árpád_Göncz"
+ },
+ {
+  "id": "orban-viktor",
+  "nev": "Orbán Viktor",
+  "evek": "1963–",
+  "szerep": "A Fidesz elnöke, 1998–2002 és 2010–2026 között miniszterelnök; kormányzása alatt lépett hatályba az új Alaptörvény (2012).",
+  "temakor": "t6",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio",
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Viktor_Orbán"
+ },
+ {
+  "id": "esterhazy-janos",
+  "nev": "Esterházy János",
+  "evek": "1901–1957",
+  "szerep": "A csehszlovákiai magyarság politikusa, a felvidéki magyar kisebbség vezetője; a háború alatt a szlovák zsidók deportálása ellen szavazott, a háború után a csehszlovák kommunista rendszer foglyaként, börtönben halt meg.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-hataron-tuli-magyarok-nemzetisegek"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/János_Esterházy"
+ },
+ {
+  "id": "marton-aron",
+  "nev": "Márton Áron",
+  "evek": "1896–1980",
+  "szerep": "Gyulafehérvári római katolikus püspök, a romániai magyarok erkölcsi vezetője; a kommunista rendszerben hosszú ideig börtönben és házi őrizetben volt.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-hataron-tuli-magyarok-nemzetisegek"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Áron_Márton"
+ },
+ {
+  "id": "tokes-laszlo",
+  "nev": "Tőkés László",
+  "evek": "1952–",
+  "szerep": "Református lelkész, a temesvári tüntetések kiváltója 1989 decemberében, ami a Ceaușescu-rendszer bukásához vezetett; később püspök és európai parlamenti képviselő.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-hataron-tuli-magyarok-nemzetisegek"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/László_Tőkés"
+ },
+ {
+  "id": "gyurcsany",
+  "nev": "Gyurcsány Ferenc",
+  "evek": "1961–",
+  "szerep": "Magyar miniszterelnök 2004–2009 között, a legalább négy évig hivatalban lévő kormányfők egyike.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Ferenc_Gyurcsány"
+ }
+]

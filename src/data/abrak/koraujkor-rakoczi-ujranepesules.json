@@ -1,0 +1,45 @@
+{
+  "lecke": "koraujkor-rakoczi-ujranepesules",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "A kuruc állam felépítése a szécsényi gyűlés (1705) után",
+      "lepes": 1,
+      "magyarazat": "A kuruc rendek lengyel mintára rendi szövetséget kötöttek, és megteremtették a szabadságharc irányításának kereteit. Figyeld meg, melyik szerv mit csinált.",
+      "kerdes": "Miért okozott a pénzhiány akkora gondot, és miért szavazott meg az ónodi gyűlés (1707) a nemességre is kiterjedő adót?",
+      "forras": "OH-TOR10TB, 104. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Kuruc országos gyűlés", "leiras": "a kuruc rendek rendi szövetsége (konföderációja)"}]},
+        {"elemek": [
+          {"nev": "Vezérlő fejedelem", "leiras": "II. Rákóczi Ferenc", "kiemel": true},
+          {"nev": "Szenátus", "leiras": "a fejedelem támogatására és ellenőrzésére"}
+        ]},
+        {"elemek": [
+          {"nev": "Kancellária", "leiras": "az ügyintézés központja"},
+          {"nev": "Gazdasági Tanács", "leiras": "fő feladata a hadsereg ellátása"}
+        ]}
+      ],
+      "kotok": [
+        {"felirat": "választja", "irany": "le"},
+        {"felirat": "irányítja", "irany": "le"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Az újranépesülés három útja a 18. században",
+      "lepes": 2,
+      "magyarazat": "A török kor után három módon telt meg újra az ország: belső vándorlással, öntevékeny betelepüléssel és szervezett betelepítéssel. Együtt ezek tették Magyarországot soknemzetiségűvé.",
+      "kerdes": "Miért csökkent a magyarság aránya, ha a magyarok is részt vettek az Alföld benépesítésében?",
+      "forras": "OH-TOR10TB, 108–110. o. (PDF-oldal)",
+      "oszlopok": ["Belső vándorlás", "Betelepülés (öntevékeny)", "Betelepítés (szervezett)"],
+      "sorok": [
+        {"szempont": "Kik?", "ertekek": ["a peremvidékek magyar, szlovák, ruszin és román lakói", "szomszédos népek: románok, szerbek, ruszinok", "a birodalmon kívüli katolikus németek (svábok)"]},
+        {"szempont": "Honnan hová?", "ertekek": ["a hegyvidékekről az ország belső, elnéptelenedett részeire", "a románok Havasalföldről és Moldvából Erdélybe és a Bánátba", "elszórtan, pl. a Pilisbe, Tolnába, Temesvár környékére"]},
+        {"szempont": "Ki ösztönözte?", "ertekek": ["a munkaerőhiánnyal küzdő földbirtokosok", "földesurak, illetve saját elhatározás", "az udvar és a nagybirtokosok"]},
+        {"szempont": "Miért?", "ertekek": ["a peremvidéken sűrűbb volt a népesség", "szabad termőföld; otthon rossz életfeltételek", "több adófizető, a katolikus hit terjesztése, munkáskéz"]}
+      ]
+    }
+  ]
+}

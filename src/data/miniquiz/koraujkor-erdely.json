@@ -1,0 +1,153 @@
+{
+ "lecke": "koraujkor-erdely",
+ "kerdesek": [
+  {
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik város volt az Erdélyi Fejedelemség fővárosa?",
+   "opciok": [
+    "Gyulafehérvár",
+    "Kolozsvár",
+    "Pozsony",
+    "Debrecen"
+   ],
+   "helyes": 0,
+   "magyarazat": "Gyulafehérvár. Pozsony a királyi Magyarország központja volt.",
+   "id": "q1"
+  },
+  {
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "Az Erdélyi Fejedelemség a szultán fennhatósága alatt állt, de belügyeiben önálló volt.",
+   "helyes": true,
+   "magyarazat": "Igaz. Adót fizetett, külpolitikáját a Porta korlátozta, belügyeit viszont a rendek és a fejedelem intézték.",
+   "id": "q2"
+  },
+  {
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a népcsoportokat a jellemzőikkel!",
+   "parok": [
+    [
+     "székelyek",
+     "közigazgatási egységeik a székek"
+    ],
+    [
+     "szászok",
+     "Szászföld, német ajkú, evangélikus polgárok"
+    ],
+    [
+     "magyar nemesség",
+     "vármegyékben szerveződő földbirtokosok"
+    ],
+    [
+     "románok",
+     "ortodox, rendi jogok nélküli jobbágyok és pásztorok"
+    ]
+   ],
+   "magyarazat": "A székelyek székekben, a szászok Szászföldön, a nemesek vármegyékben szerveződtek; a románok nem alkottak rendi nemzetet.",
+   "id": "q3"
+  },
+  {
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az erdélyi törvényesen egyenjogú vallásokat ___ vallásoknak nevezték.",
+   "opciok": [
+    "bevett",
+    "megtűrt",
+    "állami",
+    "hivatalos"
+   ],
+   "helyes": 0,
+   "magyarazat": "Bevett vallás volt a katolikus, az evangélikus, a református és az unitárius. A megtűrt vallás (ortodox) nem volt egyenjogú.",
+   "id": "q4"
+  },
+  {
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Buda eleste, a keleti országrész János Zsigmondé",
+     "ev": "1541"
+    },
+    {
+     "t": "Tordai országgyűlés: vallási türelem",
+     "ev": "1568"
+    },
+    {
+     "t": "Speyeri szerződés",
+     "ev": "1570"
+    },
+    {
+     "t": "Bécsi béke (Bocskai)",
+     "ev": "1606"
+    },
+    {
+     "t": "Diploma Leopoldinum",
+     "ev": "1691"
+    }
+   ],
+   "magyarazat": "1541 → 1568 → 1570 → 1606 → 1691.",
+   "id": "q5"
+  },
+  {
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Melyik volt Erdély három rendi nemzete?",
+   "opciok": [
+    "magyar nemesség, székelyek, szászok",
+    "magyarok, szászok, románok",
+    "magyar nemesség, szászok, románok",
+    "székelyek, szászok, ruszinok"
+   ],
+   "helyes": 0,
+   "magyarazat": "A három rendi nemzet: a magyar nemesség, a székelyek és a szászok. A románok nem alkottak rendi nemzetet.",
+   "id": "q6"
+  },
+  {
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Mit kapott Bethlen Gábor az 1621-es nikolsburgi békében?",
+   "opciok": [
+    "hét vármegyét a Felső-Tisza vidékén",
+    "Budát és környékét",
+    "a magyar királyi koronát",
+    "Pozsony városát"
+   ],
+   "helyes": 0,
+   "magyarazat": "Lemondott a királyi címről, de hét vármegyét kapott. A királyi címet 1620-tól viselte, a békében le kellett mondania róla.",
+   "id": "q7"
+  },
+  {
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "Az ortodox vallás a négy bevett vallás egyike volt Erdélyben.",
+   "helyes": false,
+   "magyarazat": "Hamis. A bevett vallások a katolikus, evangélikus, református és unitárius voltak; az ortodox hit csak megtűrt maradt.",
+   "id": "q8"
+  },
+  {
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az Erdélyi Fejedelemség teljesen független állam volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. Belügyeiben önálló volt, de a szultán fennhatósága alatt állt, adót fizetett.",
+   "id": "q9"
+  },
+  {
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mit jelentett az 1691-es Diploma Leopoldinum Erdély számára?",
+   "opciok": [
+    "Habsburg fennhatóság alá került, belső autonómiával",
+    "függetlenné vált",
+    "megerősítette a török fennhatóságot",
+    "Magyarországhoz csatolták"
+   ],
+   "helyes": 0,
+   "magyarazat": "I. Lipót oklevele a Habsburg Birodalomhoz kötötte Erdélyt, de a belső önkormányzatot és a négy bevett vallás jogait megtartotta.",
+   "id": "q10"
+  }
+ ]
+}

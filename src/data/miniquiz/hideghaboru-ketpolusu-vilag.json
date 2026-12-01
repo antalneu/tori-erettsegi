@@ -1,0 +1,159 @@
+{
+ "lecke": "hideghaboru-ketpolusu-vilag",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Miért nevezzük „hidegháborúnak” az USA és a Szovjetunió szembenállását?",
+   "opciok": [
+    "Mert Szibériában, hideg éghajlaton zajlott",
+    "Mert a két szuperhatalom közvetlenül nem harcolt egymással",
+    "Mert csak télen voltak harcok",
+    "Mert csak diplomáciai tárgyalások folytak"
+   ],
+   "helyes": 1,
+   "magyarazat": "A szuperhatalmak az atomfegyverek miatt kerülték a közvetlen összecsapást; fegyverkezéssel, propagandával és helyi háborúkkal harcoltak."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Truman-doktrína",
+     "ev": "1947"
+    },
+    {
+     "t": "Az NSZK és az NDK megalakulása",
+     "ev": "1949"
+    },
+    {
+     "t": "A Varsói Szerződés létrejötte",
+     "ev": "1955"
+    },
+    {
+     "t": "A berlini fal építésének kezdete",
+     "ev": "1961"
+    },
+    {
+     "t": "Kubai rakétaválság",
+     "ev": "1962"
+    }
+   ],
+   "magyarazat": "Sorrend: 1947 Truman-doktrína, 1949 két német állam, 1955 Varsói Szerződés, 1961 a berlini fal, 1962 a kubai válság."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a szervezetet a jellemzőjével!",
+   "parok": [
+    [
+     "NATO",
+     "1949-ben alakult nyugati katonai szövetség"
+    ],
+    [
+     "Varsói Szerződés",
+     "1955-ben alakult keleti katonai szövetség"
+    ],
+    [
+     "KGST",
+     "a szovjet tömb gazdasági szervezete"
+    ],
+    [
+     "Marshall-terv",
+     "amerikai gazdasági segély Európának"
+    ]
+   ],
+   "magyarazat": "A NATO és a Varsói Szerződés katonai, a KGST gazdasági szervezet; a Marshall-tervet az USA hirdette meg. A KGST-t ne keverd katonai szövetséggel."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az ENSZ Biztonsági Tanácsának öt állandó tagja ___ rendelkezik, így megakadályozhatnak egy döntést.",
+   "opciok": [
+    "vétójoggal",
+    "kettős szavazattal",
+    "mandátumhosszabbítással",
+    "mentelmi joggal"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az öt állandó tag vétójoga azt jelenti, hogy bármelyikük megakadályozhatja a határozatot. Ezért bénult meg gyakran a testület a hidegháborúban."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Melyik országot kell választanod, ha a leírás: „kommunista állam, de Sztálin 1948-ban szakított vele, és nem tartozott a szovjet tömbhöz”?",
+   "opciok": [
+    "Lengyelország",
+    "Jugoszlávia",
+    "Ausztria",
+    "NDK"
+   ],
+   "helyes": 1,
+   "magyarazat": "Tito Jugoszláviája kommunista maradt, de kikerült a szovjet irányításból. Ausztria semleges volt, nem kommunista."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A kubai rakétaválságot úgy oldották meg, hogy a szovjetek kivitték a rakétáikat, az USA pedig vállalta, hogy nem támadja meg Kubát.",
+   "helyes": true,
+   "magyarazat": "Igaz. Az USA titokban a törökországi rakétáit is kivonta, így kompromisszum született."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Mi volt a berlini blokád (1948–1949) lényege?",
+   "opciok": [
+    "A szovjetek lezárták Nyugat-Berlin szárazföldi útvonalait, a nyugatiak légihíddal látták el a várost",
+    "A nyugatiak lezárták Kelet-Berlint",
+    "Megépítették a berlini falat",
+    "A két német állam háborút vívott"
+   ],
+   "helyes": 0,
+   "magyarazat": "A blokád a nyugati övezetek pénzreformjára adott szovjet válasz volt. A fal csak 1961-ben épült, ez a tipikus keveredés."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "India 1947-es függetlenné válásakor három állam jött létre: India, Pakisztán és Ceylon.",
+   "helyes": false,
+   "magyarazat": "Hamis. A felosztásból India és Pakisztán jött létre; Ceylon (Srí Lanka) nem része ennek."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mikor jött létre az ENSZ?",
+   "opciok": [
+    "1945. október 24-én, az alapokmány hatályba lépésekor",
+    "1947-ben a Truman-doktrínával",
+    "1949-ben a NATO-val egy időben",
+    "1955-ben, a Varsói Szerződéssel egy időben"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az alapokmányt június 26-án írták alá San Franciscóban, de a szervezet október 24-én kezdte meg működését. A székhelye New York."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "A hidegháborúban a Szovjetunió első embert az űrbe küldő űrhajósa ___ volt (1961).",
+   "opciok": [
+    "Gagarin",
+    "Hruscsov",
+    "Tito",
+    "Adenauer"
+   ],
+   "helyes": 0,
+   "magyarazat": "Jurij Gagarin 1961. április 12-én keringett a Föld körül. A többiek politikusok."
+  }
+ ]
+}

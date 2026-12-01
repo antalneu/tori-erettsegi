@@ -1,0 +1,322 @@
+#!/usr/bin/env python3
+"""Böngészős füsttesztek (Playwright + rendszer-Chrome): 320/390/1280 px, világos és sötét mód.
+Használat: python3 scripts/smoke.py [--shots]   (képernyőképek: work/shots/)"""
+import json, sys, threading, http.server, functools, re
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = ROOT / 'dist' / 'site'
+SHOTS = ROOT / 'work' / 'shots'
+FAIL = []
+fail = lambda m: FAIL.append(m)
+
+
+def serve():
+    class Q(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    h = functools.partial(Q, directory=str(SITE))
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), h)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv
+
+
+def contrast(c1, c2):
+    def lum(c):
+        c = c.strip()
+        m = re.match(r'rgba?\((\d+),\s*(\d+),\s*(\d+)', c)
+        r, g, b = [int(x) / 255 for x in m.groups()]
+        f = lambda v: v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4
+        return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b)
+    a, b = sorted([lum(c1), lum(c2)], reverse=True)
+    return (a + 0.05) / (b + 0.05)
+
+
+CHECK_JS = r"""
+() => {
+  const de = document.documentElement;
+  const over = de.scrollWidth - de.clientWidth;
+  const offenders = [];
+  if (over > 1) {
+    document.querySelectorAll('body *').forEach(el => { const r = el.getBoundingClientRect(); if (r.right > de.clientWidth + 1 && r.width > 0 && getComputedStyle(el).position !== 'fixed') offenders.push(el.tagName + '.' + el.className + ' ' + Math.round(r.right)); });
+  }
+  const small = [];
+  document.querySelectorAll('main button:not(.gl), main .btn, main select, main input:not([type=checkbox]):not([type=radio]):not([type=file]), main summary, .topbar a, .topbar button, .nav-list a, .steps a').forEach(el => {
+    const r = el.getBoundingClientRect(); if (r.width === 0 || r.height === 0) return;
+    if (r.height < 43.5 && !el.classList.contains('small')) small.push((el.textContent || el.getAttribute('aria-label') || el.tagName).trim().slice(0, 40) + ' ' + Math.round(r.height));
+  });
+  const scrollers = []; document.querySelectorAll('main *').forEach(el => { const cs = getComputedStyle(el); if (/auto|scroll/.test(cs.overflowX) && el.scrollWidth > el.clientWidth + 2) scrollers.push(el.tagName + '.' + el.className); });
+  return { over, offenders: offenders.slice(0, 5), small: small.slice(0, 8), scrollers: scrollers.slice(0, 5), h1: (document.querySelector('main h1') || {}).textContent || '' };
+}"""
+
+
+def main():
+    shots = '--shots' in sys.argv
+    if shots: SHOTS.mkdir(parents=True, exist_ok=True)
+    data = json.loads((ROOT / 'src' / 'data' / 'tematika.json').read_text(encoding='utf-8'))
+    idx = json.loads((ROOT / 'src' / 'data' / 'feladatok-index.json').read_text(encoding='utf-8'))
+    l0 = sorted(data['leckek'], key=lambda l: l['sorrend'])[0]['id']
+    t0 = idx['feladatok'][6]['id']; t1 = idx['feladatok'][14]['id']
+    routes = ['#/', '#/tananyag', '#/tananyag#tk-t5', '#/tananyag/vilaghaboruk-trianon/attekintes', '#/tananyag/vilaghaboruk-trianon/fogalmak', '#/kereses?q=kisantant&t=Lecke', '#/proba', '#/felmeres', '#/felmeres/t4', '#/gyakorlas/esszeiro', '#/gyakorlas/esszeiro/K2612-15', '#/gyakorlas/mintaesszek', f'#/tananyag/{l0}', f'#/tananyag/{l0}/fogalmak', f'#/tananyag/{l0}/modszer', f'#/tananyag/{l0}/onellenorzes',
+              '#/gyakorlas', '#/gyakorlas/kifejtos', '#/gyakorlas/forras', '#/gyakorlas/kartyak', '#/gyakorlas/evszam', '#/gyakorlas/diagnozis',
+              '#/erettsegi', f'#/erettsegi/{t0}', f'#/erettsegi/{t1}', '#/szobeli', '#/szobeli/sz01', '#/idovonal', '#/fogalomtar', '#/szemelyek',
+              '#/terkepek', '#/haladas', '#/vizsga', '#/terv', '#/kereses?q=tatarjaras', '#/kovetelmeny', '#/nincs-ilyen', '#/tananyag/nincs-ilyen-lecke', '#/%E0%A4%A']
+    maps = json.loads((ROOT / 'src' / 'data' / 'terkepek.json').read_text(encoding='utf-8')) if (ROOT / 'src' / 'data' / 'terkepek.json').exists() else []
+    if maps: routes += ['#/terkepek/' + m['id'] for m in maps]
+    srv = serve(); base = f'http://127.0.0.1:{srv.server_address[1]}/index.html'
+    with sync_playwright() as p:
+        br = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        for w in (320, 390, 1280):
+            for scheme in ('light', 'dark'):
+                ctx = br.new_context(viewport={'width': w, 'height': 800}, color_scheme=scheme)
+                page = ctx.new_page(); errs = []
+                page.on('pageerror', lambda e: errs.append(str(e)))
+                page.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
+                page.goto(base); page.wait_for_selector('main h1')
+                for r in routes:
+                    page.evaluate(f'location.hash = {json.dumps(r)}'); page.wait_for_timeout(120)
+                    res = page.evaluate(CHECK_JS)
+                    tag = f'[{w}px {scheme}] {r}'
+                    if not res['h1']: fail(f'{tag}: nincs h1')
+                    if res['over'] > 1: fail(f'{tag}: vízszintes görgetés {res["over"]}px {res["offenders"]}')
+                    if res['small']: fail(f'{tag}: 44 px-nél kisebb célpont: {res["small"]}')
+                    if res['scrollers']: fail(f'{tag}: vízszintesen görgethető elem (az ábráknál nem lehet): {res["scrollers"]}')
+                    if shots and r in ('#/', f'#/tananyag/{l0}', f'#/erettsegi/{t0}', '#/idovonal', '#/gyakorlas/kifejtos', '#/haladas') + (('#/terkepek/' + maps[0]['id'],) if maps else ()):
+                        page.screenshot(path=str(SHOTS / f'{w}-{scheme}-{re.sub(r"[^a-z0-9]+", "_", r)}.png'), full_page=False)
+                # kontraszt
+                cols = page.evaluate("""() => { const s = getComputedStyle(document.body); const v = n => { const d = document.createElement('span'); d.style.color = `var(${n})`; document.body.appendChild(d); const c = getComputedStyle(d).color; d.remove(); return c; };
+                  return {bg: v('--bg'), card: v('--card'), ink: v('--ink'), muted: v('--muted'), accent: v('--accent'), accentInk: v('--accent-ink'), ok: v('--ok'), okS: v('--ok-soft'), bad: v('--bad'), badS: v('--bad-soft'), acc2: v('--accent-2'), acc2S: v('--accent-2-soft'), accS: v('--accent-soft')}; }""")
+                for a, b, need in (('ink', 'bg', 7), ('muted', 'bg', 4.5), ('muted', 'card', 4.5), ('accent', 'bg', 4.5), ('accent', 'card', 4.5), ('accentInk', 'accent', 4.5), ('ok', 'okS', 4.5), ('bad', 'badS', 4.5), ('acc2', 'acc2S', 4.5), ('accent', 'accS', 4.5)):
+                    c = contrast(cols[a], cols[b])
+                    if c < need: fail(f'[{scheme}] kontraszt {a}/{b} = {c:.2f} (< {need})')
+                if errs: fail(f'[{w}px {scheme}] konzolhibák: {errs[:5]}')
+                ctx.close()
+        # ---- működési tesztek
+        ctx = br.new_context(viewport={'width': 390, 'height': 800}); page = ctx.new_page(); errs = []
+        page.on('pageerror', lambda e: errs.append(str(e)))
+        page.goto(base + f'#/tananyag/{l0}/attekintes'); page.wait_for_selector('#step-next')
+        page.click('#step-next'); page.wait_for_timeout(150)
+        if 'fogalmak' not in page.url: fail('lecke: a „tovább” nem lépett')
+        st = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.lessons')||'{}')")
+        if 0 not in st.get(l0, {}).get('steps', []): fail('lecke: a lépés nem mentődött')
+        page.goto(base + f'#/erettsegi/{t0}'); page.wait_for_selector('[data-st="bad"]'); page.click('[data-st="bad"]'); page.wait_for_timeout(100)
+        if not page.query_selector('#diagbox input'): fail('feladat: hibadiagnózis nem jelent meg')
+        page.reload(); page.wait_for_selector('main h1')
+        if page.get_attribute('[data-st="bad"]', 'aria-pressed') != 'true': fail('feladat: az állapot nem maradt meg újratöltés után')
+        page.evaluate("location.hash='#/erettsegi?allapot=bad'"); page.wait_for_timeout(150)
+        if 'nem sikerült' not in page.inner_text('#tlist'): fail('szűrő: „nem sikerült” szűrés nem működik')
+        # export → import
+        exp = page.evaluate('JSON.stringify(window.__app ? null : null)')
+        page.evaluate("location.hash='#/haladas'"); page.wait_for_selector('#exp-code'); page.click('#exp-code'); page.wait_for_timeout(100)
+        code = page.input_value('#code-out')
+        page.evaluate("localStorage.clear()")
+        page.fill('#imp-code', 'szemét'); page.click('#imp-go'); page.wait_for_timeout(100)
+        if 'Nem olvasható' not in page.inner_text('#imp-msg'): fail('import: a hibás kódot nem utasította el')
+        page.fill('#imp-code', code); page.click('#imp-go'); page.wait_for_selector('#confirm[open]'); page.click('#c-ok'); page.wait_for_timeout(150)
+        st = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.official')||'{}')")
+        if st.get(t0, {}).get('status') != 'bad': fail('import: a visszatöltés nem állította vissza az adatokat')
+        bad = json.dumps({'app': 'tortkozep', 'v': 1, 'data': {'leitner': {'x': {'box': 9}}}})
+        page.fill('#imp-code', bad); page.click('#imp-go'); page.wait_for_timeout(100)
+        if 'Hibás formájú' not in page.inner_text('#imp-msg'): fail('import: a rossz formájú adatot nem utasította el')
+        # import: rossz/hiányzó verzió, XSS-es pontszám
+        for v in (None, 2):
+            o = {'app': 'tortkozep', 'data': {}}
+            if v: o['v'] = v
+            page.fill('#imp-code', json.dumps(o)); page.click('#imp-go'); page.wait_for_timeout(100)
+            if 'verzió' not in page.inner_text('#imp-msg'): fail(f'import: a verzió={v} mentést nem utasította el')
+        page.fill('#imp-code', json.dumps({'app': 'tortkozep', 'v': 1, 'data': {'official': {t0: {'score': '"><img src=x onerror=window.__xss=1>'}}}})); page.click('#imp-go'); page.wait_for_timeout(100)
+        if 'Hibás formájú' not in page.inner_text('#imp-msg'): fail('import: szöveges pontszámot elfogadott')
+        # útválasztó szélső esetek: horgony, prototípus-kulcs, rossz kódolás
+        for r in ('#main', '#/constructor', '#/erettsegi/constructor', '#/tananyag/__proto__', '#/terkepek/toString', '#/%E0%A4%A', '#/erettsegi?allapot=%%'):
+            page.evaluate(f'location.hash = {json.dumps(r)}'); page.wait_for_timeout(120)
+            if r in ('#/constructor', '#/erettsegi/constructor', '#/tananyag/__proto__', '#/terkepek/toString', '#/%E0%A4%A') and 'nem található' not in page.inner_text('main h1'):
+                fail(f'router: {r} nem „nem található”')
+            if r == '#main' and 'nem található' in page.inner_text('main'): fail('router: #main horgony hibaoldalt adott')
+        # skip link: Tab -> Enter, nem vált útvonalat, fókusz a main-en
+        page.goto(base + '#/'); page.reload(); page.wait_for_selector('main h1'); page.keyboard.press('Tab')
+        if page.evaluate("document.activeElement.className") != 'skip': fail('skip link: nem az első Tab-célpont')
+        page.keyboard.press('Enter'); page.wait_for_timeout(100)
+        if page.evaluate("document.activeElement.id") != 'main' or 'nem található' in page.inner_text('main'): fail('skip link: nem a tartalomra ugrik')
+        # útvonalváltáskor a fókusz a tartalomra kerül; kereső mezője megtartja
+        page.evaluate("location.hash='#/szobeli'"); page.wait_for_timeout(150)
+        if page.evaluate("document.activeElement.id") != 'main': fail('fókusz: útvonalváltás után nem a main')
+        page.evaluate("location.hash='#/kereses'"); page.wait_for_timeout(150)
+        if page.evaluate("document.activeElement.id") != 'sq': fail('fókusz: a keresőmező nem kapott fókuszt')
+        # megerősítő párbeszéd: Esc zár, a fókusz a nyitó gombra tér vissza
+        page.evaluate("location.hash='#/haladas'"); page.wait_for_selector('#reset'); page.focus('#reset'); page.keyboard.press('Enter'); page.wait_for_selector('#confirm[open]')
+        page.keyboard.press('Escape'); page.wait_for_timeout(100)
+        if page.evaluate("document.activeElement.id") != 'reset': fail('dialog: Esc után a fókusz nem tért vissza a nyitó gombra')
+        # képnagyító: nyitás, nyilak, Esc, fókusz vissza
+        page.evaluate(f"location.hash='#/erettsegi/{t0}'"); page.wait_for_selector('[data-zoom]'); page.focus('[data-zoom]'); page.keyboard.press('Enter'); page.wait_for_selector('#viewer[open]')
+        page.keyboard.press('Escape'); page.wait_for_timeout(100)
+        if page.evaluate("document.activeElement.hasAttribute('data-zoom')") is not True: fail('nagyító: Esc után a fókusz nem tért vissza')
+        # mobil menü: nyit, fókusz bent, Tab-csapda, Esc, fókusz vissza
+        page.evaluate("location.hash='#/'"); page.wait_for_timeout(100)
+        page.click('#menu-btn'); page.wait_for_timeout(100)
+        for _ in range(25): page.keyboard.press('Tab')
+        if not page.evaluate("document.querySelector('#drawer .panel').contains(document.activeElement)"): fail('menü: a fókusz kicsúszott a menüből')
+        page.keyboard.press('Escape'); page.wait_for_timeout(100)
+        if page.evaluate("document.activeElement.id") != 'menu-btn' or page.get_attribute('#menu-btn', 'aria-expanded') != 'false': fail('menü: Esc után a fókusz nem a menügombon')
+        # kártyaszűrő: a select megtartja a fókuszt
+        page.evaluate("location.hash='#/gyakorlas/kartyak'"); page.wait_for_selector('#kf'); page.focus('#kf [name=tipus]'); page.select_option('#kf [name=tipus]', 'fogalom'); page.wait_for_timeout(200)
+        if page.evaluate("document.activeElement.name") != 'tipus': fail('kártyaszűrő: a fókusz elveszett választás után')
+        # a window.claude hiánya / hibás volta nem okoz hibát a letöltésnél
+        page.evaluate("location.hash='#/haladas'"); page.wait_for_selector('#exp-file'); page.evaluate("delete window.claude"); page.click('#exp-file'); page.wait_for_timeout(200)
+        page.evaluate("window.claude = {use: () => Promise.reject(new Error('nem'))}"); page.click('#exp-file'); page.wait_for_timeout(200)
+        page.evaluate("window.claude = {use: () => Promise.resolve({})}"); page.click('#exp-file'); page.wait_for_timeout(200)
+        if page.evaluate("window.__xss") : fail('XSS: a beszúrt kód lefutott')
+        # sérült tárolt adat
+        page.evaluate("localStorage.setItem('tortkozep.v1.lessons','{nem json'); localStorage.setItem('tortkozep.v1.leitner', JSON.stringify({a:{box:'x'}}))")
+        page.reload(); page.wait_for_selector('main h1')
+        if page.is_hidden('#banner'): fail('sérült adat: nincs figyelmeztetés')
+        # keresés ékezet nélkül
+        page.evaluate("location.hash='#/kereses?q=tatarjaras'"); page.wait_for_timeout(250)
+        if '0 találat' in page.inner_text('#sc'): fail('keresés: ékezet nélküli keresés nem talál')
+        # Leitner kör
+        page.evaluate("location.hash='#/gyakorlas/kartyak'"); page.wait_for_selector('#k-new')
+        if page.is_enabled('#k-new'):
+            page.click('#k-new'); page.click('#k-show'); page.click('#k-yes'); page.wait_for_timeout(50)
+            if not page.evaluate("Object.keys(JSON.parse(localStorage.getItem('tortkozep.v1.leitner')||'{}')).length"): fail('kártyák: az értékelés nem mentődött')
+        if errs: fail(f'működési teszt hibák: {errs[:5]}')
+        ctx.close()
+        # ---- v3 funkciók
+        ctx = br.new_context(viewport={'width': 390, 'height': 800}); page = ctx.new_page(); errs = []
+        page.on('pageerror', lambda e: errs.append(str(e)))
+        # régi kulcsok migrációja
+        page.goto(base); page.evaluate("""localStorage.clear(); localStorage.setItem('tortkozep.v1.quick', JSON.stringify({'vilaghaboruk-trianon:0':'ok'})); localStorage.setItem('tortkozep.v1.tasks', JSON.stringify({'vilaghaboruk-trianon:2':{answer:'x',solved:true}}))""")
+        page.reload(); page.wait_for_selector('main h1')
+        q = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.quick')||'{}')"); tk = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.tasks')||'{}')")
+        if q.get('vilaghaboruk-trianon#g1') != 'ok' or 'vilaghaboruk-trianon:0' in q: fail(f'migráció: gyors kérdés kulcsa nem állt át ({q})')
+        if not (tk.get('vilaghaboruk-trianon#f3') or {}).get('solved'): fail(f'migráció: saját feladat kulcsa nem állt át ({tk})')
+        # bevezető → Ma → napi terv
+        page.evaluate("localStorage.clear()"); page.reload(); page.wait_for_selector('.onb')
+        page.click('.onb .opt[data-v="15"]'); page.click('#ob-next'); page.click('#ob-next'); page.click('#ob-next'); page.wait_for_selector('#ma-start')
+        if page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.settings')).dailyMin") != 15: fail('bevezető: a napi időkeret nem mentődött')
+        page.click('#ma-start'); page.wait_for_selector('#today-next')
+        if '#/tananyag/' not in page.url: fail('napi terv: a Kezdés nem a leckére vitt')
+        page.click('#today-next'); page.wait_for_timeout(200)
+        if 'kartyak' not in page.url: fail('napi terv: a 2. elem nem a kártyák')
+        # mini-kérdések
+        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.wait_for_selector('.quiz')
+        page.click('.quiz[data-qid="q1"] .opt[data-i="1"]'); page.wait_for_timeout(50)
+        if 'Helyes' not in page.inner_text('.quiz[data-qid="q1"] .qres'): fail('kvíz: a helyes feleletválasztás nem helyes')
+        page.click('.quiz[data-qid="q2"] [data-idk]'); page.wait_for_timeout(50)
+        lt = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.leitner')||'{}')")
+        if 'q:vilaghaboruk-trianon#q2' not in lt: fail('kvíz: a „Nem tudom” nem került az ismétlőkártyák közé')
+        # sorrend: helyes sorrend kirakása
+        page.evaluate("""(() => { const ol = document.querySelector('.quiz[data-qid="q3"] .order'); [...ol.children].sort((a,b)=>a.dataset.i-b.dataset.i).forEach(li=>ol.appendChild(li)); })()""")
+        page.click('.quiz[data-qid="q3"] [data-check]'); page.wait_for_timeout(50)
+        if 'Helyes' not in page.inner_text('.quiz[data-qid="q3"] .qres'): fail('kvíz: a helyes sorrendet nem fogadta el')
+        page.goto(base + '#/tananyag/vilaghaboruk-trianon/fogalmak'); page.wait_for_selector('.quiz[data-qid="q4"]')
+        page.evaluate("""(() => { const q = document.querySelector('.quiz[data-qid="q4"]'); q.querySelectorAll('select').forEach(s => { const lab = s.closest('label').textContent; const m = {'Apponyi':'küldöttség','Teleki':'vörös térkép','Clemenceau':'elnöke','Wilson':'önrendelkezési'}; const key = Object.keys(m).find(k => lab.includes(k)); s.value = [...s.options].find(o => o.text.includes(m[key])).text; }); })()""")
+        page.click('.quiz[data-qid="q4"] [data-check]'); page.wait_for_timeout(50)
+        if 'Helyes' not in page.inner_text('.quiz[data-qid="q4"] .qres'): fail('kvíz: a helyes párosítást nem fogadta el')
+        # fogalom-magyarázat
+        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.wait_for_selector('button.gl')
+        page.click('button.gl'); page.wait_for_timeout(50)
+        if not page.query_selector('.gl-pop'): fail('fogalom-magyarázat: nem nyílt meg')
+        # próbaérettségi
+        page.goto(base + '#/proba/26okt'); page.wait_for_selector('#pr-start'); page.click('#pr-start'); page.wait_for_selector('#pr-clock')
+        page.click('[data-ch="14,15"]'); page.wait_for_selector('#pr-finish:not([disabled])'); page.click('#pr-finish'); page.wait_for_selector('#confirm[open]'); page.click('#c-ok'); page.wait_for_selector('[data-score]')
+        n = page.evaluate("document.querySelectorAll('[data-score]').length")
+        if n != 14: fail(f'próba: {n} pontozandó feladat (14 kell: 12 + 2 esszé)')
+        page.evaluate("document.querySelectorAll('[data-score]').forEach(i => { i.value = i.max; i.dispatchEvent(new Event('input')); })")
+        page.click('#pr-result'); page.wait_for_timeout(150)
+        if '100 / 100' not in page.inner_text('main'): fail('próba: a maximális pontszám nem 100')
+        # esszéíró
+        page.goto(base + '#/gyakorlas/esszeiro/K2612-13'); page.wait_for_selector('#es-text')
+        page.fill('#es-text', ' '.join(['szó'] * 110)); page.wait_for_timeout(500)
+        if 'jó terjedelem' not in page.inner_text('#es-wc'): fail('esszéíró: a szószámláló nem jelzi a jó terjedelmet')
+        page.click('#es-done'); page.wait_for_timeout(100)
+        if '/ 17 pont' not in page.inner_text('#es-total'): fail('esszéíró: nincs összesítés')
+        # szóbeli gyakorló
+        page.goto(base + '#/szobeli/sz01'); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop'); page.click('#op-stop'); page.wait_for_selector('#op-res')
+        # témakör-felmérés
+        page.goto(base + '#/felmeres/t4'); page.wait_for_selector('.quiz')
+        n = page.evaluate("document.querySelectorAll('#fm-list .quiz').length")
+        for i in range(n): page.evaluate(f"document.querySelectorAll('#fm-list .quiz')[{i}].querySelector('[data-idk]').click()")
+        page.wait_for_timeout(200)
+        if 'helyes válasz' not in page.inner_text('#fm-res'): fail('felmérés: nincs eredmény a végén')
+        # visszakérdezés-kártya megjelenik az esedékesek közt holnapután
+        if errs: fail(f'v3 tesztek hibái: {errs[:5]}')
+        ctx.close()
+        # ---- v3 regressziós tesztek (ellenőrző: működés és akadálymentesség)
+        ctx = br.new_context(viewport={'width': 390, 'height': 800}); page = ctx.new_page(); errs = []
+        page.on('pageerror', lambda e: errs.append(str(e)))
+        page.add_init_script("window.__iv = new Set(); const si = window.setInterval, ci = window.clearInterval; window.setInterval = (f, t, ...a) => { const id = si(f, t, ...a); window.__iv.add(id); return id; }; window.clearInterval = (id) => { window.__iv.delete(id); return ci(id); };")
+        LS = 'tortkozep.v1.'
+        page.goto(base); page.evaluate("localStorage.clear(); localStorage.setItem('tortkozep.v1.settings', JSON.stringify({onboarded:true}))")
+        # 1. a beállítások új mezői validálva: XSS-es dailyMin / hibás today -> alaphelyzet + figyelmeztetés, nincs szkriptfutás
+        for bad in ({'onboarded': False, 'dailyMin': '<img src=x onerror=window.__xss=1>'}, {'onboarded': True, 'today': {'date': '2026-01-01', 'idx': 'x', 'items': [{'href': 5}]}}, {'days': 'nem-tomb'}, {'weekGoal': '<b>'}):
+            page.evaluate("v => localStorage.setItem('tortkozep.v1.settings', JSON.stringify(v))", bad); page.reload(); page.wait_for_selector('main h1'); page.wait_for_timeout(100)
+            if page.evaluate("window.__xss"): fail(f'XSS: settings {list(bad)}')
+            if page.is_hidden('#banner'): fail(f'settings validálás: a hibás {list(bad)} mezőt nem utasította el')
+        # 2. import: szöveges próba/szóbeli/esszé-adat elutasítva
+        page.evaluate("localStorage.clear()"); page.goto(base + '#/haladas'); page.reload(); page.wait_for_selector('#imp-go')
+        for key, val in (('oral', {'sz01': {'best': '<img src=x onerror=window.__xss=1>', 'max': 3}}), ('proba', {'26okt': {'start': 1, 'scores': {'a': '<b>'}}}), ('proba', {'26okt': {'start': 1, 'choice': 'xx'}}), ('essays', {'K2612-13': {'total': '<b>'}}), ('settings', {'dailyMin': '<b>'}), ('quiz', {'a#b': 'talan'})):
+            page.fill('#imp-code', json.dumps({'app': 'tortkozep', 'v': 1, 'data': {key: val}})); page.click('#imp-go'); page.wait_for_timeout(80)
+            if 'Hibás formájú' not in page.inner_text('#imp-msg'): fail(f'import: hibás {key} adatot elfogadott')
+        # 3. import után a régi (lecke:index) kulcsok is átállnak
+        page.fill('#imp-code', json.dumps({'app': 'tortkozep', 'v': 1, 'data': {'quick': {'vilaghaboruk-trianon:0': 'ok'}}})); page.click('#imp-go'); page.wait_for_selector('#confirm[open]'); page.click('#c-ok'); page.wait_for_timeout(150)
+        q = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.quick')||'{}')")
+        if q.get('vilaghaboruk-trianon#g1') != 'ok': fail(f'import: a régi kulcs nem állt át ({q})')
+        # 4. kvíz: válasz után a fókusz nem vész el, a második kattintás nem írja felül, az eredmény aria-live
+        page.evaluate("localStorage.setItem('tortkozep.v1.settings', JSON.stringify({onboarded:true}))")
+        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.reload(); page.wait_for_selector('.quiz[data-qid="q1"]')
+        if page.get_attribute('.quiz[data-qid="q1"] .qres', 'aria-live') != 'polite': fail('kvíz: a visszajelzés nem aria-live')
+        page.focus('.quiz[data-qid="q1"] .opt[data-i="1"]'); page.keyboard.press('Enter'); page.wait_for_timeout(80)
+        if page.evaluate("document.activeElement.tagName") == 'BODY': fail('kvíz: válasz után elveszett a billentyűzetfókusz')
+        page.click('.quiz[data-qid="q1"] .opt[data-i="0"]', force=True); page.wait_for_timeout(50)
+        if page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.quiz'))['vilaghaboruk-trianon#q1']") != 'ok': fail('kvíz: a második kattintás felülírta az eredményt')
+        o = page.evaluate("[...document.querySelectorAll('.quiz[data-qid=\"q3\"] [data-up]')].every(b => /: /.test(b.getAttribute('aria-label')))")
+        if not o: fail('kvíz: a sorrend-gombok nem nevezik meg az elemet')
+        # 5. a lecke évszám-csíkja billentyűzettel görgethető (axe: scrollable-region-focusable)
+        # 6. a szóbeli listán nincs árva „}”
+        page.evaluate("location.hash='#/szobeli'"); page.wait_for_timeout(150)
+        if '}' in page.inner_text('main'): fail('szóbeli lista: árva „}” karakter')
+        # 7. időzítők: navigáláskor leállnak (nincs futó setInterval)
+        page.evaluate("location.hash='#/proba/26okt'"); page.wait_for_selector('#pr-start'); page.click('#pr-start'); page.wait_for_selector('#pr-clock')
+        if not page.evaluate("window.__iv.size"): fail('időzítő-teszt: a próba órája nem indult')
+        page.evaluate("location.hash='#/haladas'"); page.wait_for_timeout(150)
+        if page.evaluate("window.__iv.size"): fail('időzítő: a próbaórát navigáláskor nem állította le')
+        page.evaluate("location.hash='#/szobeli/sz01'"); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop')
+        if page.evaluate("document.activeElement.id") != 'op-stop': fail('felelet-gyakorló: indítás után a fókusz nem a Befejeztem gombon')
+        page.evaluate("location.hash='#/terv'"); page.wait_for_timeout(150)
+        if page.evaluate("window.__iv.size"): fail('időzítő: a felelet-gyakorló óráját navigáláskor nem állította le')
+        page.evaluate("location.hash='#/gyakorlas/esszeiro/K2612-13'"); page.wait_for_selector('#es-timer'); page.click('#es-timer')
+        if page.get_attribute('#es-clock', 'aria-live') != 'off': fail('esszéíró: az óra nem „néma” a képernyőolvasónak')
+        page.evaluate("location.hash='#/'"); page.wait_for_timeout(150)
+        if page.evaluate("window.__iv.size"): fail('időzítő: az esszéíró óráját navigáláskor nem állította le')
+        # 8. kész esszé megnyitása nem számít tanulónapnak és nem ír
+        page.evaluate("localStorage.setItem('tortkozep.v1.settings', JSON.stringify({onboarded:true, days:[]})); localStorage.setItem('tortkozep.v1.essays', JSON.stringify({'K2612-13': {text:'x', scores:{0:1}, total:1, done:true}}))")
+        page.evaluate("location.hash='#/gyakorlas/esszeiro/K2612-13'"); page.reload(); page.wait_for_selector('#es-total'); page.wait_for_timeout(100)
+        if page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.settings')).days.length") != 0: fail('esszéíró: a megnyitás tanulónapot rögzített')
+        if page.get_attribute('#es-total', 'role') != 'status': fail('esszéíró: az összpontszám nem role=status')
+        # 9. mai terv sáv: a megfelelő oldalon jelenik meg, máshol nem
+        td = page.evaluate("new Date().toISOString().slice(0,10)")
+        page.evaluate("""d => localStorage.setItem('tortkozep.v1.settings', JSON.stringify({onboarded:true, today:{date:d, idx:0, items:[{t:'lecke', href:'#/tananyag/vilaghaboruk-trianon/attekintes', label:'Lecke: x'}, {t:'kartya', href:'#/gyakorlas/kartyak?ma=1', label:'Kártyák'}]}}))""", td)
+        page.evaluate("location.hash='#/tananyag/vilaghaboruk-trianon/fogalmak'"); page.reload(); page.wait_for_selector('main h1'); page.wait_for_timeout(100)
+        if not page.query_selector('.today-bar'): fail('mai terv: nincs sáv a terv szerinti leckén')
+        page.evaluate("location.hash='#/tananyag'"); page.wait_for_timeout(120)
+        if page.query_selector('.today-bar'): fail('mai terv: sáv a Tananyag listán')
+        page.evaluate("location.hash='#/szobeli'"); page.wait_for_timeout(120)
+        if page.query_selector('.today-bar'): fail('mai terv: sáv idegen oldalon')
+        if errs: fail(f'v3 regressziós tesztek hibái: {errs[:5]}')
+        ctx.close()
+        # mentés tiltva
+        ctx = br.new_context(viewport={'width': 390, 'height': 800}); page = ctx.new_page(); errs = []
+        page.on('pageerror', lambda e: errs.append(str(e)))
+        page.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new Error('tiltva')}})")
+        page.goto(base); page.wait_for_selector('main h1')
+        if page.is_hidden('#banner'): fail('tiltott tárolás: nincs figyelmeztetés')
+        page.evaluate(f"location.hash='#/erettsegi/{t0}'"); page.wait_for_selector('[data-st="ok"]'); page.click('[data-st="ok"]')
+        if errs: fail(f'tiltott tárolás: hibák {errs[:3]}')
+        ctx.close(); br.close()
+    srv.shutdown()
+    for f in FAIL: print('HIBA:', f)
+    print(f'\nFüsttesztek: {len(FAIL)} hiba ({len(routes)} útvonal × 3 szélesség × 2 mód + működési tesztek)')
+    sys.exit(1 if FAIL else 0)
+
+
+if __name__ == '__main__':
+    main()

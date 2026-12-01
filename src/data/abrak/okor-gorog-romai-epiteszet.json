@@ -1,0 +1,98 @@
+{
+  "lecke": "okor-gorog-romai-epiteszet",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Görög vagy római? A két építészet összevetése",
+      "lepes": 1,
+      "magyarazat": "A legfontosabb különbség a szerkezet: a görögök oszlopra fektetett gerendával építettek, a rómaiak a boltozattal nagy belső tereket is le tudtak fedni.",
+      "kerdes": "Miért volt a rómaiaknak nagyobb szükségük tágas belső terekre, mint a görögöknek?",
+      "forras": "OH-TOR09TB, 24., 39–42. o. (PDF-oldal)",
+      "oszlopok": [
+        "Görög építészet",
+        "Római építészet"
+      ],
+      "sorok": [
+        {
+          "szempont": "Szerkezet",
+          "ertekek": [
+            "oszlop és rajta nyugvó gerenda, boltozat nélkül",
+            "boltozat (etruszk minta) – nagy terek lefedése"
+          ]
+        },
+        {
+          "szempont": "Jellegzetes elemek",
+          "ertekek": [
+            "három oszloprend (dór, ión, korinthoszi), fríz, timpanon",
+            "boltozatos vízvezeték, hatalmas fürdők és csarnokok"
+          ]
+        },
+        {
+          "szempont": "Fő épülettípusok",
+          "ertekek": [
+            "templom, színház, stadion, oszlopcsarnok",
+            "amfiteátrum, fürdő, bazilika, vízvezeték"
+          ]
+        },
+        {
+          "szempont": "Kinek, mire épült?",
+          "ertekek": [
+            "a polisz közösségi életének, az agora körül",
+            "a népes városok ellátására és szórakoztatására"
+          ]
+        },
+        {
+          "szempont": "Híres példa",
+          "ertekek": [
+            "Akropolisz (Athén)",
+            "Colosseum (Róma)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Görög színház és római amfiteátrum",
+      "lepes": 2,
+      "magyarazat": "Az amfiteátrum olyan, mint két egymással szembefordított színház. A görög színház nevelő célú, a római amfiteátrum tömegszórakoztató épület volt.",
+      "kerdes": "Mit árul el a két épület a görög és a római polgárok szórakozásáról?",
+      "forras": "OH-TOR09TB, 25., 43. o. (PDF-oldal)",
+      "oszlopok": [
+        "Görög színház",
+        "Római amfiteátrum"
+      ],
+      "sorok": [
+        {
+          "szempont": "Alaprajz",
+          "ertekek": [
+            "félkörös nézőtér hegyoldalba vájva, szemben a színpad",
+            "zárt, körbefutó lelátó – két szembefordított színház"
+          ]
+        },
+        {
+          "szempont": "Mi zajlott benne?",
+          "ertekek": [
+            "drámai versenyek, Dionüszosz tiszteletére",
+            "gladiátorviadalok, állatviadalok"
+          ]
+        },
+        {
+          "szempont": "Célja",
+          "ertekek": [
+            "politikai és nevelő célzatú előadások",
+            "a tömegek szórakoztatása"
+          ]
+        },
+        {
+          "szempont": "Példa",
+          "ertekek": [
+            "az Akropolisz oldalába vágott színház",
+            "Colosseum: közel 50 000 néző"
+          ]
+        }
+      ]
+    }
+  ]
+}

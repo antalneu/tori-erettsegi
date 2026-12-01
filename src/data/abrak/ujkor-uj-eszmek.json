@@ -1,0 +1,88 @@
+{
+  "lecke": "ujkor-uj-eszmek",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "A 19. század három nagy eszméje",
+      "lepes": 2,
+      "magyarazat": "A liberalizmus és a nacionalizmus a század első felében forradalmi eszme volt, és gyakran összefonódott. A konzervativizmus a francia forradalom ellenhatásaként született.",
+      "kerdes": "Miért lehetett valaki egyszerre liberális és nacionalista, de nehezen liberális és a változatlanság híve?",
+      "forras": "OH-TOR10TB, 124–129. o. (PDF-oldal)",
+      "oszlopok": [
+        "Liberalizmus",
+        "Nacionalizmus",
+        "Konzervativizmus"
+      ],
+      "sorok": [
+        {
+          "szempont": "Mi a legfontosabb?",
+          "ertekek": [
+            "az egyén szabadsága",
+            "a nemzeti összetartozás",
+            "a hagyományok, a szerves fejlődés"
+          ]
+        },
+        {
+          "szempont": "Fő célok",
+          "ertekek": [
+            "szólás-, sajtó- és gyülekezési szabadság, képviseleti alkotmányos rendszer",
+            "a nemzet felemelése, önálló nemzetállam",
+            "a forradalmi felforgatás elkerülése"
+          ]
+        },
+        {
+          "szempont": "A változás útja",
+          "ertekek": [
+            "a feudális rend lebontása – ezért ekkor forradalmi",
+            "a születési kiváltságok elutasítása, érzelmi mozgósítás",
+            "fokozatos reform a forradalom helyett"
+          ]
+        },
+        {
+          "szempont": "Jellemző eszközök, jelek",
+          "ertekek": [
+            "alkotmány, cenzusos választójog",
+            "anyanyelv, nemzeti múlt, zászló, címer, kokárda, himnusz",
+            "hivatkozás az előzményekre és a hagyományokra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "A forradalmi hullámok a bécsi rendezés után",
+      "lepes": 1,
+      "magyarazat": "Az 1815-ös bécsi rend ellen három hullámban törtek ki mozgalmak. Mindegyiket a liberális és a nemzeti eszme hajtotta, de csak 1848-ban ért el a hullám egyszerre szinte egész Európát.",
+      "kerdes": "Miért terjedt az 1848-as forradalom szinte „futótűzként” városról városra?",
+      "forras": "OH-TOR10TB, 124., 127., 163–164. o. (PDF-oldal)",
+      "lepesek": [
+        {
+          "ev": "1815",
+          "nev": "Bécsi rendezés",
+          "leiras": "a győztes hatalmak a régi rend helyreállítására törekszenek"
+        },
+        {
+          "ev": "1820-as évek",
+          "nev": "Első hullám: Dél-Európa",
+          "leiras": "Spanyolország, Nápoly: alkotmányt kényszerítenek ki; görög szabadságharc (1821–1829)"
+        },
+        {
+          "ev": "1830",
+          "nev": "Második hullám",
+          "leiras": "párizsi forradalom, a belgák elszakadnak Hollandiától, leverik a lengyel felkelést"
+        },
+        {
+          "ev": "1848 tavasza",
+          "nev": "Harmadik hullám: a népek tavasza",
+          "leiras": "Párizs, Bécs (március 13.), Pest (március 15.), német államok, Itália"
+        },
+        {
+          "nev": "Eredmény",
+          "leiras": "a kiváltságokon alapuló feudális rendszerek lassan megszűnnek, terjed az alkotmányosság"
+        }
+      ]
+    }
+  ]
+}

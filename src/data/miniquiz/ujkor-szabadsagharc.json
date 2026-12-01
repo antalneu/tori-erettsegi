@@ -1,0 +1,141 @@
+{
+ "lecke": "ujkor-szabadsagharc",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Jelačić támadása, pákozdi csata",
+     "ev": "1848. szeptember"
+    },
+    {
+     "t": "Ferenc József trónra lépése",
+     "ev": "1848. december 2."
+    },
+    {
+     "t": "Függetlenségi nyilatkozat",
+     "ev": "1849. április 14."
+    },
+    {
+     "t": "Világos",
+     "ev": "1849. augusztus 13."
+    }
+   ],
+   "magyarazat": "Szeptember (Pákozd), december 2., április 14., augusztus 13."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Ki állította meg Jelačićot Pákozdnál?",
+   "opciok": [
+    "Móga János",
+    "Görgei Artúr",
+    "Bem József",
+    "Haynau"
+   ],
+   "helyes": 0,
+   "magyarazat": "Móga János seregei állították meg Jelačićot 1848. szeptember 29-én; Görgei később lett főparancsnok."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd az eseményt a dátumával!",
+   "parok": [
+    [
+     "Schwechat",
+     "1848. október 30."
+    ],
+    [
+     "Kápolna",
+     "1849. február 26–27."
+    ],
+    [
+     "Buda visszafoglalása",
+     "1849. május 21."
+    ],
+    [
+     "Segesvár",
+     "1849. július 31."
+    ]
+   ],
+   "magyarazat": "Schwechat 1848. október 30., Kápolna 1849. február 26–27., Buda 1849. május 21., Segesvár 1849. július 31."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az 1849. március 4-i ___ alkotmány megszüntette Magyarország önállóságát.",
+   "opciok": [
+    "olmützi",
+    "áprilisi",
+    "pragmatica sanctio",
+    "debreceni"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az olmützi (oktrojált) alkotmány Ferenc József műve; az áprilisi törvényeket 1848-ban a magyar országgyűlés alkotta."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Mi a Függetlenségi nyilatkozat lényege?",
+   "opciok": [
+    "A Habsburg-ház trónfosztása és a független állam kimondása",
+    "A rendi kiváltságok eltörlése",
+    "A jobbágyfelszabadítás",
+    "A nemzetiségek autonómiája"
+   ],
+   "helyes": 0,
+   "magyarazat": "1849. április 14-én Debrecenben kimondták a Habsburg-ház trónfosztását és Magyarország függetlenségét."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "1849 tavaszán a magyar honvédség sikeres hadjáratot vívott, és május 21-én visszafoglalta Budát.",
+   "helyes": true,
+   "magyarazat": "Igaz. Görgei főparancsnoksága alatt a tavaszi hadjárat sikere után esett vissza Buda."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Görgei az osztrákok előtt tette le a fegyvert Világosnál.",
+   "helyes": false,
+   "magyarazat": "Hamis. Az orosz sereg előtt kapitulált, mert Ferenc József I. Miklós cár segítségét kérte."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Hol végezték ki Batthyány Lajost?",
+   "opciok": [
+    "Pesten",
+    "Aradon",
+    "Világoson",
+    "Debrecenben"
+   ],
+   "helyes": 0,
+   "magyarazat": "Batthyányt 1849. október 6-án Pesten végezték ki; az aradi vértanúk a 13 tábornok."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi volt a szabadságharc leverésének egyik fő oka?",
+   "opciok": [
+    "Az orosz beavatkozás és a túlerő",
+    "A magyar sereg létszámfölénye",
+    "A nemzetiségek támogatása",
+    "A jobbágyfelszabadítás visszavonása"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az orosz sereg beavatkozása és a Habsburgok túlereje döntött 1849 nyarán."
+  }
+ ]
+}

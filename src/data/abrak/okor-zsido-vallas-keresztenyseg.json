@@ -1,0 +1,96 @@
+{
+  "lecke": "okor-zsido-vallas-keresztenyseg",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Zsidó vallás és kereszténység – mi közös, mi eltér?",
+      "lepes": 1,
+      "magyarazat": "Mindkettő egyistenhívő, és a kereszténység a zsidó vallásból nőtt ki. A döntő különbség Jézus személye: a keresztények szerint ő a megígért Messiás.",
+      "kerdes": "Miért tudott a kereszténység Pál után sokkal több néphez eljutni, mint a zsidó vallás?",
+      "forras": "OH-TOR09TB, 55–60., 63–64. o. (PDF-oldal)",
+      "oszlopok": [
+        "Zsidó vallás",
+        "Kereszténység"
+      ],
+      "sorok": [
+        {
+          "szempont": "Istenkép",
+          "ertekek": [
+            "egyetlen, mindenható Isten: Jahve",
+            "egy Isten, a Szentháromság: Atya, Fiú, Szentlélek"
+          ]
+        },
+        {
+          "szempont": "A Messiás",
+          "ertekek": [
+            "még várják a szabadítót",
+            "Jézus a Messiás (görögül Krisztus)"
+          ]
+        },
+        {
+          "szempont": "Szent könyv",
+          "ertekek": [
+            "Ószövetség",
+            "Biblia: Ószövetség és Újszövetség"
+          ]
+        },
+        {
+          "szempont": "Kinek szól?",
+          "ertekek": [
+            "Isten választott népének, a zsidóságnak",
+            "Pál tanítása óta minden népnek"
+          ]
+        },
+        {
+          "szempont": "Fontos erkölcsi alap",
+          "ertekek": [
+            "a Tízparancsolat",
+            "a szeretet Isten és az embertársak iránt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "Üldözött hitből államvallás – a kereszténység útja",
+      "lepes": 1,
+      "magyarazat": "Kis jeruzsálemi közösségből indult, Pál nyitotta meg minden nép előtt. Az üldözések nem törték meg, a 4. századra a birodalom összekötő kapcsa lett.",
+      "kerdes": "Miért döntött úgy Constantinus, hogy üldözés helyett megbékél a keresztényekkel?",
+      "forras": "OH-TOR09TB, 58–64. o. (PDF-oldal)",
+      "lepesek": [
+        {
+          "ev": "Kr. u. 1. sz.",
+          "nev": "Jézus kereszthalála",
+          "leiras": "Pontius Pilatus feszítteti keresztre; követői Jeruzsálemben közösséget alkotnak"
+        },
+        {
+          "ev": "Kr. u. 1. sz.",
+          "nev": "Pál térítőútjai",
+          "leiras": "a hit a zsidókon túl minden néphez szól, gyülekezetek születnek"
+        },
+        {
+          "ev": "Kr. u. 3. sz.",
+          "nev": "Nagy állami üldözések",
+          "leiras": "a császár istenítését megtagadókat üldözik, sok a vértanú"
+        },
+        {
+          "ev": "313",
+          "nev": "Milánói rendelet",
+          "leiras": "Constantinus szabad vallásgyakorlatot ad a keresztényeknek"
+        },
+        {
+          "ev": "325",
+          "nev": "Niceai zsinat",
+          "leiras": "kötelező hitelv: az Atya, a Fiú és a Szentlélek azonos Istennel"
+        },
+        {
+          "ev": "Kr. u. 4. sz. vége",
+          "nev": "Államvallás Theodosius alatt",
+          "leiras": "a kereszténység államvallás lesz, a többi vallást üldözik"
+        }
+      ]
+    }
+  ]
+}

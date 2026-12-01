@@ -1,0 +1,176 @@
+{
+ "lecke": "koraujkor-reformacio-katolikus-megujulas",
+ "kerdesek": [
+  {
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Hol tette közzé Luther Márton a 95 tételét 1517-ben?",
+   "opciok": [
+    "Wittenbergben",
+    "Genfben",
+    "Augsburgban",
+    "Tridentben"
+   ],
+   "helyes": 0,
+   "magyarazat": "Wittenbergben. Genf Kálvin központja, Augsburg a vallásbéke (1555) helye, Trident a katolikus zsinaté.",
+   "id": "q1"
+  },
+  {
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd az alapítókat az egyházakkal, illetve rendekkel!",
+   "parok": [
+    [
+     "evangélikus egyház",
+     "Luther Márton"
+    ],
+    [
+     "református egyház",
+     "Kálvin János"
+    ],
+    [
+     "anglikán egyház",
+     "VIII. Henrik"
+    ],
+    [
+     "jezsuita rend",
+     "Loyolai Ignác"
+    ]
+   ],
+   "magyarazat": "Luther az evangélikus, Kálvin a református egyház atyja; VIII. Henrik (1534) politikai okból alapította az anglikánt; a jezsuitákat Loyolai Ignác szervezte.",
+   "id": "q2"
+  },
+  {
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A református tan szerint Isten előre eldöntötte, ki üdvözül: ez az eleve elrendelés, vagyis a ___.",
+   "opciok": [
+    "predesztináció",
+    "szekularizáció",
+    "peregrináció",
+    "inkvizíció"
+   ],
+   "helyes": 0,
+   "magyarazat": "A predesztináció Kálvin tana. A szekularizáció az egyházi birtokok világi kézbe adása, a peregrináció külföldi tanulás.",
+   "id": "q3"
+  },
+  {
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Luther 95 tétele",
+     "ev": "1517"
+    },
+    {
+     "t": "VIII. Henrik az angol egyház feje",
+     "ev": "1534"
+    },
+    {
+     "t": "A tridenti zsinat kezdete",
+     "ev": "1545"
+    },
+    {
+     "t": "Augsburgi vallásbéke",
+     "ev": "1555"
+    },
+    {
+     "t": "Nantesi ediktum",
+     "ev": "1598"
+    }
+   ],
+   "magyarazat": "1517 → 1534 → 1545 → 1555 → 1598.",
+   "id": "q4"
+  },
+  {
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Hullámzó, ívelt homlokzat, kupola, aranyozott belső tér, mennyezetfreskó. Melyik stílusra utal ez?",
+   "opciok": [
+    "barokk",
+    "gótika",
+    "román",
+    "reneszánsz"
+   ],
+   "helyes": 0,
+   "magyarazat": "A mozgalmasság, a pompa és az illuzionisztikus freskók a barokk jegyei, amely a katolikus megújulás stílusa volt. A gótika a csúcsív és a támpillér.",
+   "id": "q5"
+  },
+  {
+   "lepes": 3,
+   "tipus": "parosit",
+   "k": "Párosítsd a személyeket a tettükkel!",
+   "parok": [
+    [
+     "Sylvester János",
+     "az első magyar Újszövetség-fordítás (1541)"
+    ],
+    [
+     "Károli Gáspár",
+     "a teljes magyar Biblia (vizsolyi, 1590)"
+    ],
+    [
+     "Pázmány Péter",
+     "a nagyszombati egyetem alapítása (1635)"
+    ],
+    [
+     "Dávid Ferenc",
+     "az erdélyi unitárius egyház vezetője"
+    ]
+   ],
+   "magyarazat": "Sylvester az Újszövetséget, Károli a teljes Bibliát fordította; Pázmány a katolikus megújulás vezetője volt; Dávid Ferenc az unitáriusoké Erdélyben.",
+   "id": "q6"
+  },
+  {
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Miért terjedt gyorsan a reformáció Magyarországon Mohács (1526) után?",
+   "opciok": [
+    "Gyenge volt a központi hatalom és az egyházszervezet, a török nem akadályozta.",
+    "A pápa maga engedélyezte a protestáns hit terjesztését.",
+    "A magyar királyok mindenütt kötelezővé tették az új tanokat.",
+    "A Habsburgok minden vidéken a protestánsokat támogatták."
+   ],
+   "helyes": 0,
+   "magyarazat": "A három részre szakadt országban nem volt erős központi hatalom, a török pedig nem üldözte a protestánsokat. A Habsburgok katolikusok voltak.",
+   "id": "q7"
+  },
+  {
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A katolikus megújulás és az ellenreformáció pontosan ugyanazt jelenti.",
+   "helyes": false,
+   "magyarazat": "Hamis. A katolikus megújulás az egyház belső reformja, az ellenreformáció a protestánsok visszaszorítása, gyakran erőszakkal is. A vizsgán gyakran együtt fogadják el.",
+   "id": "q8"
+  },
+  {
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Kik követik Luther Márton tanait?",
+   "opciok": [
+    "az evangélikusok",
+    "a reformátusok",
+    "az anglikánok",
+    "a jezsuiták"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az evangélikusok (lutheránusok). A reformátusok Kálvin követői, a jezsuiták pedig a katolikus egyház rendje.",
+   "id": "q9"
+  },
+  {
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Melyik évben zárták le a vesztfáliai békék a harmincéves háborút?",
+   "opciok": [
+    "1555",
+    "1598",
+    "1648",
+    "1683"
+   ],
+   "helyes": 2,
+   "magyarazat": "1648-ban. Az 1555-ös augsburgi vallásbéke a német fejedelmek vallásszabadságát mondta ki, 1598 a nantesi ediktum éve.",
+   "id": "q10"
+  }
+ ]
+}

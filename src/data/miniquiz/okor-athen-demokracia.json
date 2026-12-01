@@ -1,0 +1,155 @@
+{
+ "lecke": "okor-athen-demokracia",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mikor kezdődött az athéni demokrácia a tananyag szerint (Kleiszthenész reformja)?",
+   "opciok": [
+    "Kr. e. 594",
+    "Kr. e. 508",
+    "Kr. e. 490",
+    "Kr. e. 429"
+   ],
+   "helyes": 1,
+   "magyarazat": "Kleiszthenész reformjai Kr. e. 508-ban a demokrácia kezdetét jelentik. Kr. e. 594 Szolón reformja, ezt gyakran keverik vele."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "Az athéni demokrácia képviseleti demokrácia volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. Közvetlen demokrácia volt: a polgárok személyesen szavaztak a népgyűlésen."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd az intézményt a jellemzőjével!",
+   "parok": [
+    [
+     "népgyűlés",
+     "minden athéni férfi polgár szavazhatott rajta"
+    ],
+    [
+     "ötszázak tanácsa",
+     "a népgyűlés döntéseit készítette elő"
+    ],
+    [
+     "esküdtbíróság",
+     "sorsolt polgárok ítélkeztek, napidíjjal"
+    ],
+    [
+     "sztratégosz",
+     "választott, újraválasztható hadvezér"
+    ]
+   ],
+   "magyarazat": "A népgyűlés döntött, a tanács előkészített, az esküdtbíróság ítélkezett, a sztratégoszok a hadsereget vezették."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A tíz évre szóló száműzéssel járó eljárás neve: ___.",
+   "opciok": [
+    "cserépszavazás",
+    "sorsolás",
+    "napidíj",
+    "népgyűlés"
+   ],
+   "helyes": 0,
+   "magyarazat": "A cserépszavazás (osztrakiszmosz) a zsarnokság megelőzését szolgálta. Eljárás, nem intézmény, ezért nem azonos a népgyűléssel."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Drakón írásba foglalja a törvényeket",
+     "ev": "Kr. e. 621"
+    },
+    {
+     "t": "Szolón reformjai",
+     "ev": "Kr. e. 594"
+    },
+    {
+     "t": "Kleiszthenész reformjai",
+     "ev": "Kr. e. 508"
+    },
+    {
+     "t": "Ephialtész megfosztja az Areioszpagoszt a hatalmától",
+     "ev": "Kr. e. 462"
+    }
+   ],
+   "magyarazat": "Drakón (621), Szolón (594), Kleiszthenész (508), Ephialtész (462)."
+  },
+  {
+   "id": "q6",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy forrásban egy évente választott, újraválasztható vezető szerepel. Melyik tisztségre utal?",
+   "opciok": [
+    "arkhón",
+    "sztratégosz",
+    "bulé tagja",
+    "esküdt"
+   ],
+   "helyes": 1,
+   "magyarazat": "A sztratégoszokat választották, és újra lehetett őket választani (Periklészt is). A bulé tagjait és az esküdteket sorsolták."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik intézkedés tette lehetővé, hogy a szegények is részt vegyenek az esküdtbíróságokon?",
+   "opciok": [
+    "a napidíj",
+    "a cserépszavazás",
+    "a vagyon szerinti osztályozás",
+    "a rabszolgaság"
+   ],
+   "helyes": 0,
+   "magyarazat": "A napidíj pótolta a kiesett munkajövedelmet. A vagyon szerinti besorolás (Szolón) éppen a vagyonhoz kötötte a jogokat."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Athénban minden lakos szavazhatott a népgyűlésen.",
+   "helyes": false,
+   "magyarazat": "Hamis. Csak a nagykorú, athéni származású férfi polgárok; a nők, rabszolgák és metoikoszok nem."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mi igaz a sztratégoszokra?",
+   "opciok": [
+    "Sorsolták őket.",
+    "Választották és újraválaszthatták őket.",
+    "Csak egy évig lehettek hivatalban, utána tilos volt újra indulniuk.",
+    "Az ötszázak tanácsa jelölte ki őket."
+   ],
+   "helyes": 1,
+   "magyarazat": "A sztratégoszokat választották, és újraválaszthatók voltak. A sorsolás a többi tisztségre vonatkozott, ezt szokták összekeverni."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "A demokrácia virágkora a Kr. e. 5. század közepén ___ nevéhez fűződik.",
+   "opciok": [
+    "Periklész",
+    "Szolón",
+    "Drakón",
+    "Peiszisztratosz"
+   ],
+   "helyes": 0,
+   "magyarazat": "Periklész korában Athén a görög világ központja volt, bevezették a napidíjat, megépült a Parthenón."
+  }
+ ]
+}

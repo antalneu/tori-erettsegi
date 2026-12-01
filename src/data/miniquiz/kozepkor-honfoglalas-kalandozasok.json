@@ -1,0 +1,163 @@
+{
+ "lecke": "kozepkor-honfoglalas-kalandozasok",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mi váltotta ki közvetlenül a honfoglalást 895-ben?",
+   "opciok": [
+    "A besenyők bolgár szövetségben végrehajtott támadása Etelköz ellen",
+    "A frankok támadása a magyarok ellen",
+    "A kunok betörése",
+    "A kazárok kiűzték a magyarokat"
+   ],
+   "helyes": 0,
+   "magyarazat": "A magyarok Bizánc szövetségeseként Bulgária ellen harcoltak, ezért Simeon bolgár cár a besenyőket uszította rájuk. A kunok csak a 13. században jöttek, ezt gyakran összekeverik."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "A besenyők megtámadják az Etelközt, megindul a honfoglalás",
+     "ev": "895"
+    },
+    {
+     "t": "Pannónia elfoglalása",
+     "ev": "900"
+    },
+    {
+     "t": "Pozsonyi csata a bajorok ellen",
+     "ev": "907"
+    },
+    {
+     "t": "Vereség Merseburgnál",
+     "ev": "933"
+    },
+    {
+     "t": "Vereség Augsburgnál",
+     "ev": "955"
+    },
+    {
+     "t": "Vereség Arkadiopolisznál Bizánc ellen",
+     "ev": "970"
+    }
+   ],
+   "magyarazat": "895 → 900 → 907 a honfoglalás szakaszai, ezután 933 Merseburg, 955 Augsburg, 970 Arkadiopolisz következik."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "kende",
+     "a törzsszövetség szakrális vezetője"
+    ],
+    [
+     "gyula",
+     "a törzsszövetség katonai vezetője"
+    ],
+    [
+     "kabarok",
+     "a kazároktól elszakadt, a magyarokhoz csatlakozott népcsoport"
+    ],
+    [
+     "avarok",
+     "a Kárpát-medencét az 560-as évektől uraló lovas nép"
+    ]
+   ],
+   "magyarazat": "A kende a szakrális, a gyula a katonai vezető volt; a kabarok a kazárok elleni felkelés után csatlakoztak; az avarokat Nagy Károly győzte le a 790-es években."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A magyarok 9. századi szállásterülete, a Dnyeper és a Dnyeszter vidéke: ___.",
+   "opciok": [
+    "Etelköz",
+    "Levédia",
+    "Pannónia",
+    "Magna Hungaria"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az Etelköz a honfoglalás előtti utolsó szállásterület. Levédia a Don vidéke volt, Pannónia a Dunántúl, Magna Hungaria pedig a hagyományos őshaza."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy forrás szerint a bajor sereg a Duna mentén vonult a magyarok ellen, de azok éjjel rajtaütöttek és legyőzték. Melyik eseményről szól?",
+   "opciok": [
+    "a pozsonyi csatáról (907)",
+    "az augsburgi csatáról (955)",
+    "a merseburgi csatáról (933)",
+    "az arkadiopoliszi csatáról (970)"
+   ],
+   "helyes": 0,
+   "magyarazat": "A bajorok és a Duna a pozsonyi csatára utal, amely magyar győzelem volt. Az augsburgi és a merseburgi csata magyar vereség volt."
+  },
+  {
+   "id": "q6",
+   "lepes": 2,
+   "tipus": "igazhamis",
+   "k": "Térképfeladatnál a kalandozások nyilai többnyire délkelet, Bizánc felé mutatnak.",
+   "helyes": false,
+   "magyarazat": "Hamis. A legtöbb hadjárat nyugatra, főleg német területek ellen irányult, kevesebb ment Itáliába, a mai Franciaország területére és Bizánc felé."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik nem volt a kalandozások célja vagy módja?",
+   "opciok": [
+    "Állandó határok kijelölése a Német-római Császársággal",
+    "Zsákmány és adó szerzése",
+    "Szövetségesként vagy zsoldosként harcolni egy külföldi uralkodó mellett",
+    "Támadások megelőzése"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kalandozásokat zsákmányért, adóért, szövetségesként vagy zsoldért, illetve megelőző támadásként vezették. Határkijelölés nem volt cél."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az, hogy a magyar nyelv finnugor, azt jelenti, hogy a magyarság teljes származása is finnugor.",
+   "helyes": false,
+   "magyarazat": "Hamis. A finnugor besorolás a nyelvre vonatkozik; a magyarság kultúrájában és összetételében sok más, például török elem is van."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Melyik állítás igaz a két csatára?",
+   "opciok": [
+    "907 Pozsony: magyar győzelem; 955 Augsburg: magyar vereség",
+    "907 Pozsony: magyar vereség; 955 Augsburg: magyar győzelem",
+    "Mindkettő magyar győzelem volt",
+    "Mindkettő magyar vereség volt"
+   ],
+   "helyes": 0,
+   "magyarazat": "A pozsonyi csata (907) lezárta a honfoglalást, az augsburgi (955) véget vetett a nyugati kalandozásoknak. A két nevet gyakran felcserélik."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi volt a kalandozások kudarcainak legfontosabb következménye?",
+   "opciok": [
+    "A magyar vezetők a letelepedés és a nyugati kereszténység felé fordultak",
+    "A magyarok visszatértek az Etelközbe",
+    "A magyarok felvették az iszlámot",
+    "A magyarok megszállták Bizáncot"
+   ],
+   "helyes": 0,
+   "magyarazat": "A merseburgi, augsburgi és arkadiopoliszi vereségek után a portyázó életmód fenntarthatatlan lett, és ez vezetett Géza és István államalapításához."
+  }
+ ]
+}

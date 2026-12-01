@@ -1,0 +1,145 @@
+{
+ "lecke": "hideghaboru-kadar-korszak",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mi volt a kádári alku lényege?",
+   "opciok": [
+    "A társadalom lemond a politikai szabadságról, cserébe nyugalmat és szerény jólétet kap",
+    "Szabad választásokat ígértek a lakosságnak",
+    "A párt lemondott a vezető szerepéről",
+    "Az ország kilépett a Varsói Szerződésből"
+   ],
+   "helyes": 0,
+   "magyarazat": "A párt vezető szerepe érinthetetlen maradt, a magánéletbe viszont kevésbé avatkoztak be, és az életszínvonal nőtt."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "Kádár jelszava szerint „aki nincs ellenünk, az velünk van”.",
+   "helyes": true,
+   "magyarazat": "Igaz. Ez Rákosi jelszavának megfordítása volt („aki nincs velünk, az ellenünk van”)."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "háztáji",
+     "a téesztagok kisüzemi gazdálkodása a saját földjükön"
+    ],
+    [
+     "gulyáskommunizmus",
+     "a fogyasztás és az ellátás javulása a kádári időkben"
+    ],
+    [
+     "III/III. ügyosztály",
+     "a besúgórendszert működtető állambiztonsági szerv"
+    ],
+    [
+     "szamizdat",
+     "a cenzúrát megkerülő illegális kiadvány"
+    ]
+   ],
+   "magyarazat": "A háztáji és a gulyáskommunizmus a jóléthez, a III/III. és a szamizdat a politikai ellenőrzéshez illetve ellenzékhez kapcsolódik."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A kádári kultúrpolitika kategóriái: tiltott, ___, támogatott.",
+   "opciok": [
+    "tűrt",
+    "engedélyezett",
+    "ellenőrzött",
+    "titkos"
+   ],
+   "helyes": 0,
+   "magyarazat": "A „három T”: tiltott, tűrt, támogatott. A tűrt kategória a korszak végére egyre nőtt."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "Amnesztia az 56-osoknak",
+     "ev": "1963"
+    },
+    {
+     "t": "Az új gazdasági mechanizmus életbe lép",
+     "ev": "1968"
+    },
+    {
+     "t": "Lakiteleki találkozó",
+     "ev": "1987"
+    },
+    {
+     "t": "Kádár János lemond a főtitkári posztról",
+     "ev": "1988"
+    },
+    {
+     "t": "Kádár János halála",
+     "ev": "1989"
+    }
+   ],
+   "magyarazat": "1963 amnesztia → 1968 NGM → 1987 Lakitelek → 1988 Kádár lemondása → 1989 halála."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Mi jellemezte az új gazdasági mechanizmust?",
+   "opciok": [
+    "Nagyobb vállalati önállóság, a nyereség fontossága, részben szabad árak",
+    "Teljes magántulajdon és piacgazdaság",
+    "A tervutasítás szigorítása",
+    "Újabb államosítás"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az NGM korlátozott piaci elemeket vezetett be, de a tervgazdaság megmaradt."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az új gazdasági mechanizmus bevezetésével Magyarország piacgazdaság lett.",
+   "helyes": false,
+   "magyarazat": "Hamis. A tervgazdaság és a pártállam megmaradt, csak korlátozott piaci elemek jelentek meg."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Ki követte Kádár Jánost a párt főtitkáraként 1988-ban?",
+   "opciok": [
+    "Grósz Károly",
+    "Nagy Imre",
+    "Rákosi Mátyás",
+    "Antall József"
+   ],
+   "helyes": 0,
+   "magyarazat": "Grósz Károly 1988. május 22-én lett főtitkár; Kádár pártelnök maradt. Kádár 1989-ben halt meg, nem 1988-ban."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi vezetett az 1980-as évekre a rendszer válságához?",
+   "opciok": [
+    "Az eladósodás, a hatékonytalan gazdaság és a megerősödő ellenzék",
+    "A szabad piac túlsúlya",
+    "A szovjet csapatok beavatkozása",
+    "A forint kivezetése"
+   ],
+   "helyes": 0,
+   "magyarazat": "A jólétet hitelekből tartották fenn; ez adósságspirálhoz, majd a rendszer válságához vezetett."
+  }
+ ]
+}

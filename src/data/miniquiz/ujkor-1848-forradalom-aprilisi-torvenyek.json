@@ -1,0 +1,141 @@
+{
+ "lecke": "ujkor-1848-forradalom-aprilisi-torvenyek",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Kossuth felirati javaslata",
+     "ev": "1848. március 3."
+    },
+    {
+     "t": "Forradalom Bécsben",
+     "ev": "1848. március 13."
+    },
+    {
+     "t": "Forradalom Pesten",
+     "ev": "1848. március 15."
+    },
+    {
+     "t": "A király szentesíti az áprilisi törvényeket",
+     "ev": "1848. április 11."
+    }
+   ],
+   "magyarazat": "Március 3., 13., 15., majd április 11."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Ki lett az első felelős magyar kormány miniszterelnöke?",
+   "opciok": [
+    "Batthyány Lajos",
+    "Kossuth Lajos",
+    "Széchenyi István",
+    "Deák Ferenc"
+   ],
+   "helyes": 0,
+   "magyarazat": "Batthyány Lajost nevezték ki miniszterelnöknek; Kossuth pénzügyminiszter, Deák igazságügyminiszter volt."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a minisztert a tárcájával!",
+   "parok": [
+    [
+     "Kossuth Lajos",
+     "pénzügy"
+    ],
+    [
+     "Deák Ferenc",
+     "igazságügy"
+    ],
+    [
+     "Eötvös József",
+     "vallás és közoktatás"
+    ],
+    [
+     "Mészáros Lázár",
+     "hadügy"
+    ]
+   ],
+   "magyarazat": "Kossuth a pénzügyet, Deák az igazságügyet, Eötvös a vallás- és közoktatásügyet, Mészáros a hadügyet vezette."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A választójog 1848-ban ___ volt: vagyoni, jövedelmi feltételhez kötötték.",
+   "opciok": [
+    "cenzusos",
+    "általános",
+    "titkos",
+    "nőkre is kiterjedő"
+   ],
+   "helyes": 0,
+   "magyarazat": "A választójog cenzushoz kötött volt, nem általános."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "A 12 pont melyik követelése nemzeti jellegű?",
+   "opciok": [
+    "unió Erdéllyel",
+    "sajtószabadság",
+    "közteherviselés",
+    "esküdtszék"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az unió Erdéllyel (és a felelős minisztérium) nemzeti cél; a többi polgári, jogegyenlőségi követelés."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "Az áprilisi törvények megteremtették az évenkénti, pesti országgyűlést és a felelős kormányt.",
+   "helyes": true,
+   "magyarazat": "Igaz, ez a nemzeti önállóság és a polgári átalakulás része volt."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az áprilisi törvények a nemzetiségi kérdést is rendezték.",
+   "helyes": false,
+   "magyarazat": "Hamis. A nemzetiségi kérdést nem rendezték, és Ausztria–Magyarország viszonyát (hadsereg, külképviselet) sem."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mikor fogadták el a törvényeket?",
+   "opciok": [
+    "Április 11-én szentesítették őket",
+    "Március 15-én Pesten fogadták el őket",
+    "Március 3-án Bécsben",
+    "Szeptember 11-én"
+   ],
+   "helyes": 0,
+   "magyarazat": "A király 1848. április 11-én szentesítette az országgyűlés által elfogadott törvényeket; március 15. a pesti forradalom napja."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi volt a forradalom egyik fő eredménye?",
+   "opciok": [
+    "a rendi társadalom megszűnése és a felelős kormány",
+    "az általános választójog",
+    "a teljes függetlenség",
+    "a nemzetiségek autonómiája"
+   ],
+   "helyes": 0,
+   "magyarazat": "Megszűnt a rendiség (jobbágyfelszabadítás, közteherviselés), létrejött a felelős kormány; az általános választójog és a teljes függetlenség nem valósult meg."
+  }
+ ]
+}

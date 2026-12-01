@@ -1,0 +1,163 @@
+{
+ "lecke": "kozepkor-allamalapitas",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik esemény után vált a kalandozó életmód végleg fenntarthatatlanná, és fordult Géza a nyugati kereszténység felé?",
+   "opciok": [
+    "a kalandozások kudarcai (955 Augsburg, 970 Arkadiopolisz)",
+    "a honfoglalás",
+    "a tatárjárás",
+    "Koppány legyőzése"
+   ],
+   "helyes": 0,
+   "magyarazat": "A nyugati és bizánci vereségek után csak keresztény királyságként maradhatott fenn a magyarság. A tatárjárás sokkal későbbi, Koppány legyőzése már az államalapítás része."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Magyar követek I. Ottó quedlinburgi gyűlésén",
+     "ev": "973"
+    },
+    {
+     "t": "Koppány legyőzése, István trónra lépése",
+     "ev": "997"
+    },
+    {
+     "t": "István megkoronázása",
+     "ev": "1000"
+    },
+    {
+     "t": "II. Konrád támadásának visszaverése",
+     "ev": "1030"
+    },
+    {
+     "t": "Imre herceg halála",
+     "ev": "1031"
+    },
+    {
+     "t": "István szentté avatása",
+     "ev": "1083"
+    }
+   ],
+   "magyarazat": "973 Quedlinburg → 997 Koppány → 1000/1001 koronázás → 1030–1031 Konrád támadása → 1031 Imre halála → 1083 szentté avatás."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "tized",
+     "a termés tizedrésze az egyháznak"
+    ],
+    [
+     "ispán",
+     "a vármegye élén álló, a király által kinevezett tisztviselő"
+    ],
+    [
+     "érsekség",
+     "több egyházmegyét összefogó egyházi központ"
+    ],
+    [
+     "szeniorátus",
+     "a nemzetség legidősebb férfitagja örököl"
+    ]
+   ],
+   "magyarazat": "A tized az egyház fenntartását szolgálta, az ispán a király megbízottja volt, az érsekség több püspökséget fogott össze, a szeniorátus a régi öröklési rend."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A királyi vármegye élén álló tisztviselő neve: ___.",
+   "opciok": [
+    "ispán",
+    "nádor",
+    "püspök",
+    "gyula"
+   ],
+   "helyes": 0,
+   "magyarazat": "A vármegyét a király által kinevezett ispán igazgatta. A nádor a király helyettese az udvarban, a püspök egyházi vezető."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy esszé értékelésénél jár pontot az okok és következmények bemutatásáért. Melyik állítás ok-okozati kapcsolatot fejez ki?",
+   "opciok": [
+    "A királyi birtok hatalmas volt, ezért a király gazdaságilag erősebb volt az előkelőknél",
+    "István 1038-ban halt meg",
+    "Esztergom és Kalocsa érsekség lett",
+    "Gizella bajor hercegnő volt"
+   ],
+   "helyes": 0,
+   "magyarazat": "Csak az első mondat tartalmaz „ezért” jellegű összefüggést. A többi tény, magyarázat nélkül."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Miért hívta ki Koppány Istvánt? Melyik állítás igaz?",
+   "opciok": [
+    "A szeniorátus alapján igényt tartott a hatalomra, és meg akarta venni Géza özvegyét",
+    "Mert István nem akart keresztény lenni",
+    "Mert a császár bízta meg",
+    "Mert Koppány volt Géza elsőszülött fia"
+   ],
+   "helyes": 0,
+   "magyarazat": "Koppány a régi öröklési rend és a levirátus alapján lépett fel. Nem az volt a lényeg, hogy István pogány vagy keresztény, hanem két öröklési elv és két politikai irány ütközött."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "István a pápától kapott koronával koronáztatta meg magát, így Magyarország független keresztény királyság lett.",
+   "helyes": true,
+   "magyarazat": "Igaz. A pápai korona és a császár támogatása miatt az ország nem vált a Német-római Császárság hűbéresévé."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "István korában a vármegye nemesi önkormányzat volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. A vármegye királyi igazgatási egység volt, élén a király kinevezte ispánnal. Nemesi vármegyévé csak a 13–14. században alakult."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mi a különbség az egyházmegye és a vármegye között?",
+   "opciok": [
+    "Az egyházmegye egyházi terület püspökkel, a vármegye világi egység ispánnal",
+    "Az egyházmegye világi terület, a vármegye egyházi",
+    "Nincs különbség, ugyanazt jelentik",
+    "Mindkettő a nádor irányítása alatt állt"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az egyházmegye egyházi egység püspök vezetésével, a vármegye világi igazgatási egység ispán vezetésével. A két fogalmat gyakran összekeverik."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi lett a következménye annak, hogy Imre herceg 1031-ben meghalt?",
+   "opciok": [
+    "trónutódlási válság és belviszályok István halála után",
+    "István lemondott a trónról",
+    "a Német-római Császárság elfoglalta az országot",
+    "azonnal kitört a tatárjárás"
+   ],
+   "helyes": 0,
+   "magyarazat": "Imre halála után bizonytalan volt a trónutódlás (Vazul megvakíttatása, Orseolo Péter), ami István 1038-as halála után trónharcokhoz vezetett."
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "irasbeli": {
+  "idobeosztas": [
+   {
+    "perc": "0–10",
+    "mit": "**Javaslat.** Lapozd át az egész feladatlapot, olvasd el a Fontos tudnivalókat, majd a II. rész négy kifejtendő feladatát és forrásait. Jelöld meg ceruzával, melyik pár (13+16 vagy 14+15) tűnik jobbnak – még ne véglegesítsd."
+   },
+   {
+    "perc": "10–80",
+    "mit": "**I. rész** (12 feladat, 50 pont): átlagosan 5–6 perc feladatonként, a 6 pontos komplex feladatra kicsit több. Ami nem megy, azt jelöld meg és lépj tovább."
+   },
+   {
+    "perc": "80–85",
+    "mit": "**Választás véglegesítése:** karikázd be a két sorszámot, és tegyél X-et a táblázat megfelelő sorába. Írd be a választott sorszámot a kidolgozás fölé is."
+   },
+   {
+    "perc": "85–115",
+    "mit": "**Rövid feladat** (17 pont): kb. 8–10 perc vázlat (T, fogalmak, 1 forráselem, 2 ismeret), majd kb. 20 perc írás 100–130 szóban."
+   },
+   {
+    "perc": "115–170",
+    "mit": "**Hosszú feladat** (33 pont): kb. 12–15 perc vázlat (2 évszám, térbeli elem, 6–8 fogalom, 3 forráselem, 3–4 ismeret), majd kb. 40 perc írás 210–260 szóban."
+   },
+   {
+    "perc": "170–180",
+    "mit": "**Ellenőrzés:** térj vissza a kihagyott I. részes kérdésekre (üresen semmit ne hagyj), számold meg a szavakat, nézd át a helyesírást és a választás jelölését, húzd át a piszkozatot."
+   },
+   {
+    "perc": "megjegyzés",
+    "mit": "A követelmény szerint az időt szabadon oszthatod be, és a feladatok sorrendjét is te választod meg – a fenti beosztás csak javaslat. Ha az esszéírás a biztosabb pontod, kezdheted a II. résszel is; a lényeg, hogy a 33 pontos hosszú feladatra maradjon legalább 50 perc."
+   }
+  ],
+  "pontok": [
+   "**I. rész:** az útmutatóban szereplő válaszelemek érnek pontot; ahol az útmutató jelzi, más megfogalmazás vagy más helyes válasz is elfogadható. Egy jó elem általában 1 pont, 0,5 pont csak ott adható, ahol az útmutató külön jelöli.",
+   "**Nincs pontlevonás:** a hibás vagy hiányzó válasz 0 pont, de nem visz el meglévő pontot – ezért **soha ne hagyj üresen** kérdést.",
+   "**Annyi elemet írj, amennyit kérnek:** ha többet írsz, a beírás sorrendjében értékelik; ha egy választós feladatban minden lehetőséget megjelölsz, a válasz nem értékelhető.",
+   "**Helyesírás az I. részben:** ha a név, helynév vagy fogalom pontatlan írása egyértelműen helyesírási és nem szakmai hiba, a választ elfogadják. A személynevek eredeti és magyar írásmóddal is jók (pl. Martin Luther / Luther Márton).",
+   "**Kerekítés:** az I. rész összpontszámát egész számra kerekítik (pl. 23,5 → 24).",
+   "**II. rész – tájolás:** évszám és helyszín (rövid: 1-1 pont, hosszú: 2-2 pont).",
+   "**II. rész – fogalmak:** legalább három szakszerűen használt fogalom kell a maximális ponthoz (rövid: 2 pont, hosszú: általános és konkrét fogalmakra 2-2 pont).",
+   "**II. rész – tény + megállapítás:** minden forrásból vett (F) vagy saját ismeretből hozott (E) elemre 3 pont: 1 a helyes tényért, 2 a hozzá kapcsolt helyes megállapításért (ok, következmény, összefüggés).",
+   "**II. rész – szövegalkotás:** logikusan felépített, egész mondatokból álló szöveg, legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hibával: 2 pont.",
+   "**Feladatmegértés:** az F és E pontjaidból következik – ha legalább felüket megszerzed, 2 pont; ha egyet sem, az egész feladat 0 pont."
+  ],
+  "valasztas": [
+   "**Szabály:** a négy kifejtendő feladatból kettőt kell kidolgozni: egy rövid, egyetemes (13. vagy 14.) és egy hosszú, magyar (15. vagy 16.) feladatot.",
+   "**Szabály:** a kettő különböző korszakra vonatkozzon – ha a rövid 1849-ig tartó korszakról szól, a hosszú 1849 utániról, és fordítva. Érvényes párok: **13.+16.** vagy **14.+15.**",
+   "**Szabály:** a választást a feladatlapon jelölni kell (karikázás + X a táblázatban); csak a választott és jelölt két feladat értékelhető.",
+   "**Szabály (hibás választás):** ha két feladatot írsz, de a pár szabálytalan, úgy értékelnek, hogy a legkisebb pontveszteség érjen – mindkettőt kijavítják, és a magasabb pontszámú számít (a másik nem).",
+   "**Szabály (több feladat):** ha kettőnél többet kezdesz el, de egyértelműen jelölted a választást, a jelölt kettőt értékelik; ha nem jelölted, a legkisebb sorszámú megoldott feladattól indulva, a szabályok szerint emelkedő sorrendben. Minden megkezdett feladat megoldottnak számít, ha nem jelzed egyértelműen az ellenkezőjét – ezért a félbehagyottat húzd át.",
+   "**Tanács:** a **hosszú** feladatból indulj ki, mert az ér többet (33 pont); a pár rövid tagját ez már eldönti.",
+   "**Tanács:** a választás előtt próbáld ki gondolatban: tudsz-e a témához két évszámot, egy helyszínt, 6–8 fogalmat és 3–4 tényt mondani? Ha igen, az a jó választás.",
+   "**Tanács:** nézd meg a forrásokat is – ha egy forrást nem értesz, a forráshasználati pontok (rövid: 3, hosszú: 9) veszélyben vannak.",
+   "**Tanács:** ne a téma „szimpátiája”, hanem a biztos tudásod alapján dönts, és ne válts menet közben – az időveszteség drágább, mint egy kicsit nehezebb téma."
+  ],
+  "pontvesztesek": [
+   "Üresen hagyott I. részes kérdés – a tippelésért nem jár levonás.",
+   "Több válaszelem a kértnél, illetve minden lehetőség bejelölése.",
+   "Kihagyott részfeladat (a feladat két oldalra nyúlik át, vagy a d) kérdés a forrás alatt van).",
+   "Szabálytalan vagy jelöletlen esszéválasztás.",
+   "Esszé tájolás nélkül (nincs évszám, nincs helyszín).",
+   "Tények megállapítás nélkül – elemenként 2 pont veszik el.",
+   "Csak a forrás összefoglalása, saját ismeret nélkül.",
+   "Vázlatpontokban beadott esszé – a szövegalkotásra 0 pont.",
+   "A megengedett terjedelmen túl írt szöveg – azon túl nem értékelik.",
+   "Időzavar: a hosszú, 33 pontos feladat a végére marad, és befejezetlen."
+  ]
+ },
+ "szobeli": {
+  "felkeszules": [
+   "**Szabály:** a felkészülésre 30 perc gondolkodási idő jár (vizsgaszabályzat); közben jegyzetet, vázlatot készíthetsz, és ezt a felelet közben használhatod.",
+   "**Szabály:** a felkészüléshez és a feleléshez középiskolai történelmi atlaszt (kronológiai táblázat nélkülit) az iskola biztosít.",
+   "**Szabály:** a tétel 3–6 forrást tartalmaz, és 3–4 feldolgozási szempontot jelöl ki; a különböző típusú források értelmezését is elvárják.",
+   "**Tanács:** először a tétel címét és szempontjait olvasd el, és húzd alá a kulcsszavakat – a felelet gerince a szempontok sorrendje legyen.",
+   "**Tanács:** minden forráshoz írj egy sort: mi ez (szöveg, kép, térkép, diagram), mit tudsz meg belőle, melyik szemponthoz tartozik.",
+   "**Tanács:** írd fel a tájolást (évszámok, helyszínek), keresd ki a térképet az atlaszban, és jelöld meg, hogy felelet közben megmutathasd.",
+   "**Tanács:** a vázlat címszavas legyen, ne kész szöveg – a gondolataidat szabad előadásban kell elmondanod.",
+   "**Tanács:** tervezd meg a 15 percet: kb. 1 perc bevezetés, szempontonként 3–4 perc, végül 1 perc összegzés."
+  ],
+  "felelet": [
+   "**Szabály:** középszinten a felelet legfeljebb 15 perc.",
+   "**Szabály:** a bizottság csak akkor szakíthat félbe, ha súlyosan tévedtél, vagy letelt az idő; ha elakadsz, segítséget kaphatsz.",
+   "**Szabály:** ha a felelet nem éri el a szóbelin elérhető pontszám 12%-át (50 pontból 6 pontot), egyszer póttételt kell húznod; a póttételre kapott pontszámot megfelezik (felfelé kerekítve).",
+   "**Tanács:** kezdd tájolással: mikor és hol játszódik a téma, mi a tétel kérdése.",
+   "**Tanács:** haladj a szempontok sorrendjében, és mindegyiknél hivatkozz a forrásra („A 2. forrásból kiderül, hogy…”).",
+   "**Tanács:** minden ténynél mondd meg az okot vagy a következményt is – ugyanaz a logika, mint az írásbeli esszében.",
+   "**Tanács:** használd a térképet és mutass is rá; mondj legalább néhány pontos évszámot.",
+   "**Tanács:** zárd egy-két mondatos összegzéssel vagy értékeléssel, és figyelj a nyelvhelyességre, a világos mondatokra."
+  ],
+  "pontozas": [
+   {
+    "szempont": "A feladat megértése",
+    "pont": "4",
+    "mit": "A tétel kérdésére és szempontjaira felelj, ne egy általános témavázlatot mondj el. Ha ez 0 pont, az egész felelet 0 pont."
+   },
+   {
+    "szempont": "Tájékozódás térben és időben",
+    "pont": "6",
+    "mit": "Évszámok, korszakok, időrend; helyszínek és térbeli összefüggések – mutasd meg a térképen is."
+   },
+   {
+    "szempont": "Kommunikáció, a szaknyelv alkalmazása",
+    "pont": "10",
+    "mit": "Felépített, világos, nyelvileg helyes felelet, a szakfogalmak pontos használatával. Itt értékelik a felelet szerkezetét is."
+   },
+   {
+    "szempont": "Ismeretszerzés, források használata",
+    "pont": "12",
+    "mit": "A tétel mindegyik forrását értelmezd, és mondd meg, mit bizonyít; a különböző típusú forrásokat (szöveg, kép, térkép, adat) is használd."
+   },
+   {
+    "szempont": "Történelmi gondolkodás és történelmi ismeretek",
+    "pont": "18",
+    "mit": "Saját ismeretek, ok-okozati összefüggések, változások bemutatása, érvekkel alátámasztott értékelés – ez a legtöbb pont."
+   },
+   {
+    "szempont": "Összesen",
+    "pont": "50",
+    "mit": "A részletes értékelési útmutatót a tételsort összeállító iskola készíti el."
+   }
+  ]
+ },
+ "napja": [
+  "**Középiskolai történelmi atlasz** (állami kiadású, kronológiai adattáblázat nélküli) – az írásbelire **te hozod**; a szóbelin az iskola biztosítja.",
+  "**Kék színű toll**, lehetőleg több darab – a feladatlap kék tollat kér.",
+  "**Tanács:** vigyél fényképes igazolványt (pl. személyi igazolványt) – a vizsga kezdete előtt megállapítják a jelenlévők személyazonosságát.",
+  "**Érkezz legalább 30 perccel** az írásbeli kezdete előtt (a vizsgaszabályzat ezt írja elő).",
+  "Helyesírási szótárt nem kell vinned: vizsgacsoportonként legalább hármat az iskola biztosít.",
+  "A segédeszközöket a vizsgázók nem cserélhetik egymás között – legyen saját atlaszod.",
+  "Vázlatot, piszkozatot csak a kiadott lapokon készíthetsz; a piszkozatot a beadás előtt húzd át.",
+  "**Tanács:** óra (ha a terem szabályai engedik), víz, egy kis harapnivaló – a 180 perc hosszú.",
+  "**Tanács:** a beadás előtt nézd át a választás jelölését (karikázás + X) és azt, hogy minden oldalon szerepel-e a neved, ahol a feladatlap kéri.",
+  "**Tanács:** a szóbeli előtt nézd át a vázlataidat és a kulcsévszámokat, de az utolsó órában már ne tanulj újat."
+ ],
+ "forrasok": [
+  "Történelem részletes vizsgakövetelmény (2021)",
+  "javítási-értékelési útmutatók, K2413…K2612 (K2413, K2412, K2511, K2513, K2611, K2612)",
+  "középszintű feladatlapok 2024–2026: Fontos tudnivalók, a választás táblázata",
+  "100/1997. (VI. 13.) Korm. rendelet (érettségi vizsgaszabályzat) 20., 21., 35., 36. § – njt.jog.gov.hu"
+ ]
+}

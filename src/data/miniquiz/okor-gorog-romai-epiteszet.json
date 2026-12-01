@@ -1,0 +1,155 @@
+{
+ "lecke": "okor-gorog-romai-epiteszet",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik római újítás tette lehetővé a nagy, oszlopok nélküli belső tereket?",
+   "opciok": [
+    "boltozat, kupola és beton",
+    "dór oszlopsor",
+    "timpanon",
+    "lépcsős talapzat"
+   ],
+   "helyes": 0,
+   "magyarazat": "A boltozat, kupola és beton együtt hozott létre nagy belső tereket. A timpanon és az oszlopsor görög elemek."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A boltív a görög építészet találmánya.",
+   "helyes": false,
+   "magyarazat": "Hamis. A rómaiak tették általánossá (az etruszkoktól vették át); a görögök a gerendás szerkezetet használták."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd az oszloprendet a jellemzőjével!",
+   "parok": [
+    [
+     "dór",
+     "egyszerű, párnaszerű oszlopfő"
+    ],
+    [
+     "ión",
+     "csigavonalas oszlopfő"
+    ],
+    [
+     "korinthoszi",
+     "akantuszleveles oszlopfő"
+    ],
+    [
+     "Parthenón",
+     "dór templom"
+    ]
+   ],
+   "magyarazat": "A dór oszlopfő egyszerű, az ión csigás, a korinthoszi akantuszleveles; a Parthenón dór."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A kereskedelmi és bírósági csarnokból lett, később a keresztény templomok mintája: ___.",
+   "opciok": [
+    "bazilika",
+    "amfiteátrum",
+    "agora",
+    "diadalív"
+   ],
+   "helyes": 0,
+   "magyarazat": "A római bazilika eredetileg világi csarnok volt, nem templom."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy képen homlokzati oszlopsor és oromzat fölött betonkupola látszik. Mire következtetsz?",
+   "opciok": [
+    "római épület (Pantheon)",
+    "tisztán görög templom",
+    "görög színház",
+    "római vízvezeték"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az oszlopos előcsarnok görög minta, de a kupola római újítás, ezért az épület római."
+  },
+  {
+   "id": "q6",
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "A Parthenón építésének kezdete",
+     "ev": "Kr. e. 447"
+    },
+    {
+     "t": "A Colosseum felavatása",
+     "ev": "Kr. u. 80"
+    },
+    {
+     "t": "Aquincum Alsó-Pannónia székhelye lesz",
+     "ev": "Kr. u. 103"
+    },
+    {
+     "t": "Keresztény bazilikák építése a milánói rendelet után",
+     "ev": "Kr. u. 313"
+    }
+   ],
+   "magyarazat": "Parthenón (447), Colosseum (80), Aquincum (103), milánói rendelet (313)."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Íves hídsoron csatorna vezeti a vizet a városba. Melyik építményről van szó?",
+   "opciok": [
+    "vízvezeték",
+    "amfiteátrum",
+    "diadalív",
+    "agora"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az íves hídon vezetett csatorna a római vízvezeték (boltív)."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A színház és az amfiteátrum ugyanaz az épülettípus.",
+   "helyes": false,
+   "magyarazat": "Hamis. A görög színház félkör alakú, domboldalba épült; az amfiteátrum körbezárt, ellipszis alakú, gladiátorjátékokra épült."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Melyik állítás igaz a Parthenónra?",
+   "opciok": [
+    "dór templom az Akropoliszon",
+    "ión stílusú római templom",
+    "amfiteátrum",
+    "keresztény bazilika"
+   ],
+   "helyes": 0,
+   "magyarazat": "A Parthenón Pallasz Athéné dór temploma. Az ión rendű Erekhtheion az, amit gyakran összekevernek vele."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "A mai Óbudán fekvő római város neve: ___.",
+   "opciok": [
+    "Aquincum",
+    "Savaria",
+    "Arrabona",
+    "Sopianae"
+   ],
+   "helyes": 0,
+   "magyarazat": "Aquincum Óbuda; Savaria Szombathely, Arrabona Győr, Sopianae Pécs."
+  }
+ ]
+}

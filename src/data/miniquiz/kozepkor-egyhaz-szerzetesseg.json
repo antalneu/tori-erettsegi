@@ -1,0 +1,155 @@
+{
+ "lecke": "kozepkor-egyhaz-szerzetesseg",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Ki állt a katolikus egyház élén?",
+   "opciok": [
+    "a pápa",
+    "az érsek",
+    "a püspök",
+    "a prépost"
+   ],
+   "helyes": 0,
+   "magyarazat": "A pápa, Róma püspöke, Szent Péter utódja. Az érsek csak egy egyháztartományt vezetett."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "1054-ben a keresztény egyház katolikus és ortodox részre szakadt.",
+   "helyes": true,
+   "magyarazat": "Igaz. A két ág központja Róma és Konstantinápoly lett."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a tisztséget a területi egységgel!",
+   "parok": [
+    [
+     "érsek",
+     "egyháztartomány"
+    ],
+    [
+     "püspök",
+     "egyházmegye"
+    ],
+    [
+     "plébános",
+     "plébánia"
+    ],
+    [
+     "apát",
+     "kolostor"
+    ]
+   ],
+   "magyarazat": "Az érsek egyháztartományt, a püspök egyházmegyét, a plébános plébániát, az apát kolostort vezet."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az egyházi méltóságok megvásárlását ___ nevezték.",
+   "opciok": [
+    "szimóniának",
+    "invesztitúrának",
+    "cölibátusnak",
+    "inkvizíciónak"
+   ],
+   "helyes": 0,
+   "magyarazat": "Ez a szimónia. Az invesztitúra a beiktatás joga, a cölibátus a papi nőtlenség."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "Szent Benedek Monte Cassinót alapítja",
+     "ev": "529 körül"
+    },
+    {
+     "t": "Kis Pippin létrehozza a Pápai Államot",
+     "ev": "756"
+    },
+    {
+     "t": "Géza alapítja Pannonhalmát",
+     "ev": "996"
+    },
+    {
+     "t": "Az egyházszakadás",
+     "ev": "1054"
+    }
+   ],
+   "magyarazat": "529, 756, 996, 1054."
+  },
+  {
+   "id": "q6",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy ábrán a szerzetesek lakóhelye, élén az apát. Hogy hívják?",
+   "opciok": [
+    "kolostor",
+    "egyházmegye",
+    "plébánia",
+    "káptalan"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kolostor (monostor, apátság) a szerzetesek közössége; az egyházmegye és a plébánia a világi papság területi egysége."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Minden tíz falu építsen templomot – melyik király rendelkezése?",
+   "opciok": [
+    "I. (Szent) István",
+    "Géza fejedelem",
+    "I. (Szent) László",
+    "III. Béla"
+   ],
+   "helyes": 0,
+   "magyarazat": "István szervezte meg a magyar egyházat; Géza csak a pannonhalmi apátságot alapította."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Pannonhalmát Szent István alapította 996-ban.",
+   "helyes": false,
+   "magyarazat": "Hamis. Géza fejedelem alapította 996-ban; István csak megerősítette és megadományozta."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Melyik igaz az érsekre és a püspökre?",
+   "opciok": [
+    "az érsek több egyházmegyét összefogó egyháztartományt vezet",
+    "a püspök több érsekséget irányít",
+    "az érsek egyetlen plébániát vezet",
+    "nincs különbség"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az érsek egyháztartományt, a püspök egyházmegyét vezet; gyakori hiba a kettő felcserélése."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "Szent Benedek regulájának hagyományos jelmondata: Ora et ___.",
+   "opciok": [
+    "labora",
+    "pax",
+    "lux",
+    "fide"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az „Ora et labora” jelentése: imádkozzál és dolgozzál (a bencések jelmondata)."
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "lecke": "koraujkor-erdely",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Az Erdélyi Fejedelemség hatalmi viszonyai",
+      "lepes": 1,
+      "magyarazat": "Felül a szultán mint hűbérúr, középen az erős fejedelem, alul a rendi országgyűlés és a három rendi nemzet. Figyeld meg, miért nem tudott az országgyűlés erős ellensúlyt képezni.",
+      "kerdes": "Miért volt az erdélyi fejedelem hatalma erősebb, mint a magyar királyé a rendekkel szemben?",
+      "forras": "OH-TOR10TB, 53–54. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Szultán (Porta)", "leiras": "hűbérúr: nem ő választja, de megerősíti a fejedelmet, és évi adót szed"}]},
+        {"elemek": [{"nev": "Erdélyi fejedelem", "leiras": "székhelye Gyulafehérvár; erős hatalom, sok fejedelmi birtok (a szekularizált egyházi javak is)", "kiemel": true}]},
+        {"elemek": [{"nev": "Országgyűlés", "leiras": "a fejedelem meghívottjai (regalisták) túlsúlyban voltak a választott követekkel szemben"}]},
+        {"elemek": [
+          {"nev": "Magyar vármegyék", "leiras": "magyar nemesség (a Partium megyéi is)"},
+          {"nev": "Székely székek", "leiras": "székelyek"},
+          {"nev": "Szász székek", "leiras": "szászok"}
+        ]}
+      ],
+      "kotok": [
+        {"felirat": "megerősíti, adót szed", "irany": "le"},
+        {"felirat": "gyakran összehívja", "irany": "le"},
+        {"felirat": "követeket küldenek", "irany": "fel"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Bevett és megtűrt vallás Erdélyben",
+      "lepes": 2,
+      "magyarazat": "Az 1568-as tordai országgyűlés után négy felekezet lett bevett, az ortodox megtűrt. A felekezeti határok nagyjából a népcsoportok határait követték.",
+      "kerdes": "Miért esett egybe a románok társadalmi és vallási elkülönülése?",
+      "forras": "OH-TOR10TB, 37–38. o. (PDF-oldal)",
+      "oszlopok": ["Bevett vallások", "Megtűrt vallás"],
+      "sorok": [
+        {"szempont": "Felekezetek", "ertekek": ["katolikus, evangélikus, református, unitárius", "ortodox (görögkeleti)"]},
+        {"szempont": "Vallásgyakorlás", "ertekek": ["szabad, állami védelemmel és támogatással", "nem üldözik, nem háborgatják"]},
+        {"szempont": "Kiváltságok", "ertekek": ["önkormányzat, adózási kiváltságok", "önkormányzat, de papjai nem kapnak kiváltságot"]},
+        {"szempont": "Kik követték?", "ertekek": ["magyarok (katolikus, református, unitárius), szászok (evangélikus)", "főként a jobbágysorban élő, bevándorolt románok"]}
+      ]
+    }
+  ]
+}

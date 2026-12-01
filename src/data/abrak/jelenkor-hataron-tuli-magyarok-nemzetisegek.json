@@ -1,0 +1,103 @@
+{
+  "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "adat",
+      "cim": "Magyarok a szomszédos országokban (becslés, 1996)",
+      "lepes": 1,
+      "magyarazat": "A Magyarok Világszövetségének 1996-os becslése. A népszámlálások ennél kevesebb magyart írtak össze, és a létszám azóta mindenhol tovább csökkent.",
+      "kerdes": "Hol él a legtöbb határon túli magyar, és miért ott a legerősebbek az autonómiatörekvések?",
+      "forras": "OH-TOR12TB, 180. o. (PDF-oldal)",
+      "egyseg": "fő",
+      "adatok": [
+        {
+          "nev": "Erdély",
+          "ertek": 2000000
+        },
+        {
+          "nev": "Felvidék",
+          "ertek": 600000
+        },
+        {
+          "nev": "Vajdaság",
+          "ertek": 360000
+        },
+        {
+          "nev": "Kárpátalja",
+          "ertek": 180000
+        },
+        {
+          "nev": "Horvátország",
+          "ertek": 20000
+        },
+        {
+          "nev": "Szlovénia",
+          "ertek": 10000
+        },
+        {
+          "nev": "Őrvidék (Burgenland)",
+          "ertek": 10000
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "A magyarországi nemzetiségek önkormányzatai",
+      "lepes": 2,
+      "magyarazat": "A rendszerváltoztatás után törvény biztosította a nemzetiségek jogát önazonosságuk megőrzésére. Választott önkormányzataik helyi, megyei és országos szinten működnek, iskolákat is fenntartanak.",
+      "kerdes": "Miért éppen a cigány és a német nemzetiségnek működik a legtöbb helyi önkormányzata?",
+      "forras": "OH-TOR12TB, 183., 185., 188. o. (PDF-oldal)",
+      "szintek": [
+        {
+          "elemek": [
+            {
+              "nev": "Kisebbségi törvény (1993)",
+              "leiras": "közösségi jog az önazonosság megőrzésére; első kisebbségi választás: 1994",
+              "kiemel": true
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Országos önkormányzatok",
+              "leiras": "pl. az országos roma önkormányzat"
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Megyei önkormányzatok",
+              "leiras": "a nemzetiségek megyei szintű képviselete"
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Helyi önkormányzatok",
+              "leiras": "az ezredfordulón közel 800; több mint felük cigány, 160-nál több német"
+            }
+          ]
+        }
+      ],
+      "kotok": [
+        {
+          "felirat": "lehetővé teszi",
+          "irany": "le"
+        },
+        {
+          "felirat": "szintek",
+          "irany": "mindket"
+        },
+        {
+          "felirat": "szintek",
+          "irany": "mindket"
+        }
+      ]
+    }
+  ]
+}

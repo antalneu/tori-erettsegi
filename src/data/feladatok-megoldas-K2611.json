@@ -1,0 +1,902 @@
+[
+ {
+  "id": "K2611-01",
+  "cim": "Görög vagy római találmány? (építészeti képek)",
+  "temakor": "t1",
+  "lecke": "okor-gorog-romai-epiteszet",
+  "altema": "1.2",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "A)",
+    "valasz": "**Görög**: a három oszloprend (dór, ión, korinthoszi) a görög templomépítészetben alakult ki. A két betű egy mezőn belül tetszőleges sorrendben írható.",
+    "pont": 1,
+    "miert_nem": "A B) vízvezeték és a C) kupolás Pantheon boltozat- és betontechnikára épül, ami római újítás; az oszloprendek és a színház (A, D) görög eredetűek."
+   },
+   {
+    "jel": "D)",
+    "valasz": "**Görög**: a domboldalba vájt, félkör alakú nézőtér és a színpadépület a görög színház megoldása.",
+    "pont": 1,
+    "miert_nem": "A domboldalba vágott színház görög megoldás; a boltíves aquaeductus és a kupolás körépület csak később, a rómaiaknál jelent meg."
+   },
+   {
+    "jel": "B)",
+    "valasz": "**Római**: a boltíves vízvezeték (aquaeductus) a rómaiak mérnöki újítása.",
+    "pont": 1,
+    "miert_nem": "A boltív a rómaiak építészeti újítása, nem a görög oszlopos-gerendás építészeté; az oszloprendek és a színház a görögöké."
+   },
+   {
+    "jel": "C)",
+    "valasz": "**Római**: a kupolával fedett kerek épület (a Pantheon) a római boltozat- és betontechnika eredménye.",
+    "pont": 1,
+    "miert_nem": "A kupola és a boltozott terek a római betonépítés eredménye; a görög építészet az oszlopos-gerendás szerkezetet használta."
+   }
+  ],
+  "tipp": "Sokan a színházat (D) rómainak gondolják az amfiteátrum miatt – a félkör alakú, domboldalra épült nézőtér a görögöké, a teljesen zárt ovális aréna a rómaiaké.",
+  "forras": "K2611 ut 7. o."
+ },
+ {
+  "id": "K2611-02",
+  "cim": "A középkori egyházi hierarchia (ábra)",
+  "temakor": "t2",
+  "lecke": "kozepkor-egyhaz-szerzetesseg",
+  "altema": "2.3",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**pápa** – az egyház feje Rómában.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**érsek** – az érsekség (több egyházmegyét összefogó egység) élén áll.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**püspök(ök)** – az egyházmegyék (püspökségek) vezetői.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "**kolostor / monostor** – a szerzetesrend közössége és épületegyüttese; az *apátság* szó is elfogadható.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Az érseket és a püspököt gyakran felcserélik: az ábrán a nagyobb, a többi egységet is összefogó egység (2.) az érsekség.",
+  "forras": "K2611 ut 7. o."
+ },
+ {
+  "id": "K2611-03",
+  "cim": "A honfoglalás forrásai és térképe",
+  "temakor": "t2",
+  "lecke": "kozepkor-honfoglalas-kalandozasok",
+  "altema": "2.4",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**4.** – a bajor sereg veresége a pozsonyi csatában (907) történt, a térkép északnyugati részén.",
+    "pont": 1,
+    "miert_nem": "Az 1. a Vereckei-hágó, a 2. déli, a 3. keleti helyszín; a Duna menti bajor csata a Morva fejedelemség és a frank határ közelében, Pozsonynál (4.) volt."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**1.** – a Havas-erdőn (Kárpátokon) át, Munkács felé vezető út a Vereckei-hágón át vezetett, ez a térkép északkeleti jele.",
+    "pont": 1,
+    "miert_nem": "A 3. (Etelköz, Levédia felől) és a 4. (Pozsony) nem a Munkács felé vezető út; a Havas-erdőn át a Kárpátok északkeleti hágója (1.) vezetett."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**Etelköz** – a besenyő vereség után a magyarok ide vonultak.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Időrend: **C – B – A** (Etelköz → bejövetel a Kárpát-medencébe → a pozsonyi csata). Csak a teljes, helyes sorrend ér pontot.",
+    "pont": 1,
+    "miert_nem": "A besenyő vereség (C) a letelepedés előtt, az Etelközben történt, az Anonymus-féle bejövetel (B) a Kárpát-medencébe tart, a pozsonyi csata (A, 907) a honfoglalás utáni."
+   }
+  ],
+  "tipp": "A C) forrásban a „türkök” a magyarokat jelentik – aki ezt nem veszi észre, az Etelközt és a sorrendet is elhibázza.",
+  "forras": "K2611 ut 7. o.; lexika (895, 907, Etelköz, Vereckei-hágó)"
+ },
+ {
+  "id": "K2611-04",
+  "cim": "A reformáció karikatúrákon",
+  "temakor": "t3",
+  "lecke": "koraujkor-reformacio-katolikus-megujulas",
+  "altema": "3.2",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**C** – a mérlegen Kálvinék és a katolikus egyház vezetői állnak szemben egymással.",
+    "pont": 1,
+    "miert_nem": "Az A) még a reformáció előtti, a B) a katolikus gúny Luther ellen; csak a C) állítja szembe Kálvinék társaságát a katolikus egyházzal."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**A** – az 1508-as kép még Luther fellépése (1517) előtt készült.",
+    "pont": 1,
+    "miert_nem": "A B) (1620-as évek) és a C) (1560 körül) már a reformáció utáni; az 1508-as A) Luther fellépése előtt készült."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**B** – Luthert és feleségét gúnyolja, tehát a reformáció ellenfelei, a katolikusok szemszögéből készült.",
+    "pont": 1,
+    "miert_nem": "Az A) még a reformáció előtti, a C) a protestáns tan felsőbbrendűségét mutatja; a B) gúnyolja Luthert és feleségét, katolikus szemszögből."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**C** – a Biblia mindennél „nehezebb”: a protestáns *csak az Írás* elvét állítja középpontba.",
+    "pont": 1,
+    "miert_nem": "Az A) a reformáció előtti, a B) Luthert gúnyolja; a C) mérlegén a Biblia nehezebb a pápai jelképeknél, ez a protestáns „csak az Írás” elve."
+   }
+  ],
+  "tipp": "Nézd meg a dátumokat: az 1508-as kép nem szólhat a reformációról, és ugyanaz a betű (C) két sorba is kerülhet.",
+  "forras": "K2611 ut 7. o.; lexika (1517)"
+ },
+ {
+  "id": "K2611-05",
+  "cim": "Szigetvár ostroma 1566 (korabeli metszet)",
+  "temakor": "t3",
+  "lecke": "koraujkor-mohacs-harom-reszre-szakadas",
+  "altema": "3.3",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**1.** – a vizes, mocsaras környezet nehezítette az ostromot.",
+    "pont": 1,
+    "miert_nem": "A képen ágyúk és gyalogság is látszanak, hegyek és alagutak nem; a védőknek a mocsaras környezet és a több körzetre tagolt vár segített."
+   },
+   {
+    "jel": "a)",
+    "valasz": "**3.** – a vár több, egymás után bevehető részre (védelmi körzetre) tagolódott.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**Zrínyi Miklós** (a szigetvári hős) – a keresztnév is kell.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**2.** – az ostrom alatt meghalt I. Szulejmán szultán.",
+    "pont": 1,
+    "miert_nem": "Az 1. téves, mert a törökök már korábban is kudarcot vallottak magyar várak ostrománál (pl. Nándorfehérvár 1456, Eger 1552); a 3. is, mert Szulejmán halála után a sereg hazatért, Bécs ellen abban az évben nem vonult tovább."
+   }
+  ],
+  "tipp": "Az a) kérdés a KÉPRŐL leolvasható tényezőket kéri: az alagutakat vagy a hegyeket a metszet nem mutatja.",
+  "forras": "K2611 ut 7. o.; lexika (1566, Zrínyi Miklós, I. Szulejmán) ; https://en.wikipedia.org/wiki/Siege_of_Szigetvár (Szulejmán halála után a további előrenyomulás elmaradt)"
+ },
+ {
+  "id": "K2611-06",
+  "cim": "Egy politikai nemzet – József nádor 1843-as beszéde",
+  "temakor": "t4",
+  "lecke": "ujkor-uj-eszmek",
+  "leckek": [
+   "ujkor-reformkor"
+  ],
+  "altema": "4.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**2.** – a nádor szerint nem az anyanyelv dönti el, ki tartozik a nemzethez.",
+    "pont": 1,
+    "miert_nem": "Az 1., 3., 6. és 7. nem igazolható: a forrás sok nyelvű lakosságról szól, nem reformokat javasol, a kiváltságokról nem rendelkezik, és a nemzetiségi önállósodást veszélyesnek tartja."
+   },
+   {
+    "jel": "a)",
+    "valasz": "**4.** – veszélyesnek tartja, ha a nemzetiségek külön nemzeti jogokat követelnek.",
+    "pont": 1
+   },
+   {
+    "jel": "a)",
+    "valasz": "**5.** – aki az ország jogaival él, az magyar: ez az egy politikai nemzet felfogása.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**nacionalizmus** (a nemzetiségek saját nemzeti mozgalmai).",
+    "pont": 1
+   }
+  ],
+  "tipp": "Az 1. állítás csapda: a forrás éppen azt mondja, hogy az országban több nyelvet beszélnek.",
+  "forras": "K2611 ut 7. o."
+ },
+ {
+  "id": "K2611-07",
+  "cim": "Nemzetiségek a dualizmus korában (komplex tesztfeladat)",
+  "temakor": "t4",
+  "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+  "altema": "4.9",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   7,
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**horvát** – nyelve a szerbhez nagyon közeli, de katolikus (nyugati) kereszténység.",
+    "pont": 1
+   },
+   {
+    "jel": "a)",
+    "valasz": "**szerb** – ortodox (keleti) kereszténység. A két név sorrendje felcserélhető.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Mindkét népnél nőtt a lélekszám, mert **magas maradt a természetes szaporodás / csökkent a halálozás** a javuló élelmezés, higiénia és egészségügy miatt. Más, hasonló tartalmú megfogalmazás is jó.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**asszimiláció (elmagyarosodás)**",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**kivándorlás (emigráció)** – a két ok sorrendje tetszőleges.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "**urbanizáció / városodás** – a gyorsan növő városokban a betelepülők gyakran elmagyarosodtak.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A c) szakkifejezést kér: a „sokan elköltöztek” vagy „magyarrá lettek” körülírás helyett írd le az asszimiláció és kivándorlás szót.",
+  "forras": "K2611 ut 7–8. o."
+ },
+ {
+  "id": "K2611-08",
+  "cim": "Iparosítás a sztálini Szovjetunióban (táblázat és képek)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**2.** – a gyorsan növő ipari termeléshez több energia kellett, ezért építették a nagy vízerőműveket.",
+    "pont": 1,
+    "miert_nem": "Az 1. az életszínvonalat, a 3. a folyószabályozást említi, de ezt a források nem mutatják; az A) és a B) csak a gyors ipar energiaigényét köti össze."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**1.** – az ipari termelés értéke többszörösére nőtt, a gyerekek képe mégis nyomort, alacsony életszínvonalat mutat.",
+    "pont": 1,
+    "miert_nem": "A 2. és a 3. nem ellentmondás vagy nincs a forrásokban; az ellentmondás a gyors ipari növekedés és a gyerekek képén látszó szegénység között van."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**3.** – az iparosítás tőkéjét a mezőgazdaságból, a parasztságtól vonták el.",
+    "pont": 1,
+    "miert_nem": "A B) erőműépítés, a C) gyermekek nyomora; nem gépesítés (1.) vagy gyermekmunka (2.) köti össze őket, hanem a parasztságtól elvont iparosítási tőke (3.)."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**tervgazdaság** (tervgazdálkodás, tervutasításos rendszer is jó).",
+    "pont": 1
+   }
+  ],
+  "tipp": "A táblázatban a termelőeszközök gyártása nőtt a leggyorsabban, a fogyasztási cikkeké lassabban – erre épül a b) ellentmondás.",
+  "forras": "K2611 ut 8. o."
+ },
+ {
+  "id": "K2611-09",
+  "cim": "A magyarországi holokauszt fotókon",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-holokauszt",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "altema": "5.9",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**munkaszolgálat**",
+    "pont": 1,
+    "miert_nem": "A képen magyar katonai őrök mellett karszalagos férfiak dolgoznak; a malenkij robot szovjet fogolymunka volt, a numerus clausus pedig egyetemi felvételi korlát."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**deportálás**",
+    "pont": 1,
+    "miert_nem": "A gettó zárt városrész lenne; a képen vagon előtt, csillaggal sorban álló családok láthatók, ami a deportálás."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**gettó**",
+    "pont": 1,
+    "miert_nem": "A „Zsidónegyed, keresztényeknek tilos bemenni” tábla a zárt lakóterületre, a gettóra utal, nem a munkaszolgálatra vagy a deportálásra."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**3.** – a zsidóellenes intézkedéseket a német és a magyar hatóságok együttműködve hajtották végre.",
+    "pont": 1,
+    "miert_nem": "Az 1. és a 2. téves: az intézkedéseket nem csak a németek hajtották végre, és a magyar kormány nem döntött önállóan, külső befolyás nélkül."
+   }
+  ],
+  "tipp": "A numerus clausus és a malenkij robot kimarad: az előbbi az 1920-as évek egyetemi korlátozása, az utóbbi a szovjet kényszermunkára hurcolás 1944–1945-ben.",
+  "forras": "K2611 ut 8. o."
+ },
+ {
+  "id": "K2611-10",
+  "cim": "A kettéosztott Németország (karikatúra, 1949)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "altema": "6.1",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**2.** – a nyugati figurák élelemmel etetik a sas nyugati fejét: ez az életszínvonal emelésére utal.",
+    "pont": 1,
+    "miert_nem": "Az 1., 4. és 5. nem olvasható ki: a kép a nyugati oldal jólétét, a keleti oldal katonai táplálását mutatja, nem gazdasági segítséget vagy terjeszkedést az NSZK felé."
+   },
+   {
+    "jel": "a)",
+    "valasz": "**3.** – a szovjet figura lőszerrel eteti a keleti fejet: a szovjet katonai jelenlétre utal.",
+    "pont": 1
+   },
+   {
+    "jel": "a)",
+    "valasz": "**6.** – a négy etető alak a négy megszálló hatalmat jelképezi.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**2.** – a rajzoló nyugatbarát szemszögből, a szovjet oldalt kritikusan ábrázolja.",
+    "pont": 1,
+    "miert_nem": "Az 1. és a 3. téves: a rajz a szovjet oldalt kritikusan, a nyugati etetőket kedvezően ábrázolja, a németeket nem támadja."
+   }
+  ],
+  "tipp": "Figyeld meg, MIT kap a két sasfej: a kenyér és a lőszer különbsége a kulcs, nem a sas karmában lévő szerszámok.",
+  "forras": "K2611 ut 8. o."
+ },
+ {
+  "id": "K2611-11",
+  "cim": "A Kádár-korszak kultúrpolitikája (Aczél György szövegei)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-kadar-korszak",
+  "altema": "6.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**4.** – a nem realista, de értékes műveknek is „teret adnak”: ez a tűrt kategória.",
+    "pont": 1,
+    "miert_nem": "A 2. a külföldi ízlésrontó művek kiszűrése, a 3. a cenzúra tagadása, az 1. az osztályharc; „tűrt” kategóriára csak a nem realista művek helye (4.) utal."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**1.** – a proletár és a polgári ideológia között nincs békés egymás mellett élés: ez osztályharcos szemlélet.",
+    "pont": 1,
+    "miert_nem": "A 2. a külföldi művek szűrése, a 3. a cenzúra tagadása, a 4. a tűrt művek; az osztályharcos szemlélet az 1. részlet."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**3.** – Németh László tapasztalata (miniszteri engedély kellett a megjelenéshez) cáfolja, hogy „nincs cenzúra”.",
+    "pont": 1,
+    "miert_nem": "Az 1., 2. és 4. nem tagadja a hatósági beavatkozást; a 3. állítja, hogy nincs cenzúra, amit a miniszteri engedély kényszere cáfol."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**3T** (három T) – támogatott, tűrt, tiltott; a három kategória felsorolása is elfogadható.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A c)-nél nem az a kérdés, mit tiltottak, hanem melyik állítással ellentétes a beszámoló: a „nincs cenzúra” kijelentéssel.",
+  "forras": "K2611 ut 8. o."
+ },
+ {
+  "id": "K2611-12",
+  "cim": "Nemzetiségek a mai Magyarországon (leírások)",
+  "temakor": "t7",
+  "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+  "altema": "7.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**cigányok / romák** – nincs anyaországuk, a becsült létszám jóval nagyobb a népszámlálásinál.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**szlovákok** (tótok is elfogadható) – a török kor után a Felvidékről települtek be, a háború után lakosságcsere érintette őket.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**cigányok / romák** – hagyományos mesterségeik elvesztése, lakóhelyi szegregáció.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "**németek** (svábok is elfogadható) – a második legnépesebb nemzetiség, többnyire katolikus.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Egy nemzetiség kétszer is szerepelhet – sokan azért rontanak, mert a c)-be mindenáron más népet keresnek.",
+  "forras": "K2611 ut 8. o."
+ },
+ {
+  "id": "K2611-13",
+  "cim": "A céhek működése (rövid esszé)",
+  "temakor": "t2",
+  "lecke": "kozepkor-uradalom-es-varos",
+  "altema": "2.2",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Időben és térben: a középkor virágkora (11–13. század), Nyugat-Európa városai; a párizsi forrás 1260-ból.",
+    "Mi a céh? Az azonos mesterséget űző városi iparosok kötelező érdekvédelmi testülete.",
+    "Forrás: a szabályzat korlátozza a szövőszékek és a tanulók számát, és előírja a posztó minőségét → nincs verseny, mindenki megél, kevés, de jó minőségű áru készül a szűk helyi piacra.",
+    "Belső rend: inas → legény → mester (mestermunka, vizsga); a mesterek száma korlátozott, a céhen kívüli kontárokat üldözik; a mester maga is dolgozik, nincs munkamegosztás.",
+    "Szerep a városban: a mesterek polgárjogot kapnak, beleszólnak a város ügyeibe; a céh segélyezi az özvegyeket, árvákat, részt vesz a város védelmében, közös vallási ünnepeket tart → közösségformáló erő.",
+    "Fogalmak: céh, város, iparos, áru, polgár(jog)."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "a téma lényegét mutatod be, és a forrást valóban felhasználva tárod fel az összefüggéseket",
+      "2 pont, ha az F és E szempontokon a pontok legalább felét megszerezted; ha ott 0 pontod van, az egész feladat 0"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "egy időbeli elem: pl. a középkor határai (476–1492) vagy hogy a céhek a 11–13. században jöttek létre",
+      "egy térbeli elem: pl. Nyugat-Európa városai, kereskedelmi csomópontokban kialakult városok",
+      "rövid esszében a két elem együtt ér 2 pontot, egy elem 1 pontot"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "legalább három fogalmat használj szakszerűen, pl. céh, város, iparos / áru, polgár(jog)",
+      "1–2 helyes fogalom 1 pont"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K2)",
+     "pont": 2,
+     "elemek": [
+      "összefüggő mondatokban, logikus felépítésben írj",
+      "legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele; a pusztán szavas vázlat 0 pont"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F)",
+     "pont": 3,
+     "elemek": [
+      "ragadj ki egy lényeges elemet a szabályzatból (a termelés szabályozása: korlátozott szövőszék- és tanulószám, előírt minőség)",
+      "és vonj le belőle következtetést: pl. minden mester megélhetését védeni akarták, a versenyt kizárták, a piac kicsi volt, kevés, de jó áru készült"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "rögzítsd, hogy a céh az azonos mesterséget űzők testülete volt",
+      "és tegyél hozzá megállapítást: pl. hosszú tanulás és mestervizsga után lehetett mester, korlátozták a mesterek számát, üldözték a kontárokat, a mester legényekkel együtt maga is dolgozott, nem bontották részekre a munkát"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "említs egy tényt a céhek városi szerepéről: pl. a mesterek polgárjoga, özvegyek segélyezése, részvétel a város védelmében vagy tűzoltásban, közös egyházi ünnepek",
+      "és értelmezd: pl. befolyásuk volt a város vezetésére, fontos volt szociális és rendfenntartó szerepük, közösséget formáltak (utcák, terek is róluk kaptak nevet)"
+     ]
+    }
+   ]
+  },
+  "tipp": "Sokan csak a forrást mondják vissza, és kimarad a céhek városi társadalmi szerepe (polgárjog, segélyezés, védelem), pedig erre külön 3 pont jár.",
+  "forras": "K2611 ut 9. o."
+ },
+ {
+  "id": "K2611-14",
+  "cim": "Németország terjeszkedése 1938-ban (rövid esszé)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "altema": "5.4",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Időben és térben: 1938 – Ausztria bekebelezése (Anschluss) és a müncheni konferencia; Csehszlovákia, Szudéta-vidék (atlasz).",
+    "Ideológia (forrás): Hitler szerint a régi határok nem foglalták magukba az egész német nemzetet → minden németet egy államba akart egyesíteni, a népek önrendelkezési jogára hivatkozott, holott a békék ezt a németeknek nem adták meg.",
+    "Anschluss: Ausztria német nyelvű lakossága nagyrészt üdvözölte, utólagos népszavazással igazolták; megsértette a versailles-i és saint-germaini békét; Olaszország szövetsége és a nyugati hatalmak tétlensége tette lehetővé.",
+    "Szudéta-vidék: a müncheni konferencián a nagyhatalmak nyelvi alapon Németországnak ítélték; Csehszlovákia nem vállalta a háborút; Hitler azt ígérte, ez az utolsó követelése, de 1939-ben a maradék cseh területeket is megszállta.",
+    "Fogalmak: területi terjeszkedés, nacionalizmus, nemzetállam, nemzetiszocializmus, Anschluss."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "a téma lényegét mutatod be, és a forrást valóban felhasználva tárod fel az összefüggéseket",
+      "2 pont, ha az F és E szempontokon a pontok legalább felét megszerezted; ha ott 0 pontod van, az egész feladat 0"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "évszám: 1938 (Anschluss / müncheni konferencia / a Szudéta-vidék elcsatolása)",
+      "egy térbeli elem: pl. Ausztria, Csehszlovákia, Szudéta-vidék"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "legalább három fogalom szakszerű használata, pl. területi terjeszkedés / nacionalizmus, nemzet / nemzetállam, nemzetiszocializmus, Anschluss"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K2)",
+     "pont": 2,
+     "elemek": [
+      "összefüggő mondatokban, logikus felépítésben írj",
+      "legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele; a pusztán szavas vázlat 0 pont"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F)",
+     "pont": 3,
+     "elemek": [
+      "a forrásból: Hitler szerint a birodalom határai nem etnikai határok voltak",
+      "megállapítás: pl. az összes németet egyesítő Németországot akart, a német egységet nem tartotta lezártnak, az önrendelkezési jogra hivatkozott, a követelt területek németajkúak voltak"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "rögzítsd Ausztria Németországhoz csatolását",
+      "megállapítás: pl. utólagos népszavazás, németajkú lakosság, sokan üdvözölték, a békeszerződések megsértése, az olasz szövetség és a nyugati hatalmak be nem avatkozása tette lehetővé"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "rögzítsd, hogy Csehszlovákia területeit (a Szudéta-vidéket) Németországhoz csatolták",
+      "megállapítás: pl. a müncheni konferencia döntött, nyelvi határ szerint, Csehszlovákia nem harcolt, Hitler ígérete az utolsó követelésről, 1939-ben a maradék cseh területek megszállása"
+     ]
+    }
+   ]
+  },
+  "tipp": "Az ideológiai háttér (a nemzet egyesítése, önrendelkezésre hivatkozás) gyakran kimarad, és sokan 1939 eseményeit írják le 1938 helyett.",
+  "forras": "K2611 ut 10. o.; lexika (1938 Anschluss, müncheni konferencia)"
+ },
+ {
+  "id": "K2611-15",
+  "cim": "I. Károly hatalmának megszilárdítása és reformjai (hosszú esszé)",
+  "temakor": "t2",
+  "lecke": "kozepkor-anjou-karoly",
+  "altema": "2.6",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   11,
+   12
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Idő és tér: 1301 az Árpád-ház kihalása, 1308 uralkodásának kezdete, 1312 rozgonyi csata, 1335 visegrádi királytalálkozó, 1342 halála; Nápolyból érkezett, székhelye Visegrád, bányavárosok a Felvidéken és Erdélyben (pl. Körmöcbánya).",
+    "Trónharc (1. forrás): a pápa támogatta Károly trónigényét → ez segítette a trónszerzést; több jelölt versengett, Károly női ágon Árpád-leszármazott volt.",
+    "A tartományurak legyőzése: az Árpád-kor végén országrészeket uraltak (pl. Csák Máté, Aba Amadé), de nem fogtak össze; Károly az egyházra és a városokra támaszkodott, Rozgonynál győzött.",
+    "Új arisztokrácia (2. forrás): hűséges családokat emelt fel birtokkal és tisztséggel (honorbirtok) – pl. Lackfi, Szécsi, Garai, Drugeth → ezek támogatták a reformjait.",
+    "Bányareform (3. forrás, 1327): a földbirtokos megkapja a bányabér (urbura) egyharmadát → érdemes bányát nyitni, nő az arany- és ezüsttermelés, fejlődnek a bányavárosok.",
+    "Pénzreform: értékálló aranyforint firenzei mintára → megszűnik a pénzrontás (kamara haszna), fellendül a kereskedelem.",
+    "Összegzés: a reformok célja a királyi (regálé)jövedelmek növelése, mert a birtokadományok miatt fogyott a királyi birtok; kapuadó, harmincadvám; Magyarország jelentős közép-európai hatalom lett.",
+    "Fogalmak: kereskedelem, bányászat, tisztség, birtok, adó; aranyforint, kapuadó, tartományúr / báró, regálé."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "a kérdés minden részére kitérsz, és a forrásokra építve tárod fel az összefüggéseket",
+      "2 pont, ha az F és E szempontokon a pontok legalább felét megszerezted; ha ott 0 pontod van, az egész feladat 0"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás időben (T1)",
+     "pont": 2,
+     "elemek": [
+      "két évszám a témából, pl. 1301 / 1308 / 1310 az uralom kezdete, 1312 Rozgony, 1335 visegrádi találkozó, 1342 Károly halála",
+      "egy helyes évszám 1 pont"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben (T2)",
+     "pont": 2,
+     "elemek": [
+      "két térbeli elem, pl. Nápolyból érkezett, Rozgonynál győzött, Csák Máté északnyugati tartománya, felvidéki és erdélyi bányák, Körmöcbánya / Besztercebánya / Selmecbánya, Visegrád mint székhely, firenzei minta, Bécset elkerülő kereskedelmi út"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "általános fogalmak szakszerűen (legalább három): pl. kereskedelem, bányászat, tisztség / birtok, adó / jövedelem"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – konkrét fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "konkrét fogalmak szakszerűen (legalább három): pl. aranyforint, kapuadó, tartományúr / báró, regálé"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K3)",
+     "pont": 2,
+     "elemek": [
+      "összefüggő, logikusan tagolt mondatokban írj",
+      "legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F1)",
+     "pont": 3,
+     "elemek": [
+      "a pápai bulla: a pápa Károly trónigényét támogatta",
+      "megállapítás: pl. ennek is köszönhette a trónt, anyagi segítséget is jelentett, trónviszály volt, Károly női ágon Árpád-leszármazott"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F2)",
+     "pont": 3,
+     "elemek": [
+      "Engel Pál szövegéből: birtokot és tisztséget adott, a tartományurak által elnyomott családokat emelt fel, ezek támogatták reformjait",
+      "megállapítás: pl. honorbirtok, hűséges új bárói réteg, idegen családok is felemelkedtek – vagy két felemelt család megnevezése (pl. Lackfi, Szécsi, Garai, Drugeth)"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F3)",
+     "pont": 3,
+     "elemek": [
+      "az 1327-es rendelet: a birtokos megkapja a bányából származó királyi jövedelem harmadát",
+      "megállapítás: pl. megérte bányát nyitni, nőtt az arany- és ezüsttermelés, fejlődtek a bányavárosok, megszűnt a kötelező birtokcsere"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Károly legyőzte a tartományurakat (vagy két tartományúr megnevezése)",
+      "megállapítás: pl. az Árpád-kor végén alakult ki hatalmuk, korlátlan urai voltak országrészeknek, nem fogtak össze, Károly az egyházra és a városokra támaszkodott, Rozgony és Csák Máté halála döntő volt"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "bevezette az aranyforintot",
+      "megállapítás: pl. értékálló pénz, megszűnt a pénzrontás, a nemesfémbányászat tette lehetővé, fellendítette a kereskedelmet"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "a gazdasági reformok általános célja / eredménye: a jövedelmek, főleg a regálék növelése, a hatalom megszilárdítása",
+      "megállapítás: pl. az adományok miatt csökkent a királyi birtok jövedelme, bevezette a kapuadót (első állami jobbágyadó), az ország közép-európai hatalom lett"
+     ]
+    },
+    {
+     "szempont": "Önálló ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "a forrásokon és a fenti elemeken túl saját, helyes tényekkel és megállapításokkal egészítsd ki az elemzést"
+     ]
+    }
+   ]
+  },
+  "tipp": "Sokan csak a tartományurak elleni harcot írják le; a bánya- és pénzreformra (urbura-harmad, aranyforint) és a reformok céljára (regálé-jövedelem) külön pontok járnak.",
+  "forras": "K2611 ut 11–12. o.; lexika (1301, 1308, 1335)"
+ },
+ {
+  "id": "K2611-16",
+  "cim": "Elnyomás és terror a Rákosi-diktatúrában (hosszú esszé)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-rakosi-diktatura",
+  "altema": "6.3",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12,
+   13,
+   14
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Idő és tér: a diktatúra 1948/1949-től 1953-ig (1956-ig) tartott; Magyarország a szovjet befolyási övezet, a keleti blokk része; helyszínek: Recsk, Hortobágy, Kistarcsa, Andrássy út 60.",
+    "Ideológia (karikatúra): gúnyolja a tőkést, a kizsákmányolásra utal → a kommunisták a magántulajdon és a kizsákmányolás megszüntetését, a dolgozók uralmát, osztályharcot hirdettek.",
+    "A terror fő szerve az ÁVH (vezetője Péter Gábor): a párt utasításait hajtotta végre, törvényes eljárás nélkül tartóztatott le és kínzott, szovjet mintára.",
+    "Megfigyelés (ENSZ-jelentés): lehallgatás, kiterjedt besúgóhálózat → senki nem érezhette magát biztonságban, bizalmatlanság, nehéz szervezett ellenállás; sokakat zsarolással szerveztek be.",
+    "Kitelepítés (1951-es határozat): bírósági ítélet nélkül vidékre, sokszor táborokba vitték az „osztályidegennek” bélyegzett családokat → vagyonvesztés, megélhetési gondok.",
+    "Koncepciós perek: koholt vádak, nyilvános perek (pl. Rajk László) → megfélemlítés, a párthűség sem védett meg; egyházi vezetők, más pártok politikusai is áldozatok lettek.",
+    "Egyéb büntetések: állásvesztés, börtön, internálás munkatáborba, kuláküldözés, egyházüldözés → nem érvényesültek az alapvető emberi jogok.",
+    "Fogalmak: terror, pártállam / diktatúra, kommunizmus, propaganda; MDP, internálás, ÁVH, koncepciós per."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "a kérdés minden részére kitérsz, és a forrásokra építve tárod fel az összefüggéseket",
+      "2 pont, ha az F és E szempontokon a pontok legalább felét megszerezted; ha ott 0 pontod van, az egész feladat 0"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás időben (T1)",
+     "pont": 2,
+     "elemek": [
+      "a diktatúra kezdete (1947 / 1948 / 1949) ÉS vége (1953 / 1956)"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben (T2)",
+     "pont": 2,
+     "elemek": [
+      "Magyarország a keleti blokk / szovjet megszállási övezet része volt",
+      "és még egy hely: pl. Recsk, Hortobágy, Kistarcsa, Andrássy út 60."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "általános fogalmak: pl. terror, pártállam / diktatúra, kommunizmus, propaganda / ideológia"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – konkrét fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "konkrét fogalmak: pl. MDP, internálás / munkatábor, ÁVH / ÁVO, koncepciós per"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K3)",
+     "pont": 2,
+     "elemek": [
+      "összefüggő, logikusan tagolt mondatokban írj",
+      "legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F1)",
+     "pont": 3,
+     "elemek": [
+      "a karikatúrából: gúnyolja a tőkéseket, a munkások kizsákmányolására utal",
+      "megállapítás: pl. a kommunista ideológia a kizsákmányolás és a magántulajdon megszüntetését, vagyoni egyenlőséget, a dolgozók uralmát, osztályharcot hirdetett"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F2)",
+     "pont": 3,
+     "elemek": [
+      "az ENSZ-jelentésből: lehallgatások, kiterjedt besúgóhálózat",
+      "megállapítás: pl. a magánélet sem volt biztonságos, bizalmatlanság, nehezebb a szervezett ellenállás, az ÁVH működtette, zsarolással szerveztek be"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F3)",
+     "pont": 3,
+     "elemek": [
+      "a BM-határozatból: kitelepítések / internálások",
+      "megállapítás: pl. vagyonvesztés, vidéki megélhetési gondok, bírósági eljárás nélkül, a befogadó családot is sújtotta, néha zárt táborba vitték őket, főleg értelmiségieket és kulákokat érintett"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "a terror fő szerve az ÁVH volt",
+      "megállapítás: pl. vezetője Péter Gábor, pártutasításra dolgozott, eljárás nélkül tartóztatott le, kínzott, egész társadalmi csoportokat üldözött, szovjet mintát követett"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "egy tény a koncepciós perekről: koholt vádak, hamis bizonyítékok, politikai okból, gyakran nyilvánosan",
+      "megállapítás: pl. párttagokat is elértek (Rajk László), a megfélemlítés eszközei voltak, egyházi vezetők és más pártok politikusai ellen is irányultak, a párthűség sem adott biztonságot"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "egy – a forrásokban nem szereplő – büntetés: pl. állásvesztés, börtön, munkatábor, kuláküldözés, egyházüldözés",
+      "megállapítás: pl. az ÁVH működtette a táborokat, az „osztályellenséget” sújtották, a parasztokat téeszbe akarták kényszeríteni, vallásellenesség, emberi jogok hiánya"
+     ]
+    },
+    {
+     "szempont": "Önálló ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "a forrásokon és a fenti elemeken túl saját, helyes tényekkel és megállapításokkal egészítsd ki az elemzést"
+     ]
+    }
+   ]
+  },
+  "tipp": "Az ideológiai háttér (osztályharc, kizsákmányolás megszüntetése) a karikatúrából vezethető le – aki csak a terror eszközeit sorolja, ezen és a feladatmegértésen is pontot veszít.",
+  "forras": "K2611 ut 12–14. o.; lexika (1948–1956, Recsk, Hortobágy, Rajk László)"
+ }
+]

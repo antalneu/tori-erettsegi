@@ -1,0 +1,39 @@
+{
+  "lecke": "koraujkor-felfedezesek-korai-kapitalizmus",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Portugál és spanyol felfedezések",
+      "lepes": 1,
+      "magyarazat": "A két ország ellentétes irányban kereste az utat Keletre. Versengésüket 1494-ben a tordesillasi szerződés rendezte, amely kettéosztotta a felfedezett világot.",
+      "kerdes": "Miért hoztak létre a portugálok Ázsiában csak kereskedelmi telepeket, a spanyolok Amerikában pedig gyarmatbirodalmat?",
+      "forras": "OH-TOR10TB, 8–10. o. (PDF-oldal)",
+      "oszlopok": ["Portugálok", "Spanyolok"],
+      "sorok": [
+        { "szempont": "Irány", "ertekek": ["kelet felé, Afrika megkerülésével", "nyugat felé, az Atlanti-óceánon át"] },
+        { "szempont": "Híres hajós", "ertekek": ["Bartolomeu Dias, Vasco da Gama (India, 1498)", "Kolumbusz Kristóf (Amerika, 1492)"] },
+        { "szempont": "Elért területek", "ertekek": ["Afrika partjai, India, Kína, Japán", "Amerika: szigetek, majd a kontinens"] },
+        { "szempont": "Az uralom jellege", "ertekek": ["kereskedelmi telepek (pl. Goa, Macao)", "hódítás és gyarmatosítás"] },
+        { "szempont": "Miért így?", "ertekek": ["Ázsia népes, fejlett országait nem tudták meghódítani", "az indián kultúrák fejletlenebbek, sok a nemesfém"] }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "Kettéváló Európa: a Nyugat és Kelet-Közép-Európa útja",
+      "lepes": 1,
+      "magyarazat": "Az árforradalom mindkét térségnek hasznot hozott, de a nyugat a pénzt a termelésbe fektette, keleten a nemesség robottal termeltetett. Ez hosszú távon eldöntötte a fejlődés irányát.",
+      "kerdes": "Miért nem lett a lengyel vagy a magyar nemesből vállalkozó, mint az angol földbirtokosból?",
+      "forras": "OH-TOR10TB, 17–22. o. (PDF-oldal)",
+      "oszlopok": ["Nyugat-Európa (pl. Anglia)", "Kelet-Közép-Európa (pl. Lengyelország)"],
+      "sorok": [
+        { "szempont": "Szerep a munkamegosztásban", "ertekek": ["iparcikkeket termel és szállít", "élelmiszert és nyersanyagot szállít nyugatra"] },
+        { "szempont": "Mezőgazdaság", "ertekek": ["bekerítések: juhlegelők a gyapjúért", "a nemesek robottal növelik majorságaikat"] },
+        { "szempont": "A parasztság sorsa", "ertekek": ["az elűzött bérlők bérmunkások lesznek", "örökös jobbágyság: elveszik a szabad költözést"] },
+        { "szempont": "Mire megy a haszon?", "ertekek": ["termelésbe fektetik: manufaktúra, bank, tőzsde", "a nemesség feléli: építkezés, fényűzés"] },
+        { "szempont": "Hosszú távon", "ertekek": ["gyors fejlődés, tőkés termelés", "lemaradás, a nyugat ellátója marad"] }
+      ]
+    }
+  ]
+}

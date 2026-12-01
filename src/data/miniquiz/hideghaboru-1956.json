@@ -1,0 +1,155 @@
+{
+ "lecke": "hideghaboru-1956",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "A diákok megfogalmazzák a 16 pontot",
+     "ev": "1956. október 22."
+    },
+    {
+     "t": "A forradalom kitörése, a Sztálin-szobor ledöntése",
+     "ev": "1956. október 23."
+    },
+    {
+     "t": "Kilépés a Varsói Szerződésből",
+     "ev": "1956. november 1."
+    },
+    {
+     "t": "A szovjet támadás (Forgószél-hadművelet)",
+     "ev": "1956. november 4."
+    }
+   ],
+   "magyarazat": "A sorrend: 22. a 16 pont, 23. a forradalom kitörése, november 1. a Varsói Szerződésből való kilépés, november 4. a szovjet támadás."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Miért nevezzük szabadságharcnak is 1956-ot?",
+   "opciok": [
+    "Mert a szovjet csapatok kivonását és függetlenséget követelték, és fegyverrel harcoltak a szovjet hadsereg ellen",
+    "Mert csak vidéken zajlott",
+    "Mert a Habsburgok ellen irányult",
+    "Mert a Varsói Szerződés vezette"
+   ],
+   "helyes": 0,
+   "magyarazat": "A forradalom a rendszer megváltoztatását, a szabadságharc a szovjet beavatkozás elleni függetlenségi harcot jelenti."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "MEFESZ",
+     "a független egyetemista szövetség"
+    ],
+    [
+     "munkástanács",
+     "a gyárak forradalmi önszerveződése"
+    ],
+    [
+     "Forgószél-hadművelet",
+     "a szovjet támadás fedőneve, 1956. november 4."
+    ],
+    [
+     "többpártrendszer",
+     "a Nagy Imre-kormány által visszaállítani kívánt rendszer"
+    ]
+   ],
+   "magyarazat": "A Forgószél-hadművelet a november 4-i szovjet támadás; a másik három fogalom a forradalom szervezetei, illetve céljai."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Nagy Imre 1956. november 1-jén bejelentette Magyarország kilépését a ___ Szerződésből.",
+   "opciok": [
+    "Varsói",
+    "Párizsi",
+    "Trianoni",
+    "Római"
+   ],
+   "helyes": 0,
+   "magyarazat": "A Varsói Szerződésből való kilépés és a semlegesség kimondása váltotta ki a szovjet támadást."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy hosszú esszében Nagy Imre szerepéről melyik dátumot érdemes megadni a forradalom kitörése mellett?",
+   "opciok": [
+    "1956. október 28.",
+    "1948. június 12.",
+    "1953. március 5.",
+    "1989. október 23."
+   ],
+   "helyes": 0,
+   "magyarazat": "Október 28-án tűzszünet és Nagy Imre rádióbeszéde volt; a többi dátum más eseményhez kötődik."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Mi történt 1956. október 25-én a Kossuth téren?",
+   "opciok": [
+    "Sortűz a békés tömegbe",
+    "Kikiáltották a köztársaságot",
+    "Letartóztatták Maléter Pált",
+    "Ledöntötték a Sztálin-szobrot"
+   ],
+   "helyes": 0,
+   "magyarazat": "Október 25-én a Parlament előtti tömegbe lőttek. A Sztálin-szobrot október 23-án döntötték le."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "Nagy Imréékat a jugoszláv nagykövetség elhagyásakor, november 22-én tartóztatták le.",
+   "helyes": true,
+   "magyarazat": "Igaz. A kivégzésük 1958 júniusában történt."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Nagy Imre vezette az október 23-i tüntetést.",
+   "helyes": false,
+   "magyarazat": "Hamis. A tüntetést a diákok kezdték, Nagy Imre csak a Parlament előtt szólt a tömeghez, és rendre intett."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mikor végezték ki Nagy Imrét?",
+   "opciok": [
+    "1958 júniusában",
+    "1956 novemberében",
+    "1953-ban",
+    "1989-ben"
+   ],
+   "helyes": 0,
+   "magyarazat": "Nagy Imrét 1958 júniusában végezték ki; 1989-ben újratemették. 1956-ra datálni gyakori hiba."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "Az 1956-os események kitörésének egyik nemzetközi előzménye a ___ munkásfelkelés volt 1956 júniusában.",
+   "opciok": [
+    "poznani",
+    "berlini",
+    "prágai",
+    "bukaresti"
+   ],
+   "helyes": 0,
+   "magyarazat": "A poznani lengyel munkásfelkelést a lengyel hadsereg verte le; a magyar események előzménye volt."
+  }
+ ]
+}

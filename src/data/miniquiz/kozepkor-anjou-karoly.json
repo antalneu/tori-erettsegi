@@ -1,0 +1,163 @@
+{
+ "lecke": "kozepkor-anjou-karoly",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mi történt 1301-ben?",
+   "opciok": [
+    "III. András halálával kihalt az Árpád-ház férfiága",
+    "Károly Róbertet megkoronázták a Szent Koronával",
+    "Csák Máté meghalt",
+    "összehívták a visegrádi királytalálkozót"
+   ],
+   "helyes": 0,
+   "magyarazat": "1301-ben kihalt az Árpád-ház, ezután interregnum és trónharc következett. A koronázás 1310-ben, a királytalálkozó 1335-ben volt."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Az Árpád-ház kihal",
+     "ev": "1301"
+    },
+    {
+     "t": "Károly Róbertet királlyá választják Pesten",
+     "ev": "1308"
+    },
+    {
+     "t": "Koronázás a Szent Koronával Székesfehérváron",
+     "ev": "1310"
+    },
+    {
+     "t": "Rozgonyi csata",
+     "ev": "1312"
+    },
+    {
+     "t": "Csák Máté halála",
+     "ev": "1321"
+    },
+    {
+     "t": "Visegrádi királytalálkozó",
+     "ev": "1335"
+    }
+   ],
+   "magyarazat": "1301 kihalás → 1308 választás → 1310 koronázás → 1312 Rozgony → 1321 Csák Máté halála → 1335 Visegrád."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "honorbirtok",
+     "tisztséghez kötött, visszavehető birtok"
+    ],
+    [
+     "urbura",
+     "a bányák jövedelméből a földesúrnak járó harmad"
+    ],
+    [
+     "kapuadó",
+     "a jobbágyok állami adója portánként"
+    ],
+    [
+     "tartományúr",
+     "az országrész tényleges ura a király helyett"
+    ]
+   ],
+   "magyarazat": "A honorbirtok a tisztséggel járt, a bányabér harmada a földesúrnak járt, a kapuadó a jobbágyportát terhelte, a tartományúr (pl. Csák Máté) a király helyett uralkodott."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "I. Károly által a firenzei aranypénz mintájára veretett értékálló pénz: ___.",
+   "opciok": [
+    "aranyforint",
+    "dénár",
+    "tallér",
+    "kapuadó"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az aranyforint értékálló pénz volt, segítette a kereskedelmet. A kapuadó adó, nem pénzfajta."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy ábra szerint a földesúr is kapott részt a bányák jövedelméből. Miért volt ez a király érdeke?",
+   "opciok": [
+    "a földesurak ne titkolják el a bányákat, hanem nyissanak újakat",
+    "hogy gyengítse a királyt",
+    "hogy kevesebb arany legyen",
+    "hogy megadóztassa a nemességet"
+   ],
+   "helyes": 0,
+   "magyarazat": "A bányabér harmada érdekeltté tette a földesurakat a bányanyitásban, így nőtt az arany- és ezüsttermelés. A nemesség adómentes maradt."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Mivel biztosította Károly, hogy az új arisztokrácia hű maradjon hozzá?",
+   "opciok": [
+    "a tisztséghez kötött, visszavehető honorbirtokkal",
+    "örökölhető hűbérbirtokokkal",
+    "az Aranybulla eltörlésével",
+    "a bárók megadóztatásával"
+   ],
+   "helyes": 0,
+   "magyarazat": "A honorbirtok a tisztséggel járt, ezért a király elvehette, és a bárók a hűségükkel őrizték meg. Az örökölhető birtok épp a tartományúri függetlenséget erősítette volna."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "Károly a jövedelmeit a nemesség megadóztatásával növelte.",
+   "helyes": false,
+   "magyarazat": "Hamis. A nemesség adómentes volt; a jövedelem a regálékból, a bányákból, a vámokból és a jobbágyok kapuadójából nőtt."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A magyar familiáris rendszer teljesen megegyezik a nyugati hűbériséggel.",
+   "helyes": false,
+   "magyarazat": "Hamis. A familiáris kapcsolat személyes és felmondható szolgálati viszony volt, nem a király adta földre épült öröklődő hűbéri kötelék."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mi volt az 1335-ös visegrádi királytalálkozó egyik eredménye?",
+   "opciok": [
+    "megállapodtak egy Bécset elkerülő kereskedelmi útról",
+    "közös hadjárat indult a törökök ellen",
+    "Károly lemondott a trónról",
+    "a cseh király a magyar koronát kapta"
+   ],
+   "helyes": 0,
+   "magyarazat": "A cseh, lengyel és magyar király kibékült, és új kereskedelmi útról állapodtak meg, hogy elkerüljék Bécs árumegállító jogát. Katonai török-ellenes szövetség nem volt."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Melyik város volt I. Károly királyi székhelye?",
+   "opciok": [
+    "Visegrád",
+    "Székesfehérvár",
+    "Pozsony",
+    "Esztergom"
+   ],
+   "helyes": 0,
+   "magyarazat": "Károly Visegrádon rendezte be székhelyét, itt tartotta az 1335-ös királytalálkozót, és itt halt meg. Székesfehérvár a koronázóváros volt."
+  }
+ ]
+}

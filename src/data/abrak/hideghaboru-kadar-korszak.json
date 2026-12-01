@@ -1,0 +1,44 @@
+{
+  "lecke": "hideghaboru-kadar-korszak",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Rákosi-rendszer és Kádár-rendszer",
+      "lepes": 1,
+      "magyarazat": "Mindkettő egypárti diktatúra volt szovjet háttérrel. A Kádár-rendszer a módszerein változtatott, a lényegén nem.",
+      "kerdes": "Miért mondhatjuk, hogy a Kádár-rendszer „puhább”, de nem kevésbé diktatúra?",
+      "forras": "OH-TOR12TB, 24., 26–28., 31., 53., 56., 58–59., 62., 65., 68–69. o. (PDF-oldal)",
+      "oszlopok": ["Rákosi-rendszer", "Kádár-rendszer"],
+      "sorok": [
+        {"szempont": "Párt és vezető", "ertekek": ["MDP; Rákosi személyi kultusza", "MSZMP; kerülik a személyi kultuszt"]},
+        {"szempont": "Elnyomás", "ertekek": ["nyílt terror: ÁVH, koncepciós perek", "megtorlás után enyhülés, amnesztia (1963)"]},
+        {"szempont": "Elvárás a néptől", "ertekek": ["kötelező lelkesedés, felvonulások", "„Aki nincs ellenünk, az velünk van”"]},
+        {"szempont": "Mezőgazdaság", "ertekek": ["erőszakos kollektivizálás, beszolgáltatás", "téeszesítés (1959–1961), mellette háztáji"]},
+        {"szempont": "Gazdaság", "ertekek": ["tervgazdaság, nehézipar, önellátás", "tervgazdaság piaci elemekkel (új gazdasági mechanizmus, 1968)"]},
+        {"szempont": "Kultúra", "ertekek": ["szocialista realizmus", "három T: tiltás, tűrés, támogatás"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "A kádári alku: mit adott a hatalom, és mit kért cserébe?",
+      "lepes": 2,
+      "magyarazat": "A „megegyezés” egyoldalú volt: a párt diktálta a feltételeket, a lakosság többsége beletörődött. Az egypárti uralom lényege nem változott.",
+      "kerdes": "Miért volt hajlandó a társadalom nagy része elfogadni ezt az alkut 1956 után?",
+      "forras": "OH-TOR12TB, 56., 58. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "MSZMP-vezetés (Kádár János)", "leiras": "az egypárti uralom érinthetetlen", "kiemel": true}]},
+        {"elemek": [
+          {"nev": "Szerény jólét", "leiras": "évente emelkedő életszínvonal, lakás, autó, telek, háromévente nyugati út"},
+          {"nev": "Nyugodt magánélet", "leiras": "„élni és élni hagyni”: nem zaklatják a családokat"}
+        ]},
+        {"elemek": [{"nev": "Társadalom", "leiras": "lemond a párt nyílt bírálatáról és az ellenzéki politizálásról"}]}
+      ],
+      "kotok": [
+        {"felirat": "ezt kínálja", "irany": "le"},
+        {"felirat": "cserébe politikai hallgatás", "irany": "fel"}
+      ]
+    }
+  ]
+}

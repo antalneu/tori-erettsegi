@@ -1,0 +1,141 @@
+{
+ "lecke": "ujkor-ipari-forradalom",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik országban indult az első ipari forradalom?",
+   "opciok": [
+    "Nagy-Britannia",
+    "Németország",
+    "Egyesült Államok",
+    "Franciaország"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az első hullám Nagy-Britanniában indult a 18. század második felében; Németország és az USA a második hullám vezetője lett."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "hianyzo",
+   "k": "Az angliai politikai feltételek közé tartozott az 1689-es ___, amely alkotmányos monarchiát hozott.",
+   "opciok": [
+    "jognyilatkozat",
+    "Magna Charta",
+    "Emberi és polgári jogok nyilatkozata",
+    "Függetlenségi nyilatkozat"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az 1689-es angol jognyilatkozat korlátozta a király hatalmát. Az Emberi és polgári jogok nyilatkozata francia, 1789-es."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a feltalálót a találmányával!",
+   "parok": [
+    [
+     "James Watt",
+     "gőzgép"
+    ],
+    [
+     "George Stephenson",
+     "gőzmozdony"
+    ],
+    [
+     "Thomas Edison",
+     "izzólámpa"
+    ],
+    [
+     "Henry Ford",
+     "futószalagon gyártott autó"
+    ]
+   ],
+   "magyarazat": "Watt tökéletesítette a gőzgépet, Stephenson a gőzmozdonyt építette, Edison az izzólámpát, Ford a futószalagos autógyártást vezette be."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Watt gőzgép-szabadalma",
+     "ev": "1769"
+    },
+    {
+     "t": "A Liverpool–Manchester vasút megnyitása",
+     "ev": "1830"
+    },
+    {
+     "t": "Edison izzólámpája",
+     "ev": "1879"
+    },
+    {
+     "t": "A Ford mozgó futószalagja",
+     "ev": "1913"
+    }
+   ],
+   "magyarazat": "1769 gőzgép, 1830 vasút, 1879 izzólámpa, 1913 mozgó futószalag."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "igazhamis",
+   "k": "Egy képforrás elemzésekor a látható tárgyak és emberek leírása után kell levonni a következtetést a korszakról.",
+   "helyes": true,
+   "magyarazat": "Igaz. Először azt írd le, amit látsz, utána magyarázd meg, mit mutat a kép a korszakról (pl. gyári munka, gyerekmunka)."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik találmány tartozik a második ipari forradalomhoz?",
+   "opciok": [
+    "transzformátor",
+    "fonógép",
+    "gőzhajó",
+    "mechanikus szövőszék"
+   ],
+   "helyes": 0,
+   "magyarazat": "A transzformátor (Bláthy, Déri, Zipernowsky) az elektromosság korának találmánya. A többi az első hullámhoz tartozik."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Henry Ford találta fel az autót.",
+   "helyes": false,
+   "magyarazat": "Hamis. Az autó a robbanómotorra épült (Otto), Ford a futószalagos tömeggyártást vezette be."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mi a helyes állítás az ipari forradalom elterjedéséről?",
+   "opciok": [
+    "Fokozatosan terjedt: Angliából a kontinensre és az USA-ba, Magyarországra később",
+    "Egyszerre indult egész Európában",
+    "Magyarországon már a 18. század elején kezdődött",
+    "Csak Angliában zajlott le"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az iparosodás Angliából fokozatosan terjedt el, Magyarország később kapcsolódott be."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mit jelent a monopólium?",
+   "opciok": [
+    "Egy vállalat vagy kis csoport uralja a piacot és az árakat",
+    "Sok kis vállalkozó szabad versenye",
+    "Az állam tulajdonában lévő gyár",
+    "A munkások szövetsége"
+   ],
+   "helyes": 0,
+   "magyarazat": "A monopólium korlátozza a szabad versenyt; a második ipari forradalom nagyvállalatai és a tőkekoncentráció hozta létre."
+  }
+ ]
+}

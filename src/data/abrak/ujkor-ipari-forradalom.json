@@ -1,0 +1,38 @@
+{
+  "lecke": "ujkor-ipari-forradalom",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Az első és a második ipari forradalom",
+      "lepes": 1,
+      "magyarazat": "Az első hullám Angliából indult, és a gőzgépre épült. A második hullámban a tudomány, a nagy tőke és új energiaforrások (kőolaj, elektromosság) hajtották a fejlődést.",
+      "kerdes": "Miért kellett a második ipari forradalomhoz sokkal több tőke, mint az elsőhöz?",
+      "forras": "OH-TOR10TB, 130–131. és 135–137. o. (PDF-oldal)",
+      "oszlopok": ["Első ipari forradalom", "Második ipari forradalom"],
+      "sorok": [
+        {"szempont": "Erőgép, energia", "ertekek": ["gőzgép (Watt, 1769), szén", "belső égésű motor, villanymotor; kőolaj, elektromosság"]},
+        {"szempont": "Húzóágazat", "ertekek": ["textilipar, majd a vasút nyomán a nehézipar", "nehézipar: acél, gépgyártás, vegyipar, elektrotechnika"]},
+        {"szempont": "Kik újítottak?", "ertekek": ["az iparágban dolgozó mesteremberek", "tudósok, mérnökök, kutatólaboratóriumok (pl. Edison)"]},
+        {"szempont": "Közlekedés", "ertekek": ["gőzhajó (Fulton, 1807), gőzmozdony (Stephenson, 1825)", "autó (Ford T-modell, 1908), repülőgép (Wright fivérek, 1903)"]},
+        {"szempont": "Termelés", "ertekek": ["gyár: sok gép és munkás egy üzemben", "futószalag, tömegtermelés, nagyvállalatok"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "A szabad versenytől a monopóliumokig",
+      "lepes": 2,
+      "magyarazat": "A második ipari forradalom óriási beruházásokat igényelt. Ezért a tőke egyre kevesebb kézben gyűlt össze, és a nagyvállalatok a versenyt is korlátozták.",
+      "kerdes": "Miben különbözik a kartell a tröszttől?",
+      "forras": "OH-TOR10TB, 137. o. (PDF-oldal)",
+      "lepesek": [
+        {"ev": "az 1870-es évekig", "nev": "Szabad verseny", "leiras": "a gyengék kiesnek, a hatékonyak megerősödnek; állandó a munkanélküliség"},
+        {"nev": "A tőke koncentrációja", "leiras": "az erősebb vállalkozások egyre több másikat olvasztanak magukba"},
+        {"nev": "Finánctőke", "leiras": "a bankok is betársulnak a vállalatokba"},
+        {"nev": "Monopóliumok", "leiras": "kartell: piacfelosztás, közös árak; tröszt: a vállalatok teljes összeolvadása"},
+        {"nev": "Tőkekivitel", "leiras": "a monopóliumok ott fektetnek be, ahol olcsó a nyersanyag és a munkaerő, és van piac"}
+      ]
+    }
+  ]
+}

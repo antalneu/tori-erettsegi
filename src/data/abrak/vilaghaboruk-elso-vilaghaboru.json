@@ -1,0 +1,38 @@
+{
+  "lecke": "vilaghaboruk-elso-vilaghaboru",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Antant és központi hatalmak",
+      "lepes": 1,
+      "magyarazat": "Mindkét tábor új szövetségeseket keresett, főleg területi ígéretekkel. Az antant tengeri fölénye és – 1917-től – az amerikai erőforrások végül eldöntötték a háborút.",
+      "kerdes": "Miért tudott az antant több államot megnyerni, mint a központi hatalmak?",
+      "forras": "OH-TOR11TB, 80–86. és 89–91. o. (PDF-oldal)",
+      "oszlopok": ["Antant", "Központi hatalmak"],
+      "sorok": [
+        {"szempont": "Tagok 1914-ben", "ertekek": ["Nagy-Britannia, Franciaország, Oroszország", "Németország, Osztrák–Magyar Monarchia"]},
+        {"szempont": "Később csatlakozott", "ertekek": ["Olaszország (1915), Románia (1916), USA (1917)", "Oszmán Birodalom (1914. nov.), Bulgária (1915 ősze)"]},
+        {"szempont": "Mivel csábítottak?", "ertekek": ["területek ígérete – Romániának magyar területeket ígértek", "Bulgáriának szerbiai területeket ígértek"]},
+        {"szempont": "Tengeri hadviselés", "ertekek": ["tengeri fölény, blokád a központi hatalmak kikötői ellen", "tengeralattjáró-háború; elzárva a világgazdaságtól"]},
+        {"szempont": "Fegyverszünet", "ertekek": ["Oroszország 1918 márciusában különbékét köt", "Monarchia: Padova (1918. nov. 3.), Németország: Compiègne (nov. 11.)"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "A Nagy Háború évről évre",
+      "lepes": 4,
+      "magyarazat": "A gyors győzelem helyett évekig tartó, kimerítő küzdelem alakult ki. Figyeld meg, hogy a döntő változást nem egy csata, hanem az erőviszonyok eltolódása hozta (orosz kiesés, amerikai belépés).",
+      "kerdes": "Miért nem tudta Oroszország kiesése megmenteni a központi hatalmakat?",
+      "forras": "OH-TOR11TB, 82–91. o. (PDF-oldal)",
+      "lepesek": [
+        {"ev": "1914", "nev": "A villámháború kudarca", "leiras": "a franciák a Marne-nál megállítják a németeket; nyugaton állóháború kezdődik"},
+        {"ev": "1915", "nev": "Új frontok", "leiras": "gorlicei áttörés keleten; Olaszország hadba lép; bolgár segítséggel legyőzik Szerbiát"},
+        {"ev": "1916", "nev": "Véres patthelyzet", "leiras": "Verdun és a Somme: milliók halála, de semmi sem változik; a román támadást visszaverik"},
+        {"ev": "1917", "nev": "Fordulat", "leiras": "korlátlan tengeralattjáró-háború, az USA belép; Oroszországban forradalmak"},
+        {"ev": "1918", "nev": "Összeomlás", "leiras": "breszt-litovszki béke, de az antant fölénye nő; ősszel fegyverszünetek"}
+      ]
+    }
+  ]
+}

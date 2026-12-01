@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Történelem érettségi – középszint</title>
+<meta name="description" content="Felkészítő oldal a középszintű történelem érettségihez: leckék, hivatalos feladatok, szóbeli tételvázlatok, idővonal, haladáskövetés.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%238c2f22%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2215%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Georgia%22%3ET%C3%B6%3C/text%3E%3C/svg%3E">
+<style>/*FONTS*/</style>
+<style>/*CSS*/</style>
+<script>try{var t=JSON.parse(localStorage.getItem('tortkozep.v1.settings')||'{}').theme;if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomra</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="icon-btn menu-btn" id="menu-btn" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">Tö</span><span class="t">Töri érettségi · közép</span></a>
+    <span class="spacer"></span>
+    <a class="icon-btn" href="#/kereses" aria-label="Keresés"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <button class="icon-btn" id="theme-btn" aria-label="Téma váltása"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18V3z" fill="currentColor"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+  </div>
+</header>
+<div id="banner" class="banner" role="status" hidden></div>
+<div class="layout">
+  <nav class="sidenav" aria-label="Fő navigáció">
+    <ul class="nav-list" id="side-nav">
+      <li><a href="#/"><span class="ico" aria-hidden="true">☀️</span>Ma</a></li>
+      <li><a href="#/tananyag"><span class="ico" aria-hidden="true">📚</span>Tananyag</a></li>
+      <li><a href="#/gyakorlas"><span class="ico" aria-hidden="true">🎯</span>Gyakorlás</a></li>
+      <li><a href="#/erettsegi"><span class="ico" aria-hidden="true">📝</span>Hivatalos feladatok</a></li>
+      <li><a href="#/szobeli"><span class="ico" aria-hidden="true">🎤</span>Szóbeli</a></li>
+      <li class="nav-sep" role="presentation"></li>
+      <li><a href="#/idovonal"><span class="ico" aria-hidden="true">🕰️</span>Idővonal</a></li>
+      <li><a href="#/fogalomtar"><span class="ico" aria-hidden="true">📖</span>Fogalomtár</a></li>
+      <li><a href="#/szemelyek"><span class="ico" aria-hidden="true">👤</span>Személyek</a></li>
+      <li><a href="#/terkepek"><span class="ico" aria-hidden="true">🗺️</span>Térképek</a></li>
+      <li class="nav-sep" role="presentation"></li>
+      <li><a href="#/terv"><span class="ico" aria-hidden="true">📅</span>Tanulási terv</a></li>
+      <li><a href="#/vizsga"><span class="ico" aria-hidden="true">🧭</span>Vizsgastratégia</a></li>
+      <li><a href="#/haladas"><span class="ico" aria-hidden="true">📈</span>Haladás</a></li>
+      <li><a href="#/kovetelmeny"><span class="ico" aria-hidden="true">✅</span>Követelménytábla</a></li>
+      <li><a href="#/kereses"><span class="ico" aria-hidden="true">🔎</span>Keresés</a></li>
+    </ul>
+  </nav>
+  <main id="main" tabindex="-1"><p>Betöltés…</p><noscript><p>Az oldal működéséhez JavaScript szükséges.</p></noscript></main>
+</div>
+<nav class="tabbar" aria-label="Gyorsmenü">
+  <a href="#/"><span aria-hidden="true">☀️</span>Ma</a>
+  <a href="#/tananyag"><span aria-hidden="true">📚</span>Tananyag</a>
+  <a href="#/gyakorlas"><span aria-hidden="true">🎯</span>Gyakorlás</a>
+  <a href="#/erettsegi"><span aria-hidden="true">📝</span>Feladatok</a>
+  <a href="#/haladas"><span aria-hidden="true">📈</span>Haladás</a>
+</nav>
+<div id="drawer" class="drawer">
+  <div class="scrim"></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-label="Menü">
+    <div class="row" style="justify-content:space-between;padding:0 6px 6px"><b style="font-family:var(--f-serif)">Menü</b><button class="icon-btn" id="drawer-close" aria-label="Menü bezárása"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <nav aria-label="Fő navigáció (mobil)"><ul class="nav-list" id="drawer-nav"></ul></nav>
+  </div>
+</div>
+<dialog id="viewer" class="viewer" aria-labelledby="v-title">
+  <div class="vbar"><span id="v-title" style="font-size:.95rem"></span><span class="row" style="gap:2px">
+    <button class="icon-btn" id="v-prev" aria-label="Előző kép">‹</button><button class="icon-btn" id="v-next" aria-label="Következő kép">›</button>
+    <button class="icon-btn" id="v-close" aria-label="Bezárás">✕</button></span></div>
+  <div class="vbody"><img id="v-img" alt=""></div>
+</dialog>
+<dialog id="confirm" aria-labelledby="c-title"><div class="dlg-in"><h2 id="c-title" style="margin-top:0"></h2><div id="c-body"></div>
+  <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" id="c-cancel">Mégse</button><button class="btn primary" id="c-ok">OK</button></div></div></dialog>
+<div id="live" class="sr-only" aria-live="polite"></div>
+<script id="app-data" type="application/json">/*DATA*/</script>
+<!--IMGS-->
+<script>/*JS*/</script>
+</body>
+</html>

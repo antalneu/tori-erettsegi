@@ -1,0 +1,45 @@
+{
+  "lecke": "hideghaboru-rakosi-diktatura",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "Az út a kommunista egyeduralomig (1945–1949)",
+      "lepes": 1,
+      "magyarazat": "A kommunisták választási vereségük ellenére, szovjet háttérrel, lépésről lépésre szorították ki a többi pártot (szalámitaktika).",
+      "kerdes": "Melyik lépésnél vált nyilvánvalóvá, hogy a választás már csak színjáték?",
+      "forras": "OH-TOR12TB, 11., 14., 17., 19–21. o. (PDF-oldal)",
+      "lepesek": [
+        {"ev": "1945", "nev": "Szabad választás", "leiras": "a Független Kisgazdapárt 57%-kal nyer"},
+        {"ev": "1946–1947", "nev": "Szalámitaktika", "leiras": "Baloldali Blokk (1946); a kisgazdák szétzilálása, Kovács Bélát elhurcolják a szovjetek"},
+        {"ev": "1947", "nev": "Kékcédulás választás", "leiras": "csalással is csak 22%-ot ér el a kommunista párt"},
+        {"ev": "1948", "nev": "Magyar Dolgozók Pártja", "leiras": "a kommunista és a szociáldemokrata párt kikényszerített egyesülése"},
+        {"ev": "1949", "nev": "Egypárti választás, új alkotmány", "leiras": "csak a Népfront jelöltjei indulnak; az alkotmány rögzíti a párt egyeduralmát"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "Hogyan működött a Rákosi-féle pártállam?",
+      "lepes": 2,
+      "magyarazat": "A valódi hatalom nem az alkotmányos intézményeknél, hanem a párt vezetőjénél volt, aki maga is Moszkvától függött. A terrorszervezet közvetlenül neki engedelmeskedett.",
+      "kerdes": "Miért nevezzük ezt a rendszert pártállamnak?",
+      "forras": "OH-TOR12TB, 18., 21., 24., 26., 36. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Szovjet vezetés", "leiras": "az történik, amit Moszkva akar"}]},
+        {"elemek": [{"nev": "Rákosi Mátyás és az MDP", "leiras": "pártfőtitkár, személyi kultusz: „Sztálin legjobb magyar tanítványa”", "kiemel": true}]},
+        {"elemek": [
+          {"nev": "Országgyűlés, kormány", "leiras": "egypárti választás (1949), valódi hatalom nélkül"},
+          {"nev": "ÁVH", "leiras": "a terror fő szervezete; vezetője Rákositól kapta az utasításokat"},
+          {"nev": "Bíróságok", "leiras": "koncepciós perek: hamis bizonyítékok, kikényszerített vallomások"}
+        ]},
+        {"elemek": [{"nev": "Társadalom", "leiras": "üldözöttek: volt pártok, egyházak, kulákok, értelmiségiek"}]}
+      ],
+      "kotok": [
+        {"felirat": "irányítja", "irany": "le"},
+        {"felirat": "utasítja", "irany": "le"},
+        {"felirat": "ellenőrzik, megfélemlítik", "irany": "le"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+ "lecke": "ujkor-uj-eszmek",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik három eszme versengett a 19. század első felében?",
+   "opciok": [
+    "liberalizmus, nacionalizmus, konzervativizmus",
+    "liberalizmus, kommunizmus, fasizmus",
+    "abszolutizmus, felvilágosodás, anarchizmus",
+    "konzervativizmus, szocializmus, imperializmus"
+   ],
+   "helyes": 0,
+   "magyarazat": "A század első felének három fő eszméje a liberalizmus, a nacionalizmus és a konzervativizmus volt. A szocializmus és a kommunizmus később, az ipari forradalom nyomán terjedt el."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "A francia forradalom kezdete",
+     "ev": "1789"
+    },
+    {
+     "t": "A bécsi kongresszus és a Szent Szövetség",
+     "ev": "1815"
+    },
+    {
+     "t": "A magyar reformkor kezdete",
+     "ev": "1830"
+    },
+    {
+     "t": "A népek tavasza",
+     "ev": "1848"
+    }
+   ],
+   "magyarazat": "1789 francia forradalom, 1815 bécsi rendezés, 1830 a reformkor kezdete, 1848 a népek tavasza."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd az eszmét a fő jellemzőjével!",
+   "parok": [
+    [
+     "liberalizmus",
+     "jogegyenlőség, szabadságjogok, szabad verseny"
+    ],
+    [
+     "nacionalizmus",
+     "a nemzeti egység és nemzetállam követelése"
+    ],
+    [
+     "konzervativizmus",
+     "a hagyomány védelme, fokozatos változás"
+    ],
+    [
+     "gazdasági liberalizmus",
+     "az állam be nem avatkozása a gazdaságba"
+    ]
+   ],
+   "magyarazat": "A liberalizmus a szabadságot és a jogegyenlőséget, a nacionalizmus a nemzetet, a konzervativizmus a hagyományt és a lassú változást állítja a középpontba. A gazdasági liberalizmus az állami beavatkozás korlátozását követeli."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "valaszt",
+   "k": "Ki dolgozta ki a hatalmi ágak szétválasztásának elméletét?",
+   "opciok": [
+    "Montesquieu",
+    "Adam Smith",
+    "Edmund Burke",
+    "Klemens Metternich"
+   ],
+   "helyes": 0,
+   "magyarazat": "Montesquieu javasolta a törvényhozó, végrehajtó és bírói hatalom szétválasztását. Adam Smith a gazdasági liberalizmus, Burke a konzervativizmus gondolkodója."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "hianyzo",
+   "k": "Egy forrás szerint „a régiből meg kell tartani, ami jó, és fokozatosan javítani”. Ez a ___ eszméjét tükrözi.",
+   "opciok": [
+    "konzervativizmus",
+    "liberalizmus",
+    "nacionalizmus",
+    "demokrácia"
+   ],
+   "helyes": 0,
+   "magyarazat": "A hagyományok megőrzése és a lassú, fokozatos változás a konzervativizmus jele. A liberalizmus az egyén szabadságára, a nacionalizmus a nemzetre épít."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A kidolgozott példában a „szabadság és nemzet összetartozik” gondolat a liberalizmus és a nacionalizmus közös céljára, a polgári nemzetállamra utal.",
+   "helyes": true,
+   "magyarazat": "Igaz. A 19. század első felében a két eszme gyakran szövetséges volt, ezt hívjuk liberális nacionalizmusnak (pl. Kossuth)."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A 19. századi liberálisok többsége az általános választójogot követelte.",
+   "helyes": false,
+   "magyarazat": "Hamis. A liberálisok többsége vagyoni vagy műveltségi cenzushoz kötötte a választójogot; az általános választójogot a demokraták akarták."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Melyik állítás igaz az európai forradalmakról?",
+   "opciok": [
+    "Három hullámban törtek ki: az 1820-as, az 1830-as években és 1848-ban",
+    "Csak 1848-ban törtek ki",
+    "Csak Franciaországban zajlottak",
+    "Az 1830-as évek előtt nem volt forradalom"
+   ],
+   "helyes": 0,
+   "magyarazat": "A liberális és nemzeti mozgalmak három hullámban törtek ki; 1848 volt a legnagyobb, de nem az egyetlen."
+  },
+  {
+   "id": "q9",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi a nemzetállam?",
+   "opciok": [
+    "Olyan állam, amelynek határai egy nemzet szállásterületéhez igazodnak",
+    "Minden olyan állam, amelyet király vezet",
+    "A birodalom egyik tartománya",
+    "A népek szövetsége"
+   ],
+   "helyes": 0,
+   "magyarazat": "A nemzetállam egy nemzet államaként határozza meg magát, határai többé-kevésbé a nemzet területét követik. Ennek megteremtése volt a nacionalizmus politikai célja."
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+#!/usr/bin/env python3
+"""Adatvalidálás + lefedettség. Kilépési kód 1, ha hiba van. Használat: python3 scripts/validate.py [--strict]"""
+import json, re, sys, glob, unicodedata
+from pathlib import Path
+import pymupdf
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA, SRC = ROOT / 'src' / 'data', ROOT / 'src'
+ERR, WARN = [], []
+err = lambda m: ERR.append(m)
+warn = lambda m: WARN.append(m)
+SLUG = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
+STRICT = '--strict' in sys.argv
+
+
+def j(name, required=True):
+    p = DATA / name
+    if not p.exists():
+        (err if required else warn)(f'hiányzó fájl: {name}')
+        return None
+    try:
+        return json.loads(p.read_text(encoding='utf-8'))
+    except Exception as e:
+        err(f'{name}: érvénytelen JSON ({e})')
+        return None
+
+
+def norm(s):
+    return unicodedata.normalize('NFD', str(s)).encode('ascii', 'ignore').decode().lower().strip()
+
+
+def year_of(label):
+    """'Kr. e. 490' -> -490; '1222' -> 1222; '1848–1849' -> 1848; 'Kr. e. 6. sz.' -> None"""
+    s = label.strip()
+    m = re.match(r'^(?:Kr\.\s?e\.\s?)(\d{1,4})(?!\d)(?!\.\s?sz(?:\.|ázad))', s)
+    if m: return -int(m.group(1))
+    m = re.match(r'^(?:Kr\.\s?u\.\s?)?(\d{1,4})(?!\d)(?!\.\s?sz(?:\.|ázad))', s)
+    if m: return int(m.group(1))
+    return None
+
+
+TEXT_CHECKS = [
+    (re.compile(r'\b(1[0-9]{3}|[1-9][0-9]{2})-(1[0-9]{3}|[0-9]{2,3})\b'), 'évszám-intervallum kötőjellel (nagykötőjel – kell)'),
+    (re.compile(r'Kr\.e\.|Kr\. e\.(?=\d)|Kr\.u\.'), 'Kr. e./Kr. u. írásmód (szóközzel: „Kr. e. 490”)'),
+    (re.compile(r'<[a-z/][^>]*>'), 'HTML-címke a szövegben'),
+]
+
+
+def text_scan(where, obj):
+    if isinstance(obj, str):
+        for rx, msg in TEXT_CHECKS:
+            if rx.search(obj): warn(f'{where}: {msg}: „{rx.search(obj).group(0)}”')
+    elif isinstance(obj, list):
+        for i, x in enumerate(obj): text_scan(f'{where}[{i}]', x)
+    elif isinstance(obj, dict):
+        for k, x in obj.items():
+            if k in ('forras', 'forrasok', 'hol', 'kereso', 'svg', 'src', 'id', 'lecke', 'leckek', 'elofeltetelek'): continue
+            text_scan(f'{where}.{k}', x)
+
+
+def main():
+    tem = j('tematika.json')
+    if not tem: return report()
+    tk_ids = {t['id'] for t in tem['temakorok']}
+    pont_ids = {p['id'] for t in tem['temakorok'] for p in t['temak']}
+    kozep_pontok = [(t['id'], p['id']) for t in tem['temakorok'] for p in t['temak'] if p.get('kozepszint')]
+    lessons = tem['leckek']
+    lids = [l['id'] for l in lessons]
+    L = set(lids)
+    if len(L) != len(lids): err('ismétlődő lecke-azonosító')
+    for l in lessons:
+        if not SLUG.match(l['id']): err(f'rossz lecke-azonosító: {l["id"]}')
+        if l.get('temakor') not in tk_ids: err(f'{l["id"]}: ismeretlen témakör')
+        for k in l.get('kovetelmenyek', []):
+            if k not in pont_ids: err(f'{l["id"]}: ismeretlen követelménypont {k}')
+    if sorted(l['sorrend'] for l in lessons) != list(range(1, len(lessons) + 1)): err('a leckék sorrendje nem folytonos')
+    if not 30 <= len(lessons) <= 50: err(f'leckeszám {len(lessons)} (30–50 kell)')
+    covered = {k for l in lessons for k in l.get('kovetelmenyek', [])}
+    miss = [p for _, p in kozep_pontok if p not in covered]
+    if miss: err(f'lefedetlen középszintű követelménypontok: {miss}')
+    print(f'Követelmény-lefedettség: {len(kozep_pontok) - len(miss)}/{len(kozep_pontok)} középszintű pont leckéhez rendelve')
+
+    # --- leckék tartalma
+    content = {}
+    for f in sorted(glob.glob(str(DATA / 'leckek-*.json'))):
+        try: arr = json.loads(Path(f).read_text(encoding='utf-8'))
+        except Exception as e: err(f'{Path(f).name}: érvénytelen JSON ({e})'); continue
+        for x in arr:
+            if x.get('id') not in L: err(f'{Path(f).name}: ismeretlen lecke {x.get("id")}')
+            if x.get('id') in content: err(f'kétszer szereplő lecke: {x.get("id")}')
+            content[x.get('id')] = x
+    need = {'attekintes': dict, 'jellemzes': str, 'miert': list, 'kovetkezmenyek': list, 'osszefuggesek': dict, 'fogalmak': list,
+            'szemelyek': list, 'evszamok': list, 'modszer': dict, 'peldak': list, 'hibak': list, 'osszefoglalas': list, 'onellenorzes': dict}
+    mins = {'miert': 3, 'fogalmak': 5, 'evszamok': 3, 'peldak': 2, 'hibak': 3, 'osszefoglalas': 5}
+    for lid in lids:
+        x = content.get(lid)
+        if not x: err(f'nincs tartalom: {lid}'); continue
+        for k, typ in need.items():
+            if not isinstance(x.get(k), typ) or not x.get(k): err(f'{lid}: hiányzó/üres mező {k}')
+        for k, n in mins.items():
+            if isinstance(x.get(k), list) and len(x[k]) < n: warn(f'{lid}: {k} csak {len(x[k])} (min. {n})')
+        a = x.get('attekintes') or {}
+        for k in ('cel', 'erettsegi'):
+            if not a.get(k): err(f'{lid}: attekintes.{k} üres')
+        for p in a.get('elofeltetelek', []):
+            if p not in L: err(f'{lid}: ismeretlen előfeltétel {p}')
+        o = x.get('onellenorzes') or {}
+        if len(o.get('gyors', [])) < 5: warn(f'{lid}: kevés gyors kérdés ({len(o.get("gyors", []))})')
+        fs = o.get('feladatok', [])
+        if {f.get('szint') for f in fs} < {'alap', 'kozepes', 'erettsegi'}: err(f'{lid}: hiányzik alap/közepes/érettségi szintű saját feladat')
+        for i, f in enumerate(fs):
+            if not f.get('kerdes') or not f.get('megoldas'): err(f'{lid}:{i} feladat kérdés/megoldás hiányzik')
+            if not f.get('tippek'): warn(f'{lid}:{i} feladatnak nincs tippje')
+        m = x.get('modszer') or {}
+        if m.get('tipus') not in ('forras', 'terkep', 'tablazat', 'kep', 'rovid', 'kifejtos'): err(f'{lid}: ismeretlen módszertípus {m.get("tipus")}')
+        if len(m.get('lepesek', [])) < 3: warn(f'{lid}: módszer kevés lépés')
+        for e in x.get('evszamok', []):
+            if year_of(e.get('ev', '')) is None and not re.search(r'sz(\.|ázad)', e.get('ev', '')): warn(f'{lid}: nem értelmezhető évszám „{e.get("ev")}”')
+        if not x.get('forrasok'): warn(f'{lid}: nincs forráslista')
+        text_scan(lid, x)
+
+
+    # --- stabil id-k (haladás-kulcsok) és mini-kérdések
+    lock_p = ROOT / 'scripts' / 'id-lock.json'
+    if lock_p.exists():
+        lock = json.loads(lock_p.read_text(encoding='utf-8'))
+        for lid, d in lock.items():
+            x = content.get(lid) or {}
+            o = x.get('onellenorzes') or {}
+            for kind in ('gyors', 'feladatok'):
+                have = [g.get('id') for g in o.get(kind, [])]
+                if len(set(have)) != len(have): err(f'{lid}: ismétlődő {kind}-id')
+                for i in d.get(kind, []):
+                    if i not in have: err(f'{lid}: eltűnt a(z) {kind} „{i}” id – a mentett haladás elveszne')
+    # ---- saját vázlatábrák (src/data/abrak/<lecke>.json)
+    na = 0
+    for f in sorted(glob.glob(str(DATA / 'abrak' / '*.json'))):
+        try: ad = json.loads(Path(f).read_text(encoding='utf-8'))
+        except Exception as e: err(f'{Path(f).name}: érvénytelen JSON ({e})'); continue
+        lid = ad.get('lecke')
+        if lid not in L or Path(f).stem != lid: err(f'{Path(f).name}: rossz lecke-id')
+        ids = set()
+        for a in ad.get('abrak', []):
+            w = f'ábra {lid}/{a.get("id")}'; na += 1
+            if not a.get('id') or a['id'] in ids: err(f'{w}: hiányzó vagy ismétlődő id')
+            ids.add(a.get('id'))
+            if not a.get('cim') or not a.get('forras'): err(f'{w}: cím vagy forrás (tankönyvi oldal) hiányzik')
+            if a.get('lepes', 1) not in (1, 2, 3, 4, 5, 6, 7): err(f'{w}: lepes 1–7 kell')
+            t = a.get('tipus'); long_ = []
+            box = lambda x: isinstance(x, dict) and x.get('nev')
+            if t == 'szerkezet':
+                sz = a.get('szintek') or []; kt = a.get('kotok') or []
+                if len(sz) < 2 or len(kt) != len(sz) - 1: err(f'{w}: szintek ≥ 2 és kotok = szintek − 1 kell')
+                for x in sz:
+                    el = x.get('elemek') or []
+                    if not 1 <= len(el) <= 5 or not all(box(e) for e in el): err(f'{w}: szintenként 1–5 elem, mindnek „nev”')
+                    long_ += el
+                for k_ in kt:
+                    if k_.get('irany', 'le') not in ('le', 'fel', 'mindket'): err(f'{w}: ismeretlen irány')
+            elif t == 'piramis':
+                r = a.get('retegek') or []
+                if not 2 <= len(r) <= 7 or not all(box(e) for e in r): err(f'{w}: 2–7 réteg, mindnek „nev”')
+                long_ += r
+            elif t == 'folyamat':
+                r = a.get('lepesek') or []
+                if not 2 <= len(r) <= 8 or not all(box(e) for e in r): err(f'{w}: 2–8 lépés, mindnek „nev”')
+                long_ += r
+            elif t == 'osszevetes':
+                o = a.get('oszlopok') or []; so = a.get('sorok') or []
+                if not 2 <= len(o) <= 3 or not so or any(len(x.get('ertekek') or []) != len(o) or not x.get('szempont') for x in so): err(f'{w}: 2–3 oszlop, soronként szempont + oszlopszámnyi érték')
+            elif t == 'adat':
+                d = a.get('adatok') or []
+                if not 2 <= len(d) <= 10 or any(not x.get('nev') or not isinstance(x.get('ertek'), (int, float)) for x in d): err(f'{w}: 2–10 adat, név + szám érték')
+            else: err(f'{w}: ismeretlen típus „{t}”')
+            for e in long_:
+                if len(e.get('nev', '')) > 60: warn(f'{w}: hosszú doboznév ({len(e["nev"])} kar.)')
+                if len(e.get('leiras', '') or '') > 160: warn(f'{w}: hosszú leírás ({len(e["leiras"])} kar.)')
+            text_scan(w, a)
+    if na: print(f'vázlatábrák: {na} db')
+    qtypes = {'valaszt', 'igazhamis', 'parosit', 'sorrend', 'hianyzo'}
+    nq = 0
+    for f in sorted(glob.glob(str(DATA / 'miniquiz' / '*.json'))):
+        try: mq = json.loads(Path(f).read_text(encoding='utf-8'))
+        except Exception as e: err(f'{Path(f).name}: érvénytelen JSON ({e})'); continue
+        lid = mq.get('lecke')
+        if lid not in L or Path(f).stem != lid: err(f'{Path(f).name}: rossz lecke-id')
+        ids = set()
+        for q in mq.get('kerdesek', []):
+            w = f'kvíz {lid}/{q.get("id")}'; nq += 1
+            if q.get('id') in ids: err(f'{w}: ismétlődő id')
+            ids.add(q.get('id'))
+            if q.get('tipus') not in qtypes: err(f'{w}: ismeretlen típus')
+            if not isinstance(q.get('lepes'), int) or not 0 <= q['lepes'] <= 5: err(f'{w}: lepes 0–5 kell')
+            if not q.get('k') or not q.get('magyarazat'): err(f'{w}: kérdés/magyarázat hiányzik')
+            t = q.get('tipus')
+            if t in ('valaszt', 'hianyzo'):
+                op = q.get('opciok') or []
+                if len(op) < 3 or not isinstance(q.get('helyes'), int) or not 0 <= q['helyes'] < len(op): err(f'{w}: opciók/helyes hibás')
+                if len(set(op)) != len(op): err(f'{w}: ismétlődő opció')
+                if t == 'hianyzo' and '___' not in q.get('k', ''): err(f'{w}: a hiányzó szó jele (___) nincs a szövegben')
+            if t == 'igazhamis' and not isinstance(q.get('helyes'), bool): err(f'{w}: helyes true/false kell')
+            if t == 'parosit':
+                pr = q.get('parok') or []
+                if len(pr) < 3 or any(len(x) != 2 for x in pr) or len({x[1] for x in pr}) != len(pr): err(f'{w}: párok hibásak (min. 3, egyedi jobb oldal)')
+            if t == 'sorrend':
+                el = q.get('elemek') or []
+                if len(el) < 3 or any(not e.get('t') or not e.get('ev') for e in el): err(f'{w}: sorrend-elemek hibásak')
+                ys = [year_of(e.get('ev', '')) for e in el]
+                if all(y is not None for y in ys) and ys != sorted(ys): err(f'{w}: a sorrend-elemek nincsenek időrendben')
+            text_scan(w, q)
+    print(f'Mini-kérdések: {nq}')
+
+    # --- idővonal
+    tl = j('idovonal.json') or []
+    ids = set()
+    for e in tl:
+        w = f'idovonal {e.get("id")}'
+        if e.get('id') in ids: err(f'{w}: ismétlődő id')
+        ids.add(e.get('id'))
+        if not isinstance(e.get('ev'), int): err(f'{w}: ev nem egész szám'); continue
+        if e.get('veg') is not None and (not isinstance(e['veg'], int) or e['veg'] < e['ev']): err(f'{w}: veg < ev')
+        if e.get('temakor') not in tk_ids: err(f'{w}: ismeretlen témakör')
+        if e.get('lecke') and e['lecke'] not in L: err(f'{w}: ismeretlen lecke {e["lecke"]}')
+        if e.get('tema') not in ('politika', 'gazdasag', 'tarsadalom', 'vallas-kultura', 'haboru', 'nemzetkozi'): err(f'{w}: ismeretlen téma {e.get("tema")}')
+        y = year_of(e.get('cimke', ''))
+        if e.get('pontossag', 'ev') == 'ev' and y is not None and y != e['ev']: err(f'{w}: a címke ({e.get("cimke")}) és az ev ({e["ev"]}) eltér')
+        if not e.get('forras'): warn(f'{w}: nincs forrás')
+    # korszakhatár-ellenőrzés (durva): témakörök időrendje
+    order = {t['id']: t['sorszam'] for t in tem['temakorok']}
+    rng = {}
+    for e in tl:
+        if isinstance(e.get('ev'), int) and e.get('temakor') in order: rng.setdefault(e['temakor'], []).append(e['ev'])
+    meds = {k: sorted(v)[len(v) // 2] for k, v in rng.items()}
+    seq = [meds[k] for k in sorted(meds, key=lambda k: order[k])]
+    if seq != sorted(seq): warn(f'a témakörök idővonal-mediánjai nem időrendiek: {seq}')
+    print(f'Idővonal: {len(tl)} bejegyzés, ebből kulcs: {sum(1 for e in tl if e.get("kulcs"))}')
+
+    for name in ('fogalomtar.json', 'szemelyek.json'):
+        arr = j(name) or []
+        seen = set()
+        for x in arr:
+            if x.get('id') in seen: err(f'{name}: ismétlődő id {x.get("id")}')
+            seen.add(x.get('id'))
+            if not SLUG.match(str(x.get('id', ''))): err(f'{name}: rossz id {x.get("id")}')
+            if x.get('temakor') not in tk_ids: err(f'{name} {x.get("id")}: ismeretlen témakör')
+            for lid in x.get('leckek', []):
+                if lid not in L: err(f'{name} {x.get("id")}: ismeretlen lecke {lid}')
+            if not (x.get('def') or x.get('szerep')): err(f'{name} {x.get("id")}: üres magyarázat')
+        print(f'{name}: {len(arr)} tétel')
+
+    # --- lexika-lefedettség (kerettanterv)
+    lex = tem.get('lexika') or {}
+    if lex.get('ellenorizve'):
+        pool = ' | '.join(norm(x.get('nev', '')) for x in (j('fogalomtar.json') or []) + (j('szemelyek.json') or []))
+        pool += ' | ' + ' | '.join(norm(e.get('cim', '') + ' ' + e.get('cimke', '')) for e in tl)
+        pool += ' | ' + ' | '.join(norm(json.dumps(content.get(l, {}), ensure_ascii=False)) for l in lids)
+        tot = hit = 0; missing = []
+        for tkid, d in (lex.get('temakorok') or {}).items():
+            for kind in ('fogalmak', 'szemelyek', 'evszamok', 'topografia'):
+                for item in d.get(kind, []):
+                    tot += 1
+                    if kind == 'evszamok':
+                        m = re.match(r'^((?:Kr\.\s?[eu]\.\s?)?\d{1,4})', item.strip())
+                        yk = norm(m.group(1)).replace(' ', '') if m else ''
+                        ok = bool(yk) and any(norm(e.get('cimke', '')).replace(' ', '').startswith(yk) for e in tl if e.get('kulcs'))
+                    else:
+                        key = re.sub(r'\s+', ' ', norm(re.sub(r'\(.*?\)', '', re.split(r',', item)[0]))).strip() or norm(item)
+                        ok = bool(key) and key in pool
+                    if ok: hit += 1
+                    else: missing.append(f'{tkid}/{kind}: {item}')
+        print(f'Kerettantervi lexika lefedettsége (szöveges egyezés): {hit}/{tot}')
+        if missing: warn(f'nem talált lexikai elemek ({len(missing)}): ' + '; '.join(missing[:60]) + (' …' if len(missing) > 60 else ''))
+
+    # --- térképek
+    maps = j('terkepek.json') or []
+    for m in maps:
+        p = SRC / m.get('svg', '')
+        if not p.exists(): err(f'térkép {m.get("id")}: hiányzó SVG'); continue
+        s = p.read_text(encoding='utf-8')
+        if 'viewBox' not in s: err(f'térkép {m["id"]}: nincs viewBox')
+        if re.search(r'<svg[^>]*\swidth="\d', s): warn(f'térkép {m["id"]}: fix szélesség az <svg>-n')
+        if re.search(r'<(image|script|foreignObject)', s): err(f'térkép {m["id"]}: tiltott elem (image/script)')
+        if not m.get('figyelj'): err(f'térkép {m["id"]}: nincs „mit figyelj meg?”')
+        for lid in m.get('leckek', []):
+            if lid not in L: err(f'térkép {m["id"]}: ismeretlen lecke {lid}')
+        if m.get('temakor') not in tk_ids: err(f'térkép {m["id"]}: ismeretlen témakör')
+    print(f'Térképek: {len(maps)}')
+
+    # --- hivatalos feladatok
+    idx = j('feladatok-index.json')
+    sol = {}
+    for f in sorted(glob.glob(str(DATA / 'feladatok-megoldas-*.json'))):
+        try:
+            for t in json.loads(Path(f).read_text(encoding='utf-8')): sol[t['id']] = t
+        except Exception as e: err(f'{Path(f).name}: {e}')
+    if idx:
+        utpages = {}
+        for s in idx['feladatsorok']:
+            utpages[s['sor']] = pymupdf.open(ROOT / s['ut']).page_count
+        for s in idx['feladatsorok']:
+            tasks = [t for t in idx['feladatok'] if t['sor'] == s['sor']]
+            ip = 0
+            for t in tasks:
+                for k in t['kepek']:
+                    if not (SRC / k['src']).exists(): err(f'{t["id"]}: hiányzó kép {k["src"]}')
+                x = sol.get(t['id'])
+                if not x: err(f'{t["id"]}: nincs megoldás/besorolás'); continue
+                if x.get('temakor') not in tk_ids: err(f'{t["id"]}: ismeretlen témakör')
+                if x.get('lecke') not in L: err(f'{t["id"]}: ismeretlen lecke {x.get("lecke")}')
+                if x.get('altema') and x['altema'] not in pont_ids: err(f'{t["id"]}: ismeretlen altéma {x["altema"]}')
+                for p in x.get('ut_oldalak', []):
+                    if not 1 <= p <= utpages[s['sor']]: err(f'{t["id"]}: útmutató-oldal {p} kívül esik')
+                if not x.get('ut_oldalak'): err(f'{t["id"]}: nincs útmutató-oldal')
+                if t['resz'] == 'I':
+                    ip += x.get('pont') or 0
+                    sm = sum(float(m.get('pont') or 0) for m in x.get('megoldas', []))
+                    if abs(sm - (x.get('pont') or 0)) > 0.01: err(f'{t["id"]}: a részpontok összege ({sm}) ≠ max pont ({x.get("pont")})')
+                else:
+                    exp = 17 if t['sorszam'] in (13, 14) else 33
+                    if x.get('pont') != exp: err(f'{t["id"]}: kifejtős max pont {x.get("pont")} (várt {exp})')
+                    if not (x.get('kifejtos') or {}).get('szempontok'): err(f'{t["id"]}: kifejtős szempontok hiányoznak')
+                    else:
+                        sp = sum(float(z.get('pont') or 0) for z in x['kifejtos']['szempontok'])
+                        target = x['kifejtos'].get('nyers_osszeg') or exp
+                        if abs(sp - target) > 0.01: err(f'{t["id"]}: a kifejtős szempontok pontösszege {sp} ≠ {target}')
+                        if x['kifejtos'].get('nyers_osszeg') and not x['kifejtos'].get('atvaltas'): err(f'{t["id"]}: nyerspont van, átváltás nincs')
+                text_scan(t['id'], {k: v for k, v in x.items() if k != 'kereso'})
+            if ip != 50: err(f'{s["kod"]}: az I. rész pontösszege {ip} (50 kell)')
+        print(f'Hivatalos feladatok: {len(idx["feladatok"])}, megoldással: {len(sol)}')
+
+    # --- szóbeli
+    sz = j('szobeli.json')
+    if sz:
+        tt = [t for t in sz.get('tetelek', []) if not t.get('kiegeszito')]
+        kieg = [t for t in sz.get('tetelek', []) if t.get('kiegeszito')]
+        if kieg: print(f'Szóbeli kiegészítő tételek: {len(kieg)}')
+        if not 20 <= len(tt) <= 22: err(f'szóbeli: {len(tt)} tétel (20–22 kell)')
+        if tt:
+            hu = sum(1 for t in tt if t.get('magyar')) / len(tt); post = sum(1 for t in tt if t.get('1849_utan')) / len(tt)
+            if not .55 <= hu <= .65: warn(f'szóbeli: magyar arány {hu:.0%} (55–65% az előírás)')
+            if not .45 <= post <= .55: warn(f'szóbeli: 1849 utáni arány {post:.0%} (45–55% az előírás)')
+            print(f'Szóbeli: {len(tt)} tétel, magyar {hu:.0%}, 1849 után {post:.0%}')
+        terul = set(tem.get('szobeli_temateruletek') or [])
+        for t in tt + kieg:
+            for lid in t.get('leckek', []):
+                if lid not in L: err(f'szóbeli {t.get("id")}: ismeretlen lecke {lid}')
+            if terul and t.get('terulet') not in terul: err(f'szóbeli {t.get("id")}: ismeretlen tématerület „{t.get("terulet")}”')
+            ib = t.get('idobeosztas', [])
+            if not ib or not re.search(r'15\D*$', ib[-1].get('perc', '')): err(f'szóbeli {t.get("id")}: az időbeosztás nem 15 percig tart')
+            for k in ('vazlat', 'fogalmak', 'evszamok', 'szemelyek', 'forrastipusok', 'kerdesek', 'hibak'):
+                if not t.get(k): err(f'szóbeli {t.get("id")}: üres {k}')
+
+    me = j('mintaesszek.json', required=False)
+    if me is not None:
+        ids = set()
+        for e in me:
+            w = f'mintaesszé {e.get("id")}'
+            if e.get('id') in ids: err(f'{w}: ismétlődő id')
+            ids.add(e.get('id'))
+            if e.get('tipus') not in ('rovid', 'hosszu'): err(f'{w}: tipus rovid/hosszu')
+            segs = e.get('szegmensek') or []
+            if not segs or any(not isinstance(x.get('t'), str) for x in segs): err(f'{w}: szegmensek hibásak')
+            if any(x.get('k') not in (None, 'T', 'K', 'F', 'E') for x in segs): err(f'{w}: ismeretlen jelölés')
+            n = len(re.findall(r'[\w]+(?:[-–][\w]+)*', ' '.join(x.get('t', '') for x in segs)))
+            lo, hi = (100, 130) if e.get('tipus') == 'rovid' else (210, 260)
+            if not lo <= n <= hi: err(f'{w}: {n} szó ({lo}–{hi} kell)')
+            for lid in e.get('leckek', []):
+                if lid not in L: err(f'{w}: ismeretlen lecke {lid}')
+            for k in ('tema', 'feladat'):
+                if not e.get(k): err(f'{w}: üres {k}')
+            text_scan(w, e)
+        print(f'Mintaesszék: {len(me)}')
+    gy = j('gyakorlas.json')
+    if gy:
+        have = {t['id'] for t in gy.get('tipusok', [])}
+        for need_t in ('forras', 'terkep', 'tablazat', 'kep', 'rovid', 'kifejtos'):
+            if need_t not in have: err(f'gyakorlas: hiányzó típus {need_t}')
+        if not gy.get('diagnozis'): err('gyakorlas: nincs diagnózis')
+        if not (gy.get('kifejtos') or {}).get('checklist'): err('gyakorlas: nincs esszé-checklist')
+    st = j('strategia.json')
+    if st and not (st.get('irasbeli') or {}).get('idobeosztas'): err('strategia: nincs időbeosztás')
+    report()
+
+
+def report():
+    for w in WARN: print('FIGYELEM:', w)
+    for e in ERR: print('HIBA:', e)
+    print(f'\n{len(ERR)} hiba, {len(WARN)} figyelmeztetés')
+    sys.exit(1 if ERR or (STRICT and WARN) else 0)
+
+
+if __name__ == '__main__':
+    main()

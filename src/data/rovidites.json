@@ -1,0 +1,25 @@
+{
+ "forras": "Közismert intézmény- és pártnevek feloldása; a leckékben és a fogalomtárban részletesen.",
+ "lista": {
+  "MDP": "Magyar Dolgozók Pártja (1948–1956), a kommunista állampárt",
+  "MKP": "Magyar Kommunista Párt (1944–1948)",
+  "MSZMP": "Magyar Szocialista Munkáspárt (1956–1989), a Kádár-korszak állampártja",
+  "ÁVH": "Államvédelmi Hatóság, a Rákosi-korszak politikai rendőrsége",
+  "ÁVO": "Államvédelmi Osztály, az ÁVH elődje",
+  "KGST": "Kölcsönös Gazdasági Segítség Tanácsa, a szovjet blokk gazdasági szervezete",
+  "SZEB": "Szövetséges Ellenőrző Bizottság (1945–1947)",
+  "KISZ": "Kommunista Ifjúsági Szövetség",
+  "MSZDP": "Magyarországi Szociáldemokrata Párt",
+  "KMP": "Kommunisták Magyarországi Pártja (1918)",
+  "MDF": "Magyar Demokrata Fórum",
+  "SZDSZ": "Szabad Demokraták Szövetsége",
+  "FKGP": "Független Kisgazdapárt",
+  "MSZP": "Magyar Szocialista Párt",
+  "NATO": "Észak-atlanti Szerződés Szervezete",
+  "ENSZ": "Egyesült Nemzetek Szervezete",
+  "EGK": "Európai Gazdasági Közösség",
+  "NDK": "Német Demokratikus Köztársaság (Kelet-Németország)",
+  "NSZK": "Német Szövetségi Köztársaság (Nyugat-Németország)",
+  "TSZ": "termelőszövetkezet"
+ }
+}

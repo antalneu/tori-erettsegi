@@ -1,0 +1,4299 @@
+[
+ {
+  "id": "ontozeses-foldmuveles",
+  "nev": "öntözéses földművelés",
+  "def": "Olyan gazdálkodás, amelyben csatornákkal, gátakkal juttatják vízhez a termőföldet, így száraz éghajlaton is biztos a termés. A nagy folyók menti korai birodalmak (Egyiptom, Mezopotámia) erre épültek.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "farao",
+  "nev": "fáraó",
+  "def": "Az ókori egyiptomi uralkodó címe; a hit szerint isteni származású, egyszerre volt világi vezető, főpap és hadvezér.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "piramis",
+  "nev": "piramis",
+  "def": "Az egyiptomi fáraók hatalmas, kőből épített síremléke, amelyet a halál utáni élet biztosítására emeltek.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hieroglifa",
+  "nev": "hieroglifa",
+  "def": "Az egyiptomi írás képjele; a jelek tárgyakat és hangokat is jelölhettek, és főként templomok falán, sírokban használták.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ekiras",
+  "nev": "ékírás",
+  "def": "A mezopotámiai népek írása, amelyet nedves agyagtáblába nyomott ék alakú jelekkel készítettek.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "mumia",
+  "nev": "múmia",
+  "def": "Különleges eljárással tartósított (kiszárított, bebalzsamozott) holttest; az egyiptomiak azért őrizték meg, mert hittek a halál utáni életben.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "akropolisz",
+  "nev": "Akropolisz",
+  "def": "Az ókori görög városok magasan fekvő erődített és szent központja; leghíresebb az athéni, a Parthenónnal.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia",
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "filozofia",
+  "nev": "filozófia",
+  "def": "A világ és az ember dolgainak értelmen alapuló magyarázata; a szó jelentése bölcsességszeretet. Az ókori görögök hozták létre mint önálló gondolkodási módot.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "josda",
+  "nev": "jósda",
+  "def": "Szent hely, ahol a hit szerint az istenek papnőjük vagy papjuk által üzentek a kérdezőknek; a legismertebb a delphoi.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "olumpiai-jatekok",
+  "nev": "olümpiai játékok",
+  "def": "A görög városállamok közös, vallási ünnephez kötött sportversenye Zeusz tiszteletére, amely alatt a háborúskodás szünetelt.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "varosallam-polisz",
+  "nev": "városállam/polisz",
+  "def": "Egy várost és környező területét magában foglaló önálló görög állam saját törvényekkel és polgárokkal. Ilyen volt Athén és Spárta.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "arisztokracia",
+  "nev": "arisztokrácia",
+  "def": "A születési előkelőség, a nagy földbirtokosok uralma; szó szerint „a legjobbak\" hatalma. Az ókori Athénban a demokrácia előtt ők irányítottak.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "demosz",
+  "nev": "démosz",
+  "def": "Az ókori görög szó a szabad polgárok összességét, a népet jelentette; a demokrácia szó első fele.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "demokracia",
+  "nev": "demokrácia",
+  "def": "Olyan államforma, amelyben a hatalom a polgárok kezében van, akik közösen döntenek. Az athéni demokráciában a szabad férfi polgárok közvetlenül szavaztak.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia",
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepgyules",
+  "nev": "népgyűlés",
+  "def": "Az athéni demokrácia legfőbb döntéshozó szerve, amelyen a polgárok közvetlenül szavaztak a törvényekről, háborúról, békéről.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "sztrategosz",
+  "nev": "sztratégosz",
+  "def": "Az athéni demokrácia választott katonai és politikai vezetője; a hadsereg irányítása mellett nagy tekintélye volt a polgárok előtt (pl. Periklész).",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "cserepszavazas",
+  "nev": "cserépszavazás",
+  "def": "Athéni eljárás, amelyben a polgárok cserépdarabra írták annak a nevét, akit a tekintélye miatt a tyrannis veszélyének tartottak; a kiszavazottnak távoznia kellett a városból.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "rabszolga",
+  "nev": "rabszolga",
+  "def": "Olyan ember, akit tulajdonnak tekintettek, jogai nem voltak, és gazdája kényére dolgozott; az ókori gazdaság fontos munkaereje volt.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "patricius",
+  "nev": "patrícius",
+  "def": "A római társadalom ősi, előkelő családjainak tagja, akik kezdetben kizárólag betölthették a vezető állami tisztségeket.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "plebejus",
+  "nev": "plebejus",
+  "def": "A régi római társadalom alsóbb rétegének szabad tagja; kezdetben kevesebb jogot élvezett a patríciusoknál, később jogaiért küzdött.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "consul",
+  "nev": "consul",
+  "def": "A római köztársaság két, egy évre választott legfőbb tisztviselője, akik a hadsereget vezették és az államot irányították.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "senatus",
+  "nev": "senatus",
+  "def": "A római köztársaság előkelőkből álló tanácsa, amely a külpolitikát, a pénzügyeket és az állam irányát nagyban meghatározta.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "dictator",
+  "nev": "dictator",
+  "def": "A római köztársaság idején válsághelyzetben, legfeljebb fél évre kinevezett vezető, akinek korlátlan hatalma volt.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "neptribunus",
+  "nev": "néptribunus",
+  "def": "A plebejusok érdekeit védő római tisztviselő, aki megvétózhatta a többi tisztviselő döntéseit.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "csaszar",
+  "nev": "császár",
+  "def": "A Római Birodalom egyeduralkodója az i. e. 27-től kezdődő korszakban; az első Augustus volt.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "amfiteatrum",
+  "nev": "amfiteátrum",
+  "def": "Ovális, lépcsős nézőterű római építmény, ahol gladiátorviadalokat és állatviadalokat rendeztek; leghíresebb a római Colosseum.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "gladiator",
+  "nev": "gladiátor",
+  "def": "Római harcos (gyakran rabszolga vagy hadifogoly), aki a nézők szórakoztatására életre-halálra küzdött az amfiteátrumban.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "provincia",
+  "nev": "provincia",
+  "def": "A Római Birodalom meghódított, Rómán kívüli területe, amelyet római helytartó kormányzott, és adót fizetett.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "legio",
+  "nev": "légió",
+  "def": "A római hadsereg fő egysége, amely több ezer, fegyelmezetten harcoló gyalogosból állt.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "limes",
+  "nev": "limes",
+  "def": "A Római Birodalom megerősített határvonala, amelyet őrtornyok, erődök és természetes akadályok (pl. a Duna) alkottak.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "polgarjog",
+  "nev": "polgárjog",
+  "def": "A teljes jogú közösségi tagság; a rómaiaknál idővel a birodalom egyre több lakosa megkapta, ami védelmet és jogokat adott.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "politeizmus",
+  "nev": "politeizmus",
+  "def": "Többistenhit: a vallás, amely sok istent tisztel; ilyen volt az egyiptomi, a görög és a római vallás.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "monoteizmus",
+  "nev": "monoteizmus",
+  "def": "Egyistenhit: az a vallási felfogás, amely szerint egyetlen Isten létezik; a zsidó, a keresztény és az iszlám vallás ilyen.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "zsido-vallas",
+  "nev": "zsidó vallás",
+  "def": "A zsidó nép egyistenhívő vallása, amely Ábrahám és Mózes hagyományára épül; legfőbb szent könyve a Tóra.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "oszovetseg-heber-biblia",
+  "nev": "Ószövetség/Héber Biblia",
+  "def": "A zsidók szent iratainak gyűjteménye, amelyet a keresztények a Biblia első részeként tartanak számon. A Tóra, a próféták könyvei és az írások tartoznak bele.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tizparancsolat",
+  "nev": "Tízparancsolat",
+  "def": "A hagyomány szerint Mózes által az Istentől kapott alapvető erkölcsi és vallási szabályok, a zsidó és a keresztény etika alapjai.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "profeta",
+  "nev": "próféta",
+  "def": "Olyan személy, aki a hit szerint Isten üzenetét hirdeti az embereknek; a zsidó vallásban figyelmeztették a népet a vallási és erkölcsi hibákra.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jeruzsalemi-templom",
+  "nev": "jeruzsálemi templom",
+  "def": "A zsidó vallás központi szentélye Jeruzsálemben, az áldozatbemutatás helye; a rómaiak lerombolták.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "diaszpora",
+  "nev": "diaszpóra",
+  "def": "A saját hazájából elszóródott, más népek között szétszórtan élő közösség; a zsidóság a római kori pusztítások után került ilyen helyzetbe.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "messias",
+  "nev": "Messiás",
+  "def": "A zsidó hit szerint az eljövendő megváltó, Isten felkentje; a keresztények Jézust tartják annak.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kereszteny-vallas",
+  "nev": "keresztény vallás",
+  "def": "A Názáreti Jézus tanításaira épülő egyistenhívő vallás; alapja, hogy Jézus Isten fia, aki meghalt és feltámadt az emberek megváltásáért.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "keresztseg-es-urvacsora",
+  "nev": "keresztség és úrvacsora",
+  "def": "A keresztény vallás két alapvető szertartása: a keresztség a közösségbe való felvétel vízzel, az úrvacsora (szentáldozás) Jézus utolsó vacsorájának felidézése kenyérrel és borral.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "apostol",
+  "nev": "apostol",
+  "def": "Jézus tanítványa, akit tanításának terjesztésére küldött; a szó jelentése „küldött\".",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "misszio",
+  "nev": "misszió",
+  "def": "Hittérítés: egy vallás tanításának terjesztése másokhoz; a korai kereszténységet az apostolok, pl. Pál missziója terjesztette.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "biblia",
+  "nev": "Biblia",
+  "def": "A keresztények szent könyve, amely az Ó- és Újszövetségből áll.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ujszovetseg",
+  "nev": "Újszövetség",
+  "def": "A Biblia keresztény eredetű része, amely Jézus életét, tanítását és az apostolok működését tartalmazza.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "evangelium",
+  "nev": "evangélium",
+  "def": "Szó szerint „örömhír\"; Jézus életét és tanítását elbeszélő négy könyv (Máté, Márk, Lukács, János) az Újszövetségben.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "puspok",
+  "nev": "püspök",
+  "def": "A keresztény egyház vezetője egy területen (egyházmegyében); a papokat szenteli, és a hívek közösségét irányítja.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "zsinat",
+  "nev": "zsinat",
+  "def": "Az egyház vezetőinek tanácskozó gyűlése, amely a hitvitás és a szabályozás kérdéseiben dönt.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepvandorlas",
+  "nev": "népvándorlás",
+  "def": "A Római Birodalom határain kívül élő népek (pl. germánok, hunok) tömeges, nagy területeket érintő mozgása, amely a birodalom nyugati felének megrendülését okozta.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-gorog-romai-epiteszet",
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hunok",
+  "nev": "hunok",
+  "def": "Ázsiából érkező lovasnomád nép, amely a népvándorlás során a Kárpát-medencében birodalmat hozott létre; ismert vezetőjük Attila.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg",
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "varosallam",
+  "nev": "városállam",
+  "def": "Egyetlen város és környéke által alkotott független állam, amilyen az ókori görög poliszok többsége volt.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tobbistenhit",
+  "nev": "többistenhit",
+  "def": "A sok istenben hívő vallási felfogás (politeizmus); a görög és a római vallásban az istenek emberi tulajdonságokkal is rendelkeztek.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "monda",
+  "nev": "monda",
+  "def": "Valós eseményeken vagy személyeken alapuló, de a képzelet által színezett szájhagyományon élő elbeszélés (pl. a trójai háború mondái).",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "falanx",
+  "nev": "falanx",
+  "def": "A görög hoplitákból álló zárt, sűrű harci alakzat, amely összeérő pajzsokkal és előreszegezett lándzsákkal küzdött.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "egyistenhit",
+  "nev": "egyistenhit",
+  "def": "Az a hit, hogy csak egyetlen isten létezik (monoteizmus); a zsidó vallás vezette be a Közel-Keleten.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-zsido-vallas-keresztenyseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "haziasitas",
+  "nev": "háziasítás",
+  "def": "Állatok és növények tartós emberi gondozása és nemesítése, amellyel az ember létrehozta a földművelést és az állattartást.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nagy-fal",
+  "nev": "nagy fal",
+  "def": "A kínai birodalom északi határát védő, hatalmas, több szakaszban épült erődítés a nomád népek betörései ellen.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hinduizmus",
+  "nev": "hinduizmus",
+  "def": "Indiai eredetű, sok istent tisztelő vallás, amelynek fontos tanai a lélekvándorlás és a kasztokba rendezett társadalom.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "buddhizmus",
+  "nev": "buddhizmus",
+  "def": "Indiából induló vallás, amelynek alapítója Buddha; a szenvedéstől a belső megvilágosodás útján lehet megszabadulni.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kasztrendszer",
+  "nev": "kasztrendszer",
+  "def": "Az indiai társadalom születéstől fogva elkülönített, szigorúan zárt rétegekre (kasztokra) tagolása, amelyek közt nem volt átjárás.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ortodox",
+  "nev": "ortodox",
+  "def": "A keresztény egyház keleti ága, amely a pápa elsőségét nem ismeri el, és a nyugati egyháztól 1054-ben szakadt el véglegesen; a szó jelentése „igazhitű\".",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg",
+   "koraujkor-rakoczi-ujranepesules",
+   "koraujkor-erdely"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "iszlam",
+  "nev": "iszlám",
+  "def": "Az arab Mohamed által alapított egyistenhit, a muszlimok vallása; a név jelentése Isten akaratának való önátadás.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-iszlam-arab-hoditas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "koran",
+  "nev": "Korán",
+  "def": "Az iszlám szent könyve, amelyet a hívők Allah Mohamednek adott kinyilatkoztatásaként tisztelnek.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-iszlam-arab-hoditas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kalifa",
+  "nev": "kalifa",
+  "def": "Mohamed utódja, a muszlim közösség vallási és világi vezetője.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-iszlam-arab-hoditas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "uradalom",
+  "nev": "uradalom",
+  "def": "A földesúr birtoka, amely a majorságból és a jobbágyok által művelt földekből állt, és a középkori gazdaság alapegysége volt.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "foldesur",
+  "nev": "földesúr",
+  "def": "A földbirtokos, aki a jobbágyok felett bíráskodott, és tőlük szolgáltatásokat követelt.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "majorsag",
+  "nev": "majorság",
+  "def": "A földesúr saját kezelésű földje az uradalomban, amelyet a jobbágyok robotja művelt meg.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jobbagy",
+  "nev": "jobbágy",
+  "def": "Földesúr birtokán élő, a földet használó, de személyében korlátozott függő paraszt, aki szolgáltatásokkal tartozott uráért.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "robot",
+  "nev": "robot",
+  "def": "Ingyen végzett kötelező munka a földesúr földjén, a jobbágy egyik legfontosabb szolgáltatása.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kivaltsag",
+  "nev": "kiváltság",
+  "def": "Különleges jog vagy mentesség, amelyet egy személy vagy csoport a többiekkel szemben élvez (pl. adómentesség).",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "rend",
+  "nev": "rend",
+  "def": "A középkori társadalom azonos jogokkal és kötelezettségekkel rendelkező, jogilag elkülönülő csoportja (pl. nemesség, papság, polgárok).",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "papa",
+  "nev": "pápa",
+  "def": "A katolikus egyház feje, Róma püspöke, akit Szent Péter utódának tekintenek.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ersek",
+  "nev": "érsek",
+  "def": "Egy egyházi tartomány vezető püspöke, aki az érsekség területén több püspök felett áll.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "colibatus",
+  "nev": "cölibátus",
+  "def": "A katolikus papok házassági tilalma és nőtlenségi fogadalma.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szerzetes",
+  "nev": "szerzetes",
+  "def": "Olyan személy, aki közösségben, a világtól elvonultan, a szegénység, a tisztaság és az engedelmesség fogadalmával él.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "bences-rend",
+  "nev": "bencés rend",
+  "def": "Nursiai Szent Benedek szabályai szerint élő szerzetesrend; jelmondata „Imádkozzál és dolgozzál!\".",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ferences-rend",
+  "nev": "ferences rend",
+  "def": "Assisi Szent Ferenc által alapított, a szegénységet vállaló, koldulórend, amely a városi lakosok között hirdette az igét.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "eretnek",
+  "nev": "eretnek",
+  "def": "Olyan személy, aki az egyház hivatalos tanításától eltérő nézeteket vall, és ragaszkodik hozzájuk.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "inkvizicio",
+  "nev": "inkvizíció",
+  "def": "A középkori katolikus egyház bírósága, amely az eretnekség felderítésére és megbüntetésére jött létre.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kolostor",
+  "nev": "kolostor",
+  "def": "A szerzetesek közös lakó- és imádkozóhelye, amely a középkorban az írás, a tanulás és a gazdálkodás központja is volt.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "katolikus",
+  "nev": "katolikus",
+  "def": "A nyugati kereszténység legnagyobb egyháza, amelynek feje a pápa; a szó „egyetemes\" jelentésű.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szent",
+  "nev": "szent",
+  "def": "Olyan személy, akit az egyház példás életéért vagy vértanúságáért különös tiszteletre méltónak nyilvánít.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg",
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kodex",
+  "nev": "kódex",
+  "def": "Kézzel írt (másolt) könyv, amelyet a középkorban gyakran kolostorokban készítettek, díszes kezdőbetűkkel és képekkel.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "roman-stilus",
+  "nev": "román stílus",
+  "def": "A 11–12. századi európai építészeti stílus, jellemzői a vastag falak, a kis ablakok és a félköríves ív.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-epiteszeti-stilusok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "gotikus-stilus",
+  "nev": "gótikus stílus",
+  "def": "A 12. századtól elterjedt építészeti stílus, amelynek jegyei a csúcsív, a támpillér, a magas, karcsú terek és a nagy ólomüveg ablakok.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-epiteszeti-stilusok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "reneszansz",
+  "nev": "reneszánsz",
+  "def": "A 14–15. századi Itáliából indult kulturális irányzat, amely az ókori minták felélesztésével az embert és a földi életet állította a középpontba.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-epiteszeti-stilusok",
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "lovag",
+  "nev": "lovag",
+  "def": "Középkori nemes harcos, aki a hűbérúrnak katonai szolgálattal tartozott, és bizonyos erkölcsi szabályokat követett.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nemes",
+  "nev": "nemes",
+  "def": "A középkori társadalom kiváltságos tagja, aki földbirtokkal rendelkezik, és kezdetben katonáskodással szolgálja a királyt.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos",
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "feudalizmus",
+  "nev": "feudalizmus",
+  "def": "A középkori társadalmi és gazdasági rendszer, amelyben a földbirtok alapján hűbéri kötelékek és függőségi viszonyok szerveződtek.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "huberiseg",
+  "nev": "hűbériség",
+  "def": "A hűbérúr és a hűbéres kölcsönös kapcsolata: az úr földet (hűbért) és védelmet ad, a hűbéres katonai szolgálattal és hűséggel tartozik.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kiraly",
+  "nev": "király",
+  "def": "A középkori állam legfőbb, jellemzően örökletes uralkodója, hatalmát az egyház is megerősítette.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "rendi-monarchia",
+  "nev": "rendi monarchia",
+  "def": "Olyan államforma, amelyben a király a hatalmát a rendekkel (nemesség, papság, városok) megosztva gyakorolja, és a rendek gyűléseken képviseltetik magukat.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras",
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "keresztes-hadjaratok",
+  "nev": "keresztes hadjáratok",
+  "def": "A nyugat-európai keresztények katonai vállalkozásai a 11–13. században, főként a Szentföld muszlim uralom alóli felszabadítására.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-egyhaz-szerzetesseg",
+   "kozepkor-iszlam-arab-hoditas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "polgar",
+  "nev": "polgár",
+  "def": "A középkori város szabad lakosa, aki kereskedelemmel vagy kézművességgel foglalkozik, és a város jogait élvezi.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ceh",
+  "nev": "céh",
+  "def": "Az azonos mesterséget űző városi kézművesek érdekvédelmi szervezete, amely a termelés minőségét, mennyiségét és az árakat szabályozta.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "finnugor",
+  "nev": "finnugor",
+  "def": "Nyelvcsalád és népcsoport, amelybe a magyar nyelv is tartozik; rokonaink pl. a finnek, az észtek és a hantik.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "torzs",
+  "nev": "törzs",
+  "def": "Közös származástudatú, rokonságon alapuló népközösség, amelyet a törzsfő vezet.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fejedelem",
+  "nev": "fejedelem",
+  "def": "A törzsek szövetségének vezetője, pl. Árpád a honfoglaló magyaroknál, később a magyar állam első vezetői.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok",
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kabarok",
+  "nev": "kabarok",
+  "def": "A magyarokhoz csatlakozott, a kazár birodalomból kivált népcsoport, amely a honfoglalásban részt vett.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "verszerzodes",
+  "nev": "vérszerződés",
+  "def": "A hagyomány szerint a honfoglaló magyar törzsek vezetői által kötött szövetség, amelyet vérük összekeverésével pecsételtek meg.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "honfoglalas",
+  "nev": "honfoglalás",
+  "def": "A magyarok bevonulása és letelepedése a Kárpát-medencében a 9. század végén.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kettos-honfoglalas-elmelete",
+  "nev": "kettős honfoglalás elmélete",
+  "def": "László Gyula régész elmélete (1960-as évek), amely szerint a Kárpát-medencébe két hullámban érkeztek magyarok: egy korábbi csoport 670 körül, majd Árpád népe a 9. század végén (895 körül). Az elméletet a kutatók többsége nem fogadta el.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Hungarian_prehistory (László’s theory, 670; „never been widely accepted”)"
+ },
+ {
+  "id": "avarok",
+  "nev": "avarok",
+  "def": "A hunok után a Kárpát-medencében birodalmat létrehozó lovasnomád nép (6–9. század), amelyet Nagy Károly seregei gyengítettek meg.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "rovasiras",
+  "nev": "rovásírás",
+  "def": "A magyarok ősi, vonalakból álló, jobbról balra írt, vésésre alkalmas írása.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kalandozasok",
+  "nev": "kalandozások",
+  "def": "A honfoglaló magyarok fosztogató és zsákmányszerző hadjáratai Nyugat-Európában és a Balkánon a 10. században.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szekelyek",
+  "nev": "székelyek",
+  "def": "Határvédő feladatot ellátó magyar nyelvű közösség, amelynek kiváltságait a király elismerte; a későbbi Székelyföld lakói.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-honfoglalas-kalandozasok",
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "varmegye",
+  "nev": "vármegye",
+  "def": "A magyar királyság közigazgatási egysége, amelyet az ispán irányított; Szent István szervezte meg a rendszert.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "egyhazmegye",
+  "nev": "egyházmegye",
+  "def": "A püspök által irányított egyházi közigazgatási terület, Szent István idején jött létre Magyarországon.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ersekseg",
+  "nev": "érsekség",
+  "def": "Egy érsek vezette egyházi tartomány, amely több püspökséget fog össze; Magyarországon Esztergom lett az első.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tized",
+  "nev": "tized",
+  "def": "A hívek által az egyháznak fizetett termény- vagy állatjárandóság, amely a termés tizedrészét jelentette.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nador",
+  "nev": "nádor",
+  "def": "A király helyettese Magyarországon, a királyi udvar első méltósága, aki bíráskodott és a király távollétében vezette az országot.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas",
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ispan",
+  "nev": "ispán",
+  "def": "A király megbízottja a vármegyében, aki a királyi birtokokat kezelte, bíráskodott és a seregeket vezette.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kancellaria",
+  "nev": "kancellária",
+  "def": "A király hivatala, ahol az okleveleket kiállították és a levelezést intézték; vezetője a kancellár.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kettos-kereszt",
+  "nev": "kettős kereszt",
+  "def": "A magyar állam és a magyar király jelképe, amely az Árpád-korban jelent meg, és a keresztény magyar királyság jelképévé vált.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szaszok",
+  "nev": "szászok",
+  "def": "Németajkú telepesek, akiket a magyar királyok Erdély területére hívtak a határvidék védelmére és gazdasági fejlesztésére.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kunok",
+  "nev": "kunok",
+  "def": "A 13. században a tatárok elől a Magyar Királyságba menekült lovasnomád nép; IV. Béla telepítette le őket.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tatarok-mongolok",
+  "nev": "tatárok/mongolok",
+  "def": "Ázsiai lovasnomád birodalom népe, amely a 13. században Európát is megtámadta, a magyar királyságot lerombolta.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "aranyforint",
+  "nev": "aranyforint",
+  "def": "Az Anjou-korban bevezetett, nemesfémtartalmú magyar aranypénz, amely nemzetközileg is elfogadott fizetőeszköz volt.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "regale",
+  "nev": "regálé",
+  "def": "A királyt kizárólagosan megillető jövedelemforrás, például a só-, érc-, vám- vagy pénzverési jog.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kapuado",
+  "nev": "kapuadó",
+  "def": "Az Anjou-korban bevezetett, a jobbágyportánként szedett állami adó.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kilenced",
+  "nev": "kilenced",
+  "def": "A jobbágyok által a földesúrnak fizetett terményjáradék (meghatározott termények egytized része, amelyet az egyházi tized mellett szedtek); I. (Nagy) Lajos 1351-es törvénye minden földesúrra kötelezővé tette.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Louis_I_of_Hungary (1351: „the ninth”, one tenth of specified agricultural products)"
+ },
+ {
+  "id": "banderium",
+  "nev": "bandérium",
+  "def": "A főurak, püspökök által kiállított és a király szolgálatára felfegyverzett lovas haderő, amely saját zászló alatt vonult.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly",
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "perszonalunio",
+  "nev": "perszonálunió",
+  "def": "Két ország közös uralkodó személye révén való egyesülése, miközben saját államszervezetüket megőrzik.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly",
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "sarkalatos-nemesi-jogok",
+  "nev": "sarkalatos nemesi jogok",
+  "def": "A nemesség legfontosabb, mindenkire kiterjedő jogai: adómentesség, a személyes katonai szolgálat, szabad rendelkezés a birtokkal, a nemes megkérdezése nélkül nem fogható el. Ezeket részben az Aranybulla biztosította.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fo-es-koznemes",
+  "nev": "fő- és köznemes",
+  "def": "A nemességen belüli két réteg: a főnemesek (bárók, nagy birtokosok, királyi tisztviselők) és a kisebb birtokú köznemesek.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-aranybulla-tatarjaras",
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szabad-kiralyi-varos",
+  "nev": "szabad királyi város",
+  "def": "A királytól különleges kiváltságokat kapott, önkormányzattal rendelkező, a rendi országgyűlésben képviselt város.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos",
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "banyavaros",
+  "nev": "bányaváros",
+  "def": "Az ércbányászat központjaként működő, jelentős kiváltságokkal rendelkező város (pl. Selmecbánya, Körmöcbánya).",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "mezovaros",
+  "nev": "mezőváros",
+  "def": "A falu és a város közötti települési forma, amelyben a jobbágyok gazdálkodtak, kereskedtek, és bizonyos önkormányzati jogokat kaptak.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos",
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kormanyzo",
+  "nev": "kormányzó",
+  "def": "Ideiglenesen, uralkodó helyett az államot irányító vezető; a középkorban pl. Hunyadi János (1446–1452), a 20. században Horthy Miklós.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok",
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szekervar",
+  "nev": "szekérvár",
+  "def": "Harci taktika, melyben szekerekből védelmi sáncot alakítanak ki; Hunyadi seregei is alkalmazták.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "vegvar",
+  "nev": "végvár",
+  "def": "A török elleni védelmi vonal erődítménye a határvidéken, amelyet katonák (vitézek) őriztek.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szultan",
+  "nev": "szultán",
+  "def": "Az Oszmán Birodalom uralkodója, aki a világi és vallási hatalmat is birtokolta.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok",
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szpahi",
+  "nev": "szpáhi",
+  "def": "Az Oszmán Birodalom lovas katonája, aki hadiszolgálatáért földbirtokot (hűbért) kapott.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "janicsar",
+  "nev": "janicsár",
+  "def": "Az Oszmán Birodalom hivatásos gyalogos katonája, akit eredetileg a keresztény családoktól elvett fiúkból neveltek.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok",
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "rendkivuli-hadiado",
+  "nev": "rendkívüli hadiadó",
+  "def": "Háború idejére a rendek által megszavazott rendkívüli adó, amelyet a hadsereg fenntartásához a jobbágyoktól szedtek be.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fustpenz",
+  "nev": "füstpénz",
+  "def": "Mátyás 1467-es adóreformja nyomán a kapuadó helyett háztartásonként („füstönként”) szedett királyi (kincstári) adó.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Economic_Reforms_of_Matthias_Corvinus (1467: tributum fisci regalis, háztartásonként)"
+ },
+ {
+  "id": "fekete-sereg",
+  "nev": "fekete sereg",
+  "def": "Hunyadi Mátyás zsoldosokból álló, állandó, rendszeresen fizetett hadserege.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "zsoldos",
+  "nev": "zsoldos",
+  "def": "Pénzért, fizetségért katonáskodó harcos, aki nem feudális kötelezettség alapján szolgál.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "corvina",
+  "nev": "Corvina",
+  "def": "Hunyadi Mátyás könyvtárának híres, díszes kódexei; elnevezésük a király címerében szereplő hollóra (corvus) utal.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok",
+   "kozepkor-epiteszeti-stilusok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szent-korona",
+  "nev": "Szent Korona",
+  "def": "A magyar királyi hatalom legfontosabb jelképe, a hagyomány szerint Szent István koronája; a koronázás jogszerűségének feltétele.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-allamalapitas",
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szent-korona-tan",
+  "nev": "Szent Korona-tan",
+  "def": "A magyar közjogi felfogás, amely szerint az állam hatalma a Szent Koronában testesül meg, és a király csak a koronázással válik jogos uralkodóvá.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kepes-kronika",
+  "nev": "Képes krónika",
+  "def": "A 14. században készült, díszes, képekkel illusztrált magyar krónika, amely a magyarok történetét meséli el.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-anjou-karoly"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "palos-rend",
+  "nev": "pálos rend",
+  "def": "Magyar alapítású szerzetesrend: a 13. században (1250 körül) Boldog Özséb esztergomi kanonok szervezte meg; Remete Szent Pált tekinti példaképének, tagjai a visszavonultságot és az imádságot választották.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-hunyadiak-torokellenes-harcok",
+   "kozepkor-egyhaz-szerzetesseg"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Order_of_Saint_Paul_the_First_Hermit (Hungary, 1250, Eusebius of Esztergom)"
+ },
+ {
+  "id": "iszlam-vallas",
+  "nev": "iszlám vallás",
+  "def": "A muszlimok egyistenhívő vallása (iszlám), amelynek követői Allahot tisztelik és Mohamed prófétát követik.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-iszlam-arab-hoditas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nagy-pestisjarvany",
+  "nev": "nagy pestisjárvány",
+  "def": "A 14. század közepén Európát végigpusztító járvány, amely a lakosság nagy részét elpusztította, és társadalmi, gazdasági változásokat idézett elő.",
+  "temakor": "t2",
+  "leckek": [
+   "kozepkor-uradalom-es-varos"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "gyarmat",
+  "nev": "gyarmat",
+  "def": "Olyan terület, amelyet egy erősebb állam politikailag és gazdaságilag függésben tart, nyersanyagait és munkaerejét kihasználja.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "vilagkereskedelem",
+  "nev": "világkereskedelem",
+  "def": "A földrészeket összekötő, nagy távolságú áruforgalom, amely a földrajzi felfedezések nyomán indult meg.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "abszolutizmus",
+  "nev": "abszolutizmus",
+  "def": "Olyan államforma, amelyben az uralkodó korlátlan hatalommal rendelkezik, a rendek beleszólása nélkül kormányoz.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus",
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "inflacio",
+  "nev": "infláció",
+  "def": "A pénz értékének csökkenése, ami az árak általános emelkedésében látszik; a spanyolok által hozott amerikai ezüst nyomán Európában is megjelent.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "manufaktura",
+  "nev": "manufaktúra",
+  "def": "Kézi munkára épülő, sok munkást foglalkoztató, munkamegosztásos nagyüzem a gépesítés előtt.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "toke",
+  "nev": "tőke",
+  "def": "Az a vagyon (pénz, eszköz, épület), amelyet nem fogyasztásra, hanem további haszon szerzésére fektetnek be.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tokes",
+  "nev": "tőkés",
+  "def": "Az a vállalkozó, aki tőkéjét termelésbe vagy kereskedelembe fekteti, és mások munkájából profitot szerez.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "bermunkas",
+  "nev": "bérmunkás",
+  "def": "Olyan munkavállaló, aki saját termelőeszközzel nem rendelkezik, ezért munkaerejét bérért adja el.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kapitalizmus",
+  "nev": "kapitalizmus",
+  "def": "A magántulajdonra, a szabad vállalkozásra és a haszonszerzésre épülő gazdasági rendszer.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "bank",
+  "nev": "bank",
+  "def": "Pénzzel foglalkozó intézmény, amely betéteket gyűjt, hiteleket nyújt, és pénzügyi műveleteket bonyolít.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tozsde",
+  "nev": "tőzsde",
+  "def": "Szervezett piac, ahol részvényeket, árukat és más értékpapírokat vásárolnak és adnak el.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "reszveny",
+  "nev": "részvény",
+  "def": "Értékpapír, amely a vállalkozásban való tulajdonrészt igazol, és a tulajdonosának osztalékra jogosít.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "orokos-jobbagysag",
+  "nev": "örökös jobbágyság",
+  "def": "A 16. század elején kialakuló állapot, amelyben a jobbágy elveszítette a szabad költözés jogát, és földesurához kötötté vált.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "reformacio",
+  "nev": "reformáció",
+  "def": "A 16. században induló vallási mozgalom, amely a katolikus egyház megújítását követelte, és új, protestáns egyházakat hozott létre; Luther Márton nevéhez kötik.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "protestans",
+  "nev": "protestáns",
+  "def": "A reformáció nyomán kialakult keresztény egyházak (evangélikus, református stb.) és hívei, akik elutasítják a pápa elsőségét.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "evangelikus",
+  "nev": "evangélikus",
+  "def": "Luther tanításán alapuló protestáns egyház; legfőbb tétele, hogy az embert hit által, a Biblia alapján üdvözíti Isten.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "reformatus",
+  "nev": "református",
+  "def": "Kálvin János tanításait követő protestáns egyház; jellemzője a Biblia középpontba állítása, az eleve elrendelés tana és az egyszerű istentisztelet.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "anglikan",
+  "nev": "anglikán",
+  "def": "Az angol király által a 16. században létrehozott, a pápától független protestáns állami egyház.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "unitarius",
+  "nev": "unitárius",
+  "def": "Olyan keresztény felekezet, amely nem fogadja el a Szentháromság tanát; Erdélyben terjedt el.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas",
+   "koraujkor-erdely"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "vallasi-turelem",
+  "nev": "vallási türelem",
+  "def": "Az a felfogás vagy törvényes gyakorlat, hogy a különböző vallások követői békében, szabadon élhessenek egymás mellett.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-erdely",
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ellenreformacio",
+  "nev": "ellenreformáció",
+  "def": "A katolikus egyház ellentámadása, amelyben a protestantizmus visszaszorítására törekedett.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "katolikus-megujulas",
+  "nev": "katolikus megújulás",
+  "def": "A katolikus egyház belső megújulása a reformáció kihívására: a papság képzésének javítása, az egyházi fegyelem erősítése, új szerzetesrendek.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jezsuitak",
+  "nev": "jezsuiták",
+  "def": "Loyolai Szent Ignác alapította szerzetesrend, amely oktatással, iskolákkal és hitvitával vett részt a katolikus megújulásban.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "barokk",
+  "nev": "barokk",
+  "def": "A 17–18. századi, hatást, pompát kedvelő művészeti stílus, amely a katolikus megújulást is szolgálta.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "rendi-orszaggyules",
+  "nev": "rendi országgyűlés",
+  "def": "A rendek (főpapok, főnemesek, köznemesek, városok képviselői) gyűlése, amely a királlyal együtt hozott törvényeket és megszavazta az adókat.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas",
+   "koraujkor-erdely"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hajduszabadsag",
+  "nev": "hajdúszabadság",
+  "def": "A hajdúk (marhahajcsárokból lett katonák) kollektív nemesi jogai, amelyeket Bocskai István adományozott nekik katonai szolgálatuk fejében.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-erdely"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "felvilagosodas",
+  "nev": "felvilágosodás",
+  "def": "A 18. századi eszmeáramlat, amely az emberi észre és a tudományra épít, bírálja az egyeduralmat, és hirdeti az emberi jogokat.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jogegyenloseg",
+  "nev": "jogegyenlőség",
+  "def": "Az elv, hogy a törvény előtt mindenki egyenlő, a születés vagy vagyon alapján senki nem élvez kiváltságot.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hatalmi-agak-megosztasa",
+  "nev": "hatalmi ágak megosztása",
+  "def": "Montesquieu elmélete, mely szerint a törvényhozó, a végrehajtó és a bírói hatalmat külön szervezetekre kell bízni, hogy ne élhessenek vissza a hatalommal.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepfelseg",
+  "nev": "népfelség",
+  "def": "Az elv, hogy a hatalom forrása a nép, az uralkodók a nép megbízásából kormányoznak.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tarsadalmi-szerzodes",
+  "nev": "társadalmi szerződés",
+  "def": "Felvilágosodás-kori elmélet, amely szerint az állam az emberek megegyezéséből jön létre, hogy biztosítsa jogaikat; ha nem teljesíti, a nép visszavonhatja a megbízást.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szabad-verseny",
+  "nev": "szabad verseny",
+  "def": "A gazdasági szabadság elve: a vállalkozók állami beavatkozás nélkül versenyezhetnek, az árakat a piac alakítja.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "alkotmany",
+  "nev": "alkotmány",
+  "def": "Az állam működését, a hatalmi ágakat és az állampolgárok jogait szabályozó alapvető törvény.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "alkotmanyos-monarchia",
+  "nev": "alkotmányos monarchia",
+  "def": "Olyan királyság, ahol az uralkodó hatalmát az alkotmány és a parlament korlátozza.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "elnok",
+  "nev": "elnök",
+  "def": "A köztársaság államfője, akit a nép vagy a testület választ meg meghatározott időre.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "miniszterelnok",
+  "nev": "miniszterelnök",
+  "def": "A kormány vezetője, aki irányítja a minisztereket; parlamentáris rendszerben a parlament többségének bizalmát élvezi.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas",
+   "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "felelos-kormany",
+  "nev": "felelős kormány",
+  "def": "A parlamentnek felelős kormány: addig marad hivatalban, amíg a törvényhozás többsége támogatja.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "cenzus",
+  "nev": "cenzus",
+  "def": "A választójog feltételéhez kötött, általában vagyoni vagy iskolai minősítés (pl. adófizetés, műveltség).",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "altalanos-valasztojog",
+  "nev": "általános választójog",
+  "def": "Az elv, hogy minden felnőtt állampolgár szavazhat, a vagyontól, nemtől vagy foglalkozástól függetlenül (bár a gyakorlatban korlátozások voltak).",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "forradalom",
+  "nev": "forradalom",
+  "def": "A fennálló rend gyors, gyakran erőszakos megdöntése és új társadalmi vagy politikai rend kialakítása.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "diktatura",
+  "nev": "diktatúra",
+  "def": "Egyszemélyi vagy egy csoport korlátlan, ellenőrizetlen hatalma, amelyben az emberi jogok sérülnek.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jakobinus",
+  "nev": "jakobinus",
+  "def": "A francia forradalom radikális politikai csoportja, Robespierre vezetésével; a magyar jakobinusok Martinovics Ignác köré csoportosultak.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas",
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szent-szovetseg",
+  "nev": "Szent Szövetség",
+  "def": "A napóleoni háborúk után a nagyhatalmak (Oroszország, Ausztria, Poroszország) szövetsége a régi rend és az uralkodók hatalmának megőrzésére.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kuruc",
+  "nev": "kuruc",
+  "def": "II. Rákóczi Ferenc szabadságharcának katonája, a Habsburg-ellenes függetlenségi törekvés követője.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "labanc",
+  "nev": "labanc",
+  "def": "A kuruc mozgalom ellenfelei által használt gúnynév a Habsburg-pártiakra.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szabadsagharc",
+  "nev": "szabadságharc",
+  "def": "Elnyomó hatalom vagy idegen uralom elleni fegyveres küzdelem a nemzeti függetlenségért.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tronfosztas",
+  "nev": "trónfosztás",
+  "def": "Az uralkodó megfosztása trónjától; 1707-ben az ónodi országgyűlés kimondta a Habsburgok trónfosztását.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "amnesztia",
+  "nev": "amnesztia",
+  "def": "Az államhatalom által megadott közkegyelem, amely a törvényszegőket a büntetés alól felmenti; a szatmári béke is ilyen volt.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "felvilagosult-abszolutizmus",
+  "nev": "felvilágosult abszolutizmus",
+  "def": "Olyan egyeduralmi kormányzás, amely a felvilágosodás eszméit is felhasználva, felülről reformokkal igyekszik modernizálni az államot.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kettos-vamhatar",
+  "nev": "kettős vámhatár",
+  "def": "A Habsburg Birodalom vámrendszere, amelyben a külső határon, és Magyarország és az osztrák tartományok között is vámot szedtek; ez hátrányos volt a magyar gazdaságnak.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "urberi-rendelet",
+  "nev": "úrbéri rendelet",
+  "def": "Mária Terézia 1767-ben kiadott rendelete, amely országosan szabályozta a jobbágyok földesúri szolgáltatásait és a jobbágytelek nagyságát.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "https://countrystudies.us/hungary/18.htm (Urbarium of 1767); https://en.wikipedia.org/wiki/Kingdom_of_Hungary_(1526–1867)"
+ },
+ {
+  "id": "ratio-educationis",
+  "nev": "Ratio Educationis",
+  "def": "Mária Terézia 1777-es rendelete az oktatás állami szabályozásáról: egységes, állami felügyelet alatt álló iskolarendszert írt elő.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "https://eurydice.eacea.ec.europa.eu/eurypedia/hungary/historical-development (Ratio Educationis, 1777, Mária Terézia)"
+ },
+ {
+  "id": "turelmi-rendelet",
+  "nev": "türelmi rendelet",
+  "def": "II. József 1781-es rendelete, amely a protestánsoknak (evangélikusoknak, reformátusoknak) és az ortodoxoknak – bizonyos korlátozásokkal – engedélyezte a szabad vallásgyakorlatot.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Patent_of_Toleration (1781. október 13.; lutheránusok, kálvinisták, ortodoxok; korlátozások)"
+ },
+ {
+  "id": "nyelvrendelet",
+  "nev": "nyelvrendelet",
+  "def": "II. József 1784-es rendelete, amely a hivatalos nyelvvé a latin helyett a németet tette Magyarországon is.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-maria-terezia-ii-jozsef"
+  ],
+  "forras": "https://www.britannica.com/place/Austria/Late-reign-of-Joseph-II-1785-90; https://en.wikipedia.org/wiki/Kingdom_of_Hungary_(1526–1867) (német hivatalos nyelv 1784–1790)"
+ },
+ {
+  "id": "ellenreformacio-es-katolikus-megujulas",
+  "nev": "ellenreformáció és katolikus megújulás",
+  "def": "A katolikus egyház a reformációra adott válasza: egyrészt a hívek visszatérítésére tett erőfeszítések, másrészt a belső megújulás (pl. a jezsuiták iskolái).",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-reformacio-katolikus-megujulas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "torok-hodoltsag",
+  "nev": "török hódoltság",
+  "def": "A Magyar Királyság középső területei a török uralom alatt álltak a 16. század közepétől a 17. század végéig; ezt a területet az oszmán közigazgatás szervezte meg.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-mohacs-harom-reszre-szakadas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nemzetiseg",
+  "nev": "nemzetiség",
+  "def": "Olyan nyelvi, kulturális közösség, amely egy többnemzetiségű országban kisebbségben él, és saját identitását őrzi.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-rakoczi-ujranepesules",
+   "koraujkor-erdely",
+   "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hatalmi-agak",
+  "nev": "hatalmi ágak",
+  "def": "A törvényhozó, a végrehajtó és a bírói hatalom, amelyeket a modern államokban elkülönítenek egymástól.",
+  "temakor": "t3",
+  "leckek": [
+   "koraujkor-alkotmanyos-allamok-felvilagosodas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "liberalizmus",
+  "nev": "liberalizmus",
+  "def": "A 19. századi eszmeáramlat, amely az egyéni szabadságot, a jogegyenlőséget, a magántulajdon védelmét és az alkotmányos állam kialakítását követeli.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-uj-eszmek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nacionalizmus",
+  "nev": "nacionalizmus",
+  "def": "Az az eszme, hogy a nemzet a legfőbb közösség, amelynek joga van önálló államot alkotni; hangsúlyozza a közös nyelvet, kultúrát és történelmet.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-uj-eszmek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nemzetallam",
+  "nev": "nemzetállam",
+  "def": "Olyan állam, amelynek területén egy nemzet él, és amelyet ez a nemzet irányít.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-uj-eszmek",
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "konzervativizmus",
+  "nev": "konzervativizmus",
+  "def": "Az a politikai irányzat, amely a hagyományos rend, az intézmények és az értékek megőrzését támogatja, és a változásokat fokozatosan, óvatosan kívánja bevezetni.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-uj-eszmek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "reform",
+  "nev": "reform",
+  "def": "Fokozatos, békés, törvényes úton végrehajtott társadalmi vagy politikai változtatás.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ipari-forradalom",
+  "nev": "ipari forradalom",
+  "def": "A 18. század végén Angliában kezdődött átalakulás, amelyben a kézi munkát gépi termelés váltotta fel, megszületett a gyáripar.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "munkanelkuliseg",
+  "nev": "munkanélküliség",
+  "def": "Az a helyzet, amikor a dolgozni akaró és képes emberek nem találnak munkát; a gépesítés és a gazdasági válságok következménye.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tomegtermeles",
+  "nev": "tömegtermelés",
+  "def": "Nagy mennyiségű, egyforma termék gyors, olcsó előállítása gépekkel és futószalaggal.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szegregacio",
+  "nev": "szegregáció",
+  "def": "Az emberek csoportjainak elkülönítése származás, bőrszín vagy más ismérv szerint, jogi vagy társadalmi kényszerrel.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "also-es-felsotabla",
+  "nev": "alsó- és felsőtábla",
+  "def": "A reformkori rendi országgyűlés két kamarája: a felsőtáblán a főrendek, az alsótáblán a követek (nemesek, városok képviselői) ültek.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "erdekegyesites",
+  "nev": "érdekegyesítés",
+  "def": "Széchenyi és Kossuth idején használt kifejezés: az a törekvés, hogy a nemesség és a nem nemesek érdekei közösek legyenek, és a reformokat a jogok kiterjesztésével hajtsák végre.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor",
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kozteherviseles",
+  "nev": "közteherviselés",
+  "def": "Az elv, hogy mindenki, így a nemesek is, adót fizet, és részt vesz az állam költségeinek fedezésében.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor",
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jobbagyfelszabaditas",
+  "nev": "jobbágyfelszabadítás",
+  "def": "A jobbágyi függés megszüntetése, az örökös szolgáltatások eltörlése és a jobbágyok szabad földtulajdonossá tétele.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "orokvaltsag",
+  "nev": "örökváltság",
+  "def": "A jobbágyi terhek megváltásának lehetősége egyszeri pénzösszeggel, amelynek révén a jobbágy szabaddá vált.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-reformkor",
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "marciusi-ifjak",
+  "nev": "márciusi ifjak",
+  "def": "Az 1848. március 15-i forradalom pesti fiatal értelmiségi vezetői (pl. Petőfi, Jókai, Vasvári), akik 12 pontba foglalták követeléseiket.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "sajtoszabadsag",
+  "nev": "sajtószabadság",
+  "def": "A vélemény szabad közlésének joga a nyomtatott sajtóban előzetes állami ellenőrzés (cenzúra) nélkül.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "ujkor-reformkor"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "cenzura",
+  "nev": "cenzúra",
+  "def": "A közlésre szánt szövegek előzetes állami ellenőrzése és a nemkívánatos tartalom megtiltása.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "ujkor-reformkor"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "aprilisi-torvenyek",
+  "nev": "áprilisi törvények",
+  "def": "Az 1848 tavaszán elfogadott törvénycsomag, amely a polgári átalakulás alapjait teremtette meg: felelős kormány, népképviselet, közteherviselés, jobbágyfelszabadítás, sajtószabadság.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepkepviseleti-orszaggyules",
+  "nev": "népképviseleti országgyűlés",
+  "def": "Olyan törvényhozás, amelyet a nép választott képviselői alkotnak, nem a rendek küldöttei.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "politikai-nemzet",
+  "nev": "politikai nemzet",
+  "def": "A rendi felfogás szerint a nemzet a nemesek összessége; 1848-ban ezt kiterjesztették az összes (magyar) állampolgárra, nyelvi-nemzetiségi hovatartozástól függetlenül.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "honvedseg",
+  "nev": "honvédség",
+  "def": "A magyar nemzeti hadsereg az 1848–1849-es szabadságharcban, amelyet a magyar kormány szervezett.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fuggetlensegi-nyilatkozat",
+  "nev": "Függetlenségi nyilatkozat",
+  "def": "Az 1849 áprilisában a debreceni országgyűlés által kimondott határozat, amely a Habsburg-ház trónfosztását és az ország függetlenségét hirdette ki.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "polgarhaboru",
+  "nev": "polgárháború",
+  "def": "Egy országon belüli fegyveres harc a lakosság különböző csoportjai között; az amerikai polgárháború a rabszolgaság kérdésében robbant ki.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "polgari-allam",
+  "nev": "polgári állam",
+  "def": "Olyan állam, amelyben a törvény előtt mindenki egyenlő, biztosítva vannak a polgári szabadságjogok, és a hatalmat törvények korlátozzák.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus",
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szakszervezet",
+  "nev": "szakszervezet",
+  "def": "A munkavállalók érdekvédelmi szervezete, amely a bérekért és a munkafeltételekért lép fel a munkaadókkal szemben.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus",
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tarsadalombiztositas",
+  "nev": "társadalombiztosítás",
+  "def": "Törvényben szabályozott, járulékokból finanszírozott biztosítási rendszer, amely betegség, baleset, öregség esetén anyagi támogatást nyújt.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus",
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "monopolium",
+  "nev": "monopólium",
+  "def": "Egy piaci szereplő kizárólagos hatalma egy ágazatban, amely lehetővé teszi, hogy az árakat egyedül határozza meg.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-ipari-forradalom",
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szocializmus",
+  "nev": "szocializmus",
+  "def": "A 19. századi eszme, amely a magántulajdon korlátozásával vagy megszüntetésével, a társadalmi egyenlőtlenségek csökkentésével a munkásság helyzetén akar javítani.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szocialdemokracia",
+  "nev": "szociáldemokrácia",
+  "def": "A munkásmozgalom mérsékelt irányzata, amely a társadalmi igazságosságot a parlamentarizmus és reformok útján akarja elérni.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus",
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kommunizmus",
+  "nev": "kommunizmus",
+  "def": "Marx és Engels tanain alapuló eszme, amely a magántulajdon felszámolásával osztály nélküli társadalmat kíván létrehozni.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "keresztenyszocializmus",
+  "nev": "keresztényszocializmus",
+  "def": "Olyan eszme, amely a katolikus egyház társadalmi tanításán alapulva keresi a munkáskérdés megoldását, elutasítva az osztályharcot.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "proletardiktatura",
+  "nev": "proletárdiktatúra",
+  "def": "A marxizmus szerint a kapitalizmusból a kommunizmusba vezető átmenet, amelyben a munkásosztály gyakorolja a hatalmat.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "osztalyharc",
+  "nev": "osztályharc",
+  "def": "A marxi tanítás szerint a történelem mozgatóereje a társadalmi osztályok (pl. burzsoázia és proletariátus) érdekellentéte, amely küzdelemben jelenik meg.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "cionizmus",
+  "nev": "cionizmus",
+  "def": "A zsidók önálló nemzeti államának létrehozására törekvő politikai mozgalom a 19. század végétől.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "emancipacio",
+  "nev": "emancipáció",
+  "def": "Valamely hátrányos helyzetű csoport (pl. a zsidók, a nők) jogegyenlőségének elnyerése, a korlátozások feloldása.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom",
+   "ujkor-polgari-nemzetallam-marxizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "emigracio",
+  "nev": "emigráció",
+  "def": "Az országból politikai vagy gazdasági okból való, tartós kivándorlás; a szabadságharc után sokan kényszerültek menekülni.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-szabadsagharc",
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "passziv-ellenallas",
+  "nev": "passzív ellenállás",
+  "def": "A hatalommal szembeni erőszakmentes ellenszegülés: adófizetés, hivatali munka megtagadása vagy a kötelezettségek elmulasztása.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kiegyezes",
+  "nev": "kiegyezés",
+  "def": "Az 1867-ben létrejött megállapodás az uralkodó, I. Ferenc József és a magyar politikai vezetők között, amely megteremtette az Osztrák–Magyar Monarchiát.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kozos-ugyek",
+  "nev": "közös ügyek",
+  "def": "A kiegyezés által meghatározott, Ausztria és Magyarország számára közös államügyek: külügy, hadügy, és az ezek költségeit fedező pénzügy.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kozjogi-kerdes",
+  "nev": "közjogi kérdés",
+  "def": "A magyar politikai életet megosztó vita arról, hogy milyen legyen az ország és a Habsburg-birodalom viszonya; ennek mentén különültek el a pártok.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam",
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "husveti-cikk",
+  "nev": "húsvéti cikk",
+  "def": "Deák Ferenc 1865-ös cikke, amely a kiegyezési törekvések alapelveit foglalta össze.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "dualizmus",
+  "nev": "dualizmus",
+  "def": "Az Osztrák–Magyar Monarchia 1867 és 1918 közti kettős államrendszere, melyben két, saját kormánnyal és parlamenttel rendelkező állam közös uralkodó alatt egyesül.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam",
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nyilt-es-titkos-szavazas",
+  "nev": "nyílt és titkos szavazás",
+  "def": "A dualizmus korában a választásokon a szavazat leadása történhetett szóban, a nyilvánosság előtt (nyílt) vagy zártan (titkos); a nyílt szavazás kedvezett a befolyásolásnak.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szabadelvu-part",
+  "nev": "Szabadelvű Párt",
+  "def": "A dualizmus korának kormánypártja, amely a kiegyezés alapjára helyezkedett; vezetője hosszú ideig Tisza Kálmán volt.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam",
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fuggetlensegi-part",
+  "nev": "Függetlenségi Párt",
+  "def": "Az ellenzék legnagyobb pártja a dualizmus korában, amely a kiegyezést bírálta, és a teljes magyar függetlenséget követelte.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam",
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "magyarorszagi-szocialdemokrata-part",
+  "nev": "Magyarországi Szociáldemokrata Párt",
+  "def": "A munkásság érdekeit képviselő párt, amelyet 1890-ben alapítottak; követelte az általános választójogot és a munkások helyzetének javítását.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepessegrobbanas",
+  "nev": "népességrobbanás",
+  "def": "A népesség gyors növekedése, amelyet a halálozás csökkenése okoz, miközben a születésszám még magas.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom",
+   "ujkor-ipari-forradalom",
+   "jelenkor-nepesseg-nepmozgasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "urbanizacio",
+  "nev": "urbanizáció",
+  "def": "A városi népesség arányának növekedése és a városok terjeszkedése, amelyet az ipari fejlődés és a vidékről való beáramlás hajt.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom",
+   "ujkor-ipari-forradalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kivandorlas",
+  "nev": "kivándorlás",
+  "def": "A 19. század végén és a 20. század elején a gazdasági nehézségek elől tömegesen elhagyták az országot, főként az Egyesült Államokba.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "dzsentri",
+  "nev": "dzsentri",
+  "def": "A tönkrement földbirtokos nemesség azon része, amely állami hivatalokban keresett megélhetést, megtartva a nemesi életmódot.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepoktatas",
+  "nev": "népoktatás",
+  "def": "A társadalom minden tagja számára szervezett alapfokú oktatás; Magyarországon 1868-ban tették kötelezővé a 6–12 éves gyerekek számára.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "millennium",
+  "nev": "Millennium",
+  "def": "Az 1896-os ünnepségsorozat, amely a magyarok honfoglalásának ezredik évfordulóját ünnepelte.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "asszimilacio",
+  "nev": "asszimiláció",
+  "def": "Egy népcsoport beolvadása a többségi nemzetbe nyelvének, szokásainak elhagyásával.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom",
+   "jelenkor-hataron-tuli-magyarok-nemzetisegek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "autonomia",
+  "nev": "autonómia",
+  "def": "Önkormányzat: valamely terület vagy közösség joga saját belső ügyeinek önálló intézésére.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom",
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "gyar",
+  "nev": "gyár",
+  "def": "Gépekkel, nagyszámú munkással dolgozó termelőüzem, az ipari forradalom jellegzetes munkahelye.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-ipari-forradalom",
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "orszaggyules",
+  "nev": "országgyűlés",
+  "def": "A törvényhozó testület Magyarországon; a dualizmus idején a képviselőház és a főrendiház alkotta.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom",
+   "ujkor-1848-forradalom-aprilisi-torvenyek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "mav",
+  "nev": "MÁV",
+  "def": "A Magyar Államvasutak: a dualizmus korában létrehozott állami vasúttársaság; a vasút a gazdaság fejlődésének fontos eszköze volt.",
+  "temakor": "t4",
+  "leckek": [
+   "ujkor-dualizmus-gazdasag-tarsadalom"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "villamhaboru",
+  "nev": "villámháború",
+  "def": "Gyors, nagy erejű, páncélosokra és repülőkre épülő támadás, amely rövid idő alatt dönt a háborúról; a második világháború elején a németek alkalmazták.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "front",
+  "nev": "front",
+  "def": "A hadviselő felek harcvonala, ahol a seregek szemben állnak egymással; az első világháborúban keleti és nyugati frontot különböztetnek meg.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "allohaboru",
+  "nev": "állóháború",
+  "def": "A harcvonalak megmerevedésével kialakuló háborús helyzet, amelyben a felek lövészárkokból harcolnak, és a terület alig változik.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hatorszag",
+  "nev": "hátország",
+  "def": "A harcoló területtől távoli rész, ahol a lakosság a háborút termeléssel és munkával támogatja, de nélkülözéssel is küzd.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "antant",
+  "nev": "antant",
+  "def": "Az első világháborúban a központi hatalmak ellen harcoló szövetség: Nagy-Britannia, Franciaország, Oroszország, később más államok (pl. USA).",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kozponti-hatalmak",
+  "nev": "központi hatalmak",
+  "def": "Az első világháború német vezette szövetsége: Németország, Osztrák–Magyar Monarchia, később az Oszmán Birodalom és Bulgária.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hadigazdasag",
+  "nev": "hadigazdaság",
+  "def": "A gazdaság átállítása a háború igényeire: a termelést a hadsereg ellátására irányítják, és az állam szabályozza a gazdaságot.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru",
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hadifogsag",
+  "nev": "hadifogság",
+  "def": "A harcok során elfogott katonák fogva tartása, amely az első világháborúban sok százezer embert érintett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "bolsevik",
+  "nev": "bolsevik",
+  "def": "A Lenin vezette orosz szociáldemokrata szárny tagja, aki a forradalmi hatalomátvételt támogatta; ők kerültek hatalomra 1917-ben.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szovjet",
+  "nev": "szovjet",
+  "def": "Az orosz forradalom idején létrejött munkás-, katona- és paraszttanács; később a szovjet állam nevében is megjelent.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920",
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ormeny-nepirtas",
+  "nev": "örmény népirtás",
+  "def": "Az Oszmán Birodalom vezetői által 1915-től végrehajtott, az örmény lakosság elűzésére és tömeges kiirtására irányuló művelet.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "egypartrendszer",
+  "nev": "egypártrendszer",
+  "def": "Olyan politikai rendszer, amelyben csak egy párt működhet legálisan, és az állami hatalmat kizárólag ez gyakorolja.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kommunistak-magyarorszagi-partja-kmp",
+  "nev": "Kommunisták Magyarországi Pártja (KMP)",
+  "def": "A magyar kommunisták által 1918 végén megalakított párt, amelynek vezetője Kun Béla volt.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tanacskoztarsasag",
+  "nev": "tanácsköztársaság",
+  "def": "A kommunista hatalmat kimondó, 1919-ben létrehozott magyarországi államforma, amelyben a hatalmat a tanácsok gyakorolták.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "vorosterror",
+  "nev": "vörösterror",
+  "def": "A Tanácsköztársaság idején a kommunista hatalom ellenfelei elleni erőszak, amelyet a Lenin-fiúk is végrehajtottak.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "lenin-fiuk",
+  "nev": "Lenin-fiúk",
+  "def": "Cserny József vezette fegyveres különítmény a Tanácsköztársaság idején, amely a hatalom ellenségeivel szemben terrorcselekményeket követett el.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ellenforradalom",
+  "nev": "ellenforradalom",
+  "def": "A forradalom által létrehozott rend ellen, a korábbi állapot visszaállítására irányuló mozgalom; Magyarországon 1919-ben szerveződött a Tanácsköztársaság ellen.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "feher-kulonitmenyes-megtorlasok",
+  "nev": "fehér különítményes megtorlások",
+  "def": "A Tanácsköztársaság bukása után a jobboldali fegyveres csoportok (különítmények) által elkövetett erőszak a kommunistákkal, illetve a baloldaliakkal szemben.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-forradalmak-1918-1920"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "voros-terkep",
+  "nev": "vörös térkép",
+  "def": "Teleki Pál etnikai térképe, amely a történelmi Magyarország nemzetiségi viszonyait ábrázolta, és amelyet a magyar fél a békekonferencián a területi integritás érvelésére használt.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kisantant",
+  "nev": "kisantant",
+  "def": "Csehszlovákia, Románia és Jugoszlávia szövetsége, amely a magyar területi revízió megakadályozására és a Habsburg-restauráció ellen jött létre.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jovatetel",
+  "nev": "jóvátétel",
+  "def": "A háborút elvesztő állam által a győzteseknek fizetendő kártérítés, pl. a versailles-i békében Németországra kirótt összeg.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon",
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepszovetseg",
+  "nev": "Népszövetség",
+  "def": "Az első világháború után létrejött nemzetközi szervezet, amely a béke fenntartását és a vitás kérdések tárgyalásos rendezését kívánta biztosítani.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kisebbsegvedelem",
+  "nev": "kisebbségvédelem",
+  "def": "A nemzeti kisebbségek jogainak (nyelvhasználat, oktatás, vallás) nemzetközi szerződésekben vállalt védelme.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "revizio",
+  "nev": "revízió",
+  "def": "A trianoni békediktátum határainak megváltoztatására irányuló magyar külpolitikai törekvés.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon",
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "rongyos-garda",
+  "nev": "Rongyos Gárda",
+  "def": "Az 1921-ben a nyugat-magyarországi területek Ausztriának való átadása ellen fegyveresen fellépő szabadcsapat.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "totalis-allam",
+  "nev": "totális állam",
+  "def": "Olyan állam, amely a társadalom és az egyén életének minden területét ellenőrzi, és a hatalom a társadalom feletti totális uralomra törekszik.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tobbpartrendszer",
+  "nev": "többpártrendszer",
+  "def": "Olyan rendszer, amelyben több párt vesz részt a politikai életben és a választásokon.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika",
+   "vilaghaboruk-totalis-diktaturak",
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szemelyi-kultusz",
+  "nev": "személyi kultusz",
+  "def": "Egy vezető személyének túlzó magasztalása, a propaganda által kialakított tévedhetetlenségi kép.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "koncepcios-per",
+  "nev": "koncepciós per",
+  "def": "Előre eldöntött ítéletre építő, hamis vádakkal és kikényszerített vallomásokkal folytatott politikai per.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "gulag",
+  "nev": "GULAG",
+  "def": "A Szovjetunióban a kényszermunkatáborok rendszere, amelyben a politikai foglyokat és bűnözőket kegyetlen körülmények között dolgoztatták.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "holodomor",
+  "nev": "holodomor",
+  "def": "Az 1932–1933-as ukrajnai éhínség, amelyet a szovjet vezetés kényszerítő mezőgazdasági politikája okozott, és milliók halálához vezetett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "allamositas",
+  "nev": "államosítás",
+  "def": "A magántulajdon állami tulajdonba vétele; a szovjet rendszerben a gazdaság legfontosabb ágait állami kézbe adták.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kollektivizalas",
+  "nev": "kollektivizálás",
+  "def": "A magángazdaságok megszüntetése és a parasztok kényszerítése közös, állami irányítású gazdaságokba (kolhozokba) való belépésre.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kulak",
+  "nev": "kulák",
+  "def": "A szovjet propagandában a gazdag, vagy annak minősített paraszt, akit osztályellenségnek tekintettek, és elüldöztek vagy elpusztítottak.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tervgazdasag",
+  "nev": "tervgazdaság",
+  "def": "Olyan gazdasági rendszer, amelyben az állam központilag előírja, mit, mennyit és hogyan termeljenek; piaci verseny nincs.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "hideghaboru-rakosi-diktatura",
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "piacgazdasag",
+  "nev": "piacgazdaság",
+  "def": "Olyan gazdasági rendszer, amelyben a termelést, az árakat a kereslet és a kínálat, a vállalkozók döntései határozzák meg.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "hideghaboru-rendszervaltoztatas",
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "new-deal",
+  "nev": "New Deal",
+  "def": "Az amerikai elnök, F. D. Roosevelt gazdasági és szociális programja a gazdasági világválság leküzdésére, állami beavatkozással.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fasizmus",
+  "nev": "fasizmus",
+  "def": "Olyan, Olaszországban megszületett szélsőjobboldali, diktatórikus ideológia, amely vezérkultuszra, nemzeti, erőszakos nagyságra és az egyén alárendelésére épül.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nemzetiszocializmus",
+  "nev": "nemzetiszocializmus",
+  "def": "A németországi diktatórikus ideológia, a nácizmus: a fajelméletre, a vezérkultuszra és az agresszív terjeszkedésre épült.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fajelmelet",
+  "nev": "fajelmélet",
+  "def": "Az az alaptalan nézet, hogy az emberek biológiai fajokra oszthatók, amelyek között értékbeli különbség van; a nácik e tanra építették rendszerüket.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "antiszemitizmus",
+  "nev": "antiszemitizmus",
+  "def": "A zsidók elleni előítélet, gyűlölet és hátrányos megkülönböztetés.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fuhrer",
+  "nev": "Führer",
+  "def": "A német „vezér\"; Hitler címe a náci diktatúrában.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ss",
+  "nev": "SS",
+  "def": "A náci párt elit fegyveres szervezete (Schutzstaffel), amely a terror és a koncentrációs táborok működtetésében is részt vett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "anschluss",
+  "nev": "Anschluss",
+  "def": "Ausztriának a náci Németországhoz való csatolása 1938-ban.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak",
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "egyseges-part",
+  "nev": "Egységes Párt",
+  "def": "A Bethlen István miniszterelnök által 1922-ben létrehozott kormánypárt, amely a konszolidáció időszakában a politikai életet uralta.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "numerus-clausus",
+  "nev": "numerus clausus",
+  "def": "Az 1920-as törvény, amely az egyetemekre bejutók számát korlátozta, gyakorlatilag a zsidó származású hallgatók arányának csökkentésére.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "pengo",
+  "nev": "pengő",
+  "def": "Az 1927-ben bevezetett magyar fizetőeszköz, amely a korona helyébe lépett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "magyar-nemzeti-bank",
+  "nev": "Magyar Nemzeti Bank",
+  "def": "Az 1924-ben alapított jegybank, amely a magyar pénzügyi stabilizáció fontos intézménye volt.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szent-istvan-i-allameszme",
+  "nev": "Szent István-i állameszme",
+  "def": "Az a politikai felfogás, amely a keresztény magyar állam hagyományaira, a nemzeti egységre hivatkozott.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "magyar-nepi-mozgalom",
+  "nev": "magyar népi mozgalom",
+  "def": "A két világháború közötti írók, szociográfusok csoportja (pl. Illyés Gyula, Németh László), akik a parasztság helyzetére, a társadalmi igazságtalanságokra hívták fel a figyelmet.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-konszolidacio-kulturpolitika"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nyilasok",
+  "nev": "nyilasok",
+  "def": "A magyarországi szélsőjobboldali, nemzetiszocialista mozgalom (Nyilaskeresztes Párt), amely Szálasi Ferenc vezetésével 1944-ben átvette a hatalmat.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "molotovribbentrop-paktum",
+  "nev": "Molotov–Ribbentrop-paktum",
+  "def": "A Szovjetunió és Németország 1939-ben kötött megnemtámadási szerződése, amely titkos záradékban Kelet-Európa befolyási övezetekre való felosztásáról is rendelkezett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tengelyhatalmak",
+  "nev": "tengelyhatalmak",
+  "def": "A második világháború agresszor szövetsége: Németország, Olaszország, Japán, később más államok is.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szovetsegesek",
+  "nev": "szövetségesek",
+  "def": "A tengelyhatalmak ellen harcoló szövetség: elsősorban Nagy-Britannia, a Szovjetunió, az Egyesült Államok.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "totalis-haboru",
+  "nev": "totális háború",
+  "def": "Olyan háború, amelyben a hadviselők a teljes gazdaságot és társadalmat bevonják, és a polgári lakosságot is célba veszik.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kiugrasi-kiserlet",
+  "nev": "kiugrási kísérlet",
+  "def": "Horthy Miklós 1944. október 15-i kísérlete, hogy Magyarországot kivonja a háborúból a német szövetségből.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "zsidotorvenyek",
+  "nev": "zsidótörvények",
+  "def": "A magyar országgyűlés által 1938-tól elfogadott, a zsidó származásúak jogait fokozatosan korlátozó törvények.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "munkaszolgalat",
+  "nev": "munkaszolgálat",
+  "def": "A zsidó és más megbélyegzett férfiak fegyver nélküli katonai kényszermunkája a második világháborúban Magyarországon.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "getto",
+  "nev": "gettó",
+  "def": "A városnak az a részén kialakított, elzárt terület, amelyre a zsidókat kényszerítették, és ahonnan elhurcolták őket.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "deportalas",
+  "nev": "deportálás",
+  "def": "Emberek erőszakos elhurcolása lakóhelyükről, a holokauszt idején főként koncentrációs és haláltáborokba.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "koncentracios-tabor",
+  "nev": "koncentrációs tábor",
+  "def": "Politikai és faji alapon üldözöttek fogvatartására és kényszermunkára létrehozott tábor a náci Németországban.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "halaltabor",
+  "nev": "haláltábor",
+  "def": "A nácik által az emberek tömeges, módszeres megsemmisítésére létrehozott tábor (pl. Auschwitz-Birkenau).",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepirtas",
+  "nev": "népirtás",
+  "def": "Egy nemzeti, etnikai, faji vagy vallási csoport egészének vagy részének elpusztítására irányuló cselekmények.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt",
+   "vilaghaboruk-elso-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "holokauszt",
+  "nev": "holokauszt",
+  "def": "A nácik és szövetségeseik által a második világháborúban végrehajtott módszeres, a zsidóság megsemmisítésére irányuló népirtás; hatmillió zsidó vesztette életét.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "partizan",
+  "nev": "partizán",
+  "def": "Az ellenséges megszállás vagy hatalom ellen önkéntesen, szabálytalanul harcoló fegyveres.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "voros-hadsereg",
+  "nev": "Vörös Hadsereg",
+  "def": "A Szovjetunió fegyveres ereje, amely a második világháborúban a keleti fronton harcolt, és Kelet-Európát felszabadította, illetve megszállta.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru",
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jaltai-konferencia",
+  "nev": "jaltai konferencia",
+  "def": "A szövetséges nagyhatalmak 1945 februári tanácskozása, ahol a háború utáni Európa sorsáról és befolyási övezetekről döntöttek.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "haborus-bun",
+  "nev": "háborús bűn",
+  "def": "A háború nemzetközi szabályait megsértő cselekmény, pl. a hadifoglyok vagy civilek kínzása és gyilkolása.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-holokauszt",
+   "vilaghaboruk-masodik-vilaghaboru"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "malenkij-robot",
+  "nev": "malenkij robot",
+  "def": "Szovjet kényszermunkára való, civilek és katonák 1944–1945-ös tömeges elhurcolása, amelyet a hivatalos propaganda „kis munkának\" nevezett.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "becsi-dontesek",
+  "nev": "bécsi döntések",
+  "def": "A náci Németország és fasiszta Olaszország döntőbíráskodásával hozott határozatok, amelyek 1938-ban a Felvidék déli sávját, 1940-ben Észak-Erdélyt Magyarországnak juttatták.",
+  "temakor": "t5",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban",
+   "vilaghaboruk-trianon"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "egyesult-nemzetek-szervezete-ensz",
+  "nev": "Egyesült Nemzetek Szervezete (ENSZ)",
+  "def": "A második világháború után 1945-ben létrehozott nemzetközi szervezet, amely a béke fenntartását, a nemzetek közötti együttműködést és az emberi jogok védelmét szolgálja.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kitelepites",
+  "nev": "kitelepítés",
+  "def": "Emberek kényszerű, hatósági elköltöztetése lakóhelyükről; Magyarországon a német nemzetiségűeket, majd a „megbízhatatlannak\" tartottakat telepítették ki.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura",
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hideghaboru",
+  "nev": "hidegháború",
+  "def": "A második világháború után kialakult szembenállás a két szuperhatalom (USA, Szovjetunió) és szövetségi rendszerük között, közvetlen nagy háború nélkül.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "vasfuggony",
+  "nev": "vasfüggöny",
+  "def": "Churchill szava a Kelet- és Nyugat-Európát elválasztó határra, amely a szovjet érdekszféra elzártságát jelképezte.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szuperhatalom",
+  "nev": "szuperhatalom",
+  "def": "A második világháború után az az állam, amely gazdasági és katonai ereje révén világszinten dönt: az Egyesült Államok és a Szovjetunió.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kolcsonos-gazdasagi-segitseg-tanacsa-kgst",
+  "nev": "Kölcsönös Gazdasági Segítség Tanácsa (KGST)",
+  "def": "A szovjet érdekszféra országainak gazdasági együttműködési szervezete, amelyet a Szovjetunió dominált.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "eszak-atlanti-szerzodes-szervezete-nato",
+  "nev": "Észak-atlanti Szerződés Szervezete (NATO)",
+  "def": "Az Egyesült Államok és nyugat-európai szövetségeseik katonai védelmi szövetsége 1949-ből.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "varsoi-szerzodes",
+  "nev": "Varsói Szerződés",
+  "def": "A Szovjetunió és kelet-európai szövetségeseinek 1955-ben létrehozott katonai szövetsége a NATO ellensúlyozására.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ketpolusu-vilag",
+  "nev": "kétpólusú világ",
+  "def": "A hidegháború nemzetközi rendje, amelyben két szuperhatalom (USA és Szovjetunió) körül szerveződtek az országok.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag",
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "a-berlini-fal",
+  "nev": "a berlini fal",
+  "def": "A kelet-berlini hatóságok által 1961-ben felhúzott fal, amely Nyugat-Berlint elszigetelte, és a hidegháború szimbóluma volt; 1989-ben nyitották meg.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag",
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepbirosag",
+  "nev": "népbíróság",
+  "def": "Az 1945 utáni magyar különbíróság, amely a háborús és népellenes bűnösöket ítélte el.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "haborus-bunos",
+  "nev": "háborús bűnös",
+  "def": "Olyan személy, aki a háború nemzetközi szabályait megsértette, és ezért felelősségre vonják.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura",
+   "hideghaboru-ketpolusu-vilag"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "foldosztas",
+  "nev": "földosztás",
+  "def": "Az 1945-ös földreform, amelynek során a nagybirtokokat felosztották a földnélküliek és kisbirtokosok között.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "forint",
+  "nev": "forint",
+  "def": "Az 1946-ban bevezetett magyar fizetőeszköz, amely véget vetett a hiperinfláció időszakának.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "magyar-kommunista-part",
+  "nev": "Magyar Kommunista Párt",
+  "def": "A kommunisták 1945 utáni pártja, amely a szovjet támogatással fokozatosan megszerezte a hatalmat.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fuggetlen-kisgazdapart",
+  "nev": "Független Kisgazdapárt",
+  "def": "A magyar parasztság és polgárság pártja, amely az 1945-ös választást megnyerte; a hatalmat a kommunisták kiszorították.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szalamitaktika",
+  "nev": "szalámitaktika",
+  "def": "A kommunisták módszere, amellyel a politikai ellenfeleiket szeletenként, lépésről lépésre kiszorították a hatalomból.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "magyar-dolgozok-partja",
+  "nev": "Magyar Dolgozók Pártja",
+  "def": "A kommunista párt és a szociáldemokrata párt 1948-as egyesülésével létrejött kommunista egypárt.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nepkoztarsasag",
+  "nev": "népköztársaság",
+  "def": "A kommunista rendszerek államformája (1949-től Magyarország neve), a tényleges hatalom egy pártnál volt.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "partallam",
+  "nev": "pártállam",
+  "def": "Olyan rendszer, amelyben az egyetlen párt irányítja az államot és az élet minden területét.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura",
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "internalas",
+  "nev": "internálás",
+  "def": "Bírósági ítélet nélküli, hatósági döntésen alapuló fogva tartás, a Rákosi-korszakban a rendszer ellenségeinek elhurcolása.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "allamvedelmi-hatosag-avh",
+  "nev": "Államvédelmi Hatóság (ÁVH)",
+  "def": "A Rákosi-korszak politikai rendőrsége, amely a rendszer ellenfeleit figyelte meg, vallatta, bebörtönözte.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "tanacsrendszer",
+  "nev": "tanácsrendszer",
+  "def": "A kommunista rendszer helyi önkormányzata, amelyben a tanácsok a párt irányítása alatt működtek.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura",
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "beszolgaltatas",
+  "nev": "beszolgáltatás",
+  "def": "A gazdálkodók kötelező, államnak való, alacsony áron végzett terményleadása a Rákosi-korszakban.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "aranycsapat",
+  "nev": "aranycsapat",
+  "def": "Az 1950-es évek magyar labdarúgó-válogatottja, amely 1953-ban Wembleyben 6:3-ra legyőzte Angliát.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "mefesz",
+  "nev": "MEFESZ",
+  "def": "A Magyar Egyetemisták és Főiskolások Egyesületeinek Szövetsége, az 1956 őszén létrejött független diákszervezet.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "pesti-sracok",
+  "nev": "pesti srácok",
+  "def": "Az 1956-os forradalom fegyveres ellenállói, főként fiatalok, akik a szovjet tankok ellen harcoltak a Corvin köznél és másutt.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "molotov-koktel",
+  "nev": "Molotov-koktél",
+  "def": "Benzines palack, amelyet az 1956-os felkelők a szovjet harckocsik ellen használtak.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "munkastanacs",
+  "nev": "munkástanács",
+  "def": "Az 1956-os forradalom idején a gyárakban alakult, a munkások által választott irányítóorgánum.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "sortuzek",
+  "nev": "sortüzek",
+  "def": "Fegyveres erők lövései a fegyvertelen tömegbe, 1956-ban pl. a Kossuth téren.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-1956"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "magyar-szocialista-munkaspart-mszmp",
+  "nev": "Magyar Szocialista Munkáspárt (MSZMP)",
+  "def": "Az 1956-os forradalom után, Kádár János vezetésével újjászervezett kommunista állampárt.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "munkasorseg",
+  "nev": "munkásőrség",
+  "def": "A kommunista párt irányítása alatt álló fegyveres szervezet, amelyet 1957-ben hoztak létre a rendszer védelmére.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kommunista-ifjusagi-szovetseg-kisz",
+  "nev": "Kommunista Ifjúsági Szövetség (KISZ)",
+  "def": "A kádári rendszer ifjúsági szervezete, amelyet a párt irányított.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "uttoro",
+  "nev": "úttörő",
+  "def": "A kommunista rendszer gyermekszervezetének tagja (általános iskolások).",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak",
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "termeloszovetkezet",
+  "nev": "termelőszövetkezet",
+  "def": "A parasztok közös gazdálkodási formája, amelybe a kollektivizálás során kényszerítették őket.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak",
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "haztaji",
+  "nev": "háztáji",
+  "def": "A termelőszövetkezeti tagok kis saját földje, ahol saját fogyasztásra és eladásra is termelhettek.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "iii-iii-ugyosztaly",
+  "nev": "III/III. ügyosztály",
+  "def": "A kádári állambiztonság (belügyi) szerve, amely a belső ellenzék megfigyeléséért és a besúgóhálózatért volt felelős.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "uj-gazdasagi-mechanizmus",
+  "nev": "új gazdasági mechanizmus",
+  "def": "Az 1968-as magyar gazdasági reform, amely a tervgazdaságot piaci elemekkel (vállalati önállóság) próbálta hatékonyabbá tenni.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "hianygazdasag",
+  "nev": "hiánygazdaság",
+  "def": "Olyan gazdaság, amelyben a termékek és szolgáltatások tartósan hiányoznak, mert a termelés nem igazodik a kereslethez.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "maszek",
+  "nev": "maszek",
+  "def": "A magánvállalkozó, kisiparos népies, a szocialista rendszerben megtűrt kisvállalkozás.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "gulyaskommunizmus",
+  "nev": "gulyáskommunizmus",
+  "def": "A kádári rendszer jóléti jellegű időszaka, amelyben a lakosság életszínvonala emelkedett, cserébe a politikai passzivitásért.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "harom-t",
+  "nev": "„három T”",
+  "def": "A kádári kultúrpolitika jelszava: tiltott, tűrt, támogatott kategóriák a kulturális élet szabályozására.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "joleti-allam",
+  "nev": "jóléti állam",
+  "def": "Olyan állam, amely széles körű szociális szolgáltatásokat (oktatás, egészségügy, nyugdíj) biztosít polgárainak.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa",
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "pragai-tavasz",
+  "nev": "prágai tavasz",
+  "def": "Az 1968-as csehszlovákiai reformmozgalom a „emberarcú szocializmus\" jegyében, amelyet a Varsói Szerződés csapatai leállítottak.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa",
+   "hideghaboru-kadar-korszak"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szolidaritas",
+  "nev": "Szolidaritás",
+  "def": "A lengyel független szakszervezet, amelyet 1980-ban hoztak létre, és amely a kommunista rendszer megdöntésében fontos szerepet játszott.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "adossagspiral",
+  "nev": "adósságspirál",
+  "def": "A külső eladósodás növekedése, amikor az országnak újabb hitelekre van szüksége a régi kamatok és tartozások törlesztéséhez.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-kadar-korszak",
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "magyar-demokrata-forum-mdf",
+  "nev": "Magyar Demokrata Fórum (MDF)",
+  "def": "A rendszerváltás idején alakult, nemzeti-konzervatív irányultságú párt, amely az 1990-es első szabad választást megnyerte.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "szabad-demokratak-szovetsege-szdsz",
+  "nev": "Szabad Demokraták Szövetsége (SZDSZ)",
+  "def": "A rendszerváltás idején alakult liberális párt, amelynek vezetői a demokratikus ellenzék tagjai voltak.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "magyar-szocialista-part-mszp",
+  "nev": "Magyar Szocialista Párt (MSZP)",
+  "def": "A korábbi állampárt, az MSZMP jogutódjaként 1989-ben megalakult szociáldemokrata jellegű párt.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "fiatal-demokratak-szovetsege-fidesz",
+  "nev": "Fiatal Demokraták Szövetsége (Fidesz)",
+  "def": "A rendszerváltás idején fiatalok által alapított párt, kezdetben liberális, később polgári-konzervatív irányzattal.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "keresztenydemokrata-neppart-kdnp",
+  "nev": "Kereszténydemokrata Néppárt (KDNP)",
+  "def": "A keresztény értékeket képviselő párt, amelyet 1989-ben alapítottak újra.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "nemzeti-kerekasztal",
+  "nev": "Nemzeti Kerekasztal",
+  "def": "A rendszerváltás idején 1989-ben az állampárt és az ellenzék tárgyalásos fóruma, amely a békés átmenet feltételeit rögzítette.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "rendszervaltoztatas",
+  "nev": "rendszerváltoztatás",
+  "def": "A kommunista diktatúra békés átalakítása többpárti demokráciává és piacgazdasággá Magyarországon 1989–1990-ben.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "visegradi-egyuttmukodes",
+  "nev": "visegrádi együttműködés",
+  "def": "A közép-európai országok (Magyarország, Lengyelország, Csehszlovákia, később Csehország és Szlovákia) 1991-es együttműködése a nyugati integráció támogatására.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas",
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "privatizacio",
+  "nev": "privatizáció",
+  "def": "Az állami tulajdon magánkézbe adása, vállalatok eladása, amely a piacgazdaság kiépítésének fontos eleme volt.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "karpotlas",
+  "nev": "kárpótlás",
+  "def": "A kommunista rendszerben elszenvedett jogsértésekért, vagyonvesztésért járó anyagi jóvátétel.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jogallam",
+  "nev": "jogállam",
+  "def": "Olyan állam, amelyben a hatalmat törvények korlátozzák, az állam polgárai és szervei is betartják a jogszabályokat.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "alkotmanybirosag",
+  "nev": "Alkotmánybíróság",
+  "def": "A törvények és jogszabályok alkotmányosságát vizsgáló testület; Magyarországon 1989-ben hozták létre.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "sarkalatos-torvenyek",
+  "nev": "sarkalatos törvények",
+  "def": "Olyan alapvető törvények, amelyek elfogadásához és módosításához a jelen lévő országgyűlési képviselők kétharmadának szavazata szükséges (Alaptörvény T) cikk (4)).",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+ },
+ {
+  "id": "nepszavazas",
+  "nev": "népszavazás",
+  "def": "A választópolgárok közvetlen döntése fontos kérdésben; Magyarországon 1989. november 26-án (a „négyigenes” népszavazáson) többek között arról döntöttek, hogy a köztársasági elnököt csak a parlamenti választások után válasszák meg.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rendszervaltoztatas"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/1989_Hungarian_referendum"
+ },
+ {
+  "id": "benes-dekretum",
+  "nev": "Beneš-dekrétum",
+  "def": "Edvard Beneš csehszlovák elnök rendeletei a második világháború után, amelyek a német és magyar kisebbség kollektív bűnösségét kimondták.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "lakossagcsere",
+  "nev": "lakosságcsere",
+  "def": "A Magyarország és Csehszlovákia között megállapodás alapján végrehajtott kölcsönös áttelepítés a szlovákiai magyarok és a magyarországi szlovákok között.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-rakosi-diktatura"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "berlini-fal",
+  "nev": "berlini fal",
+  "def": "A berlini fal 1961-ben épült, Kelet-Berlin lakóinak a nyugati részre menekülését akadályozta; 1989-es lebontása a hidegháború végét jelezte.",
+  "temakor": "t6",
+  "leckek": [
+   "hideghaboru-ketpolusu-vilag",
+   "hideghaboru-ketpolusu-vilag-felbomlasa"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "modern-kori-migracio",
+  "nev": "modern kori migráció",
+  "def": "Az emberek tömeges, tartós népmozgása országok között gazdasági, politikai vagy háborús okból a 20–21. században.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-nepesseg-nepmozgasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "multikulturalizmus",
+  "nev": "multikulturalizmus",
+  "def": "Az az elv és gyakorlat, hogy egy társadalomban különböző kultúrájú és vallású csoportok egymás mellett élnek, megtartva sajátosságaikat.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-nepesseg-nepmozgasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "parhuzamos-tarsadalom",
+  "nev": "párhuzamos társadalom",
+  "def": "Olyan közösség, amely egy országban él, de a többségi társadalomtól elkülönül, és saját szabályai szerint működik.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-nepesseg-nepmozgasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "iszlamizmus",
+  "nev": "iszlamizmus",
+  "def": "Olyan politikai irányzat, amely az iszlám vallási előírásait állami és társadalmi törvényként kívánja érvényesíteni.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-nepesseg-nepmozgasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "terrorizmus",
+  "nev": "terrorizmus",
+  "def": "A félelemkeltésre, politikai célok elérésére irányuló, általában civilek ellen elkövetett erőszak.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-nepesseg-nepmozgasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "globalizacio",
+  "nev": "globalizáció",
+  "def": "A világ gazdasági, politikai és kulturális kapcsolatainak egyre szorosabbá válása, amelyben az országok egymástól való függése nő.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-nepesseg-nepmozgasok",
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kozvetett-es-kozvetlen-demokracia",
+  "nev": "közvetett és közvetlen demokrácia",
+  "def": "A közvetett demokráciában a nép képviselők útján dönt, a közvetlen demokráciában (pl. népszavazás) maga a választópolgár.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "integracio",
+  "nev": "integráció",
+  "def": "Különböző egységek (államok, csoportok) egyesülése, szoros együttműködése; az Európai Unió államai gazdasági és politikai integrációban vannak.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "euro",
+  "nev": "euró",
+  "def": "Az Európai Unió tagállamainak többsége által használt közös pénz.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "europai-unio",
+  "nev": "Európai Unió",
+  "def": "Európai államok szoros gazdasági és politikai együttműködése, amely közös intézményekkel és szabályokkal működik; Magyarország 2004 óta tagja.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "europai-tanacs",
+  "nev": "Európai Tanács",
+  "def": "Az EU tagállamainak állam- és kormányfőiből álló testület, amely meghatározza az unió politikai irányát.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "europai-unio-tanacsa",
+  "nev": "Európai Unió Tanácsa",
+  "def": "A tagállamok miniszterei alkotta testület, amely az Európai Parlamenttel együtt törvényeket fogad el.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "europai-parlament",
+  "nev": "Európai Parlament",
+  "def": "Az unió polgárai által közvetlenül választott képviselők testülete, amely törvényhozó és ellenőrző feladatot lát el.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "europai-bizottsag",
+  "nev": "Európai Bizottság",
+  "def": "Az EU végrehajtó szerve, amely törvényjavaslatokat készít elő, és felügyeli a közös szabályok betartását.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "schengeni-egyezmeny",
+  "nev": "schengeni egyezmény",
+  "def": "Európai államok megállapodása a belső határokon végzett rendszeres határellenőrzés megszüntetéséről, amely lehetővé teszi a szabad átjárást; a schengeni övezethez az EU-tagállamok többsége és néhány nem uniós ország (pl. Norvégia, Svájc) tartozik. Magyarország 2007 óta tagja.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "https://en.wikipedia.org/wiki/Schengen_Area"
+ },
+ {
+  "id": "falurombolas",
+  "nev": "falurombolás",
+  "def": "A kommunista román diktatúra (Ceaușescu) 1980-as évekbeli terve, amely a falvak megszüntetésével a vidéki közösségek, köztük a magyarlakta települések felszámolását célozta.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-hataron-tuli-magyarok-nemzetisegek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kettos-allampolgarsag",
+  "nev": "kettős állampolgárság",
+  "def": "Az a jogi helyzet, amikor egy személy két állam állampolgára is egyszerre; Magyarország a határon túli magyaroknak is lehetővé tette.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-hataron-tuli-magyarok-nemzetisegek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "diszkriminacio",
+  "nev": "diszkrimináció",
+  "def": "Hátrányos megkülönböztetés valakinek a származása, nyelve, vallása vagy neme miatt.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-hataron-tuli-magyarok-nemzetisegek"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "migracio",
+  "nev": "migráció",
+  "def": "Emberek (egyének vagy csoportok) lakóhelyük megváltoztatása, országon belül vagy határokon át.",
+  "temakor": "t7",
+  "leckek": [
+   "jelenkor-nepesseg-nepmozgasok"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kr-e-es-kr-u",
+  "nev": "Kr. e. és Kr. u.",
+  "def": "Az időszámítás Krisztus születéséhez viszonyított két iránya: Kr. e. (Krisztus előtt) a visszafelé, Kr. u. (Krisztus után) az előre számolt évek jelzése; a Kr. e. években a számok visszafelé nőnek.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "evszazad",
+  "nev": "évszázad",
+  "def": "Száz évet magában foglaló időegység; a 21. század például 2001-től 2100-ig tart.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "oskor",
+  "nev": "őskor",
+  "def": "A történelem legkorábbi szakasza az írásbeliség előtt, amelyet régészeti leletekből ismerünk.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "okor",
+  "nev": "ókor",
+  "def": "A történelem korszaka az első írásos kultúráktól a Nyugatrómai Birodalom bukásáig.",
+  "temakor": "t1",
+  "leckek": [
+   "okor-athen-demokracia",
+   "okor-gorog-romai-epiteszet"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "kozepkor",
+  "nev": "középkor",
+  "def": "A Nyugatrómai Birodalom bukásától a földrajzi felfedezésekig (kb. 5–15. század) tartó korszak.",
+  "temakor": "t1",
+  "leckek": [
+   "kozepkor-allamalapitas"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "ujkor",
+  "nev": "újkor",
+  "def": "A földrajzi felfedezésektől az első világháború kitöréséig tartó történelmi korszak.",
+  "temakor": "t1",
+  "leckek": [
+   "koraujkor-felfedezesek-korai-kapitalizmus"
+  ],
+  "forras": "kerettanterv"
+ },
+ {
+  "id": "jelenkor-modern-kor",
+  "nev": "jelenkor/modern kor",
+  "def": "Az első világháborútól máig tartó korszak.",
+  "temakor": "t1",
+  "leckek": [
+   "jelenkor-alaptorveny-europai-unio"
+  ],
+  "forras": "kerettanterv"
+ }
+]

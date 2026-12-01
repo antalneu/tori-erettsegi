@@ -1,0 +1,5413 @@
+{
+ "forras": "Történelem részletes érettségi vizsgakövetelmény (közzétéve 2021.07.16., alkalmazandó 2022.01.01-től)",
+ "forras_fajl": "pdf/kovetelmeny_2024.pdf",
+ "kompetenciak": [
+  {
+   "id": "1.1",
+   "csoport": "Ismeretszerzés és forráshasználat",
+   "cim": "Információgyűjtés",
+   "kozepszint": "Releváns információkat tud gyűjteni különböző típusú forrásokból (szöveges forrás, képi forrás, statisztikai táblázat, statisztikai diagram, statisztikai grafikon, térkép, térképvázlat, ábra).",
+   "emelt": null
+  },
+  {
+   "id": "1.2",
+   "csoport": "Ismeretszerzés és forráshasználat",
+   "cim": "Ismeretek felidézése",
+   "kozepszint": "Képes tanult ismereteket felidézni, illetve azonosítani forrás alapján (esemény, személy, fogalom, földrajzi hely, korszak, korstílus azonosítása szöveges forrás alapján; esemény, személy, fogalom, kulturális emlék, korszak, korstílus, illetve ezek jellemzőinek azonosítása jellemző kép alapján; esemény azonosítása térképvázlat alapján; jelenség, folyamat azonosítása ábra alapján). Képes hiányzó információt pótolni szöveges forrásban, ábrán, statisztikai táblázatban, diagramon, grafikonban.",
+   "emelt": "Képes tanult ismereteket felidézni, azonosítani irodalmi szöveg segítségével. Jelmagyarázatot tud készíteni térképhez."
+  },
+  {
+   "id": "1.3",
+   "csoport": "Ismeretszerzés és forráshasználat",
+   "cim": "Forráselemzés",
+   "kozepszint": "Képes szöveges forrást, egyszerű képi ábrázolást, karikatúrát, mémet, plakátot, statisztikai táblázatot, diagramot, grafikont, ábrát, térképvázlaton ábrázolt folyamatot vagy jelenséget értelmezni. Különböző típusú forrásokban megjelenő információkat, álláspontokat össze tud vetni. Képes a forrásokban megjelenő érveket és ellenérveket azonosítani, rendszerezni, bemutatni.",
+   "emelt": "Képes az esetleges különbségek okainak feltárására."
+  },
+  {
+   "id": "1.4",
+   "csoport": "Ismeretszerzés és forráshasználat",
+   "cim": "Forráskritika",
+   "kozepszint": "Forráskritikát tud alkalmazni szöveges és képi források esetében: a szerző/alkotó szándékát, álláspontját feltárja, nézőpontját azonosítja, a történelmi hitelességet megvizsgálja más forrás segítségével.",
+   "emelt": "Képes a forrás történelmi hitelességét megállapítani saját ismeretei alapján, feltárni a keletkezés körülményeit."
+  },
+  {
+   "id": "1.5",
+   "csoport": "Ismeretszerzés és forráshasználat",
+   "cim": "Folyamatok bemutatása",
+   "kozepszint": "Képes egy megadott nézőpont szerint a múltról szóló információkat összerendezni a történelmi események és változások leírása, összehasonlítása és megmagyarázása céljából. A rendelkezésre álló forrásokat képes áttekinteni és kiválogatni a megvizsgálandó kérdés szempontjából.",
+   "emelt": "Képes az események különféle forráson alapuló és többféle nézőpontból történő bemutatására."
+  },
+  {
+   "id": "2.1",
+   "csoport": "Tájékozódás időben és térben",
+   "cim": "Időben elhelyezés",
+   "kozepszint": "Eseményeket, folyamatokat, jelenségeket, személyeket el tud helyezni időben (történelmi korszakhoz kapcsolás, időmeghatározás konkrét kronológiai adatokkal, időrendbe állítás).",
+   "emelt": null
+  },
+  {
+   "id": "2.2",
+   "csoport": "Tájékozódás időben és térben",
+   "cim": "Történelmi korszakok",
+   "kozepszint": "Felismeri és azonosítja a történelmi korszakok fő jellemzőit. Aktuális események történelmi előzményeit be tudja mutatni.",
+   "emelt": "Felismeri az analógiákat több korszakból vett példák alapján."
+  },
+  {
+   "id": "2.3",
+   "csoport": "Tájékozódás időben és térben",
+   "cim": "Időbeli összekapcsolás",
+   "kozepszint": "Egyetemes és magyar történelmi eseményeket össze tud kapcsolni időbeli közelség alapján.",
+   "emelt": "Felismeri az egyetemes és a magyar történelem kölcsönhatásait, hasonlóságait és eltéréseit."
+  },
+  {
+   "id": "2.4",
+   "csoport": "Tájékozódás időben és térben",
+   "cim": "Térben elhelyezés",
+   "kozepszint": "Eseményeket, folyamatokat, jelenségeket, személyeket el tud helyezni térben (történelmi régiókhoz kapcsolás, térbeli meghatározás konkrét földrajzi hellyel). Földrajzi helyeket tud párosítani térképvázlaton jelölt pontokhoz, területekhez.",
+   "emelt": "Térképvázlaton jelölt földrajzi helyeket képes azonosítani."
+  },
+  {
+   "id": "2.5",
+   "csoport": "Tájékozódás időben és térben",
+   "cim": "Térbeli folyamatok",
+   "kozepszint": "Különböző időszakok történelmi térképeit össze tudja hasonlítani, a történelmi tér változásait le tudja olvasni. Felismeri és be tudja mutatni a földrajzi környezet hatását a történelmi eseményekre.",
+   "emelt": null
+  },
+  {
+   "id": "3.1",
+   "csoport": "Szaktárgyi kommunikáció",
+   "cim": "Szövegalkotás",
+   "kozepszint": "Tud megadott témában történeti tárgyú szerkesztett szöveget (szóbeli feleletet és írásbeli esszét) alkotni.",
+   "emelt": null
+  },
+  {
+   "id": "3.2",
+   "csoport": "Szaktárgyi kommunikáció",
+   "cim": "Lényegkiemelés",
+   "kozepszint": "Képes kiemelni a megadott témához tartozó lényeges ismereteket.",
+   "emelt": null
+  },
+  {
+   "id": "3.3",
+   "csoport": "Szaktárgyi kommunikáció",
+   "cim": "Fogalomhasználat",
+   "kozepszint": "Helyesen használja a szakszókincset, a tartalmi és értelmező kulcsfogalmakat.",
+   "emelt": "Képes forrásban szereplő vagy forrás által körülírt fogalmat meghatározni. Tudja, hogy bizonyos fogalmak különböző történelmi korokban eltérő jelentéssel bírtak, és tudja értelmezni e különböző jelentéseket források segítségével."
+  },
+  {
+   "id": "4.1",
+   "csoport": "Történelmi gondolkodás",
+   "cim": "Szabályszerűségek alkalmazása",
+   "kozepszint": "Tud általános szabályszerűségeket azonosítani és alkalmazni konkrét esetekben.",
+   "emelt": "Képes konkrét eseteket besorolni általános kategóriákba."
+  },
+  {
+   "id": "4.2",
+   "csoport": "Történelmi gondolkodás",
+   "cim": "Problémaközpontú gondolkodás",
+   "kozepszint": "Problémaközpontúan tudja rendszerezni a tanult ismereteket, forrásból gyűjtött információkat. Képes problémaközpontúan bemutatni a történelmi eseményeket és jelenségeket. Képes a véleményét és értékelését logikus és tényeket tartalmazó érvekkel alátámasztani.",
+   "emelt": "Képes álláspont, feltevés bizonyítására vagy cáfolatára."
+  },
+  {
+   "id": "4.3",
+   "csoport": "Történelmi gondolkodás",
+   "cim": "Ok-okozati összefüggések",
+   "kozepszint": "Események, folyamatok, cselekedetek mozgatórugóit és következményeit fel tudja tárni, felismeri az ok-okozati összefüggéseket.",
+   "emelt": "Különböző típusú okokat és következményeket meg tud különböztetni, felismeri azok eltérő jelentőségét. Képes megkülönböztetni események, folyamatok, cselekedetek rövid- és hosszú távú hatásait."
+  },
+  {
+   "id": "4.4",
+   "csoport": "Történelmi gondolkodás",
+   "cim": "Változás felismerése",
+   "kozepszint": "Képes a változás, fejlődés, eltérés felismerésére és bemutatására egy korszakon belül.",
+   "emelt": "Képes több korszakon átívelő változás, fejlődés, eltérés felismerésére és bemutatására."
+  },
+  {
+   "id": "4.5",
+   "csoport": "Történelmi gondolkodás",
+   "cim": "Mérlegelő gondolkodás",
+   "kozepszint": "A történelmi kérdésre adott válaszát alá tudja támasztani ismeretein alapuló érvekkel, a források vizsgálatából levont következtetésekkel és bizonyítékokkal.",
+   "emelt": "A történelmi szituáció különböző aspektusainak és összefüggéseinek érzékelésével, a források tartalmának értelmezésével képes feltárni a történelmi kontextust. Képes az egyes történelmi szituációk, személyek és csoportok többszempontú megközelítésére. Felismeri az egyes egyének, kultúrák, nemzetek, nemzetiségek, vallások, társadalmi csoportok eltérő érdekeit, céljait és szemléletét."
+  }
+ ],
+ "temakorok": [
+  {
+   "id": "t1",
+   "sorszam": 1,
+   "cim": "Az ókor",
+   "korszak": "okor",
+   "temak": [
+    {
+     "id": "1.1",
+     "cim": "Politika",
+     "kozepszint": "Az athéni államszervezet és működése a demokrácia virágkorában",
+     "kozepszint_pontok": [
+      {
+       "id": "1.1",
+       "szoveg": "Az athéni államszervezet és működése a demokrácia virágkorában"
+      }
+     ],
+     "emelt": "Köztársaságból egyeduralom: a római köztársaság működése, Caesar és Augustus\nA sztyeppei állam: a Hun Birodalom és hódításainak iránya",
+     "emelt_pontok": [
+      "Köztársaságból egyeduralom: a római köztársaság működése, Caesar és Augustus",
+      "A sztyeppei állam: a Hun Birodalom és hódításainak iránya"
+     ]
+    },
+    {
+     "id": "1.2",
+     "cim": "Ókori civilizációk öröksége",
+     "kozepszint": "A görög és a római építészet",
+     "kozepszint_pontok": [
+      {
+       "id": "1.2",
+       "szoveg": "A görög és a római építészet"
+      }
+     ],
+     "emelt": "A pénz megjelenése, formái és szerepe az ókori gazdaságban\nÓkori írások, a görög filozófia, a római jog alapelvei",
+     "emelt_pontok": [
+      "A pénz megjelenése, formái és szerepe az ókori gazdaságban",
+      "Ókori írások, a görög filozófia, a római jog alapelvei"
+     ]
+    },
+    {
+     "id": "1.3",
+     "cim": "Vallások",
+     "kozepszint": "A zsidó monoteizmus\nA kereszténység kialakulása, tanai, elterjedése",
+     "kozepszint_pontok": [
+      {
+       "id": "1.3a",
+       "szoveg": "A zsidó monoteizmus"
+      },
+      {
+       "id": "1.3b",
+       "szoveg": "A kereszténység kialakulása, tanai, elterjedése"
+      }
+     ],
+     "emelt": "Politeizmus az ókori Keleten",
+     "emelt_pontok": [
+      "Politeizmus az ókori Keleten"
+     ]
+    }
+   ],
+   "emelt_lexika": {
+    "megjegyzes": "A kerettantervben szereplőkön felül számon kérhető lexika emelt szinten (középszinten NEM kötelező).",
+    "fogalmak": [
+     "esküdtbíróság",
+     "türannisz",
+     "cenzor",
+     "arisztokratikus köztársaság",
+     "triumvirátus",
+     "principátus",
+     "Colosseum",
+     "bazilika",
+     "Forum Romanum",
+     "Circus Maximus",
+     "újraelosztás",
+     "árupénz",
+     "betűírás",
+     "szofizmus",
+     "zsinagóga",
+     "államvallás",
+     "dogma",
+     "brahmanizmus/ hinduizmus",
+     "buddhizmus",
+     "lélekvándorlás/reinkarnáció",
+     "taoizmus",
+     "az ókori Izrael állama"
+    ],
+    "szemelyek": [
+     "Pompeius",
+     "Antonius",
+     "Szókratész",
+     "Nagy Theodosius",
+     "Ré",
+     "Ízisz",
+     "Ozirisz",
+     "Buddha",
+     "Zeusz",
+     "Aphrodité",
+     "Arész",
+     "Athéné",
+     "Poszeidon",
+     "Héra"
+    ],
+    "kronologia": [
+     "Kr. e. 6. század Szolón reformja",
+     "Kr. e. 31 az actiumi csata",
+     "451 a catalaunumi csata"
+    ],
+    "topografia": [
+     "Hispania",
+     "Gallia",
+     "Actium",
+     "Olümposz",
+     "Delphoi"
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "sorszam": 2,
+   "cim": "A középkor",
+   "korszak": "kozepkor",
+   "temak": [
+    {
+     "id": "2.1",
+     "cim": "Az iszlám világ",
+     "kozepszint": "Mohamed tanításai és a Korán; az arab hódítás és feltartóztatása Európában",
+     "kozepszint_pontok": [
+      {
+       "id": "2.1",
+       "szoveg": "Mohamed tanításai és a Korán; az arab hódítás és feltartóztatása Európában"
+      }
+     ],
+     "emelt": null,
+     "emelt_pontok": []
+    },
+    {
+     "id": "2.2",
+     "cim": "Gazdaság, társadalom, állam",
+     "kozepszint": "Az uradalom, a földbirtokosok és jobbágyok kötelességei és jogai\nA középkori város és lakói, a város kiváltságai, a céhek, a helyi és távolsági kereskedelem",
+     "kozepszint_pontok": [
+      {
+       "id": "2.2a",
+       "szoveg": "Az uradalom, a földbirtokosok és jobbágyok kötelességei és jogai"
+      },
+      {
+       "id": "2.2b",
+       "szoveg": "A középkori város és lakói, a város kiváltságai, a céhek, a helyi és távolsági kereskedelem"
+      }
+     ],
+     "emelt": "Az uralkodói hatalom és korlátai (hűbériség, rendiség, rendi monarchia)",
+     "emelt_pontok": [
+      "Az uralkodói hatalom és korlátai (hűbériség, rendiség, rendi monarchia)"
+     ]
+    },
+    {
+     "id": "2.3",
+     "cim": "Egyház és kultúra Európában és Magyarországon",
+     "kozepszint": "Az egyházi hierarchia, az egyházi intézményrendszer, a szerzetesség Európában és az Árpád-kori Magyarországon\nRomán, gótikus és reneszánsz építészet – európai és magyar példák",
+     "kozepszint_pontok": [
+      {
+       "id": "2.3a",
+       "szoveg": "Az egyházi hierarchia, az egyházi intézményrendszer, a szerzetesség Európában és az Árpád-kori Magyarországon"
+      },
+      {
+       "id": "2.3b",
+       "szoveg": "Román, gótikus és reneszánsz építészet – európai és magyar példák"
+      }
+     ],
+     "emelt": "Egyházi és lovagi kultúra, a középkori egyetemek Európában és Magyarországon\nAz egyházszakadás, a nyugati és a keleti kereszténység fő jellemzői",
+     "emelt_pontok": [
+      "Egyházi és lovagi kultúra, a középkori egyetemek Európában és Magyarországon",
+      "Az egyházszakadás, a nyugati és a keleti kereszténység fő jellemzői"
+     ]
+    },
+    {
+     "id": "2.4",
+     "cim": "Magyar őstörténet és honfoglalás",
+     "kozepszint": "A honfoglalás okai és menete, a kalandozások/támadó hadjáratok",
+     "kozepszint_pontok": [
+      {
+       "id": "2.4",
+       "szoveg": "A honfoglalás okai és menete, a kalandozások/támadó hadjáratok"
+      }
+     ],
+     "emelt": "Az eredet kérdései (nyelvészet, régészet, néprajz, genetika), a magyar törzsszövetség az Etelközben",
+     "emelt_pontok": [
+      "Az eredet kérdései (nyelvészet, régészet, néprajz, genetika), a magyar törzsszövetség az Etelközben"
+     ]
+    },
+    {
+     "id": "2.5",
+     "cim": "A keresztény államalapítás és az Árpád-kor",
+     "kozepszint": "Géza és I. (Szent) István államszervező tevékenysége, a földbirtokrendszer és a vármegyeszervezet\nIV. Béla uralkodása: tatárjárás és újjáépítés\nAz Aranybulla legfontosabb elemei",
+     "kozepszint_pontok": [
+      {
+       "id": "2.5a",
+       "szoveg": "Géza és I. (Szent) István államszervező tevékenysége, a földbirtokrendszer és a vármegyeszervezet"
+      },
+      {
+       "id": "2.5b",
+       "szoveg": "IV. Béla uralkodása: tatárjárás és újjáépítés"
+      },
+      {
+       "id": "2.5c",
+       "szoveg": "Az Aranybulla legfontosabb elemei"
+      }
+     ],
+     "emelt": "A magyar állam megszilárdulása: I. (Szent) László és Könyves Kálmán törvényei\nA kül- és belpolitika új irányai: III. Béla uralkodása",
+     "emelt_pontok": [
+      "A magyar állam megszilárdulása: I. (Szent) László és Könyves Kálmán törvényei",
+      "A kül- és belpolitika új irányai: III. Béla uralkodása"
+     ]
+    },
+    {
+     "id": "2.6",
+     "cim": "A vegyesházi királyok kora",
+     "kozepszint": "A királyi hatalom újbóli megszilárdítása Anjou I. Károly idején, a visegrádi királytalálkozó\nLuxemburgi Zsigmond, Hunyadi János és Hunyadi Mátyás törökellenes harcai\nHunyadi Mátyás: a központosított királyi hatalom, jövedelmek és kiadások, birodalomépítő tervek",
+     "kozepszint_pontok": [
+      {
+       "id": "2.6a",
+       "szoveg": "A királyi hatalom újbóli megszilárdítása Anjou I. Károly idején, a visegrádi királytalálkozó"
+      },
+      {
+       "id": "2.6b",
+       "szoveg": "Luxemburgi Zsigmond, Hunyadi János és Hunyadi Mátyás törökellenes harcai"
+      },
+      {
+       "id": "2.6c",
+       "szoveg": "Hunyadi Mátyás: a központosított királyi hatalom, jövedelmek és kiadások, birodalomépítő tervek"
+      }
+     ],
+     "emelt": "Nagy Lajos külpolitikája és az 1351-es törvények",
+     "emelt_pontok": [
+      "Nagy Lajos külpolitikája és az 1351-es törvények"
+     ]
+    }
+   ],
+   "emelt_lexika": {
+    "megjegyzes": "A kerettantervben szereplőkön felül számon kérhető lexika emelt szinten (középszinten NEM kötelező).",
+    "fogalmak": [
+     "dzsihád",
+     "despotizmus",
+     "hűbérúr",
+     "vazallus",
+     "Magna Charta Libertatum",
+     "szerviens",
+     "ellenállási záradék",
+     "ősiség",
+     "királyi és nemesi vármegye",
+     "úriszék",
+     "familiaritás",
+     "kolduló rend",
+     "skolasztika",
+     "legenda",
+     "pátriárka",
+     "Magyar Nagyfejedelemség",
+     "primogenitúra",
+     "bán",
+     "káptalan",
+     "honorbirtok"
+    ],
+    "szemelyek": [
+     "II. Mehmed",
+     "III. Ince",
+     "Vitéz János",
+     "Michelangelo",
+     "Mediciek",
+     "II. Szilveszter pápa",
+     "Anonymus",
+     "Szilágyi Mihály",
+     "Kapisztrán János"
+    ],
+    "kronologia": [
+     "955 az augsburgi csata",
+     "972–997 Géza fejedelemsége",
+     "1077–1095 Szent László uralkodása",
+     "1172–1196 III. Béla uralkodása",
+     "1235–1270 IV. Béla uralkodása",
+     "1308–1342 I. (Anjou) Károly",
+     "1342–1382 I. (Nagy) Lajos uralkodása",
+     "1370 lengyel–magyar perszonálunió",
+     "1389 rigómezei csata",
+     "1479 kenyérmezei csata",
+     "1485 Mátyás elfoglalja Bécset"
+    ],
+    "topografia": [
+     "Arab Birodalom",
+     "Konstantinápoly/Isztambul",
+     "Sopron",
+     "Kassa",
+     "Szászföld",
+     "Nagyszeben",
+     "Kalocsa",
+     "Bologna",
+     "Oxford",
+     "Pécs",
+     "Óbuda",
+     "Magna Hungaria",
+     "Halics/Galícia",
+     "Nápoly",
+     "Krakkó",
+     "Moldva",
+     "Havasalföld",
+     "Bosznia"
+    ]
+   }
+  },
+  {
+   "id": "t3",
+   "sorszam": 3,
+   "cim": "A kora újkor",
+   "korszak": "kora-ujkor",
+   "temak": [
+    {
+     "id": "3.1",
+     "cim": "A földrajzi felfedezések és következményeik",
+     "kozepszint": "A portugál és spanyol felfedezések, a korai kapitalizmus (árforradalom, manufaktúrák, bankok és tőzsde, a jobbágyrendszer átalakulása)",
+     "kozepszint_pontok": [
+      {
+       "id": "3.1",
+       "szoveg": "A portugál és spanyol felfedezések, a korai kapitalizmus (árforradalom, manufaktúrák, bankok és tőzsde, a jobbágyrendszer átalakulása)"
+      }
+     ],
+     "emelt": "A gyarmatosítás a 16–17. században, a világkereskedelem kialakulása\nMagyarország gazdasága az európai munkamegosztásban (16–17. század)",
+     "emelt_pontok": [
+      "A gyarmatosítás a 16–17. században, a világkereskedelem kialakulása",
+      "Magyarország gazdasága az európai munkamegosztásban (16–17. század)"
+     ]
+    },
+    {
+     "id": "3.2",
+     "cim": "A reformáció és a katolikus megújulás Európában és Magyarországon",
+     "kozepszint": "A reformáció, a protestáns egyházak megszerveződése és a protestantizmus elterjedése Európában és Magyarországon\nAz ellenreformáció, a katolikus megújulás és a barokk Európában és Magyarországon",
+     "kozepszint_pontok": [
+      {
+       "id": "3.2a",
+       "szoveg": "A reformáció, a protestáns egyházak megszerveződése és a protestantizmus elterjedése Európában és Magyarországon"
+      },
+      {
+       "id": "3.2b",
+       "szoveg": "Az ellenreformáció, a katolikus megújulás és a barokk Európában és Magyarországon"
+      }
+     ],
+     "emelt": null,
+     "emelt_pontok": []
+    },
+    {
+     "id": "3.3",
+     "cim": "Törökellenes és rendi küzdelmek",
+     "kozepszint": "A mohácsi csata és közvetlen előzményei, a kettős királyválasztás\nAz ország három részre szakadása; a várháborúk (1541–1568)",
+     "kozepszint_pontok": [
+      {
+       "id": "3.3a",
+       "szoveg": "A mohácsi csata és közvetlen előzményei, a kettős királyválasztás"
+      },
+      {
+       "id": "3.3b",
+       "szoveg": "Az ország három részre szakadása; a várháborúk (1541–1568)"
+      }
+     ],
+     "emelt": "Rendi és abszolutista törekvések, konfliktusok a 17. században: a Bocskai-szabadságharc, Bethlen Gábor bekapcsolódása a harmincéves háborúba, Zrínyi Miklós pályafutása",
+     "emelt_pontok": [
+      "Rendi és abszolutista törekvések, konfliktusok a 17. században: a Bocskai-szabadságharc, Bethlen Gábor bekapcsolódása a harmincéves háborúba, Zrínyi Miklós pályafutása"
+     ]
+    },
+    {
+     "id": "3.4",
+     "cim": "Erdély",
+     "kozepszint": "Erdély sajátos etnikai és vallási helyzete",
+     "kozepszint_pontok": [
+      {
+       "id": "3.4",
+       "szoveg": "Erdély sajátos etnikai és vallási helyzete"
+      }
+     ],
+     "emelt": "Az Erdélyi Fejedelemség államszervezete",
+     "emelt_pontok": [
+      "Az Erdélyi Fejedelemség államszervezete"
+     ]
+    },
+    {
+     "id": "3.5",
+     "cim": "Magyarország a Habsburg Birodalomban",
+     "kozepszint": "A Rákóczi-szabadságharc okai, céljai, fordulópontjai és a szatmári béke\nMagyarország újranépesülése és újranépesítése",
+     "kozepszint_pontok": [
+      {
+       "id": "3.5a",
+       "szoveg": "A Rákóczi-szabadságharc okai, céljai, fordulópontjai és a szatmári béke"
+      },
+      {
+       "id": "3.5b",
+       "szoveg": "Magyarország újranépesülése és újranépesítése"
+      }
+     ],
+     "emelt": "A török kiűzése\nMagyarország a Habsburg Birodalomban (Pragmatica Sanctio, kormányzat)",
+     "emelt_pontok": [
+      "A török kiűzése",
+      "Magyarország a Habsburg Birodalomban (Pragmatica Sanctio, kormányzat)"
+     ]
+    },
+    {
+     "id": "3.6",
+     "cim": "A felvilágosodás",
+     "kozepszint": "A brit alkotmányos monarchia és az amerikai köztársaság működése\nA felvilágosodás államelméletei; az Emberi és polgári jogok nyilatkozata\nMária Terézia és II. József reformjai",
+     "kozepszint_pontok": [
+      {
+       "id": "3.6a",
+       "szoveg": "A brit alkotmányos monarchia és az amerikai köztársaság működése"
+      },
+      {
+       "id": "3.6b",
+       "szoveg": "A felvilágosodás államelméletei; az Emberi és polgári jogok nyilatkozata"
+      },
+      {
+       "id": "3.6c",
+       "szoveg": "Mária Terézia és II. József reformjai"
+      }
+     ],
+     "emelt": "A jakobinus diktatúra\nNapóleoni háborúk és a bécsi kongresszus\nAz európai világkép változása (alapvető kérdések, tudományos gondolkodás, társadalomkép, vallás)",
+     "emelt_pontok": [
+      "A jakobinus diktatúra",
+      "Napóleoni háborúk és a bécsi kongresszus",
+      "Az európai világkép változása (alapvető kérdések, tudományos gondolkodás, társadalomkép, vallás)"
+     ]
+    }
+   ],
+   "emelt_lexika": {
+    "megjegyzes": "A kerettantervben szereplőkön felül számon kérhető lexika emelt szinten (középszinten NEM kötelező).",
+    "fogalmak": [
+     "presbiter",
+     "predesztináció",
+     "rekatolizáció",
+     "három rendi nemzet",
+     "merkantilizmus",
+     "újszerzeményi jog",
+     "Szent Liga",
+     "svábok",
+     "görög katolikus",
+     "Udvari Haditanács",
+     "Magyar Kancellária",
+     "Helytartótanács",
+     "elektori rendszer",
+     "kontinentális zárlat"
+    ],
+    "szemelyek": [
+     "Méliusz Juhász Péter",
+     "Misztótfalusi Kis Miklós",
+     "I. Rákóczi György",
+     "Tomori Pál",
+     "Fráter György",
+     "Báthori István",
+     "Lotharingiai Károly",
+     "Károlyi Sándor",
+     "III. Károly"
+    ],
+    "kronologia": [
+     "1555 augsburgi vallásbéke",
+     "1568 drinápolyi béke",
+     "1606 bécsi béke",
+     "1664 Zrínyi téli hadjárata",
+     "1570 speyeri szerződés",
+     "1613–1629 Bethlen fejedelemsége",
+     "1687 pozsonyi országgyűlés",
+     "1697 zentai csata",
+     "1705 a szécsényi országgyűlés",
+     "1707 az ónodi országgyűlés",
+     "1723 a Pragmatica Sanctio elfogadása",
+     "1793–1794 jakobinus diktatúra",
+     "1805 austerlitzi csata",
+     "1813 lipcsei csata"
+    ],
+    "topografia": [
+     "Genf",
+     "Nagyszombat",
+     "Partium",
+     "Bánság/Temesköz",
+     "Borogyino"
+    ]
+   }
+  },
+  {
+   "id": "t4",
+   "sorszam": 4,
+   "cim": "Az újkor",
+   "korszak": "ujkor",
+   "temak": [
+    {
+     "id": "4.1",
+     "cim": "Politikai eszmék",
+     "kozepszint": "Új eszmék: liberalizmus, nacionalizmus, konzervativizmus",
+     "kozepszint_pontok": [
+      {
+       "id": "4.1",
+       "szoveg": "Új eszmék: liberalizmus, nacionalizmus, konzervativizmus"
+      }
+     ],
+     "emelt": null,
+     "emelt_pontok": []
+    },
+    {
+     "id": "4.2",
+     "cim": "Az ipari forradalom első hulláma",
+     "kozepszint": "Az ipari forradalom első hulláma: textilipar, közlekedés, gyáripar",
+     "kozepszint_pontok": [
+      {
+       "id": "4.2",
+       "szoveg": "Az ipari forradalom első hulláma: textilipar, közlekedés, gyáripar"
+      }
+     ],
+     "emelt": "Az ipari forradalom társadalmi hatásai, urbanizáció",
+     "emelt_pontok": [
+      "Az ipari forradalom társadalmi hatásai, urbanizáció"
+     ]
+    },
+    {
+     "id": "4.3",
+     "cim": "A reformkor",
+     "kozepszint": "A reformkor fő kérdései (a magyar nyelv ügye, a jobbágykérdés, a polgári alkotmányosság kérdése), Széchenyi és Kossuth programja és vitája",
+     "kozepszint_pontok": [
+      {
+       "id": "4.3",
+       "szoveg": "A reformkor fő kérdései (a magyar nyelv ügye, a jobbágykérdés, a polgári alkotmányosság kérdése), Széchenyi és Kossuth programja és vitája"
+      }
+     ],
+     "emelt": "A rendi országgyűlés és a megyerendszer a reformkorban",
+     "emelt_pontok": [
+      "A rendi országgyűlés és a megyerendszer a reformkorban"
+     ]
+    },
+    {
+     "id": "4.4",
+     "cim": "A forradalom és szabadságharc",
+     "kozepszint": "A pesti forradalom és az áprilisi törvények\nA szabadságharc főbb eseményei: harc a dinasztiával és a nemzetiségekkel, tavaszi hadjárat. Függetlenségi nyilatkozat, a szabadságharc leverése",
+     "kozepszint_pontok": [
+      {
+       "id": "4.4a",
+       "szoveg": "A pesti forradalom és az áprilisi törvények"
+      },
+      {
+       "id": "4.4b",
+       "szoveg": "A szabadságharc főbb eseményei: harc a dinasztiával és a nemzetiségekkel, tavaszi hadjárat. Függetlenségi nyilatkozat, a szabadságharc leverése"
+      }
+     ],
+     "emelt": "A nemzetiségek és a kisebbségek részvételének (németek, szlávok és zsidók) bemutatása a szabadságharcban és az azt követő megtorlás során",
+     "emelt_pontok": [
+      "A nemzetiségek és a kisebbségek részvételének (németek, szlávok és zsidók) bemutatása a szabadságharcban és az azt követő megtorlás során"
+     ]
+    },
+    {
+     "id": "4.5",
+     "cim": "Az ipari forradalom második hulláma a világban és Magyarországon",
+     "kozepszint": "Az ipari forradalom második hulláma: kutatás és fejlesztés, közlekedés, vegyipar, gépipar, elektronika – a világban és Magyarországon\nGazdasági kiegyezés és állami gazdaságpolitika a dualista Magyarországon",
+     "kozepszint_pontok": [
+      {
+       "id": "4.5a",
+       "szoveg": "Az ipari forradalom második hulláma: kutatás és fejlesztés, közlekedés, vegyipar, gépipar, elektronika – a világban és Magyarországon"
+      },
+      {
+       "id": "4.5b",
+       "szoveg": "Gazdasági kiegyezés és állami gazdaságpolitika a dualista Magyarországon"
+      }
+     ],
+     "emelt": "A második ipari forradalom gazdasági és társadalmi háttere: tőkekoncentráció, népességrobbanás, urbanizáció, környezeti hatások – a világban és Magyarországon\nPest-Buda/Budapest fejlődése a reformkortól az első világháborúig",
+     "emelt_pontok": [
+      "A második ipari forradalom gazdasági és társadalmi háttere: tőkekoncentráció, népességrobbanás, urbanizáció, környezeti hatások – a világban és Magyarországon",
+      "Pest-Buda/Budapest fejlődése a reformkortól az első világháborúig"
+     ]
+    },
+    {
+     "id": "4.6",
+     "cim": "A szocializmus",
+     "kozepszint": "A szocializmus eszméje (marxizmus)",
+     "kozepszint_pontok": [
+      {
+       "id": "4.6",
+       "szoveg": "A szocializmus eszméje (marxizmus)"
+      }
+     ],
+     "emelt": "A munkásmozgalom irányzatai: szociáldemokrácia, kommunizmus, keresztényszocializmus",
+     "emelt_pontok": [
+      "A munkásmozgalom irányzatai: szociáldemokrácia, kommunizmus, keresztényszocializmus"
+     ]
+    },
+    {
+     "id": "4.7",
+     "cim": "Polgári állam, nagyhatalmi törekvések",
+     "kozepszint": "A polgári nemzetállam jellemzői, alkotmányosság és jogegyenlőség Németország, az Amerikai Egyesült Államok és Magyarország példáján",
+     "kozepszint_pontok": [
+      {
+       "id": "4.7",
+       "szoveg": "A polgári nemzetállam jellemzői, alkotmányosság és jogegyenlőség Németország, az Amerikai Egyesült Államok és Magyarország példáján"
+      }
+     ],
+     "emelt": "A gyarmatosítás okai és céljai, nagyhatalmi érdekek és konfliktusok az imperializmus korában",
+     "emelt_pontok": [
+      "A gyarmatosítás okai és céljai, nagyhatalmi érdekek és konfliktusok az imperializmus korában"
+     ]
+    },
+    {
+     "id": "4.8",
+     "cim": "A dualizmus kora",
+     "kozepszint": "A kiegyezés okai, a közös ügyek, a magyar államszervezet",
+     "kozepszint_pontok": [
+      {
+       "id": "4.8",
+       "szoveg": "A kiegyezés okai, a közös ügyek, a magyar államszervezet"
+      }
+     ],
+     "emelt": "Politikai eszmék és pártrendszer (kormánypárt, közjogi ellenzék, agrármozgalmak, világnézeti pártok) a dualizmus kori Magyarországon\nA zsidóság és a németség szerepe a polgárosodásban",
+     "emelt_pontok": [
+      "Politikai eszmék és pártrendszer (kormánypárt, közjogi ellenzék, agrármozgalmak, világnézeti pártok) a dualizmus kori Magyarországon",
+      "A zsidóság és a németség szerepe a polgárosodásban"
+     ]
+    },
+    {
+     "id": "4.9",
+     "cim": "A nemzetiségi kérdés Magyarországon",
+     "kozepszint": "Etnikai viszonyok, zsidó emancipáció, cigányok/romák Magyarországon a dualizmus korában",
+     "kozepszint_pontok": [
+      {
+       "id": "4.9",
+       "szoveg": "Etnikai viszonyok, zsidó emancipáció, cigányok/romák Magyarországon a dualizmus korában"
+      }
+     ],
+     "emelt": "Magyar nemzetiségi politika, a nemzetiségek autonómiatörekvései és irredenta mozgalmai a dualizmus korában",
+     "emelt_pontok": [
+      "Magyar nemzetiségi politika, a nemzetiségek autonómiatörekvései és irredenta mozgalmai a dualizmus korában"
+     ]
+    }
+   ],
+   "emelt_lexika": {
+    "megjegyzes": "A kerettantervben szereplőkön felül számon kérhető lexika emelt szinten (középszinten NEM kötelező).",
+    "fogalmak": [
+     "vetésforgó",
+     "zsellér",
+     "követutasítás",
+     "Pesti Hírlap",
+     "Védegylet",
+     "főispán",
+     "alispán",
+     "közgyűlés",
+     "Országos Honvédelmi Bizottmány (OHB)",
+     "olmützi alkotmány",
+     "T-modell",
+     "kartell",
+     "szecesszió",
+     "historizmus",
+     "Kommunista kiáltvány",
+     "Internacionálé",
+     "anarchizmus",
+     "Rerum Novarum enciklika",
+     "kultúrharc",
+     "Republikánus és Demokrata Párt",
+     "pánszlávizmus",
+     "hármas szövetség",
+     "delegáció",
+     "obstrukció",
+     "koalíció",
+     "Nemzeti Munkapárt",
+     "szeparatizmus"
+    ],
+    "szemelyek": [
+     "Burke",
+     "Mill",
+     "I. Ferenc",
+     "Jellasics/Jelačić",
+     "Windisch-Grätz",
+     "Gábor Áron",
+     "Damjanich János",
+     "I. Miklós orosz cár",
+     "Puskás Tivadar",
+     "Kandó Kálmán",
+     "Ybl Miklós",
+     "Podmaniczky Frigyes",
+     "Prohászka Ottokár",
+     "Herzl Tivadar"
+    ],
+    "kronologia": [
+     "1849. április isaszegi csata",
+     "1863 a rabszolgaság megszüntetése az USA-ban",
+     "1866 a königgrätzi csata",
+     "1875–1890 Tisza Kálmán miniszterelnöksége",
+     "1878 a berlini kongresszus",
+     "1905 a koalíciós válság"
+    ],
+    "topografia": [
+     "Vaskapu",
+     "Elzász-Lotaringia",
+     "Szuezi-csatorna",
+     "Balkán",
+     "Fashoda"
+    ]
+   }
+  },
+  {
+   "id": "t5",
+   "sorszam": 5,
+   "cim": "A világháborúk kora",
+   "korszak": "vilaghaboruk",
+   "temak": [
+    {
+     "id": "5.1",
+     "cim": "Az első világháború",
+     "kozepszint": "A háború jellemzői, hadviselő felek – Magyarország részvétele a háborúban",
+     "kozepszint_pontok": [
+      {
+       "id": "5.1",
+       "szoveg": "A háború jellemzői, hadviselő felek – Magyarország részvétele a háborúban"
+      }
+     ],
+     "emelt": "A világháború kirobbanása, a nyugati front, tengeri hadviselés",
+     "emelt_pontok": [
+      "A világháború kirobbanása, a nyugati front, tengeri hadviselés"
+     ]
+    },
+    {
+     "id": "5.2",
+     "cim": "Politikai változások a háború után",
+     "kozepszint": "A forradalmi átalakulás kísérlete, tanácsköztársaság, ellenforradalom Magyarországon 1918–1920-ban",
+     "kozepszint_pontok": [
+      {
+       "id": "5.2",
+       "szoveg": "A forradalmi átalakulás kísérlete, tanácsköztársaság, ellenforradalom Magyarországon 1918–1920-ban"
+      }
+     ],
+     "emelt": "Bolsevik hatalomátvétel Oroszországban",
+     "emelt_pontok": [
+      "Bolsevik hatalomátvétel Oroszországban"
+     ]
+    },
+    {
+     "id": "5.3",
+     "cim": "Párizs környéki békék",
+     "kozepszint": "A trianoni békediktátum születése, tartalma és következményei",
+     "kozepszint_pontok": [
+      {
+       "id": "5.3",
+       "szoveg": "A trianoni békediktátum születése, tartalma és következményei"
+      }
+     ],
+     "emelt": "A Párizs környéki békék, Közép-Európa átalakítása",
+     "emelt_pontok": [
+      "A Párizs környéki békék, Közép-Európa átalakítása"
+     ]
+    },
+    {
+     "id": "5.4",
+     "cim": "Állam, ideológia és gazdaság a két világháború között",
+     "kozepszint": "A nemzetiszocialista Németország\nA kommunista Szovjetunió",
+     "kozepszint_pontok": [
+      {
+       "id": "5.4a",
+       "szoveg": "A nemzetiszocialista Németország"
+      },
+      {
+       "id": "5.4b",
+       "szoveg": "A kommunista Szovjetunió"
+      }
+     ],
+     "emelt": "A fasiszta állam és ideológia\nA világgazdasági válság, kezelése az USA-ban",
+     "emelt_pontok": [
+      "A fasiszta állam és ideológia",
+      "A világgazdasági válság, kezelése az USA-ban"
+     ]
+    },
+    {
+     "id": "5.5",
+     "cim": "Politika és gazdaság Magyarországon",
+     "kozepszint": "Politikai és gazdasági konszolidáció Magyarországon az 1920-as években",
+     "kozepszint_pontok": [
+      {
+       "id": "5.5",
+       "szoveg": "Politikai és gazdasági konszolidáció Magyarországon az 1920-as években"
+      }
+     ],
+     "emelt": "A világgazdasági válság hatása, kezelése és következményei Magyarországon az 1930-as években",
+     "emelt_pontok": [
+      "A világgazdasági válság hatása, kezelése és következményei Magyarországon az 1930-as években"
+     ]
+    },
+    {
+     "id": "5.6",
+     "cim": "Társadalom és életmód Magyarországon",
+     "kozepszint": "Oktatás és kultúrpolitika Magyarországon",
+     "kozepszint_pontok": [
+      {
+       "id": "5.6",
+       "szoveg": "Oktatás és kultúrpolitika Magyarországon"
+      }
+     ],
+     "emelt": "A társadalom és az életmód átalakulása Magyarországon",
+     "emelt_pontok": [
+      "A társadalom és az életmód átalakulása Magyarországon"
+     ]
+    },
+    {
+     "id": "5.7",
+     "cim": "A második világháború",
+     "kozepszint": "A második világháború kitörése, hadviselő felek, a világháború jellemzői (háborús bűnök, polgári célpontok és lakosság elleni erőszak, hátország, ellenállás)",
+     "kozepszint_pontok": [
+      {
+       "id": "5.7",
+       "szoveg": "A második világháború kitörése, hadviselő felek, a világháború jellemzői (háborús bűnök, polgári célpontok és lakosság elleni erőszak, hátország, ellenállás)"
+      }
+     ],
+     "emelt": "A második világháború: frontok, fordulópontok, a háború lezárása",
+     "emelt_pontok": [
+      "A második világháború: frontok, fordulópontok, a háború lezárása"
+     ]
+    },
+    {
+     "id": "5.8",
+     "cim": "Magyarország a második világháborúban",
+     "kozepszint": "A területi revízió lépései, az ország hadba sodródásának folyamata",
+     "kozepszint_pontok": [
+      {
+       "id": "5.8",
+       "szoveg": "A területi revízió lépései, az ország hadba sodródásának folyamata"
+      }
+     ],
+     "emelt": "Magyarország háborús részvétele 1944 márciusig",
+     "emelt_pontok": [
+      "Magyarország háborús részvétele 1944 márciusig"
+     ]
+    },
+    {
+     "id": "5.9",
+     "cim": "A holokauszt Európában és Magyarországon",
+     "kozepszint": "A zsidóság jogfosztásának folyamata és a holokauszt Európában és Magyarországon",
+     "kozepszint_pontok": [
+      {
+       "id": "5.9",
+       "szoveg": "A zsidóság jogfosztásának folyamata és a holokauszt Európában és Magyarországon"
+      }
+     ],
+     "emelt": null,
+     "emelt_pontok": []
+    },
+    {
+     "id": "5.10",
+     "cim": "Magyarország pusztulása",
+     "kozepszint": "Német megszállás, nyilas diktatúra – a hadszíntérré vált ország, deportálások a Szovjetunióba",
+     "kozepszint_pontok": [
+      {
+       "id": "5.10",
+       "szoveg": "Német megszállás, nyilas diktatúra – a hadszíntérré vált ország, deportálások a Szovjetunióba"
+      }
+     ],
+     "emelt": "A határon túli magyarság tragédiái 1944–46",
+     "emelt_pontok": [
+      "A határon túli magyarság tragédiái 1944–46"
+     ]
+    }
+   ],
+   "emelt_lexika": {
+    "megjegyzes": "A kerettantervben szereplőkön felül számon kérhető lexika emelt szinten (középszinten NEM kötelező).",
+    "fogalmak": [
+     "Schlieffen-terv",
+     "jegyrendszer",
+     "Magyar Nemzeti Tanács",
+     "pacifizmus",
+     "székely hadosztály",
+     "demarkációs vonal",
+     "népbiztosok",
+     "mensevik",
+     "Harmadik Birodalom",
+     "CSEKA/NKVD",
+     "legitimizmus",
+     "duce",
+     "korporáció",
+     "Collegium Hungaricum",
+     "dzsentri",
+     "vitézi rend",
+     "kolhoz",
+     "sztahanovizmus",
+     "protekcionizmus",
+     "közmunkaprogram",
+     "minimálbér",
+     "kollaboráns",
+     "izolacionizmus",
+     "Atlanti Charta",
+     "a katyńi vérengzés",
+     "genocídium",
+     "nürnbergi törvények",
+     "Vasgárda",
+     "porrajmos",
+     "Maniu-gárda",
+     "kollektív bűnösség"
+    ],
+    "szemelyek": [
+     "Hindenburg",
+     "Szamuely Tibor",
+     "Prónay Pál",
+     "Trockij",
+     "Beneš",
+     "Piłsudski",
+     "Goebbels",
+     "Berija",
+     "Keynes",
+     "Rommel",
+     "Zsukov",
+     "Eisenhower",
+     "Szombathelyi Ferenc",
+     "Sztójay Döme",
+     "Eichmann"
+    ],
+    "kronologia": [
+     "1914. július 28., az első világháború kirobbanása",
+     "1915 gorlicei áttörés",
+     "1915–1917 az isonzói csaták",
+     "1916 Románia belépése az antant oldalán, verduni „vérszivattyú”",
+     "1917 USA belépése a világháborúba",
+     "1918. november 3. padovai fegyverszünet",
+     "1919 a versailles-i béke",
+     "1920 a varsói csata",
+     "1921 a Habsburg-ház trónfosztása",
+     "1921 a soproni népszavazás",
+     "1936 Berlin–Róma tengely",
+     "1938 eviani konferencia",
+     "1939–40 szovjet–finn téli háború",
+     "1940 angliai csata",
+     "1941 romániai holokauszt kezdete",
+     "1942 wannseei konferencia",
+     "1942 El-Alamein, Midway",
+     "1942 újvidéki mészárlás",
+     "1943 teheráni csúcstalálkozó",
+     "1944. május a magyarországi deportálások kezdete",
+     "1944. július, a magyarországi deportálások leállítása",
+     "1944. augusztus Románia átállása a szövetségesekhez",
+     "1944. szeptember tordai csata",
+     "1944. december–1945. február Budapest ostroma",
+     "1945 jaltai és potsdami konferenciák",
+     "1945. szeptember 2. Japán kapitulál"
+    ],
+    "topografia": [
+     "Przemyśl",
+     "Otrantó",
+     "Balassagyarmat",
+     "Danzig",
+     "Szudéta-vidék",
+     "Vichy",
+     "Kurszk",
+     "Varsó",
+     "Mauthausen",
+     "Jasenovac"
+    ]
+   }
+  },
+  {
+   "id": "t6",
+   "sorszam": 6,
+   "cim": "A hidegháború kora",
+   "korszak": "hideghaboru",
+   "temak": [
+    {
+     "id": "6.1",
+     "cim": "A hidegháború kora",
+     "kozepszint": "A szovjet–amerikai szembenállás, a két Németország létrejötte, a két világrend jellemzői",
+     "kozepszint_pontok": [
+      {
+       "id": "6.1",
+       "szoveg": "A szovjet–amerikai szembenállás, a két Németország létrejötte, a két világrend jellemzői"
+      }
+     ],
+     "emelt": "India függetlenné válása, kommunista fordulat Kínában, Izrael megalapítása, arab–izraeli háborúk\nA szembenállás és enyhülés hullámai, hidegháborús konfliktusok: Korea, Szuez, Kuba, Vietnam, Afganisztán",
+     "emelt_pontok": [
+      "India függetlenné válása, kommunista fordulat Kínában, Izrael megalapítása, arab–izraeli háborúk",
+      "A szembenállás és enyhülés hullámai, hidegháborús konfliktusok: Korea, Szuez, Kuba, Vietnam, Afganisztán"
+     ]
+    },
+    {
+     "id": "6.2",
+     "cim": "A kétpólusú világ felbomlása",
+     "kozepszint": "Németország újraegyesítése, a Szovjetunió felbomlása, a kommunista diktatúrák bukása Közép-Európában",
+     "kozepszint_pontok": [
+      {
+       "id": "6.2",
+       "szoveg": "Németország újraegyesítése, a Szovjetunió felbomlása, a kommunista diktatúrák bukása Közép-Európában"
+      }
+     ],
+     "emelt": "Jugoszlávia felbomlása, a délszláv háború",
+     "emelt_pontok": [
+      "Jugoszlávia felbomlása, a délszláv háború"
+     ]
+    },
+    {
+     "id": "6.3",
+     "cim": "A kommunista diktatúra kiépítése és működése",
+     "kozepszint": "A Rákosi-diktatúra: a pártállam, a terror, egyházüldözés, koncepciós perek, államosítás és kollektivizálás, erőltetett iparosítás, propaganda és mindennapok a diktatúra idején",
+     "kozepszint_pontok": [
+      {
+       "id": "6.3",
+       "szoveg": "A Rákosi-diktatúra: a pártállam, a terror, egyházüldözés, koncepciós perek, államosítás és kollektivizálás, erőltetett iparosítás, propaganda és mindennapok a diktatúra idején"
+      }
+     ],
+     "emelt": "A szovjetizálás Magyarországon: a kommunisták térnyerése, a korlátozott többpártrendszer, az egypárti diktatúra kiépítése",
+     "emelt_pontok": [
+      "A szovjetizálás Magyarországon: a kommunisták térnyerése, a korlátozott többpártrendszer, az egypárti diktatúra kiépítése"
+     ]
+    },
+    {
+     "id": "6.4",
+     "cim": "Az 1956-os forradalom és szabadságharc",
+     "kozepszint": "A forradalom okai és céljai, a kormánypolitika változásai, a szabadságharc és leverése, a megtorlás",
+     "kozepszint_pontok": [
+      {
+       "id": "6.4",
+       "szoveg": "A forradalom okai és céljai, a kormánypolitika változásai, a szabadságharc és leverése, a megtorlás"
+      }
+     ],
+     "emelt": "A forradalom nemzetközi háttere",
+     "emelt_pontok": [
+      "A forradalom nemzetközi háttere"
+     ]
+    },
+    {
+     "id": "6.5",
+     "cim": "A kádári diktatúra",
+     "kozepszint": "A pártállam, a téeszesítés, a tervgazdaság, a kultúrpolitika, az elnyomás változó formái – a kádári alku",
+     "kozepszint_pontok": [
+      {
+       "id": "6.5",
+       "szoveg": "A pártállam, a téeszesítés, a tervgazdaság, a kultúrpolitika, az elnyomás változó formái – a kádári alku"
+      }
+     ],
+     "emelt": "A pártállam válsága, az ellenzék megszerveződése és irányzatai 1988-ig",
+     "emelt_pontok": [
+      "A pártállam válsága, az ellenzék megszerveződése és irányzatai 1988-ig"
+     ]
+    },
+    {
+     "id": "6.6",
+     "cim": "A rendszerváltoztatás Magyarországon",
+     "kozepszint": "A rendszerváltoztatás (1989–1991)\nA piacgazdaságra való áttérés, gazdasági szerkezetváltás, privatizáció, a külföldi tőke szerepe, a külkereskedelem átalakulása",
+     "kozepszint_pontok": [
+      {
+       "id": "6.6a",
+       "szoveg": "A rendszerváltoztatás (1989–1991)"
+      },
+      {
+       "id": "6.6b",
+       "szoveg": "A piacgazdaságra való áttérés, gazdasági szerkezetváltás, privatizáció, a külföldi tőke szerepe, a külkereskedelem átalakulása"
+      }
+     ],
+     "emelt": null,
+     "emelt_pontok": []
+    }
+   ],
+   "emelt_lexika": {
+    "megjegyzes": "A kerettantervben szereplőkön felül számon kérhető lexika emelt szinten (középszinten NEM kötelező).",
+    "fogalmak": [
+     "Truman-doktrína",
+     "Marshall-segély",
+     "harmadik világ",
+     "„Nagy Ugrás” programja (Kínában)",
+     "kulturális forradalom",
+     "II. vatikáni zsinat",
+     "Brezsnyev-doktrína",
+     "csillagháborús terv",
+     "peresztrojka",
+     "glasznoszty",
+     "Szövetséges Ellenőrző Bizottság (SZEB)",
+     "B-listázás",
+     "népfront",
+     "munkaverseny",
+     "forradalmi bizottságok",
+     "második gazdaság",
+     "szamizdat",
+     "Ellenzéki Kerekasztal",
+     "„négy igenes” népszavazás",
+     "spontán privatizáció"
+    ],
+    "szemelyek": [
+     "Adenauer",
+     "Willy Brandt",
+     "Nagy Ferenc",
+     "Péter Gábor",
+     "Tito",
+     "Szabó János („Szabó bácsi”)",
+     "Mansfeld Péter",
+     "Aczél György",
+     "Pozsgai Imre",
+     "Szűrös Mátyás"
+    ],
+    "kronologia": [
+     "1946 a svábok kitelepítésének kezdete",
+     "1946 a forint bevezetése, a köztársaság kikiáltása",
+     "1950–1953 koreai háború",
+     "1953 Sztálin halála",
+     "1953–55 Nagy Imre első kormánya",
+     "1956 az SZKP XX. kongresszusa, lengyel munkásfelkelés",
+     "1956. október 28. a forradalom győzelme",
+     "1956 szuezi válság",
+     "1962 kubai válság",
+     "1955–1975 vietnámi háború",
+     "1968 prágai tavasz",
+     "1979 Szovjetunió bevonul Afganisztánba",
+     "1985 monori találkozó",
+     "1989 máltai csúcstalálkozó",
+     "1989. június 16. Nagy Imre újratemetése",
+     "1989. augusztus páneurópai piknik",
+     "1989. október 23. a köztársaság kikiáltása",
+     "1990 Németország egyesítése",
+     "1992 Csehszlovákia felbomlása"
+    ],
+    "topografia": [
+     "Pakisztán",
+     "Ciszjordánia",
+     "Tajvan",
+     "Koszovó"
+    ]
+   }
+  },
+  {
+   "id": "t7",
+   "sorszam": 7,
+   "cim": "A jelenkor",
+   "korszak": "jelenkor",
+   "temak": [
+    {
+     "id": "7.1",
+     "cim": "Nemzetközi együttműködés, globális világ",
+     "kozepszint": "Az Európai Unió főbb szervei és működésük\nDemográfiai változások, a népmozgások irányai a világban és Magyarországon 1945-től napjainkig",
+     "kozepszint_pontok": [
+      {
+       "id": "7.1a",
+       "szoveg": "Az Európai Unió főbb szervei és működésük"
+      },
+      {
+       "id": "7.1b",
+       "szoveg": "Demográfiai változások, a népmozgások irányai a világban és Magyarországon 1945-től napjainkig"
+      }
+     ],
+     "emelt": "Az európai integráció főbb állomásai és kérdései: mélyítés és bővítés, nemzetek Európája vagy föderatív Európa\nA világgazdaság átalakulása az ezredfordulón: hagyományos és új centrumok, a globális gazdaság\nA globalizáció kulturális hatásai az ezredfordulón\nMagyarország a nyugati integrációban (NATO, EU) és a közép-európai együttműködés",
+     "emelt_pontok": [
+      "Az európai integráció főbb állomásai és kérdései: mélyítés és bővítés, nemzetek Európája vagy föderatív Európa",
+      "A világgazdaság átalakulása az ezredfordulón: hagyományos és új centrumok, a globális gazdaság",
+      "A globalizáció kulturális hatásai az ezredfordulón",
+      "Magyarország a nyugati integrációban (NATO, EU) és a közép-európai együttműködés"
+     ]
+    },
+    {
+     "id": "7.2",
+     "cim": "Politikai intézmények",
+     "kozepszint": "Az Alaptörvény, a hatalmi ágak és intézményeik, az önkormányzatok és a választási rendszer",
+     "kozepszint_pontok": [
+      {
+       "id": "7.2",
+       "szoveg": "Az Alaptörvény, a hatalmi ágak és intézményeik, az önkormányzatok és a választási rendszer"
+      }
+     ],
+     "emelt": null,
+     "emelt_pontok": []
+    },
+    {
+     "id": "7.3",
+     "cim": "Nemzet",
+     "kozepszint": "A határon túli magyarok helyzete napjainkban (demográfia, asszimiláció, autonómia, oktatás)\nA magyarországi nemzetiségek és a cigányság helyzete napjainkban (demográfia, kisebbségi jogok, oktatás)",
+     "kozepszint_pontok": [
+      {
+       "id": "7.3a",
+       "szoveg": "A határon túli magyarok helyzete napjainkban (demográfia, asszimiláció, autonómia, oktatás)"
+      },
+      {
+       "id": "7.3b",
+       "szoveg": "A magyarországi nemzetiségek és a cigányság helyzete napjainkban (demográfia, kisebbségi jogok, oktatás)"
+      }
+     ],
+     "emelt": "A politikai rendszerek változásai és hatásaik a magyar kisebbségekre és a magyarországi nemzetiségekre a 20. században",
+     "emelt_pontok": [
+      "A politikai rendszerek változásai és hatásaik a magyar kisebbségekre és a magyarországi nemzetiségekre a 20. században"
+     ]
+    }
+   ],
+   "emelt_lexika": {
+    "megjegyzes": "A kerettantervben szereplőkön felül számon kérhető lexika emelt szinten (középszinten NEM kötelező).",
+    "fogalmak": [
+     "Alapjogi Charta",
+     "a négy szabadság",
+     "lisszaboni szerződés",
+     "Európai Unió Bírósága",
+     "Európai Központi Bank",
+     "transznacionális vállalat",
+     "regionalizmus",
+     "politikai korrektség",
+     "kohéziós alap",
+     "parlamenti küszöb",
+     "alapvető jogok biztosa (ombudsman)",
+     "többségi és arányos választás",
+     "Állami Számvevőszék",
+     "Kúria",
+     "köztársasági elnök",
+     "mentelmi jog",
+     "parlamenti frakció",
+     "interpelláció",
+     "ügyészség",
+     "polgármester",
+     "képviselőtestület"
+    ],
+    "szemelyek": [
+     "Robert Schuman",
+     "Sütő András"
+    ],
+    "kronologia": [
+     "1991 visegrádi megállapodás",
+     "2010 törvény a nemzeti összetartozásról"
+    ],
+    "topografia": [
+     "Strasbourg",
+     "Hongkong",
+     "Brazília",
+     "Dél-Afrika"
+    ]
+   }
+  }
+ ],
+ "leckek": [
+  {
+   "id": "okor-athen-demokracia",
+   "temakor": "t1",
+   "sorrend": 1,
+   "cim": "Népuralom Athénban: hogyan működött a demokrácia?",
+   "kovetelmenyek": [
+    "1.1"
+   ],
+   "pontok": [
+    "1.1"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "forras",
+   "rovid": "Megismered az athéni államszervezet intézményeit és működését a demokrácia virágkorában."
+  },
+  {
+   "id": "okor-gorog-romai-epiteszet",
+   "temakor": "t1",
+   "sorrend": 2,
+   "cim": "Oszlopok, boltívek, amfiteátrumok: a görög és a római építészet",
+   "kovetelmenyek": [
+    "1.2"
+   ],
+   "pontok": [
+    "1.2"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "kep",
+   "rovid": "Megtanulod felismerni és összehasonlítani a görög és a római építészet jellegzetes elemeit és épülettípusait."
+  },
+  {
+   "id": "okor-zsido-vallas-keresztenyseg",
+   "temakor": "t1",
+   "sorrend": 3,
+   "cim": "Egy Istenben hinni: a zsidó vallás és a kereszténység születése",
+   "kovetelmenyek": [
+    "1.3"
+   ],
+   "pontok": [
+    "1.3a",
+    "1.3b"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "terkep",
+   "rovid": "Összefoglalod a zsidó monoteizmus lényegét, a kereszténység kialakulását, tanait és elterjedését."
+  },
+  {
+   "id": "kozepkor-iszlam-arab-hoditas",
+   "temakor": "t2",
+   "sorrend": 4,
+   "cim": "Mohamed, a Korán és az arab hódítás",
+   "kovetelmenyek": [
+    "2.1"
+   ],
+   "pontok": [
+    "2.1"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "terkep",
+   "rovid": "Áttekinted Mohamed tanításait, a Korán szerepét, valamint az arab hódítás irányait és megállítását Európában."
+  },
+  {
+   "id": "kozepkor-uradalom-es-varos",
+   "temakor": "t2",
+   "sorrend": 5,
+   "cim": "Földesúr, jobbágy, polgár: falu és város a középkorban",
+   "kovetelmenyek": [
+    "2.2"
+   ],
+   "pontok": [
+    "2.2a",
+    "2.2b"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "tablazat",
+   "rovid": "Megérted az uradalom működését, a jobbágyok és földesurak jogait, kötelességeit, valamint a középkori város, a céhek és a kereskedelem világát."
+  },
+  {
+   "id": "kozepkor-egyhaz-szerzetesseg",
+   "temakor": "t2",
+   "sorrend": 6,
+   "cim": "Pápa, püspök, szerzetes: az egyház a középkorban",
+   "kovetelmenyek": [
+    "2.3"
+   ],
+   "pontok": [
+    "2.3a"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "rovid",
+   "rovid": "Rendszerezed az egyházi hierarchiát, az egyházi intézményeket és a szerzetesrendeket Európában és az Árpád-kori Magyarországon."
+  },
+  {
+   "id": "kozepkor-epiteszeti-stilusok",
+   "temakor": "t2",
+   "sorrend": 7,
+   "cim": "Román, gótikus vagy reneszánsz? Építészeti stílusok felismerése",
+   "kovetelmenyek": [
+    "2.3"
+   ],
+   "pontok": [
+    "2.3b"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "kep",
+   "rovid": "Megtanulod a román, a gótikus és a reneszánsz építészet ismertetőjegyeit európai és magyar példákon."
+  },
+  {
+   "id": "kozepkor-honfoglalas-kalandozasok",
+   "temakor": "t2",
+   "sorrend": 8,
+   "cim": "A honfoglalás és a kalandozások",
+   "kovetelmenyek": [
+    "2.4"
+   ],
+   "pontok": [
+    "2.4"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "terkep",
+   "rovid": "Végigköveted a honfoglalás okait és menetét, valamint a kalandozó hadjáratokat."
+  },
+  {
+   "id": "kozepkor-allamalapitas",
+   "temakor": "t2",
+   "sorrend": 9,
+   "cim": "Géza és Szent István: így született a keresztény magyar állam",
+   "kovetelmenyek": [
+    "2.5"
+   ],
+   "pontok": [
+    "2.5a"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "kifejtos",
+   "rovid": "Bemutatod Géza és I. (Szent) István államszervező munkáját, a földbirtokrendszert és a vármegyeszervezetet."
+  },
+  {
+   "id": "kozepkor-aranybulla-tatarjaras",
+   "temakor": "t2",
+   "sorrend": 10,
+   "cim": "Az Aranybulla és IV. Béla: válság és újjáépítés",
+   "kovetelmenyek": [
+    "2.5"
+   ],
+   "pontok": [
+    "2.5b",
+    "2.5c"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "forras",
+   "rovid": "Elemzed az Aranybulla legfontosabb elemeit, és megismered IV. Béla uralkodását, a tatárjárást és az újjáépítést."
+  },
+  {
+   "id": "kozepkor-anjou-karoly",
+   "temakor": "t2",
+   "sorrend": 11,
+   "cim": "I. Károly: a királyi hatalom újjáépítése",
+   "kovetelmenyek": [
+    "2.6"
+   ],
+   "pontok": [
+    "2.6a"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "tablazat",
+   "rovid": "Megérted, hogyan erősítette meg újra a királyi hatalmat Anjou I. Károly, és mi történt a visegrádi királytalálkozón."
+  },
+  {
+   "id": "kozepkor-hunyadiak-torokellenes-harcok",
+   "temakor": "t2",
+   "sorrend": 12,
+   "cim": "Zsigmondtól Mátyásig: törökellenes harcok és Mátyás királysága",
+   "kovetelmenyek": [
+    "2.6"
+   ],
+   "pontok": [
+    "2.6b",
+    "2.6c"
+   ],
+   "korszak_ugynok": "okor-kozepkor",
+   "modszer_tipus": "kifejtos",
+   "rovid": "Áttekinted Luxemburgi Zsigmond, Hunyadi János és Hunyadi Mátyás törökellenes harcait, valamint Mátyás központosított hatalmát, bevételeit, kiadásait és birodalomépítő terveit."
+  },
+  {
+   "id": "koraujkor-felfedezesek-korai-kapitalizmus",
+   "temakor": "t3",
+   "sorrend": 13,
+   "cim": "Új világ a láthatáron: felfedezések és a korai kapitalizmus",
+   "kovetelmenyek": [
+    "3.1"
+   ],
+   "pontok": [
+    "3.1"
+   ],
+   "korszak_ugynok": "kora-ujkor",
+   "modszer_tipus": "terkep",
+   "rovid": "Megismered a portugál és spanyol felfedezéseket, és azt, hogyan alakult ki a korai kapitalizmus (árforradalom, manufaktúrák, bankok, tőzsde)."
+  },
+  {
+   "id": "koraujkor-reformacio-katolikus-megujulas",
+   "temakor": "t3",
+   "sorrend": 14,
+   "cim": "Reformáció, katolikus megújulás és barokk",
+   "kovetelmenyek": [
+    "3.2"
+   ],
+   "pontok": [
+    "3.2a",
+    "3.2b"
+   ],
+   "korszak_ugynok": "kora-ujkor",
+   "modszer_tipus": "kep",
+   "rovid": "Összefoglalod a reformáció és a protestáns egyházak elterjedését, majd a katolikus megújulást és a barokkot Európában és Magyarországon."
+  },
+  {
+   "id": "koraujkor-mohacs-harom-reszre-szakadas",
+   "temakor": "t3",
+   "sorrend": 15,
+   "cim": "Mohácstól a három részre szakadásig",
+   "kovetelmenyek": [
+    "3.3"
+   ],
+   "pontok": [
+    "3.3a",
+    "3.3b"
+   ],
+   "korszak_ugynok": "kora-ujkor",
+   "modszer_tipus": "forras",
+   "rovid": "Feldolgozod a mohácsi csatát és előzményeit, a kettős királyválasztást, az ország három részre szakadását és a várháborúkat."
+  },
+  {
+   "id": "koraujkor-erdely",
+   "temakor": "t3",
+   "sorrend": 16,
+   "cim": "Erdély, a népek és vallások földje",
+   "kovetelmenyek": [
+    "3.4"
+   ],
+   "pontok": [
+    "3.4"
+   ],
+   "korszak_ugynok": "kora-ujkor",
+   "modszer_tipus": "rovid",
+   "rovid": "Megérted Erdély sajátos etnikai és vallási helyzetét a kora újkorban."
+  },
+  {
+   "id": "koraujkor-rakoczi-ujranepesules",
+   "temakor": "t3",
+   "sorrend": 17,
+   "cim": "Rákóczi szabadságharca és az ország újranépesülése",
+   "kovetelmenyek": [
+    "3.5"
+   ],
+   "pontok": [
+    "3.5a",
+    "3.5b"
+   ],
+   "korszak_ugynok": "kora-ujkor",
+   "modszer_tipus": "tablazat",
+   "rovid": "Áttekinted a Rákóczi-szabadságharc okait, céljait, fordulópontjait és a szatmári békét, majd Magyarország újranépesülését és újranépesítését."
+  },
+  {
+   "id": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+   "temakor": "t3",
+   "sorrend": 18,
+   "cim": "Alkotmányos monarchia, köztársaság és a felvilágosodás eszméi",
+   "kovetelmenyek": [
+    "3.6"
+   ],
+   "pontok": [
+    "3.6a",
+    "3.6b"
+   ],
+   "korszak_ugynok": "kora-ujkor",
+   "modszer_tipus": "forras",
+   "rovid": "Összehasonlítod a brit alkotmányos monarchia és az amerikai köztársaság működését, és megismered a felvilágosodás államelméleteit, valamint az Emberi és polgári jogok nyilatkozatát."
+  },
+  {
+   "id": "koraujkor-maria-terezia-ii-jozsef",
+   "temakor": "t3",
+   "sorrend": 19,
+   "cim": "Mária Terézia és II. József reformjai",
+   "kovetelmenyek": [
+    "3.6"
+   ],
+   "pontok": [
+    "3.6c"
+   ],
+   "korszak_ugynok": "kora-ujkor",
+   "modszer_tipus": "kifejtos",
+   "rovid": "Bemutatod és összeveted Mária Terézia és II. József reformjait."
+  },
+  {
+   "id": "ujkor-uj-eszmek",
+   "temakor": "t4",
+   "sorrend": 20,
+   "cim": "Liberalizmus, nacionalizmus, konzervativizmus: az új eszmék",
+   "kovetelmenyek": [
+    "4.1"
+   ],
+   "pontok": [
+    "4.1"
+   ],
+   "korszak_ugynok": "ujkor",
+   "modszer_tipus": "rovid",
+   "rovid": "Megtanulod megkülönböztetni a 19. század nagy politikai eszméit."
+  },
+  {
+   "id": "ujkor-ipari-forradalom",
+   "temakor": "t4",
+   "sorrend": 21,
+   "cim": "Gőzgéptől az elektromosságig: az ipari forradalom két hulláma",
+   "kovetelmenyek": [
+    "4.2",
+    "4.5"
+   ],
+   "pontok": [
+    "4.2",
+    "4.5a"
+   ],
+   "korszak_ugynok": "ujkor",
+   "modszer_tipus": "kep",
+   "rovid": "Végigköveted az ipari forradalom első és második hullámának újításait a világban és Magyarországon."
+  },
+  {
+   "id": "ujkor-reformkor",
+   "temakor": "t4",
+   "sorrend": 22,
+   "cim": "A reformkor: Széchenyi és Kossuth vitája",
+   "kovetelmenyek": [
+    "4.3"
+   ],
+   "pontok": [
+    "4.3"
+   ],
+   "korszak_ugynok": "ujkor",
+   "modszer_tipus": "kifejtos",
+   "rovid": "Áttekinted a reformkor fő kérdéseit, valamint Széchenyi és Kossuth programját és vitáját."
+  },
+  {
+   "id": "ujkor-1848-forradalom-aprilisi-torvenyek",
+   "temakor": "t4",
+   "sorrend": 23,
+   "cim": "1848. március 15. és az áprilisi törvények",
+   "kovetelmenyek": [
+    "4.4"
+   ],
+   "pontok": [
+    "4.4a"
+   ],
+   "korszak_ugynok": "ujkor",
+   "modszer_tipus": "forras",
+   "rovid": "Feldolgozod a pesti forradalmat és az áprilisi törvények tartalmát."
+  },
+  {
+   "id": "ujkor-szabadsagharc",
+   "temakor": "t4",
+   "sorrend": 24,
+   "cim": "A szabadságharc 1848–1849",
+   "kovetelmenyek": [
+    "4.4"
+   ],
+   "pontok": [
+    "4.4b"
+   ],
+   "korszak_ugynok": "ujkor",
+   "modszer_tipus": "terkep",
+   "rovid": "Végigköveted a szabadságharc főbb eseményeit a dinasztia és a nemzetiségek elleni harctól a tavaszi hadjáraton és a Függetlenségi nyilatkozaton át a leverésig."
+  },
+  {
+   "id": "ujkor-polgari-nemzetallam-marxizmus",
+   "temakor": "t4",
+   "sorrend": 25,
+   "cim": "Polgári nemzetállamok és a marxizmus",
+   "kovetelmenyek": [
+    "4.6",
+    "4.7"
+   ],
+   "pontok": [
+    "4.6",
+    "4.7"
+   ],
+   "korszak_ugynok": "ujkor",
+   "modszer_tipus": "tablazat",
+   "rovid": "Összehasonlítod a polgári nemzetállam jellemzőit Németország, az USA és Magyarország példáján, és megismered a szocializmus eszméjét."
+  },
+  {
+   "id": "ujkor-kiegyezes-dualista-allam",
+   "temakor": "t4",
+   "sorrend": 26,
+   "cim": "A kiegyezés és a dualista állam",
+   "kovetelmenyek": [
+    "4.8"
+   ],
+   "pontok": [
+    "4.8"
+   ],
+   "korszak_ugynok": "ujkor",
+   "modszer_tipus": "kifejtos",
+   "rovid": "Megérted a kiegyezés okait, a közös ügyeket és a dualista magyar államszervezetet."
+  },
+  {
+   "id": "ujkor-dualizmus-gazdasag-tarsadalom",
+   "temakor": "t4",
+   "sorrend": 27,
+   "cim": "Gazdaság és társadalom a dualizmus korában",
+   "kovetelmenyek": [
+    "4.5",
+    "4.9"
+   ],
+   "pontok": [
+    "4.5b",
+    "4.9"
+   ],
+   "korszak_ugynok": "ujkor",
+   "modszer_tipus": "tablazat",
+   "rovid": "Áttekinted a gazdasági kiegyezést és az állami gazdaságpolitikát, valamint az etnikai viszonyokat, a zsidó emancipációt és a cigányok/romák helyzetét a dualizmus korában."
+  },
+  {
+   "id": "vilaghaboruk-elso-vilaghaboru",
+   "temakor": "t5",
+   "sorrend": 28,
+   "cim": "A Nagy Háború: az első világháború",
+   "kovetelmenyek": [
+    "5.1"
+   ],
+   "pontok": [
+    "5.1"
+   ],
+   "korszak_ugynok": "vilaghaboruk",
+   "modszer_tipus": "kep",
+   "rovid": "Megismered az első világháború jellemzőit, a hadviselő feleket és Magyarország részvételét a háborúban."
+  },
+  {
+   "id": "vilaghaboruk-forradalmak-1918-1920",
+   "temakor": "t5",
+   "sorrend": 29,
+   "cim": "Forradalmak és ellenforradalom 1918–1920",
+   "kovetelmenyek": [
+    "5.2"
+   ],
+   "pontok": [
+    "5.2"
+   ],
+   "korszak_ugynok": "vilaghaboruk",
+   "modszer_tipus": "forras",
+   "rovid": "Feldolgozod a forradalmi átalakulás kísérletét, a tanácsköztársaságot és az ellenforradalmat Magyarországon."
+  },
+  {
+   "id": "vilaghaboruk-trianon",
+   "temakor": "t5",
+   "sorrend": 30,
+   "cim": "Trianon: a békediktátum és következményei",
+   "kovetelmenyek": [
+    "5.3"
+   ],
+   "pontok": [
+    "5.3"
+   ],
+   "korszak_ugynok": "vilaghaboruk",
+   "modszer_tipus": "terkep",
+   "rovid": "Megérted a trianoni békediktátum születését, tartalmát és következményeit."
+  },
+  {
+   "id": "vilaghaboruk-totalis-diktaturak",
+   "temakor": "t5",
+   "sorrend": 31,
+   "cim": "Két totális diktatúra: a náci Németország és a Szovjetunió",
+   "kovetelmenyek": [
+    "5.4"
+   ],
+   "pontok": [
+    "5.4a",
+    "5.4b"
+   ],
+   "korszak_ugynok": "vilaghaboruk",
+   "modszer_tipus": "tablazat",
+   "rovid": "Összehasonlítod a nemzetiszocialista Németország és a kommunista Szovjetunió működését."
+  },
+  {
+   "id": "vilaghaboruk-konszolidacio-kulturpolitika",
+   "temakor": "t5",
+   "sorrend": 32,
+   "cim": "Konszolidáció és kultúrpolitika a Horthy-korszakban",
+   "kovetelmenyek": [
+    "5.5",
+    "5.6"
+   ],
+   "pontok": [
+    "5.5",
+    "5.6"
+   ],
+   "korszak_ugynok": "vilaghaboruk",
+   "modszer_tipus": "rovid",
+   "rovid": "Áttekinted az 1920-as évek politikai és gazdasági konszolidációját, valamint az oktatás- és kultúrpolitikát Magyarországon."
+  },
+  {
+   "id": "vilaghaboruk-masodik-vilaghaboru",
+   "temakor": "t5",
+   "sorrend": 33,
+   "cim": "A második világháború: kitörés, hadviselők, jellemzők",
+   "kovetelmenyek": [
+    "5.7"
+   ],
+   "pontok": [
+    "5.7"
+   ],
+   "korszak_ugynok": "vilaghaboruk",
+   "modszer_tipus": "kep",
+   "rovid": "Megismered a második világháború kitörését, a hadviselő feleket és a háború jellemzőit (háborús bűnök, polgári lakosság elleni erőszak, hátország, ellenállás)."
+  },
+  {
+   "id": "vilaghaboruk-magyarorszag-haboruban",
+   "temakor": "t5",
+   "sorrend": 34,
+   "cim": "Magyarország a második világháborúban: revíziótól a pusztulásig",
+   "kovetelmenyek": [
+    "5.8",
+    "5.10"
+   ],
+   "pontok": [
+    "5.8",
+    "5.10"
+   ],
+   "korszak_ugynok": "vilaghaboruk",
+   "modszer_tipus": "kifejtos",
+   "rovid": "Végigköveted a területi revízió lépéseit, az ország hadba sodródását, a német megszállást, a nyilas diktatúrát és az ország pusztulását."
+  },
+  {
+   "id": "vilaghaboruk-holokauszt",
+   "temakor": "t5",
+   "sorrend": 35,
+   "cim": "A holokauszt Európában és Magyarországon",
+   "kovetelmenyek": [
+    "5.9"
+   ],
+   "pontok": [
+    "5.9"
+   ],
+   "korszak_ugynok": "vilaghaboruk",
+   "modszer_tipus": "forras",
+   "rovid": "Megérted a zsidóság jogfosztásának folyamatát és a holokausztot Európában és Magyarországon."
+  },
+  {
+   "id": "hideghaboru-ketpolusu-vilag",
+   "temakor": "t6",
+   "sorrend": 36,
+   "cim": "A hidegháború: két világrend szemben",
+   "kovetelmenyek": [
+    "6.1"
+   ],
+   "pontok": [
+    "6.1"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "terkep",
+   "rovid": "Megismered a szovjet–amerikai szembenállást, a két Németország létrejöttét és a két világrend jellemzőit."
+  },
+  {
+   "id": "hideghaboru-rakosi-diktatura",
+   "temakor": "t6",
+   "sorrend": 37,
+   "cim": "A Rákosi-diktatúra: terror és mindennapok",
+   "kovetelmenyek": [
+    "6.3"
+   ],
+   "pontok": [
+    "6.3"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "forras",
+   "rovid": "Feldolgozod a Rákosi-diktatúra működését a pártállamtól és a terrortól az erőltetett iparosításon át a propagandáig."
+  },
+  {
+   "id": "hideghaboru-1956",
+   "temakor": "t6",
+   "sorrend": 38,
+   "cim": "Az 1956-os forradalom és szabadságharc",
+   "kovetelmenyek": [
+    "6.4"
+   ],
+   "pontok": [
+    "6.4"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "kifejtos",
+   "rovid": "Áttekinted a forradalom okait és céljait, a kormánypolitika változásait, a szabadságharcot, leverését és a megtorlást."
+  },
+  {
+   "id": "hideghaboru-kadar-korszak",
+   "temakor": "t6",
+   "sorrend": 39,
+   "cim": "A kádári diktatúra és a „kádári alku”",
+   "kovetelmenyek": [
+    "6.5"
+   ],
+   "pontok": [
+    "6.5"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "kep",
+   "rovid": "Megérted a Kádár-korszak pártállamát, a téeszesítést, a tervgazdaságot, a kultúrpolitikát és az elnyomás változó formáit."
+  },
+  {
+   "id": "hideghaboru-ketpolusu-vilag-felbomlasa",
+   "temakor": "t6",
+   "sorrend": 40,
+   "cim": "A kétpólusú világ vége",
+   "kovetelmenyek": [
+    "6.2"
+   ],
+   "pontok": [
+    "6.2"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "rovid",
+   "rovid": "Összefoglalod Németország újraegyesítését, a Szovjetunió felbomlását és a közép-európai kommunista diktatúrák bukását."
+  },
+  {
+   "id": "hideghaboru-rendszervaltoztatas",
+   "temakor": "t6",
+   "sorrend": 41,
+   "cim": "A rendszerváltoztatás és a piacgazdaság",
+   "kovetelmenyek": [
+    "6.6"
+   ],
+   "pontok": [
+    "6.6a",
+    "6.6b"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "tablazat",
+   "rovid": "Végigköveted a rendszerváltoztatást (1989–1991) és a piacgazdaságra való áttérést: privatizáció, külföldi tőke, a külkereskedelem átalakulása."
+  },
+  {
+   "id": "jelenkor-alaptorveny-europai-unio",
+   "temakor": "t7",
+   "sorrend": 42,
+   "cim": "Hogyan működik az állam és az Európai Unió?",
+   "kovetelmenyek": [
+    "7.1",
+    "7.2"
+   ],
+   "pontok": [
+    "7.1a",
+    "7.2"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "rovid",
+   "rovid": "Megismered az Alaptörvényt, a hatalmi ágakat, az önkormányzatokat és a választási rendszert, valamint az Európai Unió főbb szerveit."
+  },
+  {
+   "id": "jelenkor-nepesseg-nepmozgasok",
+   "temakor": "t7",
+   "sorrend": 43,
+   "cim": "Népesség és népmozgások 1945-től napjainkig",
+   "kovetelmenyek": [
+    "7.1"
+   ],
+   "pontok": [
+    "7.1b"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "tablazat",
+   "rovid": "Diagramok és táblázatok segítségével elemzed a demográfiai változásokat és a népmozgások irányait a világban és Magyarországon."
+  },
+  {
+   "id": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+   "temakor": "t7",
+   "sorrend": 44,
+   "cim": "Határon túli magyarok és hazai nemzetiségek napjainkban",
+   "kovetelmenyek": [
+    "7.3"
+   ],
+   "pontok": [
+    "7.3a",
+    "7.3b"
+   ],
+   "korszak_ugynok": "hideghaboru-jelenkor",
+   "modszer_tipus": "terkep",
+   "rovid": "Áttekinted a határon túli magyarok, valamint a magyarországi nemzetiségek és a cigányság mai helyzetét."
+  }
+ ],
+ "lexika": {
+  "forras": "Kerettanterv az általános iskola 5–8. évfolyama számára – Történelem, illetve Kerettanterv a gimnáziumok 9–12. évfolyama számára – Történelem (a 2020-ban módosított NAT-hoz kiadott kerettantervek), az évszámokra, személyekre, topográfiára és fogalmakra vonatkozó tantárgyi követelmények",
+  "ellenorizve": true,
+  "ellenorzes_szintje": "másodlagos másolat, keresztellenőrizve: a hivatalos kiadó oldala (oktatas.hu) nem volt elérhető, ezért iskolai helyi tantervekbe szó szerint átvett kerettantervi listákból dolgoztam; a mintavételes összevetésben két-két egymástól független iskola listái tételesen egyeztek.",
+  "forras_url": {
+   "9-12": "https://www.baktayg.hu/wp-content/uploads/2023/10/Tortenelem.pdf",
+   "9-12_keresztellenorzes": "https://kossuthgimn.old.unideb.hu/sites/default/files/upload_documents/tortenelem.pdf",
+   "5-8": "https://hermanisi.rakocziujfalu.hu/wp-content/uploads/2024/11/Tortenelem_5-8_ht2020_kesz.pdf",
+   "5-8_keresztellenorzes": "https://aranyalt.unideb.hu/sites/default/files/upload_documents/tortenelem_helyi_tanterv_5-8._2020.pdf",
+   "hatter_folyoirat": [
+    "https://www.folyoirat.tortenelemtanitas.hu/wp-content/uploads/2020/12/11_03_05_segedanyagok.pdf",
+    "https://real.mtak.hu/208643/1/12_01_06_segedanyagok.pdf"
+   ]
+  },
+  "modszer": [
+   "A követelmény B) része szerint a középszinten számon kérhető fogalmak, személyek, évszámok és topográfia megegyeznek az ált. isk. 5–8. és a gimnázium 9–12. évfolyamos kerettantervek ide vonatkozó követelményeivel.",
+   "A gimnázium 9–12. lista a Baktay Ervin Gimnázium helyi tantervének »négy évfolyamos gimnáziumi osztályok« részéből való (a kerettantervi témakörök listái); a mélységelvű (iskolai választású) témák kimaradtak.",
+   "Az 5–8. lista a rákócziújfalui Herman Ottó Általános Iskola helyi tantervéből való; a »Személyes történelem« időfogalmai az `altalanos` mezőbe kerültek, a »Mérlegen a magyar történelem« témakör csak »javasolt« (választható) személyeit nem vettem fel.",
+   "Keresztellenőrzés: »A Horthy-korszak« (9–12) és a »Civilizáció és államszervezet az ókorban« (9–12) listái a debreceni Kossuth gyakorló gimnázium tantervével, az »Az első világháború és következményei«, »A forradalomtól az ezredfordulóig« és az »Új látóhatárok« (5–8) listái a debreceni Arany János gyakorló általános iskola tantervével tételesen egyeztek.",
+   "A témakörökhöz rendelés (t1–t7) a kerettantervi témakör alapján történt; ahol egy kerettantervi témakör több vizsgatémakört fed le, elemenként felülírtam (lásd `kerettanterv[].temakor_felulirasok`).",
+   "Az évszámlistákban az egy évszámhoz vesszővel felsorolt több eseményt külön tételekre bontottam (pl. »1947 a párizsi béke, a hidegháború kezdete« → két tétel); a pdf-szövegkinyerésből eredő elválasztásvesztéseket javítottam (pl. Kárpátmedence → Kárpát-medence, Rákócziszabadságharc → Rákóczi-szabadságharc, Molotovkoktél → Molotov-koktél)."
+  ],
+  "altalanos": {
+   "megjegyzes": "5–8. évf. »Személyes történelem« témakör (nem köthető egy vizsgatémakörhöz)",
+   "fogalmak": [
+    "kódex"
+   ],
+   "idofogalmak": [
+    "Kr. e. és Kr. u.",
+    "évszázad",
+    "őskor",
+    "ókor",
+    "középkor",
+    "újkor",
+    "jelenkor/modern kor"
+   ]
+  },
+  "temakorok": {
+   "t1": {
+    "fogalmak": [
+     "öntözéses földművelés",
+     "fáraó",
+     "piramis",
+     "hieroglifa",
+     "ékírás",
+     "múmia",
+     "Akropolisz",
+     "filozófia",
+     "jósda",
+     "olümpiai játékok",
+     "városállam/polisz",
+     "arisztokrácia",
+     "démosz",
+     "demokrácia",
+     "népgyűlés",
+     "sztratégosz",
+     "cserépszavazás",
+     "rabszolga",
+     "patrícius",
+     "plebejus",
+     "consul",
+     "senatus",
+     "dictator",
+     "néptribunus",
+     "császár",
+     "amfiteátrum",
+     "gladiátor",
+     "provincia",
+     "légió",
+     "limes",
+     "polgárjog",
+     "politeizmus",
+     "monoteizmus",
+     "zsidó vallás",
+     "Ószövetség/Héber Biblia",
+     "Tízparancsolat",
+     "próféta",
+     "jeruzsálemi templom",
+     "diaszpóra",
+     "Messiás",
+     "keresztény vallás",
+     "keresztség és úrvacsora",
+     "apostol",
+     "misszió",
+     "Biblia",
+     "Újszövetség",
+     "evangélium",
+     "püspök",
+     "zsinat",
+     "népvándorlás",
+     "hunok",
+     "városállam",
+     "többistenhit",
+     "monda",
+     "falanx",
+     "egyistenhit",
+     "háziasítás",
+     "nagy fal",
+     "hinduizmus",
+     "buddhizmus",
+     "kasztrendszer"
+    ],
+    "szemelyek": [
+     "Hammurapi",
+     "Kleiszthenész",
+     "Periklész",
+     "Platón",
+     "Arisztotelész",
+     "Hérodotosz",
+     "Nagy Sándor",
+     "Julius Caesar",
+     "Augustus",
+     "Kheopsz",
+     "Zeusz",
+     "Pallasz Athéné",
+     "Ábrahám",
+     "Mózes",
+     "Jézus",
+     "Szent Péter és Szent Pál apostolok",
+     "Constantinus",
+     "Attila",
+     "Romulus",
+     "Hannibál",
+     "Dávid",
+     "Salamon",
+     "Mária",
+     "József"
+    ],
+    "evszamok": [
+     "Kr. e. 3000 körül – Kr. u. 476 az ókor",
+     "Kr. e. 776 az első feljegyzett olümpiai játékok",
+     "Kr. e. 753 Róma alapítása a hagyomány szerint",
+     "Kr. e. 510 a köztársaság kezdete Rómában",
+     "Kr. e. 508 Kleiszthenész reformjai",
+     "Kr. e. 5. sz. közepe az athéni demokrácia fénykora",
+     "Kr. e. 44 Caesar halála",
+     "Kr. u. 395 a Római Birodalom kettéosztása",
+     "a keresztény időszámítás kezdete (Kr. e. és Kr. u.)",
+     "313 a milánói rendelet",
+     "325 a niceai zsinat",
+     "476 a Nyugatrómai Birodalom bukása",
+     "Kr. e. 490 a marathóni csata",
+     "Kr. u. 476 a Nyugatrómai Birodalom bukása",
+     "Kr. e. 5. sz. az athéni demokrácia fénykora"
+    ],
+    "topografia": [
+     "Mezopotámia",
+     "Babilon",
+     "Egyiptom",
+     "Nílus",
+     "Olümpia",
+     "Athén",
+     "Alexandria",
+     "Itália",
+     "Róma",
+     "Római Birodalom",
+     "Pannónia",
+     "Aquincum",
+     "Savaria",
+     "Jeruzsálem",
+     "Kánaán",
+     "Júdea",
+     "Izrael",
+     "Palesztina",
+     "Betlehem",
+     "Hun Birodalom",
+     "Spárta",
+     "Marathón"
+    ],
+    "kerettantervi_temakorok": [
+     "9–12. évf.: Civilizáció és államszervezet az ókorban",
+     "9–12. évf.: Vallások az ókorban",
+     "9–12. évf.: Hódító birodalmak",
+     "5–8. évf.: Fejezetek az ókor történetéből",
+     "5–8. évf.: A kereszténység",
+     "5–8. évf.: Népesedés és társadalom",
+     "5–8. évf.: A demokratikus állam",
+     "5–8. évf.: Régiók története"
+    ]
+   },
+   "t2": {
+    "fogalmak": [
+     "ortodox",
+     "iszlám",
+     "Korán",
+     "kalifa",
+     "uradalom",
+     "földesúr",
+     "majorság",
+     "jobbágy",
+     "robot",
+     "kiváltság",
+     "rend",
+     "pápa",
+     "érsek",
+     "cölibátus",
+     "szerzetes",
+     "bencés rend",
+     "ferences rend",
+     "eretnek",
+     "inkvizíció",
+     "kolostor",
+     "katolikus",
+     "szent",
+     "kódex",
+     "román stílus",
+     "gótikus stílus",
+     "reneszánsz",
+     "lovag",
+     "nemes",
+     "feudalizmus",
+     "hűbériség",
+     "király",
+     "rendi monarchia",
+     "keresztes hadjáratok",
+     "polgár",
+     "céh",
+     "finnugor",
+     "törzs",
+     "fejedelem",
+     "kabarok",
+     "vérszerződés",
+     "honfoglalás",
+     "kettős honfoglalás elmélete",
+     "avarok",
+     "rovásírás",
+     "kalandozások",
+     "székelyek",
+     "vármegye",
+     "egyházmegye",
+     "érsekség",
+     "tized",
+     "nádor",
+     "ispán",
+     "kancellária",
+     "kettős kereszt",
+     "szászok",
+     "kunok",
+     "tatárok/mongolok",
+     "aranyforint",
+     "regálé",
+     "kapuadó",
+     "kilenced",
+     "bandérium",
+     "perszonálunió",
+     "sarkalatos nemesi jogok",
+     "fő- és köznemes",
+     "szabad királyi város",
+     "bányaváros",
+     "mezőváros",
+     "kormányzó",
+     "szekérvár",
+     "végvár",
+     "szultán",
+     "szpáhi",
+     "janicsár",
+     "rendkívüli hadiadó",
+     "füstpénz",
+     "fekete sereg",
+     "zsoldos",
+     "Corvina",
+     "Szent Korona",
+     "Szent Korona-tan",
+     "Képes krónika",
+     "pálos rend",
+     "iszlám vallás",
+     "hunok",
+     "nagy pestisjárvány"
+    ],
+    "szemelyek": [
+     "Justinianus",
+     "Mohamed",
+     "Nagy Károly",
+     "I. Ottó",
+     "Szent Benedek",
+     "VII. Gergely",
+     "Assisi Szent Ferenc",
+     "Aquinói Szent Tamás",
+     "Leonardo da Vinci",
+     "Gutenberg",
+     "Dózsa György",
+     "Álmos",
+     "Árpád",
+     "az Árpád-ház",
+     "Géza",
+     "I. (Szent) István",
+     "Koppány",
+     "Szent Gellért",
+     "Szent Imre",
+     "I. (Szent) László",
+     "Könyves Kálmán",
+     "III. Béla",
+     "II. András",
+     "IV. Béla",
+     "Szent Margit",
+     "I. (Anjou) Károly",
+     "I. (Nagy) Lajos",
+     "Luxemburgi Zsigmond",
+     "Hunyadi János",
+     "I. (Hunyadi) Mátyás",
+     "Szent Erzsébet"
+    ],
+    "evszamok": [
+     "622 Mohamed Medinába költözése",
+     "732 a poitiers-i csata",
+     "476–1492 a középkor",
+     "1054 az egyházszakadás",
+     "1347 a nagy pestisjárvány",
+     "895 a honfoglalás",
+     "907 a pozsonyi csata",
+     "997/1000–1038 I. (Szent) István uralkodása",
+     "1222 az Aranybulla",
+     "1241–1242 a tatárjárás",
+     "1301 az Árpád-ház kihalása",
+     "1308 I. Károly uralkodásának kezdete",
+     "1335 a visegrádi királytalálkozó",
+     "1351 I. (Nagy) Lajos törvényei",
+     "1396 a nikápolyi csata",
+     "1443–1444 a hosszú hadjárat",
+     "1444 a várnai csata",
+     "1453 Konstantinápoly eleste",
+     "1456 a nándorfehérvári diadal",
+     "1458–1490 Mátyás uralkodása",
+     "997/1000–1038 István uralkodása",
+     "1222 az Aranybulla kiadása"
+    ],
+    "topografia": [
+     "Konstantinápoly",
+     "Bizánci Birodalom",
+     "Mekka",
+     "Poitiers",
+     "Frank Birodalom",
+     "Német-római Császárság",
+     "Egyházi Állam",
+     "Anglia",
+     "Franciaország",
+     "levantei kereskedelmi hálózat",
+     "Velence",
+     "Firenze",
+     "Hanza kereskedelmi hálózat",
+     "Szentföld",
+     "Etelköz",
+     "Vereckei-hágó",
+     "Kárpát-medence",
+     "Pannonhalma",
+     "Esztergom",
+     "Székesfehérvár",
+     "Buda",
+     "Muhi",
+     "Erdély",
+     "Horvátország",
+     "Visegrád",
+     "Lengyelország",
+     "Csehország",
+     "osztrák tartományok",
+     "Nikápoly",
+     "Várna",
+     "Nándorfehérvár",
+     "Kolozsvár",
+     "Kenyérmező",
+     "Oszmán Birodalom"
+    ],
+    "kerettantervi_temakorok": [
+     "9–12. évf.: Hódító birodalmak",
+     "9–12. évf.: A középkori Európa",
+     "9–12. évf.: A magyar nép eredete és az Árpád-kor",
+     "9–12. évf.: A középkori Magyar Királyság fénykora",
+     "5–8. évf.: A középkor világai",
+     "5–8. évf.: Képek és portrék az Árpád-kor történetéből",
+     "5–8. évf.: Képek és portrék a középkori magyar állam virágkorából",
+     "5–8. évf.: Népesedés és társadalom",
+     "5–8. évf.: Régiók története"
+    ]
+   },
+   "t3": {
+    "fogalmak": [
+     "gyarmat",
+     "világkereskedelem",
+     "abszolutizmus",
+     "infláció",
+     "manufaktúra",
+     "tőke",
+     "tőkés",
+     "bérmunkás",
+     "kapitalizmus",
+     "bank",
+     "tőzsde",
+     "részvény",
+     "örökös jobbágyság",
+     "reformáció",
+     "protestáns",
+     "evangélikus",
+     "református",
+     "anglikán",
+     "unitárius",
+     "vallási türelem",
+     "ellenreformáció",
+     "katolikus megújulás",
+     "jezsuiták",
+     "barokk",
+     "rendi országgyűlés",
+     "hajdúszabadság",
+     "felvilágosodás",
+     "jogegyenlőség",
+     "hatalmi ágak megosztása",
+     "népfelség",
+     "társadalmi szerződés",
+     "szabad verseny",
+     "alkotmány",
+     "alkotmányos monarchia",
+     "elnök",
+     "miniszterelnök",
+     "felelős kormány",
+     "cenzus",
+     "általános választójog",
+     "forradalom",
+     "diktatúra",
+     "jakobinus",
+     "Szent Szövetség",
+     "kuruc",
+     "labanc",
+     "szabadságharc",
+     "trónfosztás",
+     "amnesztia",
+     "felvilágosult abszolutizmus",
+     "kettős vámhatár",
+     "úrbéri rendelet",
+     "Ratio Educationis",
+     "türelmi rendelet",
+     "nyelvrendelet",
+     "ellenreformáció és katolikus megújulás",
+     "szultán",
+     "janicsár",
+     "török hódoltság",
+     "nemzetiség",
+     "ortodox",
+     "hatalmi ágak"
+    ],
+    "szemelyek": [
+     "Kolumbusz Kristóf",
+     "Vasco da Gama",
+     "Ferdinánd Magellán",
+     "Luther Márton",
+     "Kálvin János",
+     "Károli Gáspár",
+     "Pázmány Péter",
+     "Apáczai Csere János",
+     "Habsburg-dinasztia",
+     "V. Károly",
+     "Loyolai (Szent) Ignác",
+     "XIV. Lajos",
+     "I. Szulejmán",
+     "II. Lajos",
+     "(Szapolyai) János",
+     "I. Ferdinánd",
+     "Dobó István",
+     "Zrínyi Miklós (a szigetvári hős)",
+     "Báthory István",
+     "Bocskai István",
+     "Bethlen Gábor",
+     "Zrínyi Miklós (a költő és hadvezér)",
+     "I. Lipót",
+     "Savoyai Jenő",
+     "Nikolausz Kopernikusz",
+     "Isaac Newton",
+     "Charles Louis Montesquieu",
+     "Jean-Jacques Rousseau",
+     "Adam Smith",
+     "George Washington",
+     "Maximilien Robespierre",
+     "Bonaparte Napóleon",
+     "II. Rákóczi Ferenc",
+     "Mária Terézia",
+     "II. József",
+     "Magellán",
+     "Kopernikusz"
+    ],
+    "evszamok": [
+     "1492-től az újkor",
+     "1492 Amerika felfedezése",
+     "1517 a reformáció kezdete",
+     "1545 a tridenti zsinat megnyitása",
+     "1568 a tordai határozat",
+     "1648 a vesztfáliai békék",
+     "1526 a mohácsi csata",
+     "1541 Buda eleste",
+     "1552 Eger védelme",
+     "1566 Szigetvár eleste",
+     "1664 a vasvári béke",
+     "1686 Buda visszafoglalása",
+     "1699 a karlócai béke",
+     "1689 a Jognyilatkozat",
+     "1776 a Függetlenségi nyilatkozat",
+     "1789 a francia forradalom",
+     "1804–1814/1815 Napóleon császársága",
+     "1815 a waterlooi csata",
+     "1703–1711 a Rákóczi-szabadságharc",
+     "1711 a szatmári béke",
+     "1740–1780 Mária Terézia uralkodása",
+     "1780–1790 II. József uralkodása",
+     "1776 az amerikai Függetlenségi nyilatkozat"
+    ],
+    "topografia": [
+     "Spanyolország",
+     "India",
+     "London",
+     "Párizs/Versailles",
+     "Sárospatak",
+     "Mohács",
+     "Kőszeg",
+     "Eger",
+     "Szigetvár",
+     "Habsburg Birodalom",
+     "Erdélyi Fejedelemség",
+     "Hódoltság",
+     "Magyar Királyság (királyi Magyarország)",
+     "Pozsony",
+     "Gyulafehérvár",
+     "Bécs",
+     "Nagy-Britannia",
+     "Amerikai Egyesült Államok",
+     "Párizs",
+     "Oroszország",
+     "Waterloo",
+     "Temesvár",
+     "Határőrvidék",
+     "Poroszország",
+     "Kína",
+     "Debrecen"
+    ],
+    "kerettantervi_temakorok": [
+     "9–12. évf.: A kora újkor",
+     "9–12. évf.: A török hódoltság kora Magyarországon",
+     "9–12. évf.: A felvilágosodás kora",
+     "9–12. évf.: Magyarország a 18. században",
+     "5–8. évf.: Új látóhatárok",
+     "5–8. évf.: Portrék és történetek Magyarország kora újkori történetéből",
+     "5–8. évf.: Élet a kora újkori Magyarországon",
+     "5–8. évf.: Forradalmak kora",
+     "5–8. évf.: A demokratikus állam"
+    ]
+   },
+   "t4": {
+    "fogalmak": [
+     "liberalizmus",
+     "nacionalizmus",
+     "nemzetállam",
+     "konzervativizmus",
+     "reform",
+     "ipari forradalom",
+     "munkanélküliség",
+     "tömegtermelés",
+     "szegregáció",
+     "alsó- és felsőtábla",
+     "érdekegyesítés",
+     "közteherviselés",
+     "jobbágyfelszabadítás",
+     "örökváltság",
+     "márciusi ifjak",
+     "sajtószabadság",
+     "cenzúra",
+     "áprilisi törvények",
+     "népképviseleti országgyűlés",
+     "politikai nemzet",
+     "nemzetiség",
+     "honvédség",
+     "Függetlenségi nyilatkozat",
+     "polgárháború",
+     "polgári állam",
+     "szakszervezet",
+     "társadalombiztosítás",
+     "monopólium",
+     "szocializmus",
+     "szociáldemokrácia",
+     "kommunizmus",
+     "keresztényszocializmus",
+     "proletárdiktatúra",
+     "osztályharc",
+     "cionizmus",
+     "emancipáció",
+     "emigráció",
+     "passzív ellenállás",
+     "kiegyezés",
+     "közös ügyek",
+     "közjogi kérdés",
+     "húsvéti cikk",
+     "dualizmus",
+     "nyílt és titkos szavazás",
+     "Szabadelvű Párt",
+     "Függetlenségi Párt",
+     "Magyarországi Szociáldemokrata Párt",
+     "népességrobbanás",
+     "urbanizáció",
+     "kivándorlás",
+     "dzsentri",
+     "népoktatás",
+     "Millennium",
+     "asszimiláció",
+     "autonómia",
+     "gyár",
+     "országgyűlés",
+     "miniszterelnök",
+     "demokrácia",
+     "MÁV"
+    ],
+    "szemelyek": [
+     "James Watt",
+     "Thomas Edison",
+     "Henry Ford",
+     "József nádor",
+     "Klemens Metternich",
+     "Wesselényi Miklós",
+     "Széchenyi István",
+     "Kölcsey Ferenc",
+     "Deák Ferenc",
+     "Kossuth Lajos",
+     "Ganz Ábrahám",
+     "Petőfi Sándor",
+     "Batthyány Lajos",
+     "Görgei Artúr",
+     "Bem József",
+     "Klapka György",
+     "Ferenc József",
+     "Julius Haynau",
+     "Abraham Lincoln",
+     "Otto von Bismarck",
+     "Karl Marx",
+     "Andrássy Gyula",
+     "Eötvös József",
+     "Baross Gábor",
+     "Tisza Kálmán",
+     "Wekerle Sándor",
+     "Tisza István",
+     "Semmelweis Ignác",
+     "Weiss Manfréd",
+     "Edison",
+     "Bismarck",
+     "Marx",
+     "Lincoln"
+    ],
+    "evszamok": [
+     "1830–1848 a reformkor",
+     "1830 a Hitel megjelenése",
+     "1844 törvény a magyar államnyelvről",
+     "1848. március 15. a pesti forradalom",
+     "1848. április 11. az áprilisi törvények",
+     "1848. szeptember 29. a pákozdi csata",
+     "1849. április–május a tavaszi hadjárat",
+     "1849. április 14. a Függetlenségi nyilatkozat",
+     "1849. május 21. Buda visszavétele",
+     "1849. augusztus 13. a világosi fegyverletétel",
+     "1849. október 6. az aradi vértanúk és Batthyány kivégzése",
+     "1861–1865 az amerikai polgárháború",
+     "1868 a Meidzsi-restauráció",
+     "1871 Németország egyesítése",
+     "1848/1867–1916 Ferenc József uralkodása",
+     "1867 a kiegyezés",
+     "1868 a horvát–magyar kiegyezés",
+     "1868 a nemzetiségi törvény",
+     "1868 a népiskolai törvény",
+     "1873 Budapest egyesítése",
+     "1896 a Millennium",
+     "1849. október 6. az aradi kivégzések"
+    ],
+    "topografia": [
+     "Manchester",
+     "New York",
+     "Pest-Buda",
+     "Pákozd",
+     "Debrecen",
+     "Isaszeg",
+     "Világos",
+     "Komárom",
+     "Arad",
+     "Németország",
+     "Japán",
+     "Budapest",
+     "Osztrák–Magyar Monarchia",
+     "Fiume",
+     "Pest",
+     "Olaszország",
+     "Brit Birodalom",
+     "Amerikai Egyesült Államok"
+    ],
+    "kerettantervi_temakorok": [
+     "9–12. évf.: Az új eszmék és az iparosodás kora",
+     "9–12. évf.: A reformkor",
+     "9–12. évf.: A forradalom és a szabadságharc",
+     "9–12. évf.: A nemzetállamok születése és a szocialista eszmék megjelenése",
+     "9–12. évf.: A dualizmus kora",
+     "5–8. évf.: Forradalmak kora",
+     "5–8. évf.: A magyar nemzeti ébredés és polgárosodás kora",
+     "5–8. évf.: A modern kor születése",
+     "5–8. évf.: A dualizmus kora: felzárkózás Európához",
+     "5–8. évf.: Népesedés és társadalom",
+     "5–8. évf.: Régiók története"
+    ]
+   },
+   "t5": {
+    "fogalmak": [
+     "villámháború",
+     "front",
+     "állóháború",
+     "hátország",
+     "antant",
+     "központi hatalmak",
+     "hadigazdaság",
+     "hadifogság",
+     "bolsevik",
+     "szovjet",
+     "örmény népirtás",
+     "egypártrendszer",
+     "Kommunisták Magyarországi Pártja (KMP)",
+     "tanácsköztársaság",
+     "vörösterror",
+     "Lenin-fiúk",
+     "ellenforradalom",
+     "fehér különítményes megtorlások",
+     "vörös térkép",
+     "kisantant",
+     "jóvátétel",
+     "Népszövetség",
+     "kisebbségvédelem",
+     "revízió",
+     "Rongyos Gárda",
+     "totális állam",
+     "többpártrendszer",
+     "személyi kultusz",
+     "koncepciós per",
+     "GULAG",
+     "holodomor",
+     "államosítás",
+     "kollektivizálás",
+     "kulák",
+     "tervgazdaság",
+     "piacgazdaság",
+     "New Deal",
+     "fasizmus",
+     "nemzetiszocializmus",
+     "fajelmélet",
+     "antiszemitizmus",
+     "Führer",
+     "SS",
+     "Anschluss",
+     "kormányzó",
+     "Egységes Párt",
+     "numerus clausus",
+     "pengő",
+     "Magyar Nemzeti Bank",
+     "Szent István-i állameszme",
+     "magyar népi mozgalom",
+     "nyilasok",
+     "Molotov–Ribbentrop-paktum",
+     "tengelyhatalmak",
+     "szövetségesek",
+     "totális háború",
+     "kiugrási kísérlet",
+     "zsidótörvények",
+     "munkaszolgálat",
+     "gettó",
+     "deportálás",
+     "koncentrációs tábor",
+     "haláltábor",
+     "népirtás",
+     "holokauszt",
+     "partizán",
+     "Vörös Hadsereg",
+     "jaltai konferencia",
+     "háborús bűn",
+     "malenkij robot",
+     "bécsi döntések"
+    ],
+    "szemelyek": [
+     "II. Vilmos",
+     "II. Miklós",
+     "IV. Károly",
+     "Kemal Atatürk",
+     "Vlagyimir I. Lenin",
+     "Woodrow Wilson",
+     "Georges Clemenceau",
+     "Benito Mussolini",
+     "Károlyi Mihály",
+     "Kun Béla",
+     "Horthy Miklós",
+     "Apponyi Albert",
+     "Joszif V. Sztálin",
+     "Adolf Hitler",
+     "Bethlen István",
+     "Teleki Pál",
+     "Klebelsberg Kuno",
+     "Gömbös Gyula",
+     "Weiss Manfréd",
+     "Szent-Györgyi Albert",
+     "Franklin D. Roosevelt",
+     "Winston Churchill",
+     "Charles de Gaulle",
+     "Bárdossy László",
+     "Kállay Miklós",
+     "Bajcsy-Zsilinszky Endre",
+     "Edmund Veesenmayer",
+     "Szálasi Ferenc",
+     "Raoul Wallenberg",
+     "Salkaházi Sára",
+     "Apor Vilmos",
+     "Sztehlo Gábor",
+     "Richter Gedeon",
+     "Tisza István",
+     "Lenin",
+     "Sztálin",
+     "Hitler",
+     "Churchill"
+    ],
+    "evszamok": [
+     "1914. június 28. a szarajevói merénylet",
+     "1914–1918 az első világháború",
+     "1917 a bolsevik hatalomátvétel",
+     "1918. október 31. forradalom Magyarországon",
+     "1919. március – augusztus a tanácsköztársaság",
+     "1920. június 4. a trianoni békediktátum",
+     "1922 a Szovjetunió létrejötte",
+     "1929 a gazdasági világválság kezdete",
+     "1933 a náci hatalomátvétel",
+     "1938 az Anschluss",
+     "1938 a müncheni konferencia",
+     "1920–1944 a Horthy-rendszer",
+     "1921–1931 Bethlen miniszterelnöksége",
+     "1938 az első bécsi döntés",
+     "1939 Kárpátalja visszacsatolása",
+     "1938 az első zsidótörvény",
+     "1939 a második zsidótörvény",
+     "1939–1945 a második világháború",
+     "1939. szeptember 1. Lengyelország lerohanása",
+     "1940 a második bécsi döntés",
+     "1941. április Jugoszlávia megtámadása",
+     "1941. június 22. a Szovjetunió megtámadása",
+     "1941. június 27. Magyarország deklarálja a hadiállapot beálltát",
+     "1941. december 7. Pearl Harbor bombázása",
+     "1941 a harmadik zsidótörvény",
+     "1943. január vereség a Donnál",
+     "1943. február a sztálingrádi csata vége",
+     "1944. március 19. Magyarország német megszállása",
+     "1944. június 6. partraszállás Normandiában",
+     "1944. október 15. a kiugrási kísérlet",
+     "1945. április a háború vége Magyarországon",
+     "1945. május 9. az európai háború vége",
+     "1945. augusztus 6. atomtámadás Hirosima ellen",
+     "1944–1945 magyarellenes atrocitások",
+     "1920–1944 a Horthy-korszak",
+     "1941. június a Szovjetunió megtámadása"
+    ],
+    "topografia": [
+     "Brit Birodalom",
+     "Szarajevó",
+     "Doberdó",
+     "Románia",
+     "Szerbia",
+     "Olaszország",
+     "Kárpátalja",
+     "Felvidék",
+     "Délvidék",
+     "Burgenland",
+     "Csehszlovákia",
+     "Jugoszlávia",
+     "Ausztria",
+     "trianoni Magyarország",
+     "Szovjetunió",
+     "Kolima-vidék",
+     "Leningrád (Szentpétervár)",
+     "Moszkva",
+     "Berlin",
+     "Sztálingrád",
+     "Normandia",
+     "Pearl Harbor",
+     "Hirosima",
+     "Észak-Erdély",
+     "Don-kanyar",
+     "Kamenyec Podolszk",
+     "Árpád-vonal",
+     "Auschwitz",
+     "Újvidék",
+     "Drezda",
+     "Szolyva",
+     "Erdély",
+     "Szibéria (munkatáborok)"
+    ],
+    "kerettantervi_temakorok": [
+     "9–12. évf.: A nagy háború",
+     "9–12. évf.: Az átalakulás évei",
+     "9–12. évf.: A két világháború között",
+     "9–12. évf.: A Horthy-korszak",
+     "9–12. évf.: A második világháború",
+     "9–12. évf.: A magyarság és a magyarországi nemzetiségek a 20–21. században",
+     "5–8. évf.: Az első világháború és következményei",
+     "5–8. évf.: Totális diktatúrák",
+     "5–8. évf.: A Horthy-korszak",
+     "5–8. évf.: A második világháború",
+     "5–8. évf.: Magyarország szovjetizálása",
+     "5–8. évf.: Együttélés a Kárpát-medencében"
+    ]
+   },
+   "t6": {
+    "fogalmak": [
+     "Egyesült Nemzetek Szervezete (ENSZ)",
+     "kitelepítés",
+     "hidegháború",
+     "vasfüggöny",
+     "szuperhatalom",
+     "Kölcsönös Gazdasági Segítség Tanácsa (KGST)",
+     "Észak-atlanti Szerződés Szervezete (NATO)",
+     "Varsói Szerződés",
+     "kétpólusú világ",
+     "a berlini fal",
+     "népbíróság",
+     "háborús bűnös",
+     "földosztás",
+     "államosítás",
+     "forint",
+     "Magyar Kommunista Párt",
+     "Független Kisgazdapárt",
+     "szalámitaktika",
+     "Magyar Dolgozók Pártja",
+     "népköztársaság",
+     "pártállam",
+     "internálás",
+     "Államvédelmi Hatóság (ÁVH)",
+     "tanácsrendszer",
+     "beszolgáltatás",
+     "aranycsapat",
+     "MEFESZ",
+     "pesti srácok",
+     "Molotov-koktél",
+     "munkástanács",
+     "sortüzek",
+     "Magyar Szocialista Munkáspárt (MSZMP)",
+     "munkásőrség",
+     "Kommunista Ifjúsági Szövetség (KISZ)",
+     "úttörő",
+     "termelőszövetkezet",
+     "háztáji",
+     "III/III. ügyosztály",
+     "tervgazdaság",
+     "új gazdasági mechanizmus",
+     "hiánygazdaság",
+     "maszek",
+     "gulyáskommunizmus",
+     "„három T”",
+     "jóléti állam",
+     "prágai tavasz",
+     "Szolidaritás",
+     "adósságspirál",
+     "Magyar Demokrata Fórum (MDF)",
+     "Szabad Demokraták Szövetsége (SZDSZ)",
+     "Magyar Szocialista Párt (MSZP)",
+     "Fiatal Demokraták Szövetsége (Fidesz)",
+     "Kereszténydemokrata Néppárt (KDNP)",
+     "Nemzeti Kerekasztal",
+     "rendszerváltoztatás",
+     "visegrádi együttműködés",
+     "privatizáció",
+     "kárpótlás",
+     "jogállam",
+     "Alkotmánybíróság",
+     "sarkalatos törvények",
+     "népszavazás",
+     "Beneš-dekrétum",
+     "lakosságcsere",
+     "berlini fal",
+     "piacgazdaság",
+     "többpártrendszer"
+    ],
+    "szemelyek": [
+     "Kliment J. Vorosilov",
+     "Harry S. Truman",
+     "Nyikita Sz. Hruscsov",
+     "John F. Kennedy",
+     "Mahátma Gandhi",
+     "Mao Ce-tung",
+     "Tildy Zoltán",
+     "Kovács Béla",
+     "Mindszenty József",
+     "Rákosi Mátyás",
+     "Rajk László",
+     "Sulyok Dezső",
+     "Slachta Margit",
+     "Gerő Ernő",
+     "Maléter Pál",
+     "Nagy Imre",
+     "Iván Kovács László",
+     "Pongrátz Gergely",
+     "Kádár János",
+     "Nicolae Ceaușescu",
+     "Mihail Sz. Gorbacsov",
+     "Lech Wałęsa",
+     "VI. Pál",
+     "II. János Pál",
+     "Ronald Reagan",
+     "Helmut Kohl",
+     "Pozsgay Imre",
+     "Németh Miklós",
+     "Horn Gyula",
+     "Antall József",
+     "Göncz Árpád",
+     "Orbán Viktor",
+     "Hruscsov",
+     "Kennedy",
+     "Gorbacsov",
+     "Reagan",
+     "Gandhi"
+    ],
+    "evszamok": [
+     "1945 az ENSZ létrejötte",
+     "1947 a párizsi béke",
+     "1947 a hidegháború kezdete",
+     "1947 India függetlenné válása",
+     "1948 Izrael Állam megalapítása",
+     "1949 az NSZK és az NDK megalakulása",
+     "1949 kommunista fordulat Kínában",
+     "1955 a Varsói Szerződés létrehozása",
+     "1945 szovjet megszállás",
+     "1945 választás Magyarországon",
+     "1945 földosztás",
+     "1947 kékcédulás választások",
+     "1948 az MDP megalakulása",
+     "1948–1956 a Rákosi-diktatúra",
+     "1949 kommunista alkotmány",
+     "1956. október 23. a forradalom kitörése",
+     "1956. október 25. a Kossuth téri sortűz",
+     "1956. november 4. a szovjet támadás",
+     "1956–1989 a Kádár-rendszer",
+     "1958 Nagy Imre és társainak kivégzése",
+     "1968 az új gazdasági mechanizmus bevezetése",
+     "1975 a helsinki értekezlet",
+     "1989 a berlini fal lebontása",
+     "1989 rendszerváltoztatás Közép-Európában",
+     "1991 a Szovjetunió felbomlása",
+     "1991–1995 a délszláv háború",
+     "1987 a lakiteleki találkozó",
+     "1989–1990 a rendszerváltoztatás",
+     "1990 az első szabad választások",
+     "1991 a szovjet csapatok kivonulása Magyarországról"
+    ],
+    "topografia": [
+     "Berlin",
+     "Németországi Szövetségi Köztársaság (NSZK)",
+     "Német Demokratikus Köztársaság (NDK)",
+     "Közel-Kelet",
+     "Izrael",
+     "Észak- és Dél-Korea",
+     "Vietnam",
+     "Kuba",
+     "Afganisztán",
+     "Sztálinváros (Dunaújváros)",
+     "Recsk",
+     "Hortobágy",
+     "Kossuth tér és Corvin köz (Budapest)",
+     "Mosonmagyaróvár",
+     "Salgótarján",
+     "Szlovákia",
+     "Ukrajna",
+     "Duna-delta",
+     "Corvin köz"
+    ],
+    "kerettantervi_temakorok": [
+     "9–12. évf.: A két világrendszer szembenállása",
+     "9–12. évf.: Háborútól forradalomig",
+     "9–12. évf.: Az 1956-os forradalom és szabadságharc",
+     "9–12. évf.: A kádári diktatúra",
+     "9–12. évf.: A kétpólusú világ és felbomlása",
+     "9–12. évf.: A rendszerváltoztatás folyamata",
+     "9–12. évf.: A magyarság és a magyarországi nemzetiségek a 20–21. században",
+     "5–8. évf.: A megosztott világ",
+     "5–8. évf.: Magyarország szovjetizálása",
+     "5–8. évf.: A forradalomtól az ezredfordulóig",
+     "5–8. évf.: Együttélés a Kárpát-medencében",
+     "5–8. évf.: Régiók története"
+    ]
+   },
+   "t7": {
+    "fogalmak": [
+     "modern kori migráció",
+     "multikulturalizmus",
+     "párhuzamos társadalom",
+     "népességrobbanás",
+     "iszlamizmus",
+     "terrorizmus",
+     "globalizáció",
+     "közvetett és közvetlen demokrácia",
+     "integráció",
+     "euró",
+     "Európai Unió",
+     "Európai Tanács",
+     "Európai Unió Tanácsa",
+     "Európai Parlament",
+     "Európai Bizottság",
+     "schengeni egyezmény",
+     "falurombolás",
+     "kettős állampolgárság",
+     "diszkrimináció",
+     "asszimiláció",
+     "migráció",
+     "visegrádi együttműködés"
+    ],
+    "szemelyek": [
+     "Magyarország miniszterelnökei a rendszerváltoztatás óta (a legalább négy évig hivatalban lévő kormányfők)",
+     "Esterházy János",
+     "Márton Áron",
+     "Tőkés László"
+    ],
+    "evszamok": [
+     "1957 a római szerződés",
+     "1992 a maastrichti szerződés",
+     "1999 Magyarország belép a NATO-ba",
+     "2004 Magyarország belép az Európai Unióba",
+     "2012 az Alaptörvény bevezetése",
+     "1990 fekete március",
+     "2012 Magyarország Alaptörvénye"
+    ],
+    "topografia": [
+     "Brüsszel",
+     "Csúrog",
+     "Jarek",
+     "Duna-delta",
+     "Marosvásárhely",
+     "Székelyföld",
+     "Szlovákia",
+     "Ukrajna",
+     "Lengyelország",
+     "Csehország"
+    ],
+    "kerettantervi_temakorok": [
+     "9–12. évf.: A világ a 21. században",
+     "9–12. évf.: Magyarország a 21. században",
+     "9–12. évf.: A magyarság és a magyarországi nemzetiségek a 20–21. században",
+     "5–8. évf.: A forradalomtól az ezredfordulóig",
+     "5–8. évf.: Együttélés a Kárpát-medencében",
+     "5–8. évf.: Népesedés és társadalom",
+     "5–8. évf.: A demokratikus állam",
+     "5–8. évf.: Régiók története"
+    ]
+   }
+  },
+  "kerettanterv": [
+   {
+    "evfolyam": "9–12",
+    "cim": "Civilizáció és államszervezet az ókorban",
+    "temakor_alap": "t1",
+    "fogalmak": [
+     "öntözéses földművelés",
+     "fáraó",
+     "piramis",
+     "hieroglifa",
+     "ékírás",
+     "múmia",
+     "Akropolisz",
+     "filozófia",
+     "jósda",
+     "olümpiai játékok",
+     "városállam/polisz",
+     "arisztokrácia",
+     "démosz",
+     "demokrácia",
+     "népgyűlés",
+     "sztratégosz",
+     "cserépszavazás",
+     "rabszolga",
+     "patrícius",
+     "plebejus",
+     "consul",
+     "senatus",
+     "dictator",
+     "néptribunus",
+     "császár",
+     "amfiteátrum",
+     "gladiátor",
+     "provincia",
+     "légió",
+     "limes",
+     "polgárjog"
+    ],
+    "szemelyek": [
+     "Hammurapi",
+     "Kleiszthenész",
+     "Periklész",
+     "Platón",
+     "Arisztotelész",
+     "Hérodotosz",
+     "Nagy Sándor",
+     "Julius Caesar",
+     "Augustus"
+    ],
+    "kronologia": [
+     "Kr. e. 3000 körül – Kr. u. 476 az ókor",
+     "Kr. e. 776 az első feljegyzett olümpiai játékok",
+     "Kr. e. 753 Róma alapítása a hagyomány szerint",
+     "Kr. e. 510 a köztársaság kezdete Rómában",
+     "Kr. e. 508 Kleiszthenész reformjai",
+     "Kr. e. 5. sz. közepe az athéni demokrácia fénykora",
+     "Kr. e. 44 Caesar halála",
+     "Kr. u. 395 a Római Birodalom kettéosztása"
+    ],
+    "topografia": [
+     "Mezopotámia",
+     "Babilon",
+     "Egyiptom",
+     "Nílus",
+     "Olümpia",
+     "Athén",
+     "Alexandria",
+     "Itália",
+     "Róma",
+     "Római Birodalom",
+     "Pannónia",
+     "Aquincum",
+     "Savaria",
+     "Jeruzsálem"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "Vallások az ókorban",
+    "temakor_alap": "t1",
+    "fogalmak": [
+     "politeizmus",
+     "monoteizmus",
+     "zsidó vallás",
+     "Ószövetség/Héber Biblia",
+     "Tízparancsolat",
+     "próféta",
+     "jeruzsálemi templom",
+     "diaszpóra",
+     "Messiás",
+     "keresztény vallás",
+     "keresztség és úrvacsora",
+     "apostol",
+     "misszió",
+     "Biblia",
+     "Újszövetség",
+     "evangélium",
+     "püspök",
+     "zsinat"
+    ],
+    "szemelyek": [
+     "Kheopsz",
+     "Zeusz",
+     "Pallasz Athéné",
+     "Ábrahám",
+     "Mózes",
+     "Jézus",
+     "Szent Péter és Szent Pál apostolok",
+     "Constantinus"
+    ],
+    "kronologia": [
+     "a keresztény időszámítás kezdete (Kr. e. és Kr. u.)",
+     "313 a milánói rendelet",
+     "325 a niceai zsinat"
+    ],
+    "topografia": [
+     "Jeruzsálem",
+     "Kánaán",
+     "Júdea",
+     "Izrael",
+     "Palesztina",
+     "Betlehem"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "Hódító birodalmak",
+    "temakor_alap": "t2",
+    "fogalmak": [
+     "népvándorlás",
+     "hunok",
+     "ortodox",
+     "iszlám",
+     "Korán",
+     "kalifa"
+    ],
+    "szemelyek": [
+     "Attila",
+     "Justinianus",
+     "Mohamed",
+     "Nagy Károly",
+     "I. Ottó"
+    ],
+    "kronologia": [
+     "476 a Nyugatrómai Birodalom bukása",
+     "622 Mohamed Medinába költözése",
+     "732 a poitiers-i csata"
+    ],
+    "topografia": [
+     "Hun Birodalom",
+     "Konstantinápoly",
+     "Bizánci Birodalom",
+     "Mekka",
+     "Poitiers",
+     "Frank Birodalom",
+     "Német-római Császárság"
+    ],
+    "temakor_felulirasok": {
+     "népvándorlás": "t1",
+     "hunok": "t1",
+     "Attila": "t1",
+     "476 a Nyugatrómai Birodalom bukása": "t1",
+     "Hun Birodalom": "t1"
+    }
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A középkori Európa",
+    "temakor_alap": "t2",
+    "fogalmak": [
+     "uradalom",
+     "földesúr",
+     "majorság",
+     "jobbágy",
+     "robot",
+     "kiváltság",
+     "rend",
+     "pápa",
+     "érsek",
+     "cölibátus",
+     "szerzetes",
+     "bencés rend",
+     "ferences rend",
+     "eretnek",
+     "inkvizíció",
+     "kolostor",
+     "katolikus",
+     "szent",
+     "kódex",
+     "román stílus",
+     "gótikus stílus",
+     "reneszánsz",
+     "lovag",
+     "nemes",
+     "feudalizmus",
+     "hűbériség",
+     "király",
+     "rendi monarchia",
+     "keresztes hadjáratok",
+     "polgár",
+     "céh"
+    ],
+    "szemelyek": [
+     "Szent Benedek",
+     "VII. Gergely",
+     "Assisi Szent Ferenc",
+     "Aquinói Szent Tamás",
+     "Leonardo da Vinci",
+     "Gutenberg",
+     "Dózsa György"
+    ],
+    "kronologia": [
+     "476–1492 a középkor",
+     "1054 az egyházszakadás",
+     "1347 a nagy pestisjárvány"
+    ],
+    "topografia": [
+     "Egyházi Állam",
+     "Anglia",
+     "Franciaország",
+     "levantei kereskedelmi hálózat",
+     "Velence",
+     "Firenze",
+     "Hanza kereskedelmi hálózat",
+     "Szentföld"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A magyar nép eredete és az Árpád-kor",
+    "temakor_alap": "t2",
+    "fogalmak": [
+     "finnugor",
+     "törzs",
+     "fejedelem",
+     "kabarok",
+     "vérszerződés",
+     "honfoglalás",
+     "kettős honfoglalás elmélete",
+     "avarok",
+     "rovásírás",
+     "kalandozások",
+     "székelyek",
+     "vármegye",
+     "egyházmegye",
+     "érsekség",
+     "tized",
+     "nádor",
+     "ispán",
+     "kancellária",
+     "kettős kereszt",
+     "szászok",
+     "kunok",
+     "tatárok/mongolok"
+    ],
+    "szemelyek": [
+     "Álmos",
+     "Árpád",
+     "az Árpád-ház",
+     "Géza",
+     "I. (Szent) István",
+     "Koppány",
+     "Szent Gellért",
+     "Szent Imre",
+     "I. (Szent) László",
+     "Könyves Kálmán",
+     "III. Béla",
+     "II. András",
+     "IV. Béla",
+     "Szent Margit"
+    ],
+    "kronologia": [
+     "895 a honfoglalás",
+     "907 a pozsonyi csata",
+     "997/1000–1038 I. (Szent) István uralkodása",
+     "1222 az Aranybulla",
+     "1241–1242 a tatárjárás"
+    ],
+    "topografia": [
+     "Etelköz",
+     "Vereckei-hágó",
+     "Kárpát-medence",
+     "Pannonhalma",
+     "Esztergom",
+     "Székesfehérvár",
+     "Buda",
+     "Muhi",
+     "Erdély",
+     "Horvátország"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A középkori Magyar Királyság fénykora",
+    "temakor_alap": "t2",
+    "fogalmak": [
+     "aranyforint",
+     "regálé",
+     "kapuadó",
+     "kilenced",
+     "bandérium",
+     "perszonálunió",
+     "sarkalatos nemesi jogok",
+     "fő- és köznemes",
+     "szabad királyi város",
+     "bányaváros",
+     "mezőváros",
+     "kormányzó",
+     "szekérvár",
+     "végvár",
+     "szultán",
+     "szpáhi",
+     "janicsár",
+     "rendkívüli hadiadó",
+     "füstpénz",
+     "fekete sereg",
+     "zsoldos",
+     "Corvina",
+     "Szent Korona",
+     "Szent Korona-tan",
+     "Képes krónika"
+    ],
+    "szemelyek": [
+     "I. (Anjou) Károly",
+     "I. (Nagy) Lajos",
+     "Luxemburgi Zsigmond",
+     "Hunyadi János",
+     "I. (Hunyadi) Mátyás"
+    ],
+    "kronologia": [
+     "1301 az Árpád-ház kihalása",
+     "1308 I. Károly uralkodásának kezdete",
+     "1335 a visegrádi királytalálkozó",
+     "1351 I. (Nagy) Lajos törvényei",
+     "1396 a nikápolyi csata",
+     "1443–1444 a hosszú hadjárat",
+     "1444 a várnai csata",
+     "1453 Konstantinápoly eleste",
+     "1456 a nándorfehérvári diadal",
+     "1458–1490 Mátyás uralkodása"
+    ],
+    "topografia": [
+     "Visegrád",
+     "Lengyelország",
+     "Csehország",
+     "osztrák tartományok",
+     "Nikápoly",
+     "Várna",
+     "Nándorfehérvár",
+     "Kolozsvár",
+     "Kenyérmező",
+     "Oszmán Birodalom"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A kora újkor",
+    "temakor_alap": "t3",
+    "fogalmak": [
+     "gyarmat",
+     "világkereskedelem",
+     "abszolutizmus",
+     "infláció",
+     "manufaktúra",
+     "tőke",
+     "tőkés",
+     "bérmunkás",
+     "kapitalizmus",
+     "bank",
+     "tőzsde",
+     "részvény",
+     "örökös jobbágyság",
+     "reformáció",
+     "protestáns",
+     "evangélikus",
+     "református",
+     "anglikán",
+     "unitárius",
+     "vallási türelem",
+     "ellenreformáció",
+     "katolikus megújulás",
+     "jezsuiták",
+     "barokk"
+    ],
+    "szemelyek": [
+     "Kolumbusz Kristóf",
+     "Vasco da Gama",
+     "Ferdinánd Magellán",
+     "Luther Márton",
+     "Kálvin János",
+     "Károli Gáspár",
+     "Pázmány Péter",
+     "Apáczai Csere János",
+     "Habsburg-dinasztia",
+     "V. Károly",
+     "Loyolai (Szent) Ignác",
+     "XIV. Lajos"
+    ],
+    "kronologia": [
+     "1492-től az újkor",
+     "1492 Amerika felfedezése",
+     "1517 a reformáció kezdete",
+     "1545 a tridenti zsinat megnyitása",
+     "1568 a tordai határozat",
+     "1648 a vesztfáliai békék"
+    ],
+    "topografia": [
+     "Spanyolország",
+     "India",
+     "London",
+     "Párizs/Versailles",
+     "Sárospatak"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A török hódoltság kora Magyarországon",
+    "temakor_alap": "t3",
+    "fogalmak": [
+     "rendi országgyűlés",
+     "hajdúszabadság"
+    ],
+    "szemelyek": [
+     "I. Szulejmán",
+     "II. Lajos",
+     "(Szapolyai) János",
+     "I. Ferdinánd",
+     "Dobó István",
+     "Zrínyi Miklós (a szigetvári hős)",
+     "Báthory István",
+     "Bocskai István",
+     "Bethlen Gábor",
+     "Zrínyi Miklós (a költő és hadvezér)",
+     "I. Lipót",
+     "Savoyai Jenő"
+    ],
+    "kronologia": [
+     "1526 a mohácsi csata",
+     "1541 Buda eleste",
+     "1552 Eger védelme",
+     "1566 Szigetvár eleste",
+     "1664 a vasvári béke",
+     "1686 Buda visszafoglalása",
+     "1699 a karlócai béke"
+    ],
+    "topografia": [
+     "Mohács",
+     "Kőszeg",
+     "Eger",
+     "Szigetvár",
+     "Habsburg Birodalom",
+     "Erdélyi Fejedelemség",
+     "Hódoltság",
+     "Magyar Királyság (királyi Magyarország)",
+     "Pozsony",
+     "Gyulafehérvár",
+     "Bécs"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A felvilágosodás kora",
+    "temakor_alap": "t3",
+    "fogalmak": [
+     "felvilágosodás",
+     "jogegyenlőség",
+     "hatalmi ágak megosztása",
+     "népfelség",
+     "társadalmi szerződés",
+     "szabad verseny",
+     "alkotmány",
+     "alkotmányos monarchia",
+     "elnök",
+     "miniszterelnök",
+     "felelős kormány",
+     "cenzus",
+     "általános választójog",
+     "forradalom",
+     "diktatúra",
+     "jakobinus",
+     "Szent Szövetség"
+    ],
+    "szemelyek": [
+     "Nikolausz Kopernikusz",
+     "Isaac Newton",
+     "Charles Louis Montesquieu",
+     "Jean-Jacques Rousseau",
+     "Adam Smith",
+     "George Washington",
+     "Maximilien Robespierre",
+     "Bonaparte Napóleon"
+    ],
+    "kronologia": [
+     "1689 a Jognyilatkozat",
+     "1776 a Függetlenségi nyilatkozat",
+     "1789 a francia forradalom",
+     "1804–1814/1815 Napóleon császársága",
+     "1815 a waterlooi csata"
+    ],
+    "topografia": [
+     "Nagy-Britannia",
+     "Amerikai Egyesült Államok",
+     "Párizs",
+     "Oroszország",
+     "Waterloo"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "Magyarország a 18. században",
+    "temakor_alap": "t3",
+    "fogalmak": [
+     "kuruc",
+     "labanc",
+     "szabadságharc",
+     "trónfosztás",
+     "amnesztia",
+     "felvilágosult abszolutizmus",
+     "kettős vámhatár",
+     "úrbéri rendelet",
+     "Ratio Educationis",
+     "türelmi rendelet",
+     "nyelvrendelet"
+    ],
+    "szemelyek": [
+     "II. Rákóczi Ferenc",
+     "Mária Terézia",
+     "II. József"
+    ],
+    "kronologia": [
+     "1703–1711 a Rákóczi-szabadságharc",
+     "1711 a szatmári béke",
+     "1740–1780 Mária Terézia uralkodása",
+     "1780–1790 II. József uralkodása"
+    ],
+    "topografia": [
+     "Temesvár",
+     "Határőrvidék",
+     "Poroszország"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "Az új eszmék és az iparosodás kora",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "liberalizmus",
+     "nacionalizmus",
+     "nemzetállam",
+     "konzervativizmus",
+     "reform",
+     "ipari forradalom",
+     "munkanélküliség",
+     "tömegtermelés",
+     "szegregáció"
+    ],
+    "szemelyek": [
+     "James Watt",
+     "Thomas Edison",
+     "Henry Ford"
+    ],
+    "kronologia": [],
+    "topografia": [
+     "Manchester",
+     "New York"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A reformkor",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "alsó- és felsőtábla",
+     "érdekegyesítés",
+     "közteherviselés",
+     "jobbágyfelszabadítás",
+     "örökváltság"
+    ],
+    "szemelyek": [
+     "József nádor",
+     "Klemens Metternich",
+     "Wesselényi Miklós",
+     "Széchenyi István",
+     "Kölcsey Ferenc",
+     "Deák Ferenc",
+     "Kossuth Lajos",
+     "Ganz Ábrahám"
+    ],
+    "kronologia": [
+     "1830–1848 a reformkor",
+     "1830 a Hitel megjelenése",
+     "1844 törvény a magyar államnyelvről"
+    ],
+    "topografia": [
+     "Pest-Buda"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A forradalom és a szabadságharc",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "márciusi ifjak",
+     "sajtószabadság",
+     "cenzúra",
+     "áprilisi törvények",
+     "népképviseleti országgyűlés",
+     "politikai nemzet",
+     "nemzetiség",
+     "honvédség",
+     "Függetlenségi nyilatkozat"
+    ],
+    "szemelyek": [
+     "Petőfi Sándor",
+     "Batthyány Lajos",
+     "Görgei Artúr",
+     "Bem József",
+     "Klapka György",
+     "Ferenc József",
+     "Julius Haynau"
+    ],
+    "kronologia": [
+     "1848. március 15. a pesti forradalom",
+     "1848. április 11. az áprilisi törvények",
+     "1848. szeptember 29. a pákozdi csata",
+     "1849. április–május a tavaszi hadjárat",
+     "1849. április 14. a Függetlenségi nyilatkozat",
+     "1849. május 21. Buda visszavétele",
+     "1849. augusztus 13. a világosi fegyverletétel",
+     "1849. október 6. az aradi vértanúk és Batthyány kivégzése"
+    ],
+    "topografia": [
+     "Pákozd",
+     "Debrecen",
+     "Isaszeg",
+     "Világos",
+     "Komárom",
+     "Arad"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A nemzetállamok születése és a szocialista eszmék megjelenése",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "polgárháború",
+     "polgári állam",
+     "szakszervezet",
+     "társadalombiztosítás",
+     "monopólium",
+     "szocializmus",
+     "szociáldemokrácia",
+     "kommunizmus",
+     "keresztényszocializmus",
+     "proletárdiktatúra",
+     "osztályharc",
+     "cionizmus",
+     "emancipáció"
+    ],
+    "szemelyek": [
+     "Abraham Lincoln",
+     "Otto von Bismarck",
+     "Karl Marx"
+    ],
+    "kronologia": [
+     "1861–1865 az amerikai polgárháború",
+     "1868 a Meidzsi-restauráció",
+     "1871 Németország egyesítése"
+    ],
+    "topografia": [
+     "Németország",
+     "Japán"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A dualizmus kora",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "emigráció",
+     "passzív ellenállás",
+     "kiegyezés",
+     "közös ügyek",
+     "közjogi kérdés",
+     "húsvéti cikk",
+     "dualizmus",
+     "nyílt és titkos szavazás",
+     "Szabadelvű Párt",
+     "Függetlenségi Párt",
+     "Magyarországi Szociáldemokrata Párt",
+     "népességrobbanás",
+     "urbanizáció",
+     "kivándorlás",
+     "dzsentri",
+     "népoktatás",
+     "Millennium",
+     "asszimiláció",
+     "autonómia"
+    ],
+    "szemelyek": [
+     "Andrássy Gyula",
+     "Eötvös József",
+     "Baross Gábor",
+     "Tisza Kálmán",
+     "Wekerle Sándor",
+     "Tisza István",
+     "Semmelweis Ignác",
+     "Weiss Manfréd"
+    ],
+    "kronologia": [
+     "1848/1867–1916 Ferenc József uralkodása",
+     "1867 a kiegyezés",
+     "1868 a horvát–magyar kiegyezés",
+     "1868 a nemzetiségi törvény",
+     "1868 a népiskolai törvény",
+     "1873 Budapest egyesítése",
+     "1896 a Millennium"
+    ],
+    "topografia": [
+     "Budapest",
+     "Osztrák–Magyar Monarchia",
+     "Fiume"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A nagy háború",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "villámháború",
+     "front",
+     "állóháború",
+     "hátország",
+     "antant",
+     "központi hatalmak",
+     "hadigazdaság",
+     "hadifogság"
+    ],
+    "szemelyek": [
+     "II. Vilmos",
+     "II. Miklós",
+     "IV. Károly"
+    ],
+    "kronologia": [
+     "1914. június 28. a szarajevói merénylet",
+     "1914–1918 az első világháború"
+    ],
+    "topografia": [
+     "Brit Birodalom",
+     "Szarajevó",
+     "Doberdó",
+     "Románia",
+     "Szerbia",
+     "Olaszország"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "Az átalakulás évei",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "bolsevik",
+     "szovjet",
+     "örmény népirtás",
+     "egypártrendszer",
+     "Kommunisták Magyarországi Pártja (KMP)",
+     "tanácsköztársaság",
+     "vörösterror",
+     "Lenin-fiúk",
+     "ellenforradalom",
+     "fehér különítményes megtorlások",
+     "vörös térkép",
+     "kisantant",
+     "jóvátétel",
+     "Népszövetség",
+     "kisebbségvédelem",
+     "revízió",
+     "Rongyos Gárda"
+    ],
+    "szemelyek": [
+     "Kemal Atatürk",
+     "Vlagyimir I. Lenin",
+     "Woodrow Wilson",
+     "Georges Clemenceau",
+     "Benito Mussolini",
+     "Károlyi Mihály",
+     "Kun Béla",
+     "Horthy Miklós",
+     "Apponyi Albert"
+    ],
+    "kronologia": [
+     "1917 a bolsevik hatalomátvétel",
+     "1918. október 31. forradalom Magyarországon",
+     "1919. március – augusztus a tanácsköztársaság",
+     "1920. június 4. a trianoni békediktátum"
+    ],
+    "topografia": [
+     "Kárpátalja",
+     "Felvidék",
+     "Délvidék",
+     "Burgenland",
+     "Csehszlovákia",
+     "Jugoszlávia",
+     "Ausztria",
+     "trianoni Magyarország"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A két világháború között",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "totális állam",
+     "többpártrendszer",
+     "egypártrendszer",
+     "személyi kultusz",
+     "koncepciós per",
+     "GULAG",
+     "holodomor",
+     "államosítás",
+     "kollektivizálás",
+     "kulák",
+     "tervgazdaság",
+     "piacgazdaság",
+     "New Deal",
+     "fasizmus",
+     "nemzetiszocializmus",
+     "fajelmélet",
+     "antiszemitizmus",
+     "Führer",
+     "SS",
+     "Anschluss"
+    ],
+    "szemelyek": [
+     "Joszif V. Sztálin",
+     "Adolf Hitler"
+    ],
+    "kronologia": [
+     "1922 a Szovjetunió létrejötte",
+     "1929 a gazdasági világválság kezdete",
+     "1933 a náci hatalomátvétel",
+     "1938 az Anschluss",
+     "1938 a müncheni konferencia"
+    ],
+    "topografia": [
+     "Szovjetunió",
+     "Kolima-vidék",
+     "Leningrád (Szentpétervár)",
+     "Moszkva",
+     "Berlin"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A Horthy-korszak",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "kormányzó",
+     "Egységes Párt",
+     "numerus clausus",
+     "pengő",
+     "Magyar Nemzeti Bank",
+     "Szent István-i állameszme",
+     "magyar népi mozgalom",
+     "nyilasok"
+    ],
+    "szemelyek": [
+     "Bethlen István",
+     "Teleki Pál",
+     "Klebelsberg Kuno",
+     "Gömbös Gyula",
+     "Weiss Manfréd",
+     "Szent-Györgyi Albert"
+    ],
+    "kronologia": [
+     "1920–1944 a Horthy-rendszer",
+     "1921–1931 Bethlen miniszterelnöksége",
+     "1938 az első bécsi döntés",
+     "1939 Kárpátalja visszacsatolása"
+    ],
+    "topografia": []
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A második világháború",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "Molotov–Ribbentrop-paktum",
+     "tengelyhatalmak",
+     "szövetségesek",
+     "totális háború",
+     "kiugrási kísérlet",
+     "zsidótörvények",
+     "munkaszolgálat",
+     "gettó",
+     "deportálás",
+     "koncentrációs tábor",
+     "haláltábor",
+     "népirtás",
+     "holokauszt",
+     "partizán",
+     "Vörös Hadsereg",
+     "jaltai konferencia",
+     "háborús bűn",
+     "malenkij robot"
+    ],
+    "szemelyek": [
+     "Franklin D. Roosevelt",
+     "Winston Churchill",
+     "Charles de Gaulle",
+     "Bárdossy László",
+     "Kállay Miklós",
+     "Bajcsy-Zsilinszky Endre",
+     "Edmund Veesenmayer",
+     "Szálasi Ferenc",
+     "Raoul Wallenberg",
+     "Salkaházi Sára",
+     "Apor Vilmos",
+     "Sztehlo Gábor",
+     "Richter Gedeon"
+    ],
+    "kronologia": [
+     "1938 az első zsidótörvény",
+     "1939 a második zsidótörvény",
+     "1939–1945 a második világháború",
+     "1939. szeptember 1. Lengyelország lerohanása",
+     "1940 a második bécsi döntés",
+     "1941. április Jugoszlávia megtámadása",
+     "1941. június 22. a Szovjetunió megtámadása",
+     "1941. június 27. Magyarország deklarálja a hadiállapot beálltát",
+     "1941. december 7. Pearl Harbor bombázása",
+     "1941 a harmadik zsidótörvény",
+     "1943. január vereség a Donnál",
+     "1943. február a sztálingrádi csata vége",
+     "1944. március 19. Magyarország német megszállása",
+     "1944. június 6. partraszállás Normandiában",
+     "1944. október 15. a kiugrási kísérlet",
+     "1945. április a háború vége Magyarországon",
+     "1945. május 9. az európai háború vége",
+     "1945. augusztus 6. atomtámadás Hirosima ellen"
+    ],
+    "topografia": [
+     "Sztálingrád",
+     "Normandia",
+     "Pearl Harbor",
+     "Hirosima",
+     "Észak-Erdély",
+     "Don-kanyar",
+     "Kamenyec Podolszk",
+     "Árpád-vonal",
+     "Auschwitz",
+     "Újvidék",
+     "Drezda",
+     "Szolyva"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A két világrendszer szembenállása",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "Egyesült Nemzetek Szervezete (ENSZ)",
+     "kitelepítés",
+     "hidegháború",
+     "vasfüggöny",
+     "szuperhatalom",
+     "Kölcsönös Gazdasági Segítség Tanácsa (KGST)",
+     "Észak-atlanti Szerződés Szervezete (NATO)",
+     "Varsói Szerződés",
+     "kétpólusú világ",
+     "a berlini fal"
+    ],
+    "szemelyek": [
+     "Kliment J. Vorosilov",
+     "Harry S. Truman",
+     "Nyikita Sz. Hruscsov",
+     "John F. Kennedy",
+     "Mahátma Gandhi",
+     "Mao Ce-tung"
+    ],
+    "kronologia": [
+     "1945 az ENSZ létrejötte",
+     "1947 a párizsi béke",
+     "1947 a hidegháború kezdete",
+     "1947 India függetlenné válása",
+     "1948 Izrael Állam megalapítása",
+     "1949 az NSZK és az NDK megalakulása",
+     "1949 kommunista fordulat Kínában",
+     "1955 a Varsói Szerződés létrehozása"
+    ],
+    "topografia": [
+     "Berlin",
+     "Németországi Szövetségi Köztársaság (NSZK)",
+     "Német Demokratikus Köztársaság (NDK)",
+     "Közel-Kelet",
+     "Izrael",
+     "Észak- és Dél-Korea",
+     "Vietnam",
+     "Kuba",
+     "Afganisztán"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "Háborútól forradalomig",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "népbíróság",
+     "háborús bűnös",
+     "földosztás",
+     "államosítás",
+     "forint",
+     "Magyar Kommunista Párt",
+     "Független Kisgazdapárt",
+     "szalámitaktika",
+     "Magyar Dolgozók Pártja",
+     "népköztársaság",
+     "pártállam",
+     "internálás",
+     "Államvédelmi Hatóság (ÁVH)",
+     "tanácsrendszer",
+     "beszolgáltatás",
+     "aranycsapat"
+    ],
+    "szemelyek": [
+     "Tildy Zoltán",
+     "Kovács Béla",
+     "Mindszenty József",
+     "Rákosi Mátyás",
+     "Rajk László",
+     "Sulyok Dezső",
+     "Slachta Margit"
+    ],
+    "kronologia": [
+     "1945 szovjet megszállás",
+     "1945 választás Magyarországon",
+     "1945 földosztás",
+     "1947 kékcédulás választások",
+     "1948 az MDP megalakulása",
+     "1948–1956 a Rákosi-diktatúra",
+     "1949 kommunista alkotmány"
+    ],
+    "topografia": [
+     "Sztálinváros (Dunaújváros)",
+     "Recsk",
+     "Hortobágy"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "Az 1956-os forradalom és szabadságharc",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "MEFESZ",
+     "pesti srácok",
+     "Molotov-koktél",
+     "munkástanács",
+     "sortüzek"
+    ],
+    "szemelyek": [
+     "Gerő Ernő",
+     "Maléter Pál",
+     "Nagy Imre",
+     "Iván Kovács László",
+     "Pongrátz Gergely",
+     "Kádár János"
+    ],
+    "kronologia": [
+     "1956. október 23. a forradalom kitörése",
+     "1956. október 25. a Kossuth téri sortűz",
+     "1956. november 4. a szovjet támadás"
+    ],
+    "topografia": [
+     "Kossuth tér és Corvin köz (Budapest)",
+     "Mosonmagyaróvár",
+     "Salgótarján"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A kádári diktatúra",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "Magyar Szocialista Munkáspárt (MSZMP)",
+     "munkásőrség",
+     "Kommunista Ifjúsági Szövetség (KISZ)",
+     "úttörő",
+     "termelőszövetkezet",
+     "háztáji",
+     "III/III. ügyosztály",
+     "tervgazdaság",
+     "új gazdasági mechanizmus",
+     "hiánygazdaság",
+     "maszek",
+     "gulyáskommunizmus",
+     "„három T”"
+    ],
+    "szemelyek": [],
+    "kronologia": [
+     "1956–1989 a Kádár-rendszer",
+     "1958 Nagy Imre és társainak kivégzése",
+     "1968 az új gazdasági mechanizmus bevezetése"
+    ],
+    "topografia": []
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A kétpólusú világ és felbomlása",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "jóléti állam",
+     "prágai tavasz",
+     "Szolidaritás"
+    ],
+    "szemelyek": [
+     "Nicolae Ceaușescu",
+     "Mihail Sz. Gorbacsov",
+     "Lech Wałęsa",
+     "VI. Pál",
+     "II. János Pál",
+     "Ronald Reagan",
+     "Helmut Kohl"
+    ],
+    "kronologia": [
+     "1975 a helsinki értekezlet",
+     "1989 a berlini fal lebontása",
+     "1989 rendszerváltoztatás Közép-Európában",
+     "1991 a Szovjetunió felbomlása",
+     "1991–1995 a délszláv háború"
+    ],
+    "topografia": [
+     "Szlovákia",
+     "Ukrajna"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A rendszerváltoztatás folyamata",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "adósságspirál",
+     "Magyar Demokrata Fórum (MDF)",
+     "Szabad Demokraták Szövetsége (SZDSZ)",
+     "Magyar Szocialista Párt (MSZP)",
+     "Fiatal Demokraták Szövetsége (Fidesz)",
+     "Kereszténydemokrata Néppárt (KDNP)",
+     "Nemzeti Kerekasztal",
+     "rendszerváltoztatás",
+     "visegrádi együttműködés",
+     "privatizáció",
+     "kárpótlás",
+     "jogállam",
+     "Alkotmánybíróság",
+     "sarkalatos törvények",
+     "népszavazás"
+    ],
+    "szemelyek": [
+     "Pozsgay Imre",
+     "Németh Miklós",
+     "Horn Gyula",
+     "Antall József",
+     "Göncz Árpád",
+     "Orbán Viktor"
+    ],
+    "kronologia": [
+     "1987 a lakiteleki találkozó",
+     "1989–1990 a rendszerváltoztatás",
+     "1990 az első szabad választások",
+     "1991 a szovjet csapatok kivonulása Magyarországról"
+    ],
+    "topografia": []
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A világ a 21. században",
+    "temakor_alap": "t7",
+    "fogalmak": [
+     "modern kori migráció",
+     "multikulturalizmus",
+     "párhuzamos társadalom",
+     "népességrobbanás",
+     "iszlamizmus",
+     "terrorizmus",
+     "globalizáció"
+    ],
+    "szemelyek": [],
+    "kronologia": [],
+    "topografia": []
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "Magyarország a 21. században",
+    "temakor_alap": "t7",
+    "fogalmak": [
+     "közvetett és közvetlen demokrácia",
+     "integráció",
+     "euró",
+     "Európai Unió",
+     "Európai Tanács",
+     "Európai Unió Tanácsa",
+     "Európai Parlament",
+     "Európai Bizottság",
+     "schengeni egyezmény"
+    ],
+    "szemelyek": [
+     "Magyarország miniszterelnökei a rendszerváltoztatás óta (a legalább négy évig hivatalban lévő kormányfők)"
+    ],
+    "kronologia": [
+     "1957 a római szerződés",
+     "1992 a maastrichti szerződés",
+     "1999 Magyarország belép a NATO-ba",
+     "2004 Magyarország belép az Európai Unióba",
+     "2012 az Alaptörvény bevezetése"
+    ],
+    "topografia": [
+     "Brüsszel"
+    ]
+   },
+   {
+    "evfolyam": "9–12",
+    "cim": "A magyarság és a magyarországi nemzetiségek a 20–21. században",
+    "temakor_alap": "t7",
+    "fogalmak": [
+     "kitelepítés",
+     "Beneš-dekrétum",
+     "lakosságcsere",
+     "falurombolás",
+     "kettős állampolgárság",
+     "diszkrimináció"
+    ],
+    "szemelyek": [
+     "Esterházy János",
+     "Márton Áron",
+     "Tőkés László"
+    ],
+    "kronologia": [
+     "1944–1945 magyarellenes atrocitások",
+     "1990 fekete március"
+    ],
+    "topografia": [
+     "Csúrog",
+     "Jarek",
+     "Duna-delta",
+     "Marosvásárhely",
+     "Székelyföld"
+    ],
+    "temakor_felulirasok": {
+     "1944–1945 magyarellenes atrocitások": "t5",
+     "kitelepítés": "t6",
+     "Beneš-dekrétum": "t6",
+     "lakosságcsere": "t6"
+    }
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Fejezetek az ókor történetéből",
+    "temakor_alap": "t1",
+    "fogalmak": [
+     "öntözéses földművelés",
+     "fáraó",
+     "piramis",
+     "hieroglifa",
+     "városállam",
+     "jósda",
+     "többistenhit",
+     "olümpiai játékok",
+     "monda",
+     "provincia",
+     "rabszolga",
+     "gladiátor",
+     "amfiteátrum",
+     "falanx",
+     "légió",
+     "népvándorlás"
+    ],
+    "szemelyek": [
+     "Kheopsz",
+     "Zeusz",
+     "Pallasz Athéné",
+     "Nagy Sándor",
+     "Romulus",
+     "Hannibál",
+     "Julius Caesar",
+     "Augustus",
+     "Attila"
+    ],
+    "kronologia": [
+     "Kr. e. 776 az első feljegyzett olümpiai játékok",
+     "Kr. e. 753 Róma alapítása a hagyomány szerint",
+     "Kr. e. 490 a marathóni csata",
+     "Kr. u. 476 a Nyugatrómai Birodalom bukása"
+    ],
+    "topografia": [
+     "Egyiptom",
+     "Nílus",
+     "Athén",
+     "Olümpia",
+     "Spárta",
+     "Itália",
+     "Róma",
+     "Pannónia",
+     "Aquincum",
+     "Marathón",
+     "Római Birodalom"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A kereszténység",
+    "temakor_alap": "t1",
+    "fogalmak": [
+     "egyistenhit",
+     "Biblia",
+     "Ószövetség/Héber Biblia",
+     "Újszövetség",
+     "zsidó vallás",
+     "keresztény vallás",
+     "keresztség és úrvacsora"
+    ],
+    "szemelyek": [
+     "Mózes",
+     "Dávid",
+     "Salamon",
+     "Jézus",
+     "Mária",
+     "József",
+     "Szent Péter és Szent Pál apostolok"
+    ],
+    "kronologia": [],
+    "topografia": [
+     "Jeruzsálem",
+     "Betlehem"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A középkor világai",
+    "temakor_alap": "t2",
+    "fogalmak": [
+     "földesúr",
+     "lovag",
+     "nemes",
+     "uradalom",
+     "jobbágy",
+     "robot",
+     "pápa",
+     "szerzetes",
+     "bencés rend",
+     "pálos rend",
+     "kolostor",
+     "katolikus",
+     "román stílus",
+     "gótikus stílus",
+     "polgár",
+     "céh",
+     "iszlám vallás"
+    ],
+    "szemelyek": [
+     "Szent Benedek",
+     "Gutenberg",
+     "Mohamed"
+    ],
+    "kronologia": [],
+    "topografia": [
+     "Visegrád",
+     "Pannonhalma",
+     "Szentföld",
+     "Anglia",
+     "Franciaország"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Képek és portrék az Árpád-kor történetéből",
+    "temakor_alap": "t2",
+    "fogalmak": [
+     "hunok",
+     "finnugor",
+     "törzs",
+     "vérszerződés",
+     "fejedelem",
+     "honfoglalás",
+     "székelyek",
+     "kalandozások",
+     "vármegye",
+     "tized",
+     "ispán",
+     "Szent Korona",
+     "tatárok/mongolok",
+     "kunok"
+    ],
+    "szemelyek": [
+     "Álmos",
+     "Árpád",
+     "Géza",
+     "I. (Szent) István",
+     "I. (Szent) László",
+     "Könyves Kálmán",
+     "III. Béla",
+     "IV. Béla",
+     "Szent Gellért",
+     "Szent Erzsébet",
+     "Szent Margit"
+    ],
+    "kronologia": [
+     "895 a honfoglalás",
+     "907 a pozsonyi csata",
+     "997/1000–1038 István uralkodása",
+     "1222 az Aranybulla kiadása",
+     "1241–1242 a tatárjárás",
+     "1301 az Árpád-ház kihalása"
+    ],
+    "topografia": [
+     "Etelköz",
+     "Vereckei-hágó",
+     "Kárpát-medence",
+     "Esztergom",
+     "Buda",
+     "Székesfehérvár",
+     "Horvátország",
+     "Muhi",
+     "Német-római Császárság"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Képek és portrék a középkori magyar állam virágkorából",
+    "temakor_alap": "t2",
+    "fogalmak": [
+     "aranyforint",
+     "kormányzó",
+     "végvár",
+     "szekérvár",
+     "zsoldos"
+    ],
+    "szemelyek": [
+     "I. (Anjou) Károly",
+     "I. (Nagy) Lajos",
+     "Luxemburgi Zsigmond",
+     "Hunyadi János",
+     "I. (Hunyadi) Mátyás"
+    ],
+    "kronologia": [
+     "1335 a visegrádi királytalálkozó",
+     "1456 a nándorfehérvári diadal",
+     "1458–1490 Mátyás uralkodása"
+    ],
+    "topografia": [
+     "Lengyelország",
+     "Oszmán Birodalom",
+     "Csehország",
+     "Nándorfehérvár"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Új látóhatárok",
+    "temakor_alap": "t3",
+    "fogalmak": [
+     "gyarmat",
+     "manufaktúra",
+     "tőkés",
+     "bérmunkás",
+     "kapitalizmus",
+     "bank",
+     "tőzsde",
+     "részvény",
+     "reformáció",
+     "református",
+     "evangélikus",
+     "ellenreformáció és katolikus megújulás",
+     "jezsuiták",
+     "vallási türelem",
+     "felvilágosodás"
+    ],
+    "szemelyek": [
+     "Kolumbusz Kristóf",
+     "Magellán",
+     "Luther Márton",
+     "Kálvin János",
+     "Károli Gáspár",
+     "Pázmány Péter",
+     "Kopernikusz"
+    ],
+    "kronologia": [
+     "1492 Amerika felfedezése",
+     "1517 a reformáció kezdete"
+    ],
+    "topografia": [
+     "Spanyolország",
+     "India",
+     "Kína",
+     "London",
+     "Sárospatak"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Portrék és történetek Magyarország kora újkori történetéből",
+    "temakor_alap": "t3",
+    "fogalmak": [
+     "szultán",
+     "janicsár",
+     "török hódoltság",
+     "kuruc",
+     "labanc",
+     "szabadságharc",
+     "trónfosztás"
+    ],
+    "szemelyek": [
+     "I. Szulejmán",
+     "II. Lajos",
+     "Dobó István",
+     "Bocskai István",
+     "Bethlen Gábor",
+     "Zrínyi Miklós (a költő és hadvezér)",
+     "II. Rákóczi Ferenc",
+     "Mária Terézia"
+    ],
+    "kronologia": [
+     "1526 a mohácsi csata",
+     "1541 Buda eleste",
+     "1552 Eger védelme",
+     "1686 Buda visszafoglalása",
+     "1703–1711 a Rákóczi-szabadságharc"
+    ],
+    "topografia": [
+     "Mohács",
+     "Eger",
+     "Erdélyi Fejedelemség",
+     "Pozsony",
+     "Bécs"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Élet a kora újkori Magyarországon",
+    "temakor_alap": "t3",
+    "fogalmak": [
+     "nemzetiség",
+     "ortodox",
+     "barokk"
+    ],
+    "szemelyek": [],
+    "kronologia": [],
+    "topografia": [
+     "Debrecen",
+     "Temesvár"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Forradalmak kora",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "ipari forradalom",
+     "gyár",
+     "szabad verseny",
+     "tömegtermelés",
+     "munkanélküliség",
+     "forradalom",
+     "diktatúra"
+    ],
+    "szemelyek": [
+     "James Watt",
+     "Edison",
+     "Bonaparte Napóleon"
+    ],
+    "kronologia": [
+     "1789 a francia forradalom",
+     "1815 a waterlooi csata"
+    ],
+    "topografia": [
+     "Párizs",
+     "Habsburg Birodalom",
+     "Oroszország",
+     "Nagy-Britannia"
+    ],
+    "temakor_felulirasok": {
+     "forradalom": "t3",
+     "diktatúra": "t3",
+     "Bonaparte Napóleon": "t3",
+     "1789 a francia forradalom": "t3",
+     "1815 a waterlooi csata": "t3",
+     "Párizs": "t3",
+     "Habsburg Birodalom": "t3",
+     "Oroszország": "t3",
+     "Nagy-Britannia": "t3",
+     "szabad verseny": "t3"
+    }
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A magyar nemzeti ébredés és polgárosodás kora",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "országgyűlés",
+     "közteherviselés",
+     "jobbágyfelszabadítás",
+     "sajtószabadság",
+     "cenzúra",
+     "miniszterelnök",
+     "honvédség",
+     "kiegyezés"
+    ],
+    "szemelyek": [
+     "Széchenyi István",
+     "Kossuth Lajos",
+     "Batthyány Lajos",
+     "Bem József",
+     "Görgei Artúr",
+     "Klapka György",
+     "Ferenc József",
+     "Deák Ferenc"
+    ],
+    "kronologia": [
+     "1830–1848 a reformkor",
+     "1848. március 15. a pesti forradalom",
+     "1849. október 6. az aradi kivégzések",
+     "1867 a kiegyezés"
+    ],
+    "topografia": [
+     "Pest",
+     "Pákozd",
+     "Isaszeg",
+     "Világos",
+     "Komárom",
+     "Arad",
+     "Osztrák–Magyar Monarchia"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A modern kor születése",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "nacionalizmus",
+     "liberalizmus",
+     "konzervativizmus",
+     "demokrácia",
+     "szocializmus",
+     "kommunizmus",
+     "keresztényszocializmus"
+    ],
+    "szemelyek": [
+     "Bismarck",
+     "Marx"
+    ],
+    "kronologia": [
+     "1871 Németország egyesítése"
+    ],
+    "topografia": [
+     "Németország",
+     "Olaszország",
+     "Brit Birodalom",
+     "Amerikai Egyesült Államok",
+     "Japán"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A dualizmus kora: felzárkózás Európához",
+    "temakor_alap": "t4",
+    "fogalmak": [
+     "közös ügyek",
+     "dualizmus",
+     "MÁV",
+     "Millennium",
+     "emancipáció",
+     "urbanizáció"
+    ],
+    "szemelyek": [
+     "Andrássy Gyula"
+    ],
+    "kronologia": [
+     "1896 a Millennium"
+    ],
+    "topografia": [
+     "Budapest"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Az első világháború és következményei",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "antant",
+     "központi hatalmak",
+     "front",
+     "állóháború",
+     "hátország",
+     "bolsevik",
+     "tanácsköztársaság",
+     "vörösterror",
+     "fehér különítményes megtorlások",
+     "kisantant"
+    ],
+    "szemelyek": [
+     "Tisza István",
+     "Lenin",
+     "Károlyi Mihály",
+     "Horthy Miklós"
+    ],
+    "kronologia": [
+     "1914–1918 az első világháború",
+     "1917 a bolsevik hatalomátvétel",
+     "1920. június 4. a trianoni békediktátum"
+    ],
+    "topografia": [
+     "Szarajevó",
+     "Szerbia",
+     "Doberdó",
+     "Kárpátalja",
+     "Felvidék",
+     "Délvidék",
+     "Burgenland",
+     "Erdély",
+     "Csehszlovákia",
+     "Jugoszlávia",
+     "Románia",
+     "Ausztria"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Totális diktatúrák",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "személyi kultusz",
+     "GULAG",
+     "totális állam",
+     "nemzetiszocializmus",
+     "antiszemitizmus",
+     "fasizmus"
+    ],
+    "szemelyek": [
+     "Sztálin",
+     "Hitler"
+    ],
+    "kronologia": [
+     "1933 a náci hatalomátvétel"
+    ],
+    "topografia": [
+     "Szovjetunió",
+     "Szibéria (munkatáborok)"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A Horthy-korszak",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "revízió",
+     "numerus clausus",
+     "pengő"
+    ],
+    "szemelyek": [
+     "Bethlen István",
+     "Klebelsberg Kuno",
+     "Szent-Györgyi Albert"
+    ],
+    "kronologia": [
+     "1920–1944 a Horthy-korszak"
+    ],
+    "topografia": []
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A második világháború",
+    "temakor_alap": "t5",
+    "fogalmak": [
+     "tengelyhatalmak",
+     "szövetségesek",
+     "bécsi döntések",
+     "nyilasok",
+     "totális háború",
+     "holokauszt",
+     "gettó",
+     "deportálás",
+     "koncentrációs tábor",
+     "zsidótörvények"
+    ],
+    "szemelyek": [
+     "Franklin D. Roosevelt",
+     "Churchill",
+     "Teleki Pál",
+     "Szálasi Ferenc",
+     "Salkaházi Sára"
+    ],
+    "kronologia": [
+     "1939–1945 a második világháború",
+     "1941. június a Szovjetunió megtámadása",
+     "1944. március 19. Magyarország német megszállása",
+     "1945. április a háború vége Magyarországon"
+    ],
+    "topografia": [
+     "Sztálingrád",
+     "Normandia",
+     "Hirosima",
+     "Don-kanyar",
+     "Auschwitz"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A megosztott világ",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "Egyesült Nemzetek Szervezete (ENSZ)",
+     "hidegháború",
+     "vasfüggöny",
+     "berlini fal",
+     "szuperhatalom",
+     "Észak-atlanti Szerződés Szervezete (NATO)",
+     "Varsói Szerződés",
+     "piacgazdaság",
+     "jóléti állam"
+    ],
+    "szemelyek": [
+     "Hruscsov",
+     "Kennedy"
+    ],
+    "kronologia": [
+     "1947 a párizsi béke",
+     "1947 a hidegháború kezdete",
+     "1948 Izrael Állam megalapítása"
+    ],
+    "topografia": [
+     "Berlin",
+     "Németországi Szövetségi Köztársaság (NSZK)",
+     "Német Demokratikus Köztársaság (NDK)",
+     "Észak- és Dél-Korea",
+     "Kuba"
+    ]
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Magyarország szovjetizálása",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "malenkij robot",
+     "államosítás",
+     "tervgazdaság",
+     "Államvédelmi Hatóság (ÁVH)"
+    ],
+    "szemelyek": [
+     "Kovács Béla",
+     "Rákosi Mátyás",
+     "Mindszenty József"
+    ],
+    "kronologia": [
+     "1945 szovjet megszállás",
+     "1945 választás Magyarországon",
+     "1948–1956 a Rákosi-diktatúra"
+    ],
+    "topografia": [
+     "Recsk",
+     "Hortobágy",
+     "Duna-delta"
+    ],
+    "temakor_felulirasok": {
+     "malenkij robot": "t5"
+    }
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A forradalomtól az ezredfordulóig",
+    "temakor_alap": "t6",
+    "fogalmak": [
+     "Molotov-koktél",
+     "sortüzek",
+     "munkásőrség",
+     "Magyar Szocialista Munkáspárt (MSZMP)",
+     "Kommunista Ifjúsági Szövetség (KISZ)",
+     "úttörő",
+     "termelőszövetkezet",
+     "háztáji",
+     "maszek",
+     "gulyáskommunizmus",
+     "rendszerváltoztatás",
+     "privatizáció",
+     "jogállam",
+     "többpártrendszer"
+    ],
+    "szemelyek": [
+     "Nagy Imre",
+     "Kádár János",
+     "Gorbacsov",
+     "Reagan",
+     "II. János Pál",
+     "Antall József",
+     "Göncz Árpád",
+     "Horn Gyula",
+     "Orbán Viktor"
+    ],
+    "kronologia": [
+     "1956. október 23. a forradalom kitörése",
+     "1956. november 4. a szovjet támadás",
+     "1956–1989 a Kádár-rendszer",
+     "1989–1990 a rendszerváltoztatás",
+     "1990 az első szabad választások",
+     "1991 a Szovjetunió felbomlása",
+     "1999 Magyarország belép a NATO-ba"
+    ],
+    "topografia": [
+     "Corvin köz",
+     "Mosonmagyaróvár"
+    ],
+    "temakor_felulirasok": {
+     "1999 Magyarország belép a NATO-ba": "t7"
+    }
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Együttélés a Kárpát-medencében",
+    "temakor_alap": "t7",
+    "fogalmak": [
+     "kitelepítés",
+     "asszimiláció"
+    ],
+    "szemelyek": [
+     "Esterházy János",
+     "Márton Áron"
+    ],
+    "kronologia": [
+     "1944–1945 magyarellenes atrocitások"
+    ],
+    "topografia": [
+     "Szlovákia",
+     "Ukrajna"
+    ],
+    "temakor_felulirasok": {
+     "1944–1945 magyarellenes atrocitások": "t5",
+     "kitelepítés": "t6"
+    }
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Népesedés és társadalom",
+    "temakor_alap": "t7",
+    "fogalmak": [
+     "háziasítás",
+     "nagy pestisjárvány",
+     "népességrobbanás",
+     "migráció",
+     "multikulturalizmus",
+     "terrorizmus",
+     "globalizáció"
+    ],
+    "szemelyek": [
+     "Semmelweis Ignác"
+    ],
+    "kronologia": [],
+    "topografia": [],
+    "temakor_felulirasok": {
+     "háziasítás": "t1",
+     "nagy pestisjárvány": "t2",
+     "Semmelweis Ignác": "t4"
+    }
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "A demokratikus állam",
+    "temakor_alap": "t3",
+    "fogalmak": [
+     "népgyűlés",
+     "hatalmi ágak",
+     "alkotmány",
+     "elnök",
+     "általános választójog"
+    ],
+    "szemelyek": [
+     "Periklész",
+     "George Washington"
+    ],
+    "kronologia": [
+     "Kr. e. 5. sz. az athéni demokrácia fénykora",
+     "1776 az amerikai Függetlenségi nyilatkozat",
+     "2012 Magyarország Alaptörvénye"
+    ],
+    "topografia": [],
+    "temakor_felulirasok": {
+     "népgyűlés": "t1",
+     "Periklész": "t1",
+     "Kr. e. 5. sz. az athéni demokrácia fénykora": "t1",
+     "2012 Magyarország Alaptörvénye": "t7"
+    }
+   },
+   {
+    "evfolyam": "5–8",
+    "cim": "Régiók története",
+    "temakor_alap": "t7",
+    "fogalmak": [
+     "integráció",
+     "euró",
+     "Európai Unió",
+     "visegrádi együttműködés",
+     "polgárháború",
+     "nagy fal",
+     "hinduizmus",
+     "buddhizmus",
+     "kasztrendszer",
+     "Korán"
+    ],
+    "szemelyek": [
+     "Lincoln",
+     "Gandhi",
+     "Mao Ce-tung"
+    ],
+    "kronologia": [
+     "1957 a római szerződés",
+     "1992 a maastrichti szerződés",
+     "2004 Magyarország belép az Európai Unióba"
+    ],
+    "topografia": [
+     "Brüsszel",
+     "Lengyelország",
+     "Csehország",
+     "Közel-Kelet",
+     "Izrael"
+    ],
+    "temakor_felulirasok": {
+     "polgárháború": "t4",
+     "Lincoln": "t4",
+     "nagy fal": "t1",
+     "hinduizmus": "t1",
+     "buddhizmus": "t1",
+     "kasztrendszer": "t1",
+     "Korán": "t2",
+     "Gandhi": "t6",
+     "Mao Ce-tung": "t6",
+     "Közel-Kelet": "t6",
+     "Izrael": "t6"
+    }
+   }
+  ]
+ },
+ "szobeli_temateruletek": [
+  "Gazdaság, gazdaságpolitika, anyagi kultúra",
+  "Népesség, település, életmód",
+  "Egyén, közösség, társadalom",
+  "Politikai berendezkedések a modern korban",
+  "Politikai intézmények, eszmék, ideológiák",
+  "Nemzetközi konfliktusok és együttműködés",
+  "Szabad témakör"
+ ],
+ "vizsgaleiras": {
+  "kozep_irasbeli_perc": 180,
+  "kozep_irasbeli_pont": 100,
+  "kozep_szobeli_perc": 15,
+  "kozep_szobeli_pont": 50,
+  "emelt_osszevetes": {
+   "irasbeli_perc": 240,
+   "irasbeli_pont": 100,
+   "szobeli_perc": 20,
+   "szobeli_pont": 50
+  },
+  "segedeszkozok": {
+   "irasbeli": "Középiskolai történelmi atlasz (a vizsgázó hozza; az állami tankönyvkiadó által kiadott, kronológiai adattáblázatot nem tartalmazó), valamint vizsgacsoportonként legalább három helyesírási szótár (az iskola biztosítja).",
+   "szobeli": "Középiskolai történelmi atlasz (kronológiai adattáblázat nélküli), ezt az iskola biztosítja."
+  },
+  "irasbeli_altalanos": "Egy központi feladatsor; az időt a vizsgázó szabadon oszthatja meg a feladatok között, a sorrendet is ő választja meg.",
+  "irasbeli_reszek": [
+   {
+    "resz": "I.",
+    "cim": "Egyszerű, rövid választ igénylő feladatok",
+    "pont": 50,
+    "feladatszam": 12,
+    "temakor_eloszlas": {
+     "t1": 1,
+     "t2": 2,
+     "t3": 2,
+     "t4": 2,
+     "t5": 2,
+     "t6": 2,
+     "t7": 1
+    },
+    "szabalyok": [
+     "Minden feladat valamilyen forrás (pl. elsődleges forrás, szakirodalmi/tankönyvi szöveg, publicisztika, kép, diagram) feldolgozására épül.",
+     "A feladatok legalább 50%-a magyar történelemre vonatkozik, a komplex forráselemző feladat mindenképpen.",
+     "Egy feladat több részfeladatból is állhat."
+    ],
+    "feladattipus_peldak": [
+     "Információkeresés források (szöveges, képi) segítségével",
+     "Források alapján egyszerű következtetések megfogalmazása",
+     "Különböző típusú (szöveges, képi, diagram) forrásból származó információk összevetése",
+     "Megadott szempontok szerinti fogalmak gyűjtése forrásokból",
+     "Fogalmak azonosítása, hozzárendelése egy korhoz vagy egy államhoz",
+     "Térképekről információk gyűjtése",
+     "Térképek alapján egyszerű következtetések megfogalmazása",
+     "Helyszínek azonosítása térképatlasz segítségével",
+     "Célok és következmények megkülönböztetése",
+     "Ok-okozati összefüggés felismerése, megkülönböztetése",
+     "Következtetések megfogalmazása események, folyamatok, jelenségek, döntések következményeiről",
+     "Komplex forráselemző feladat valamely magyar történelmi témából"
+    ]
+   },
+   {
+    "resz": "II.",
+    "cim": "Szöveges (kifejtendő) feladatok",
+    "pont": 50,
+    "feladatszam": 4,
+    "valasztando": 2,
+    "feladatok": [
+     {
+      "tipus": "rövid",
+      "terulet": "egyetemes",
+      "korszak": "az ókortól 1849-ig",
+      "szo": "100–130"
+     },
+     {
+      "tipus": "rövid",
+      "terulet": "egyetemes",
+      "korszak": "1849 utántól napjainkig",
+      "szo": "100–130"
+     },
+     {
+      "tipus": "hosszú",
+      "terulet": "magyar",
+      "korszak": "az ókortól 1849-ig",
+      "szo": "210–260"
+     },
+     {
+      "tipus": "hosszú",
+      "terulet": "magyar",
+      "korszak": "1849 utántól napjainkig",
+      "szo": "210–260"
+     }
+    ],
+    "szabalyok": [
+     "Mindegyik feladatot forrás (szöveg, kép, adat, térkép stb.) segítségével kell megoldani, néhány összefüggő mondatban vagy hosszabb szerkesztett szövegben.",
+     "Egyet kell választani a két egyetemes (rövid) és egyet a két magyar (hosszú) feladat közül.",
+     "A választást a feladatlapon jelölni kell."
+    ]
+   }
+  ],
+  "valasztasi_szabaly_1849": "Ha a választott rövid (egyetemes) feladat az 1849-ig tartó korszakokra vonatkozik, a hosszú (magyar) feladatnak az 1849 utáni korszakokra kell vonatkoznia, és fordítva. A két választott feladat tehát mindig két különböző korszakból (1849 előtt / után) való.",
+  "hibas_valasztas": [
+   "Ha a választás egyértelmű, de szabálytalan, úgy kell értékelni, hogy a vizsgázót a legkisebb pontveszteség érje.",
+   "Ha kettőnél több feladatba kezd bele és nem jelöli egyértelműen a választását, a legkisebb sorszámú megoldott feladattól indulva, a jó választás szabályai szerint, emelkedő sorrendben értékelik a feladatokat.",
+   "Csak a választott és jelölt két szöveges feladat értékelhető."
+  ],
+  "tartalmi_aranyok": [
+   {
+    "terulet": "Politika-, esemény-, állam-, jog- és intézménytörténet",
+    "arany": "35–45%"
+   },
+   {
+    "terulet": "Társadalom-, életmód-, mentalitás- és művelődéstörténet",
+    "arany": "17–23%"
+   },
+   {
+    "terulet": "Gazdaság-, technikatörténet és a környezeti kultúra története",
+    "arany": "17–23%"
+   },
+   {
+    "terulet": "Eszme- és vallástörténet",
+    "arany": "17–23%"
+   }
+  ],
+  "szoveges_ertekelesi_szempontok": [
+   "Feladatmegértés",
+   "Tájékozódás térben és időben",
+   "Kommunikáció, a szaknyelv alkalmazása",
+   "Ismeretszerzés, források használata",
+   "Történelmi gondolkodás és történelmi ismeretek"
+  ],
+  "szoveges_ertekeles_szabalyok": [
+   "Ha a feladatmegértésre 0 pont jár, a feladat a további szempontok szerint nem értékelhető, összpontszáma 0.",
+   "A szöveg megszerkesztettségét és nyelvhelyességét a »kommunikáció, a szaknyelv alkalmazása« szempontnál értékelik.",
+   "A személynevek eredeti és magyar helyesírással is elfogadhatók (pl. Martin Luther/Luther Márton, Jelačić/Jellasics).",
+   "Az értékelés a központi javítási-értékelési útmutató alapján történik."
+  ],
+  "szobeli": {
+   "perc": 15,
+   "pont": 50,
+   "altalanos": [
+    "A vizsgázó vázlatot készíthet, és ezt a felelet közben használhatja.",
+    "Segédeszköz: középiskolai történelmi atlasz (kronológiai adattáblázat nélkül), az iskola biztosítja."
+   ],
+   "tetelsor": [
+    "A tételsor témakörönként 2–4, összesen 20–22 tételt tartalmaz, a szóbeli tématerületekbe rendezve.",
+    "A tételsort minden évben legalább 20%-ban módosítani kell (pl. címek, feldolgozási szempontok, források).",
+    "Egy tétel lehet egy kisebb korszak problémájának részletes bemutatása, vagy összetettebb, több korszakon átívelő probléma áttekintése.",
+    "A szóbeli tétel 3–6 forrást tartalmaz, és 3–4 feldolgozási, értelmezési szempontot jelöl ki; a különböző típusú források értelmezése is elvárás.",
+    "A tételek 55–65%-a magyar, 35–45%-a egyetemes történelemhez kapcsolódik; az összes tétel 45–55%-a az 1849-től napjainkig terjedő időszakra vonatkozik.",
+    "A hat kötelező tématerületen felül helyi tanterv alapján szabad témakör is kijelölhető (pl. helytörténet; forradalom – reform – kompromisszum; etnikum – nemzet – nemzetiség).",
+    "A tételsort összeállító intézmény a május–júniusi vizsgaidőszak kezdete előtt legalább 60 nappal nyilvánosságra hozza a tematikát (20–22 cím, a témakörhöz kapcsolható korszakok és résztémák).",
+    "Magukat a tételeket előre nem lehet kiadni, a vizsgázó csak a vizsgán ismeri meg őket."
+   ],
+   "pelda": {
+    "temakor": "Nemzetközi konfliktusok és együttműködés",
+    "tematika": "Az első világháború (hadviselők, frontok, a háború jellege)",
+    "tetel": "Mutassa be az első világháború főbb frontjait és az első világháború jellemzőit a megadott források és ismeretei alapján!"
+   },
+   "pontozas": [
+    {
+     "szempont": "A feladat megértése",
+     "pont": 4
+    },
+    {
+     "szempont": "Tájékozódás térben és időben",
+     "pont": 6
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása",
+     "pont": 10
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata",
+     "pont": 12
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek",
+     "pont": 18
+    }
+   ],
+   "pontozas_osszesen": 50,
+   "szabalyok": [
+    "Ha a feladatmegértés 0 pont, a felelet a többi szempont szerint nem értékelhető, összpontszáma 0.",
+    "A felelet felépítettségét, világosságát, nyelvhelyességét a »kommunikáció, a szaknyelv alkalmazása« szempontnál értékelik.",
+    "A részletes értékelési útmutatót a tételsort összeállító intézmény készíti."
+   ]
+  },
+  "lexika_szabaly": [
+   "Középszinten a számon kérhető fogalmak, személyek, évszámok és topográfiai adatok megegyeznek az ált. isk. 5–8. és a gimnázium 9–12. évfolyamos történelem-kerettantervek ide vonatkozó követelményeivel.",
+   "A vizsgakövetelményben témakörönként felsorolt »emelt szintű lexika« középszinten nem kötelező.",
+   "Az esszékben és a szóbelin a kerettantervben nem szereplő lexikai elemek is felhasználhatók; ezeket az útmutató szerint értékelik.",
+   "A témák kifejtéséhez a lexikán túl a témakörök tartalmának és összefüggéseinek ismerete, valamint az A) rész kompetenciáinak alkalmazása is szükséges."
+  ]
+ },
+ "ellenorizetlen": [
+  "Lexika: a kerettantervi listák nem a hivatalos kiadványból (oktatas.hu / kerettanterv.oh.gov.hu), hanem iskolai helyi tantervekbe átvett másolatokból származnak (a hivatalos oldal robots.txt miatt WebFetch-csel, a proxy-tiltás miatt curl-lel sem volt elérhető). A mintavételes keresztellenőrzés egyezett, de nem minden témakört vetettem össze két forrással.",
+  "Lexika: a Baktay-féle 9–12. »Civilizáció és államszervezet az ókorban« évszámlistájában szerepelt még »az ókori Izrael – Kr. u. 70 Jeruzsálem lerombolása« tétel, ami a Kossuth gimnázium példányában ugyanennél a témakörnél NEM szerepel; ezért kihagytam.",
+  "Lexika: a 9–12. »A rendszerváltoztatás folyamata« fogalomlistájánál a szövegkinyerés egy »kikiáltása« szótöredéket mutatott (a kinyerő szerint az Altémák oszlopból); nem vettem fel.",
+  "Lexika: helyesírási igazítások a forráshoz képest: »Helmuth Kohl« → Helmut Kohl, »Lech Wałȩsa« → Lech Wałęsa, »Nicolae Ceauşescu« → Ceaușescu, »Kunó« → Kuno (a Kossuth- és az 5–8-as példány is »Kuno«).",
+  "Lexika: a t1–t7 hozzárendelés saját döntés (legjobb illeszkedés), nem a kerettanterv része.",
+  "Vizsgaleírás: a szöveges (kifejtendő) feladatok szempontonkénti pontszámai a követelményben nem szerepelnek (csak a javítási útmutatókban), ezért itt nem adtam meg őket.",
+  "Követelmény-táblázat: egyetlen B) részbeli téma sem csak emelt szintű (minden 1.1–7.3 témának van középszintű tartalma), ezért nincs »kozepszint: null« téma; az emelt-csak tartalom téma szinten az `emelt`/`emelt_pontok` mezőkben található."
+ ]
+}

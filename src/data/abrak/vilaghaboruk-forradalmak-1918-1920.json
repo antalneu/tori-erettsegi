@@ -1,0 +1,46 @@
+{
+  "lecke": "vilaghaboruk-forradalmak-1918-1920",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Népköztársaság és Tanácsköztársaság",
+      "lepes": 1,
+      "magyarazat": "Két egymást követő rendszer, két nagyon eltérő válasz ugyanarra a helyzetre: vereség, megszállás, ellátási válság. Egyik sem tudta megnyerni tartósan a társadalom többségét.",
+      "kerdes": "Miért fordult el a parasztság mindkét rendszertől?",
+      "forras": "OH-TOR11TB, 116–118. és 122–126. o. (PDF-oldal)",
+      "oszlopok": ["Népköztársaság (1918. nov. 16. – 1919. márc. 21.)", "Tanácsköztársaság (1919. márc. 21. – aug. 1.)"],
+      "sorok": [
+        {"szempont": "Vezető", "ertekek": ["Károlyi Mihály (1919 januárjától ideiglenes köztársasági elnök)", "Kun Béla, a kommunisták tényleges vezetője"]},
+        {"szempont": "Politikai rendszer", "ertekek": ["polgári szabadságjogok – a kommunisták is szabadon szervezkedhettek", "egypártrendszer, proletárdiktatúra, vörösterror (Lenin-fiúk)"]},
+        {"szempont": "Földkérdés", "ertekek": ["földosztási törvény (1919. február), de nem tudtak érvényt szerezni neki", "a földet államosították, szövetkezetek; a parasztok nem kaptak földet"]},
+        {"szempont": "Hadsereg", "ertekek": ["pacifista politika: a 800 ezres hadsereg szétesett", "Vörös Hadsereg; Stromfeld Aurél vezetésével felvidéki hadjárat"]},
+        {"szempont": "Bukás", "ertekek": ["a Vix-jegyzék (1919. márc.) újabb területeket követelt – a kormány lemondott", "a Felvidék kiürítése után a románok átlépték a Tiszát"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "A Tanácsköztársaság államszervezete",
+      "lepes": 2,
+      "magyarazat": "A rendszer a szovjet-orosz mintát követte. Papíron a tanácsok gyűlése ellenőrizte volna a kormányt, a valóságban minden hatalom a kommunista párt és vezetője kezében összpontosult.",
+      "kerdes": "Miért nem érvényesült itt a hatalmi ágak megosztása?",
+      "forras": "OH-TOR11TB, 123–124. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Kommunista párt (Kun Béla)", "leiras": "egypártrendszer: a hatalom kizárólag a párt kezében", "kiemel": true}]},
+        {"elemek": [
+          {"nev": "Forradalmi Kormányzótanács", "leiras": "a népbiztosok testülete, a végrehajtó hatalom"},
+          {"nev": "Tanácsok Országos Gyűlése", "leiras": "elméletileg törvényhozó és ellenőrző szerv, de jogköre ezt nem tette lehetővé"}
+        ]},
+        {"elemek": [
+          {"nev": "Helyi tanácsok, direktóriumok", "leiras": "átveszik az önkormányzatok feladatait"},
+          {"nev": "Vörös Őrség", "leiras": "a feloszlatott csendőrség és rendőrség helyett"}
+        ]}
+      ],
+      "kotok": [
+        {"felirat": "irányítja", "irany": "le"},
+        {"felirat": "a központi hatalomnak alárendelve", "irany": "le"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "lecke": "jelenkor-nepesseg-nepmozgasok",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Népesedés a fejlődő és a fejlett világban",
+      "lepes": 1,
+      "magyarazat": "A két világrész népesedése ellentétes irányba halad: az egyikben a gyors növekedés, a másikban az elöregedés okoz gondot. A különbség a migráció egyik fő oka.",
+      "kerdes": "Hogyan függ össze a két oszlop utolsó sora a többi sorral?",
+      "forras": "OH-TOR12TB, 131–132., 134. o. (PDF-oldal)",
+      "oszlopok": ["Fejlődő világ", "Fejlett világ"],
+      "sorok": [
+        {"szempont": "Népességszám", "ertekek": ["népességrobbanás a 20. század közepétől: Latin-Amerika, Dél-Ázsia, Afrika", "a gyarapodás megállt, népességcsökkenés fenyeget"]},
+        {"szempont": "Korösszetétel", "ertekek": ["sok fiatal", "elöregedő társadalom"]},
+        {"szempont": "Fő gondok", "ertekek": ["a városok gyorsabban nőnek, mint a munkahelyek száma", "a nyugdíj- és szociális rendszer terhei, munkaerőhiány"]},
+        {"szempont": "Migráció", "ertekek": ["kibocsátó terület", "célterület (USA, Nyugat- és Észak-Európa)"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "Kényszerű népmozgások Magyarországon 1945 után",
+      "lepes": 4,
+      "magyarazat": "A háború utáni évtizedben a népmozgások nagy része nem önkéntes volt: politikai döntések és a diktatúra kényszerítette az embereket lakóhelyük elhagyására.",
+      "kerdes": "Melyik esetben hivatkoztak a „kollektív bűnösség” elvére?",
+      "forras": "OH-TOR12TB, 32., 169., 180–181. o. (PDF-oldal)",
+      "lepesek": [
+        {"ev": "1945-től", "nev": "A németek kitelepítése", "leiras": "a potsdami értekezlet döntése; több mint 200 ezer embert sújtott kollektív büntetés"},
+        {"ev": "1945 után", "nev": "Csehszlovák–magyar lakosságcsere", "leiras": "kb. 120–130 ezer magyart telepítettek ki, kb. 75 ezer szlovák költözött el"},
+        {"ev": "1951-től", "nev": "Belső kitelepítések", "leiras": "„osztályidegenek” elhurcolása Budapestről és városokból félreeső vidékekre"},
+        {"ev": "1956 után", "nev": "Menekülés nyugatra", "leiras": "a forradalom leverése után tömegek hagyták el az országot"}
+      ]
+    }
+  ]
+}

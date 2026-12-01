@@ -1,0 +1,170 @@
+{
+ "lecke": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+ "kerdesek": [
+  {
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik évben adták ki az angol Jognyilatkozatot?",
+   "opciok": [
+    "1628",
+    "1649",
+    "1689",
+    "1776"
+   ],
+   "helyes": 2,
+   "magyarazat": "1689-ben, a dicsőséges forradalom után. Az 1649-es év I. Károly kivégzéséé, 1776 az amerikai Függetlenségi nyilatkozaté.",
+   "id": "q1"
+  },
+  {
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "Az alkotmányos monarchiában a törvényeket a parlament hozza, a kormány pedig a parlamentnek felelős.",
+   "helyes": true,
+   "magyarazat": "Igaz. A király uralkodik, de nem kormányoz; a végrehajtás a parlamenti többségre támaszkodó kormány kezében van.",
+   "id": "q2"
+  },
+  {
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a gondolkodókat az eszméikkel!",
+   "parok": [
+    [
+     "John Locke",
+     "természetes jogok: élet, szabadság, tulajdon"
+    ],
+    [
+     "Montesquieu",
+     "a hatalmi ágak megosztása"
+    ],
+    [
+     "Rousseau",
+     "népfelség, közakarat"
+    ],
+    [
+     "Adam Smith",
+     "szabad verseny"
+    ]
+   ],
+   "magyarazat": "Locke a természetes jogokat, Montesquieu a hatalommegosztást, Rousseau a népfelséget, Adam Smith a szabad versenyt hirdette.",
+   "id": "q3"
+  },
+  {
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "„A hatalom forrása a nép (nemzet).” Ez a ___ elve.",
+   "opciok": [
+    "népfelség",
+    "hatalmi ágak megosztásának",
+    "cenzusos választójog",
+    "merkantilizmus"
+   ],
+   "helyes": 0,
+   "magyarazat": "A népfelség Rousseau eszméje. A hatalmi ágak megosztása Montesquieu elve.",
+   "id": "q4"
+  },
+  {
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Az angol polgárháború kitörése",
+     "ev": "1642"
+    },
+    {
+     "t": "I. Károly kivégzése",
+     "ev": "1649"
+    },
+    {
+     "t": "Az angol Jognyilatkozat",
+     "ev": "1689"
+    },
+    {
+     "t": "Amerikai Függetlenségi nyilatkozat",
+     "ev": "1776"
+    },
+    {
+     "t": "Emberi és polgári jogok nyilatkozata",
+     "ev": "1789"
+    }
+   ],
+   "magyarazat": "1642 → 1649 → 1689 → 1776 → 1789.",
+   "id": "q5"
+  },
+  {
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "A forrásrészlet: „Minden szuverenitás forrása a nemzetben van.” Melyik elvet fejezi ki?",
+   "opciok": [
+    "népfelség",
+    "hatalmi ágak megosztása",
+    "jogegyenlőség",
+    "közteherviselés"
+   ],
+   "helyes": 0,
+   "magyarazat": "A szuverenitás (legfőbb hatalom) forrása a nemzet: ez a népfelség. A „nemzet” szó ilyen szövegben jellemzően erre utal.",
+   "id": "q6"
+  },
+  {
+   "lepes": 3,
+   "tipus": "parosit",
+   "k": "Párosítsd a szerveket az országgal és szerepükkel!",
+   "parok": [
+    [
+     "Lordok Háza és Képviselőház",
+     "a brit parlament két háza"
+    ],
+    [
+     "Szenátus és Képviselőház",
+     "az amerikai Kongresszus két háza"
+    ],
+    [
+     "miniszterelnök",
+     "a brit kormány feje"
+    ],
+    [
+     "elnök",
+     "az amerikai államfő és a végrehajtó hatalom feje"
+    ]
+   ],
+   "magyarazat": "A brit parlament a Lordok Házából és a Képviselőházból áll; az amerikai Kongresszus a Szenátusból és a Képviselőházból. A miniszterelnök brit, az elnök amerikai tisztség.",
+   "id": "q7"
+  },
+  {
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik tartozik az USA-ban a végrehajtó hatalomhoz?",
+   "opciok": [
+    "az elnök",
+    "a Kongresszus",
+    "a Szenátus",
+    "a Legfelsőbb Bíróság"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az elnök a végrehajtó hatalom feje. A Kongresszus és a Szenátus a törvényhozást, a Legfelsőbb Bíróság az igazságszolgáltatást képviseli.",
+   "id": "q8"
+  },
+  {
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Az amerikai függetlenségi háborút a versailles-i béke zárta le Nagy-Britannia és az USA között.",
+   "helyes": false,
+   "magyarazat": "Hamis. Az USA függetlenségét az 1783-as párizsi béke ismerte el; a versailles-i szerződések Nagy-Britannia Franciaországgal és Spanyolországgal kötött békéi voltak.",
+   "id": "q9"
+  },
+  {
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Melyik dokumentum született 1789. augusztus 26-án?",
+   "opciok": [
+    "az Emberi és polgári jogok nyilatkozata",
+    "a Függetlenségi nyilatkozat",
+    "a Jognyilatkozat",
+    "a Code Civil"
+   ],
+   "helyes": 0,
+   "magyarazat": "A francia forradalom alapdokumentuma. A Függetlenségi nyilatkozat 1776-os, a Jognyilatkozat 1689-es amerikai, illetve angol dokumentum.",
+   "id": "q10"
+  }
+ ]
+}

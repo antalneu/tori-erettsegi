@@ -1,0 +1,116 @@
+{
+ "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Mikor írták alá a csehszlovák–magyar lakosságcsere-egyezményt?",
+   "opciok": [
+    "1946. február 27.",
+    "1920. június 4.",
+    "1989. december 25.",
+    "1947. február 10."
+   ],
+   "helyes": 0,
+   "magyarazat": "Az egyezményt 1946. február 27-én írták alá Budapesten. 1920. június 4-én a trianoni békét."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A magyar közösségek létszáma a szomszédos országokban a népszámlálások szerint csökken.",
+   "helyes": true,
+   "magyarazat": "Igaz. A fő okok a természetes fogyás, a kivándorlás és az asszimiláció."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "asszimiláció",
+     "beolvadás a többségi társadalomba"
+    ],
+    [
+     "autonómia",
+     "az államon belüli önrendelkezés, önigazgatás joga"
+    ],
+    [
+     "diszkrimináció",
+     "egy csoport jogainak megkülönböztető csorbítása"
+    ],
+    [
+     "nemzetállam",
+     "etnikailag túlnyomórészt egységes állam"
+    ]
+   ],
+   "magyarazat": "Az asszimiláció beolvadás, az autonómia önigazgatási jog, a diszkrimináció negatív megkülönböztetés, a nemzetállam etnikailag homogén állam."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az 1989 végén alakult romániai magyar érdekképviseleti szervezet az ___.",
+   "opciok": [
+    "RMDSZ",
+    "MKP",
+    "MIÉP",
+    "FIDESZ"
+   ],
+   "helyes": 0,
+   "magyarazat": "A Romániai Magyar Demokrata Szövetség 1989. december 25-én alakult; az MKP szlovákiai magyar párt."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Melyik fogalom jelenti a romák és szintik második világháborús népirtását?",
+   "opciok": [
+    "porajmos",
+    "kollektivizálás",
+    "internálás",
+    "integráció"
+   ],
+   "helyes": 0,
+   "magyarazat": "A porajmos a roma holokauszt romani neve."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A csehszlovák–magyar lakosságcserében a csehszlovákiai magyarok kitelepítése kizárólag önkéntes volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. A magyarországi szlovákok önként mentek, a magyarok kitelepítése nem volt egységesen önkéntes."
+  },
+  {
+   "id": "q7",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mit tekinthetünk a lakosságcserével kapcsolatos tipikus hibának?",
+   "opciok": [
+    "Azt gondolni, hogy mindenki önként ment",
+    "Azt tudni, hogy az egyezmény 1946-ban jött létre",
+    "Azt tudni, hogy a számok forrásonként eltérnek",
+    "Azt tudni, hogy szlovákok is átköltöztek"
+   ],
+   "helyes": 0,
+   "magyarazat": "A magyarok kitelepítése nem volt egységesen önkéntes, ezért az „mindenki önként ment” állítás téves."
+  },
+  {
+   "id": "q8",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi tartozik a határon túli magyarság fogyásának okai közé?",
+   "opciok": [
+    "természetes fogyás, kivándorlás, asszimiláció",
+    "a Duna szabályozása",
+    "a vasúthálózat bővítése",
+    "a szabad kereskedelem"
+   ],
+   "helyes": 0,
+   "magyarazat": "A népszámlálási adatok szerint a fogyás több tényező együttes hatása; a kivándorlás önmagában nem magyarázza."
+  }
+ ]
+}

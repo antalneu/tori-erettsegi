@@ -1,0 +1,901 @@
+[
+ {
+  "id": "K2612-01",
+  "cim": "Jézus megkeresztelése és pere (bibliai források, képek)",
+  "temakor": "t1",
+  "lecke": "okor-zsido-vallas-keresztenyseg",
+  "altema": "1.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "1. **Keresztelő (Szent) János**, 2. **Jézus (Krisztus)**. A pont csak akkor jár, ha mindkét név helyes – fél pont nincs.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "A **zsidó vallás** (judaizmus) főpapja volt; az izraelita vallás megnevezés is elfogadható.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**2.** – Kaifás istenkáromlásnak tartotta, hogy Jézus Isten Fiának vallja magát.",
+    "pont": 1,
+    "miert_nem": "Kaifás nem érezte magát bűnösnek (1.), és nem kerülte a döntést (3.): a ruhaszaggatás a hallott istenkáromlás miatti felháborodás jele volt, utána jött az ítélet."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**3.** – a kép a Szentlélek leszállását mutatja az apostolokra (pünkösd); a kapcsolat az A) forrással a galamb alakú Szentlélek.",
+    "pont": 1,
+    "miert_nem": "A Mózes-jelenet (1.) és az utolsó vacsora (2.) nem kapcsolódik az A) forráshoz; a galamb alakú Szentlélek a pünkösdi jelenetben (3.) tér vissza."
+   }
+  ],
+  "tipp": "Az a)-nál egy névért nem jár részpont: ha az egyik személyt eltéveszted, az egész részfeladat 0.",
+  "forras": "K2612 ut 7. o."
+ },
+ {
+  "id": "K2612-02",
+  "cim": "A mekkai zarándoklat a Koránban",
+  "temakor": "t2",
+  "lecke": "kozepkor-iszlam-arab-hoditas",
+  "altema": "2.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**Mekka** – a „Ház” a Kába-szentély.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**3.** – Ábrahám a zsidók és az arabok közös ősatyja.",
+    "pont": 1,
+    "miert_nem": "Ábrahám nem Mohamed rokona és utóda (1.), és nem keresztény apostol (2.): az ószövetségi ősatya, akitől a zsidók és az arabok származtatják magukat."
+   },
+   {
+    "jel": "c)",
+    "valasz": "A **zarándoklatra** (a mekkai zarándoklat kötelességére) utal; más megfogalmazás is jó, ha ezt jelenti.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "**A** – a kép a mekkai szent körzetet mutatja középen a Kábával, amelyet a zarándokok körbejárnak.",
+    "pont": 1,
+    "miert_nem": "A körmenet és a látogatás helyszíne a Kába a mekkai szent körzetben (A); a B) mecsetbelsőt, a C) két embert mutat."
+   }
+  ],
+  "tipp": "A c)-nél nem az imádkozást kérdezik: a „látogatás” és a „körmenet” szavak a zarándoklatra utalnak.",
+  "forras": "K2612 ut 7. o."
+ },
+ {
+  "id": "K2612-03",
+  "cim": "I. Károly uralkodói jövedelmei (ábra)",
+  "temakor": "t2",
+  "lecke": "kozepkor-anjou-karoly",
+  "altema": "2.6",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**aranyforint** – az értékálló pénz kiszámíthatóvá tette a gazdaságot.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**kapuadó** – a jobbágyok első, az államnak (királynak) fizetett adója.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**3.** – a bányabér harmadát a földbirtokos kapta, így érdekelt lett a bányák feltárásában.",
+    "pont": 1,
+    "miert_nem": "A bányabér megosztása nem az egyház támogatását (1.) és nem a külföldi bányászok vonzását (2.) szolgálta, hanem a birtokos nemeseket tette érdekeltté."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**1.** – a városi polgárság (bányászat, kereskedelem, vámok) gyarapodása is növelte a király bevételeit.",
+    "pont": 1,
+    "miert_nem": "A 2. téves, mert az adót a jobbágyok kapuadóként fizették; a 3. is, mert a jövedelemnövekedés fő forrása a bányabér és az adók, a városi gyarapodás is segített."
+   }
+  ],
+  "tipp": "A d)-nél a 3. válasz csábító, de az ábra szerint Károly bevételei főleg nem a királyi birtokokból, hanem a regálékból (bánya, pénzverés, vám, kapuadó) nőttek.",
+  "forras": "K2612 ut 7. o."
+ },
+ {
+  "id": "K2612-04",
+  "cim": "A korai kapitalizmus intézményei (szöveges források)",
+  "temakor": "t3",
+  "lecke": "koraujkor-felfedezesek-korai-kapitalizmus",
+  "altema": "3.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**tőzsde** – megadott órákban, alkuszokon keresztül árukkal és értékpapírokkal kereskednek (Antwerpen).",
+    "pont": 1,
+    "miert_nem": "A reggel-este megállapított órákban, alkuszokkal váltókkal és értékpapírokkal kereskedő piac a tőzsde; a bank, a céh és a manufaktúra nem ilyen piac."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**bank** – pénzt fogad be és kölcsönöz, zálogot kezel.",
+    "pont": 1,
+    "miert_nem": "A pénzkölcsönzés, a pénz befogadása és a letét árveréses értékesítése a bank feladata, nem a részvénytársaságé vagy a tőzsdéé."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**részvénytársaság** – a kereskedők közös tőkével, egyesített erővel vállalják a kockázatos tengerentúli kereskedelmet.",
+    "pont": 1,
+    "miert_nem": "A kereskedők egyesített erővel, közös tőkével vállalják a kockázatot: ez a részvénytársaság, nem a céh (kézművesek szervezete) vagy a manufaktúra."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**3.** – a tőzsde és a bank a pénz gyors áramlását szolgálta.",
+    "pont": 1,
+    "miert_nem": "Az 1. a manufaktúrára, a 2. a kelet–nyugati árucserére vonatkozna; a tőzsde és a bank a pénz áramlását biztosította."
+   }
+  ],
+  "tipp": "A manufaktúra és a céh kimarad: egyik forrás sem a termelésről szól, hanem a pénz- és tőkeforgalomról.",
+  "forras": "K2612 ut 7. o."
+ },
+ {
+  "id": "K2612-05",
+  "cim": "A mohácsi csata Brodarics leírásában",
+  "temakor": "t3",
+  "lecke": "koraujkor-mohacs-harom-reszre-szakadas",
+  "altema": "3.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**2.** – a déli végeken fekvő érsekség birtokainak jövedelme a védekezést szolgálhatta.",
+    "pont": 1,
+    "miert_nem": "A forrás nem említ pápai kegyet (1.) és nem szabály, hogy a főpapok szerzetesek (3.); a kalocsai érseki jövedelmek a végvédelmet szolgálhatták."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**1.** – Szapolyai egymásnak ellentmondó utasításokat kapott (a királyhoz menjen, vagy hátba támadja az ellenséget).",
+    "pont": 1,
+    "miert_nem": "Szapolyai nem a román vajdától félt (2.), és nem a királyi címért késlekedett (3.): egymásnak ellentmondó utasításokat kapott."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**3.** – Tomori tudta, hogy az ellenség jóval többen van, mégis harcot vállalt.",
+    "pont": 1,
+    "miert_nem": "Tomori nem az 1. vagy a 2. szerint járt el: tisztában volt a török túlerővel (3.), a halasztást nem javasolta, a sereget sem akarta bevárni."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**2.** – a nagy, sík terep a magyar sereg fő erejét adó lovasság rohamának kedvezett.",
+    "pont": 1,
+    "miert_nem": "Az 1. téves, mert a török ágyúk a domb mögül kevés kárt tettek; a 3. is, mert a síkon nem volt védelmi építmény."
+   }
+  ],
+  "tipp": "A c)-nél a forrás szerint Tomori nem halasztást javasolt: ismerte a túlerőt, de lebecsülte a török sereg harcképességét.",
+  "forras": "K2612 ut 7. o.; lexika (1526)"
+ },
+ {
+  "id": "K2612-06",
+  "cim": "Az Emberi és polgári jogok nyilatkozata és a felvilágosodás elvei",
+  "temakor": "t3",
+  "lecke": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+  "altema": "3.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**jogegyenlőség / törvény előtti egyenlőség** (egyenjogúság, jogállamiság is elfogadható).",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**társadalmi szerződés** – az állam az emberek természetes jogainak védelmére jön létre (alkotmány is elfogadható).",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**népfelség / népszuverenitás** – minden hatalom a nemzettől ered.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "**közteherviselés** – az állam költségeihez mindenki hozzájárul.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Egy fogalmat kérnek: a b)-nél sokan a „természetes jogokat” írják, pedig az idézet egésze az állam céljáról, a társadalmi szerződésről szól.",
+  "forras": "K2612 ut 7. o."
+ },
+ {
+  "id": "K2612-07",
+  "cim": "Vélemények a kiegyezésről (komplex tesztfeladat)",
+  "temakor": "t4",
+  "lecke": "ujkor-kiegyezes-dualista-allam",
+  "altema": "4.8",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   7,
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**C)** – Deák 1869-ben a kiegyezés előtti gazdasági hanyatlással érvel, vagyis a kiegyezéstől gyarapodást vár.",
+    "pont": 1,
+    "miert_nem": "A gazdasági gyarapodásról csak a C) szól; az A) a békés megegyezést, a B) a nagyhatalmi nyomást, a D) a hadsereg kérdését tárgyalja."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**B)** – Kemény Zsigmond szerint a kis dunai nemzetek a nagy szomszédok nyomása alatt állnak.",
+    "pont": 1,
+    "miert_nem": "Az A) a külföldi segély illúzióját veti el, de nem a fenyegetést említi; csak a B) írja le a nagy szomszédok bilincsét és pórázát."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**D)** – Kossuth elutasította, mert a közös hadsereg kikerül a magyar felelős kormány alól.",
+    "pont": 1,
+    "miert_nem": "Az A), B) és C) szerzői elfogadták a kiegyezést; csak Kossuth (D) utasította el, mert a hadsereg kikerült a magyar felelős kormány alól."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**A)** – Deák a békés megegyezést a forradalomnál és a külföldi segítségre várásnál jobbnak tartja.",
+    "pont": 1,
+    "miert_nem": "A B) az önfenntartás miatti kiegyezést említi, a C) a gazdasági hanyatlást, a D) elutasít; Deák (A) a forradalmat és a külföldi segélyt veti el."
+   },
+   {
+    "jel": "e)",
+    "valasz": "Egy nagyhatalom a szomszédságból: **Oroszország**, az **Oszmán (Török) Birodalom** vagy **Poroszország / Északnémet Szövetség** (Németország, Német Szövetség is elfogadható) – egy is elég.",
+    "pont": 1
+   },
+   {
+    "jel": "f)",
+    "valasz": "**C** – a táblázat szerint 1850 és 1867 között gyorsan nőtt a vasúthálózat, a szén- és a vastermelés, tehát a gazdaság nem hanyatlott.",
+    "pont": 1,
+    "miert_nem": "A táblázat a gyarapodást mutatja, ellentmond a gazdasági hanyatlást állító C)-nek; az A), B) és D) nem gazdasági állítás."
+   }
+  ],
+  "tipp": "Az e)-nél a forrásban szereplő Ausztria nem jó válasz – olyan államot kell írnod, amelyet a szöveg nem nevez meg.",
+  "forras": "K2612 ut 7–8. o.; lexika (1867)"
+ },
+ {
+  "id": "K2612-08",
+  "cim": "A náci gazdaságpolitika plakátokon",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**Mindkettő** – a hazai vásárlás és a fizetett munkaszolgálat is a válságból, a munkanélküliségből való kilábalást szolgálta.",
+    "pont": 1,
+    "miert_nem": "Nem csak az A) szolgálta a kilábalást: a fizetett birodalmi munkaszolgálat (B) is munkát adott, így mindkettő a válságot oldotta."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**A)** – a „vásárolj német árut” felhívás a hazai termelést támogatja, csökkenti a külföldtől való függést.",
+    "pont": 1,
+    "miert_nem": "A B) a munkaszolgálatról szól; a német áru vásárlására és a hazai termelés támogatására csak az A) plakát buzdít."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**Mindkettő** – mindkét plakát a nemzeti öntudatot és a náci ideológiát (Hitler alakját, a „test és lélek” edzését) hirdeti.",
+    "pont": 1,
+    "miert_nem": "Nem csak az egyik plakát terjesztett ideológiát: az A) Hitler nevével, a B) a test és lélek edzésével is a náci eszmét hirdette."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**B)** – a fiatal férfiak munkaszolgálata katonás fegyelemre és kiképzésre is felkészített.",
+    "pont": 1,
+    "miert_nem": "Az A) vásárlásra buzdít, nem katonai felkészülésre; a kötelező férfi munkaszolgálat (B) fegyelmezett, katonás képzést is adott."
+   }
+  ],
+  "tipp": "Ne csak a feliratot nézd: a „mindkettő” oszlopot sokan elkerülik, pedig két állítás is mindkét plakátra igaz.",
+  "forras": "K2612 ut 8. o."
+ },
+ {
+  "id": "K2612-09",
+  "cim": "Pártviszonyok az 1920-as években (ábra)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "altema": "5.5",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**Kommunisták Magyarországi Pártja (KMP)** – a szélsőbal betiltott pártja.",
+    "pont": 1,
+    "miert_nem": "A Nyilaskeresztes Párt az 1930-as években, a Szabadelvű és a Függetlenségi Párt a dualizmusban működött; az 1920-as évek tiltott szélsőbal pártja a KMP."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**Magyarországi Szociáldemokrata Párt (MSZDP)** – a legális baloldal.",
+    "pont": 1,
+    "miert_nem": "A KMP-vel ellentétben legális baloldali párt volt, a Szociáldemokrata Párt (MSZDP)."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**Kisgazdapárt** – 1920-ban a jobboldal egyik nagy pártja.",
+    "pont": 1,
+    "miert_nem": "A Kisgazdapárt az 1920-as évek egyik nagy jobboldali pártja, nem a Nyilaskeresztes vagy a dualizmus kori Szabadelvű Párt."
+   },
+   {
+    "jel": "d)",
+    "valasz": "**Egységes Párt** – a kisgazdák és a keresztény párt egy részéből létrejött, Bethlen István vezette kormánypárt.",
+    "pont": 1,
+    "miert_nem": "Az Egységes Párt 1922-ben, Bethlen István vezetésével alakult kormánypárt; a Szabadelvű és a Függetlenségi Párt dualizmus kori volt."
+   }
+  ],
+  "tipp": "A Nyilaskeresztes Párt csak az 1930-as években jött létre, a Szabadelvű és a Függetlenségi Párt pedig a dualizmus kori pártrendszer része volt.",
+  "forras": "K2612 ut 8. o.; lexika (Bethlen István)"
+ },
+ {
+  "id": "K2612-10",
+  "cim": "A lengyel pápa és a keleti tömb felbomlása",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
+  "altema": "6.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**II. János Pál pápa** (Karol Wojtyła).",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Azért lepődött meg, mert a kommunista államok **egyház- és vallásellenes politikát** folytattak, így elképzelhetetlennek tűnt, hogy a keleti tömbből választanak pápát. Más, hasonló tartalmú megfogalmazás is jó.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**3.** – Lech Wałęsa, a Szolidaritás vezetője.",
+    "pont": 1,
+    "miert_nem": "Ceauşescu és Gorbacsov nem a Szolidaritásra bízott küldetésről beszélt: a szöveg a lengyel mozgalom vezetőjétől, Wałęsától származik."
+   },
+   {
+    "jel": "d)",
+    "valasz": "A „küldetés” a **kommunista diktatúra lebontása, a rendszerváltás, a demokrácia kivívása** volt; más helyes megfogalmazás is elfogadható.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A b)-nél ne csak annyit írj, hogy „meglepő volt” – meg kell nevezned az okot: a kommunista rendszer vallásellenességét.",
+  "forras": "K2612 ut 8. o.; lexika (II. János Pál, Lech Wałęsa)"
+ },
+ {
+  "id": "K2612-11",
+  "cim": "Falusi családi házak a Kádár-korszakban (fénykép)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-kadar-korszak",
+  "altema": "6.5",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**2.** – a Kádár-korszakban terjedtek el (az ún. Kádár-kocka).",
+    "pont": 1,
+    "miert_nem": "A típus az 1960–70-es évek tömeges, olcsó építkezési hulláma, ez a Kádár-korszak, nem a Rákosi-éra és nem a rendszerváltás utáni idő."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**1.** – az állam (kedvezményes hitellel) támogatta az építésüket.",
+    "pont": 1,
+    "miert_nem": "A 2., 3. és 5. téves: nem szabadságharc pusztított, a falusiak aránya csökkent, a nagy üvegfelület nem jellemezte a kockaházat; a támogatás és az egyszerű szerkezet igen."
+   },
+   {
+    "jel": "b)",
+    "valasz": "**4.** – egyszerű szerkezetű, olcsón és gyorsan felépíthető házak voltak.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "**3.** – a fürdőszoba ezekkel a házakkal terjedt el a falvakban.",
+    "pont": 1,
+    "miert_nem": "A konyha és a kamra a falusi házakban már régen megvolt; az új helyiség a fürdőszoba volt."
+   }
+  ],
+  "tipp": "A b)-nél a 3. állítás csapda: a korszakban a falusi lakosság aránya csökkent, nem nőtt.",
+  "forras": "K2612 ut 8. o."
+ },
+ {
+  "id": "K2612-12",
+  "cim": "Határon túli magyarok a népszámlálási adatokban (táblázat)",
+  "temakor": "t7",
+  "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+  "leckek": [
+   "jelenkor-nepesseg-nepmozgasok"
+  ],
+  "altema": "7.3",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "**Szlovákia** – 2001-ben a lakosság közel tizede volt magyar (Romániában a legtöbb magyar élt, de arányuk kisebb volt).",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "**2.** – Erdély (Romániában élt a legtöbb magyar).",
+    "pont": 1,
+    "miert_nem": "Szlovákia (Felvidék) és Szerbia (Délvidék) magyarsága is kisebb volt; a táblázat szerint Romániában, azaz Erdélyben éltek a legtöbben."
+   },
+   {
+    "jel": "c)",
+    "valasz": "**Természetes fogyás** vagy az országból való **kivándorlás**; más, hasonló tartalmú megfogalmazás is jó.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "**Asszimiláció (beolvadás)**; a Magyarországra (az anyaországba) való kivándorlás is elfogadható, de a puszta „kivándorlás” nem.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Az a) ARÁNYT kérdez, nem lélekszámot – számolj, ne a legnagyobb számot keresd; a d)-nél pedig a „kivándorlás” csak az anyaország megjelölésével ér pontot.",
+  "forras": "K2612 ut 8. o."
+ },
+ {
+  "id": "K2612-13",
+  "cim": "A jobbágyok jogai és kötelességei az uradalomban (rövid esszé)",
+  "temakor": "t2",
+  "lecke": "kozepkor-uradalom-es-varos",
+  "altema": "2.2",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Időben és térben: a jobbágyság a kora középkorban, Nyugat-Európában alakult ki (a középkor: 476–1492), később Közép-Európában is; a jobbágyok falvakban éltek.",
+    "Forrás (földesúri ítéletek): a házassághoz a földesúr engedélye és díj kellett, a földesúr bíráskodott, a szökött jobbágyot visszakerestette → a jobbágyság személyi függést is jelentett, az állapot öröklődött; a földesúri bíróság az úriszék.",
+    "Föld: a jobbágynak nem volt saját földje, a telket használatra kapta, a használati jogot örökíthette; cserébe szolgáltatásokkal tartozott, a földesúr védelmet ígért.",
+    "Kötelességek: terményjáradék (később pénzjáradék) a telek termése után, robot a majorságon saját igaerővel; egyéb szolgáltatások (fuvar, ajándék).",
+    "Jogok: használhatta és örökíthette a telket, egyes helyeken szabadon költözhetett, védelmet kapott.",
+    "Fogalmak: jobbágy, uradalom, robot, adó / járadék."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "a téma lényegét mutatod be, és a forrást valóban felhasználva tárod fel az összefüggéseket",
+      "2 pont, ha az F és E szempontokon a pontok legalább felét megszerezted; ha ott 0 pontod van, az egész feladat 0"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "időbeli elem: a jobbágyság a kora középkorban alakult ki, vagy a középkor határai (476–1492)",
+      "térbeli elem: pl. először Nyugat-Európában, majd Közép-Európában is; a jobbágyok falvakban éltek"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "legalább három fogalom szakszerűen: pl. jobbágy, uradalom, robot, adó"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K2)",
+     "pont": 2,
+     "elemek": [
+      "összefüggő mondatokban, logikus felépítésben írj",
+      "legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele; a pusztán szavas vázlat 0 pont"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F)",
+     "pont": 3,
+     "elemek": [
+      "a forrásból egy tény a jobbágy jogállásáról: korlátozott költözés, földesúri bíráskodás, a házassághoz engedély kellett",
+      "megállapítás: pl. személyi függés, további szolgáltatások (fuvar, ajándék), különböző helyzetű csoportokból alakult ki, öröklődő állapot, a földesúri bíróság neve úriszék"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "a jobbágy használatra kapta a földet, nem volt saját földje",
+      "megállapítás: pl. cserébe szolgáltatással tartozott, kötelességszegésért elűzhették, lehetett költözési joga, védelmet kapott, örökíthette a földhasználatot"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "a jobbágy termény- és munkajáradékkal (robottal) tartozott",
+      "megállapítás: pl. a terményjáradék a termés arányában, később pénzjáradék váltotta fel, a robot a telek nagyságától függött, saját eszközeivel / állataival a majorságon dolgozott"
+     ]
+    }
+   ]
+  },
+  "tipp": "A feladat a JOGOKAT is kéri: aki csak a terhek felsorolásáig jut el (és nem írja le a földhasználat, örökítés, védelem jogát), az E1-en veszít pontot.",
+  "forras": "K2612 ut 9. o."
+ },
+ {
+  "id": "K2612-14",
+  "cim": "A villamos energia a második ipari forradalomban (rövid esszé)",
+  "temakor": "t4",
+  "lecke": "ujkor-ipari-forradalom",
+  "altema": "4.5",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Időben és térben: a 19. század második fele, utolsó harmada; központjai az Egyesült Államok és Németország; magyar feltalálók is szerepet játszottak.",
+    "Ábra: vízerőműben a turbina forgómozgását a generátor alakítja árammá, a transzformátor változtatja a feszültséget → nagy távolságra szállítható áram, tömeges felhasználás; hőerőművekben szénből, olajból is termeltek áramot.",
+    "Világítás: Edison izzója felváltotta a gázvilágítást → több műszakos munka, a munka és a szórakozás függetlenné vált a napszakoktól.",
+    "További felhasználás: villanymotor (kisebb, pontosabb gépek, futószalag), villamos és villanymozdony a közlekedésben, telefon és távíró a távközlésben, műtrágyagyártás az élelemtermelésben.",
+    "Fogalmak: ipari forradalom, villamos energia / áram, izzó, villanymotor / telefon / távíró."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "a téma lényegét mutatod be, és a forrást valóban felhasználva tárod fel az összefüggéseket",
+      "2 pont, ha az F és E szempontokon a pontok legalább felét megszerezted; ha ott 0 pontod van, az egész feladat 0"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "időbeli elem: a 19. század második fele / utolsó harmada",
+      "térbeli elem: pl. az USA vagy Németország mint központ, Európa egésze – vagy utalás a magyar feltalálók szerepére"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "legalább három fogalom szakszerűen: pl. ipari forradalom, villamos energia / áram, villanyvilágítás / izzó, villanymotor / telefon / távíró"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K2)",
+     "pont": 2,
+     "elemek": [
+      "összefüggő mondatokban, logikus felépítésben írj",
+      "legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele; a pusztán szavas vázlat 0 pont"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F)",
+     "pont": 3,
+     "elemek": [
+      "az ábráról egy tény: vízerőművek termelnek áramot, a forgómozgásból villamos energia lesz, a transzformátor átalakítja a feszültséget",
+      "megállapítás: pl. megkezdődött a tömeges áramfelhasználás, hőerőművekben szénből / olajból is termeltek, a transzformátor tette lehetővé a szállítást"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "a villamos energiát világításra használták",
+      "megállapítás: pl. Edison feltalálta az izzót, felváltotta a gázvilágítást, több műszak, a munka és szórakozás függetlenedett a napszaktól"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "egy további felhasználási terület: pl. villanymotor, telefon / távíró, műtrágyagyártás",
+      "megállapítás: pl. kisebb, precízebb gépek, futószalag, villamos és villanymozdony, forradalmasította a közlekedést / távközlést, nőtt az élelemtermelés"
+     ]
+    }
+   ]
+  },
+  "tipp": "Sokan csak az ábra műszaki leírásáig jutnak; a pontok nagy része a felhasználásért (világítás, motor, közlekedés, hírközlés) és annak hatásáért jár.",
+  "forras": "K2612 ut 10. o.; lexika (Thomas Edison)"
+ },
+ {
+  "id": "K2612-15",
+  "cim": "Kossuth Lajos reformkori programja (hosszú esszé)",
+  "temakor": "t4",
+  "lecke": "ujkor-reformkor",
+  "leckek": [
+   "ujkor-uj-eszmek"
+  ],
+  "altema": "4.3",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   11,
+   12
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Idő és tér: reformkor 1830–1848 (kezdete 1825 / 1830 / 1832 is elfogadott), első reformországgyűlés 1832–1836, iparműkiállítás 1842, államnyelvi törvény és Védegylet 1844, Ellenzéki Párt 1847; Magyarország a Habsburg Birodalom része, országgyűlés Pozsonyban, nemzetiségek a peremvidéken.",
+    "Pályafutás: az Országgyűlési Tudósításokkal vált ismertté, szerkesztette a Pesti Hírlapot, követ, az Ellenzéki nyilatkozat megfogalmazója → a nyilvánosság megteremtője, a köznemesi reformellenzék vezére, vitájában a többség neki adott igazat Széchenyivel szemben.",
+    "Eszmék: liberális nacionalizmus – érdekegyesítés, jogkiterjesztés, polgári alkotmányosság, nagyobb önállóság a birodalmon belül.",
+    "Nyelvkérdés (1841-es cikk): a magyar legyen a közigazgatás és kormányzás nyelve a nemzetiségek számára is → egy politikai nemzet elve, nemzetállami cél, bízott az asszimilációban; 1844-ben törvény lett.",
+    "Közteherviselés (1846-os cikk): a nemesség adózzon, különben kényszerítik → egy nemesi kiváltság eltörlése, lépés a jogegyenlőség és a polgári társadalom felé.",
+    "Iparfejlesztés (1842-es cikk): ipari függetlenség nélkül nincs politikai függetlenség, de az ország adottságaihoz igazodva → ipari forradalom kora, Védegylet a hazai ipar védelmére, védővámok.",
+    "Jobbágykérdés: kötelező örökváltság állami kárpótlással (az önkéntes kevés eredményt hozott) – csak 1848-ban valósult meg.",
+    "Fogalmak: reformellenzék, országgyűlés, jogkiterjesztés / kiváltság, ipar; államnyelv / politikai nemzet, közteherviselés, örökváltság, érdekegyesítés."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "a kérdés minden részére kitérsz, és a forrásokra építve tárod fel az összefüggéseket",
+      "2 pont, ha az F és E szempontokon a pontok legalább felét megszerezted; ha ott 0 pontod van, az egész feladat 0"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás időben (T1)",
+     "pont": 2,
+     "elemek": [
+      "két kronológiai elem, pl. a reformkor kezdete (1825 / 1830 / 1832), 1832–1836 első reformországgyűlés, 1842 iparműkiállítás, 1844 államnyelv és Védegylet, 1847 Ellenzéki Párt, 1848 a reformkor vége"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben (T2)",
+     "pont": 2,
+     "elemek": [
+      "egy térbeli elem, pl. Magyarország a Habsburg Birodalom része, országgyűlés Pozsonyban, a nemzetiségek a peremvidékeken éltek, a magyar ipar nem bírta az osztrák versenyt"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "általános fogalmak: pl. reform(ellenzék), országgyűlés, jogkiterjesztés / kiváltság, ipar"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – konkrét fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "konkrét fogalmak: pl. nemzetállam / államnyelv / politikai nemzet, közteherviselés, örökváltság / jobbágyfelszabadítás, érdekegyesítés / polgári alkotmányosság / polgári átalakulás"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K3)",
+     "pont": 2,
+     "elemek": [
+      "összefüggő, logikusan tagolt mondatokban írj",
+      "legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F1)",
+     "pont": 3,
+     "elemek": [
+      "az 1841-es cikkből: a magyar államnyelv mellett érvelt, a nemzetiségeknek is a magyart szánta közéleti nyelvnek",
+      "megállapítás: pl. 1844-ben törvény lett belőle, az egy politikai nemzet elve, soknemzetiségű ország, nemzetállami cél, bízott az asszimilációban"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F2)",
+     "pont": 3,
+     "elemek": [
+      "az 1846-os cikkből: a nemesi adózás / közteherviselés mellett érvelt",
+      "megállapítás: pl. egy nemesi kiváltság megszüntetését kérte, közelebb vitt a rendiség lebontásához, a jogegyenlőséghez és a polgári társadalomhoz"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F3)",
+     "pont": 3,
+     "elemek": [
+      "az 1842-es cikkből: iparfejlesztést sürgetett, az ipart a nemzeti önállóság feltételének tartotta, az ország adottságaihoz igazítva",
+      "megállapítás: pl. az ipari forradalom kora, politikai jelentősége is volt, a Védegylet a hazai ipart védte, védővámokat javasolt"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "egy tény Kossuth pályájáról: Országgyűlési Tudósítások, Pesti Hírlap, Ellenzéki nyilatkozat / Ellenzéki Párt, követ, vita Széchenyivel",
+      "megállapítás: pl. megteremtette a politikai nyilvánosságot, népszerűsítette a reformokat, megszervezte a reformellenzéket, a köznemességre épített, a reformellenzék vezére lett, a többség neki adott igazat"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Kossuth liberális és nacionalista eszméket vallott",
+      "megállapítás: pl. érdekegyesítés, jogkiterjesztés, polgári átalakulás, alkotmányosság, nagyobb önállóság a birodalmon belül, nemzetállami törekvés"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "sürgette a jobbágyfelszabadítást / kötelező örökváltságot",
+      "megállapítás: pl. az önkéntes örökváltság kevés jobbágyot szabadított fel, állami kárpótlással képzelte el, csak a forradalommal valósult meg"
+     ]
+    },
+    {
+     "szempont": "Önálló ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "a forrásokon és a fenti elemeken túl saját, helyes tényekkel és megállapításokkal egészítsd ki az elemzést"
+     ]
+    }
+   ]
+  },
+  "tipp": "A feladat három kérdést tesz fel (program, miért lett meghatározó politikus, eszmetörténeti háttér) – sokan kihagyják a pályafutást (Pesti Hírlap, Ellenzéki Párt) vagy a liberalizmus–nacionalizmus megnevezését.",
+  "forras": "K2612 ut 11–12. o.; lexika (1830–1848, 1844, Kossuth Lajos, Széchenyi István)"
+ },
+ {
+  "id": "K2612-16",
+  "cim": "Nagy Imre szerepe 1956-ban (hosszú esszé)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-1956",
+  "altema": "6.4",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   13,
+   14
+  ],
+  "kifejtos": {
+   "vazlat": [
+    "Idő és tér: 1956. október 23. a forradalom kitörése; október 25. Kossuth téri sortűz, október 28. a forradalom győzelme, november 4. szovjet támadás, 1958. június 16. kivégzés; Magyarország a keleti tömb része, a forradalom központja Budapest, a Szovjetunió verte le.",
+    "Előzmény: az 1953-as kormányprogramja miatt népszerű kommunista volt, a tüntetők őt akarták a kormány élére → miniszterelnök lett.",
+    "Október 23. (1. forrás): „elvtársaknak” szólította a tömeget, a párt döntéseire kérte várni, hazaküldte őket → a rendszeren belüli reformot akarta, nem állt a felkelők élére, nem tudta lecsillapítani a tömeget; később statáriumot is hirdettek.",
+    "Fordulat (október 30., 2. forrás): megszüntette az egypártrendszert, koalíciós kormányt alakított az 1945-ös pártokkal (kisgazdák, szociáldemokraták is) → többpártrendszer, demokratikus változás.",
+    "November 1. (3. forrás): kilépés a Varsói Szerződésből, semlegesség kinyilvánítása az ENSZ alapokmányára hivatkozva → a forradalom követelésének teljesítése, de a Szovjetunió nem fogadta el.",
+    "November 4.: a szovjet támadás véget vetett a kormánynak; Nagy Imre a jugoszláv követségre menekült, nem mondott le, a hatalmat Kádár János vette át.",
+    "Sorsa: koncepciós perben halálra ítélték és 1958-ban kivégezték (vele együtt pl. Maléter Pált); 1989-es újratemetése a rendszerváltoztatás fontos eseménye lett.",
+    "Fogalmak: forradalom / ellenforradalom, kormány, miniszterelnök, szovjetek; szabadságharc, MDP, többpártrendszer / egypártrendszer, Varsói Szerződés / ENSZ."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "a kérdés minden részére kitérsz, és a forrásokra építve tárod fel az összefüggéseket",
+      "2 pont, ha az F és E szempontokon a pontok legalább felét megszerezted; ha ott 0 pontod van, az egész feladat 0"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás időben (T1)",
+     "pont": 2,
+     "elemek": [
+      "a kitörés dátuma: 1956. október 23.",
+      "és még egy dátum, pl. október 25. sortűz, október 28. győzelem, november 4. leverés, 1958. június 16. kivégzés"
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben (T2)",
+     "pont": 2,
+     "elemek": [
+      "egy térbeli elem: pl. Magyarország a keleti tömb része, a forradalom központja Budapest, a Szovjetunió verte le"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "általános fogalmak: pl. forradalom / ellenforradalom, kormány, miniszterelnök / Minisztertanács elnöke, szovjetek"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – konkrét fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "konkrét fogalmak: pl. szabadságharc, MDP, többpártrendszer / egypártrendszer, Varsói Szerződés / ENSZ"
+     ]
+    },
+    {
+     "szempont": "Kommunikáció – szövegalkotás (K3)",
+     "pont": 2,
+     "elemek": [
+      "összefüggő, logikusan tagolt mondatokban írj",
+      "legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F1)",
+     "pont": 3,
+     "elemek": [
+      "az október 23-i beszédből: a fennálló rendszeren belül akart változtatni, hazatérésre kérte a tüntetőket, akik csalódottan fogadták a beszédét",
+      "megállapítás: pl. nem akart forradalmat, a párt engedélyével beszélt, nem állt a tüntetők élére, nem tudta lecsillapítani őket, később statáriumot vezettek be"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F2)",
+     "pont": 3,
+     "elemek": [
+      "az október 30-i beszédből: koalíciós, többpárti kormány jött létre",
+      "megállapítás: pl. újra működhettek a betiltott pártok, kisgazda és szociáldemokrata politikusok a kormányban, az MDP is része maradt, többpártrendszer, megszűnt az egypártrendszer"
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, forráshasználat (F3)",
+     "pont": 3,
+     "elemek": [
+      "a november 1-jei beszédből: Magyarország semlegességét kinyilvánították",
+      "megállapítás: pl. egyoldalú kilépés a Varsói Szerződésből, hivatkozás az ENSZ alapokmányára, a Szovjetunió ezt nem fogadta el, a kormány teljesítette a forradalom követelését"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Nagy Imrét kinevezték miniszterelnöknek",
+      "megállapítás: pl. az egyetemisták őt akarták, a forradalom a rendszer megdöntését célozta, a földosztás és az 1953-as program miatt volt népszerű"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "a szovjet támadás miatt elvesztette a hatalmát",
+      "megállapítás: pl. nem mondott le, a jugoszláv követségre menekült, a kormány nem tudta irányítani a harcokat, Kádár János vette át a hatalmat"
+     ]
+    },
+    {
+     "szempont": "Történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Nagy Imrét kivégezték",
+      "megállapítás: pl. koncepciós perben ítélték el, vele együtt Maléter Pált és másokat is, 1989-ben újratemették, ez a rendszerváltoztatás fontos eseménye volt"
+     ]
+    },
+    {
+     "szempont": "Önálló ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "a forrásokon és a fenti elemeken túl saját, helyes tényekkel és megállapításokkal egészítsd ki az elemzést"
+     ]
+    }
+   ]
+  },
+  "tipp": "A kérdés Nagy Imre ÁLLÁSPONTJÁNAK VÁLTOZÁSÁT kéri (októberi tétovázás → többpártrendszer → semlegesség), nem a teljes eseménytörténetet – aki csak a harcokat meséli el, kevés F-pontot kap.",
+  "forras": "K2612 ut 13–14. o.; lexika (1956. október 23., október 25., november 4., 1958, Maléter Pál, Kádár János)"
+ }
+]

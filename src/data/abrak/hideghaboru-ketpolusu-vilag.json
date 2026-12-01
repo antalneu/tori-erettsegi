@@ -1,0 +1,44 @@
+{
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "A kétpólusú világ két tömbje",
+      "lepes": 1,
+      "magyarazat": "A két tömb politikai rendszere és gazdasága is ellentétes volt, és mindkettő kiépítette saját katonai és gazdasági szervezeteit.",
+      "kerdes": "Melyik szervezet volt a válasz a másik tömb lépésére? Keress párokat!",
+      "forras": "OH-TOR11TB, 270., 274–275., 280. o.; OH-TOR12TB, 29. o. (PDF-oldal)",
+      "oszlopok": ["Nyugati tömb", "Keleti tömb"],
+      "sorok": [
+        {"szempont": "Vezető hatalom", "ertekek": ["Egyesült Államok", "Szovjetunió"]},
+        {"szempont": "Katonai szövetség", "ertekek": ["NATO (1949)", "Varsói Szerződés (1955)"]},
+        {"szempont": "Gazdasági együttműködés", "ertekek": ["Marshall-terv (1947): amerikai segély", "KGST (1949)"]},
+        {"szempont": "Politikai rendszer", "ertekek": ["többpártrendszer, szabad választások", "a kommunista párt diktatúrája"]},
+        {"szempont": "Gazdaság", "ertekek": ["magántulajdon, piacgazdaság", "állami tulajdon, tervgazdaság"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "Ki döntött az ENSZ-ben?",
+      "lepes": 2,
+      "magyarazat": "A lényeges kérdésekben a Biztonsági Tanács döntött, ahol az öt állandó tag bármelyike megvétózhatott egy határozatot. 1946 és 1964 között a Szovjetunió 103-szor élt vétóval.",
+      "kerdes": "Miért tudott a hidegháborúban az ENSZ ritkán közösen fellépni?",
+      "forras": "OH-TOR11TB, 265–266. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [
+          {"nev": "Közgyűlés", "leiras": "minden tagállam, egy-egy szavazat; elvben a legfőbb szerv"},
+          {"nev": "Biztonsági Tanács", "leiras": "itt dőltek el a lényeges kérdések; eredetileg 11 tag", "kiemel": true}
+        ]},
+        {"elemek": [
+          {"nev": "5 állandó tag", "leiras": "USA, Szovjetunió, Nagy-Britannia, Franciaország, Kína – vétójoggal"},
+          {"nev": "6 nem állandó tag", "leiras": "időről időre cserélődnek, nincs vétójoguk"}
+        ]}
+      ],
+      "kotok": [
+        {"felirat": "a Biztonsági Tanács tagjai", "irany": "le"}
+      ]
+    }
+  ]
+}

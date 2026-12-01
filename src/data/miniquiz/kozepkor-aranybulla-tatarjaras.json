@@ -1,0 +1,159 @@
+{
+ "lecke": "kozepkor-aranybulla-tatarjaras",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Kiknek a jogait rögzítette elsősorban az Aranybulla?",
+   "opciok": [
+    "a királyi szerviensek (a későbbi köznemesség)",
+    "a jobbágyok",
+    "a bárók",
+    "a polgárok"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az Aranybulla elsősorban a szerviensek jogait rögzítette, és a bárók hatalmát is korlátozta. Gyakori tévedés, hogy a főurak érdekében készült volna."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe az eseményeket!",
+   "elemek": [
+    {
+     "t": "Az Aranybulla kiadása",
+     "ev": "1222"
+    },
+    {
+     "t": "A kunok befogadása",
+     "ev": "1239"
+    },
+    {
+     "t": "A muhi csata",
+     "ev": "1241"
+    },
+    {
+     "t": "Buda erődített városának kiépítése",
+     "ev": "1248"
+    },
+    {
+     "t": "IV. Béla halála",
+     "ev": "1270"
+    }
+   ],
+   "magyarazat": "1222 Aranybulla → 1239 kunok → 1241 Muhi → 1248 Buda → 1270 IV. Béla halála."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "szerviens",
+     "a király közvetlen joghatósága alá tartozó katonáskodó szabad birtokos"
+    ],
+    [
+     "hospes",
+     "kiváltságokat kapó betelepülő vendég"
+    ],
+    [
+     "bandérium",
+     "főúr saját zászlaja alatt vonuló magánhadserege"
+    ],
+    [
+     "regálé",
+     "az uralkodó felségjogán szedett jövedelem"
+    ]
+   ],
+   "magyarazat": "A szerviensekből lett a köznemesség, a hospesek kiváltságokat kaptak, a bandérium a bárók magánserege, a regálé pedig királyi felségjogon szedett jövedelem."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az Aranybulla utolsó cikkelye, amely a nemeseknek ellenállási jogot adott: ___.",
+   "opciok": [
+    "ellenállási záradék",
+    "tizedtörvény",
+    "hűbéri eskü",
+    "kiváltságlevél"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az ellenállási záradék szerint a nemesek hűtlenség vádja nélkül szembeszállhattak a királlyal, ha az megszegte a rendelkezéseket."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy forrás szerint IV. Béla elégettette a bárók székeit a tanácsban, és visszavette apja adományait. Melyik időszak politikájára utal ez?",
+   "opciok": [
+    "a tatárjárás előtti, a királyi hatalom erősítésére irányuló politikára",
+    "a tatárjárás utáni újjáépítésre",
+    "az Aranybulla kiadására",
+    "II. András új berendezkedésére"
+   ],
+   "helyes": 0,
+   "magyarazat": "A birtokvisszavétel és a bárók visszaszorítása a tatárjárás előtti, királyi hatalmat erősítő politika része. A tatárjárás után éppen ellentétes irány következett: adományok és kővárak."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Melyik intézkedés tartozik IV. Béla tatárjárás utáni újjáépítéséhez?",
+   "opciok": [
+    "kővárak építése és hospesek betelepítése",
+    "birtokok visszavétele a bárókról",
+    "a kunok befogadása 1239-ben",
+    "az Aranybulla kiadása"
+   ],
+   "helyes": 0,
+   "magyarazat": "A tatárjárás után kővárakat építtetett, hospeseket telepített be. A birtokvisszavétel és a kunok befogadása a tatárjárás előtti időszakra esik, az Aranybullát II. András adta ki."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "A muhi csatában a magyar sereg a tatárokat győzte le.",
+   "helyes": false,
+   "magyarazat": "Hamis. A muhi csatában (1241. április 11.) a tatárok megsemmisítették a magyar sereget, IV. Béla elmenekült."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A tatárok 1242-ben azért vonultak ki, mert a magyar kővárak megsemmisítették a seregüket.",
+   "helyes": false,
+   "magyarazat": "Hamis. A kivonulásban főleg a nagykán halálának híre számított; a kővárak ellenálltak, de nem ők győzték le a tatárokat."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mit nevezünk IV. Béla „második honalapítónak”?",
+   "opciok": [
+    "a tatárjárás utáni újjáépítését",
+    "az államalapítást",
+    "a honfoglalás vezetését",
+    "a keresztény egyház megszervezését"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kővárak, hospesek, kunok visszahívása és Buda miatt kapta IV. Béla a címet. Az államalapító István volt, ezt ne keverd össze."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "valaszt",
+   "k": "Mi lett a tatárjárás utáni újjáépítés egyik hosszú távú ára?",
+   "opciok": [
+    "a várakkal és bandériumokkal rendelkező bárók megerősödtek",
+    "a királyi hatalom végleg megerősödött",
+    "a nemesség jogait eltörölték",
+    "a kunok elhagyták az országot örökre"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kővárak építése és a birtokadományok a bárókat erősítették, ami az Árpád-kor végén a tartományúri hatalomhoz vezetett."
+  }
+ ]
+}

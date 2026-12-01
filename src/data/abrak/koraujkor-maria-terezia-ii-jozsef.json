@@ -1,0 +1,40 @@
+{
+  "lecke": "koraujkor-maria-terezia-ii-jozsef",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Két felvilágosult abszolutista: Mária Terézia és II. József",
+      "lepes": 1,
+      "magyarazat": "Mindketten erősebb és jövedelmezőbb birodalmat akartak, de egészen más módszerrel. Figyeld meg, hogyan bántak a magyar rendekkel.",
+      "kerdes": "Miért maradtak tartósabbak Mária Terézia reformjai, mint fiáéi?",
+      "forras": "OH-TOR10TB, 116–121. o. (PDF-oldal)",
+      "oszlopok": ["Mária Terézia (1740–1780)", "II. József (1780–1790)"],
+      "sorok": [
+        {"szempont": "Viszony a rendekhez", "ertekek": ["együttműködésre törekedett; ha az országgyűlés elutasította, rendeletet adott ki", "nem koronáztatta meg magát, hogy ne kelljen a rendi jogokra esküt tennie"]},
+        {"szempont": "Módszer", "ertekek": ["óvatos, a nyílt szakítást kerülő reformok", "türelmetlen: tíz év alatt mintegy hatezer rendelet"]},
+        {"szempont": "Fő intézkedések", "ertekek": ["vámrendelet (1754), úrbéri rendelet (1767), Ratio Educationis (1777)", "türelmi rendelet (1781), nyelvrendelet (1784), jobbágyrendelet (1785), kerületek"]},
+        {"szempont": "Fogadtatás", "ertekek": ["a rendek 1741-ben megmentették trónját, a nemesi adózást viszont elutasították", "szinte általános ellenállás: egyház, nemesség, végül a jozefinisták is"]},
+        {"szempont": "Eredmény", "ertekek": ["rendeletei érvényben maradtak", "halálos ágyán három kivételével minden rendeletét visszavonta"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "A kettős vámhatár (1754)",
+      "lepes": 2,
+      "magyarazat": "A birodalmat kívülről védővám zárta le, de Magyarország és az örökös tartományok között is maradt vámhatár. Így a birodalom gazdasági érdekei érvényesültek a magyar érdekekkel szemben.",
+      "kerdes": "Miért nevezhető a vámrendelet a nemesi jövedelmek közvetett megadóztatásának?",
+      "forras": "OH-TOR10TB, 117. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Külföld"}]},
+        {"elemek": [{"nev": "Örökös tartományok", "leiras": "Ausztria és Csehország: ipari jellegük megmaradt, erősödött", "kiemel": true}]},
+        {"elemek": [{"nev": "Magyarország", "leiras": "mezőgazdasági jellege fennmaradt, de gazdasági különállása is nőtt"}]}
+      ],
+      "kotok": [
+        {"felirat": "külső vámhatár: ipari védővámok", "irany": "mindket"},
+        {"felirat": "belső vámhatár: a birodalom érdekei szerinti vámok", "irany": "mindket"}
+      ]
+    }
+  ]
+}

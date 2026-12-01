@@ -1,0 +1,155 @@
+{
+ "lecke": "kozepkor-iszlam-arab-hoditas",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik évben költözött Mohamed Mekkából Medinába?",
+   "opciok": [
+    "610",
+    "622",
+    "630",
+    "632"
+   ],
+   "helyes": 1,
+   "magyarazat": "622-ben, ez a hidzsra. 610 az első kinyilatkoztatás, 630 Mekka elfoglalása, 632 Mohamed halála."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "Mohamed Mekkában halt meg.",
+   "helyes": false,
+   "magyarazat": "Hamis. Medinában halt meg 632-ben; Mekkát 630-ban foglalta el."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "Korán",
+     "az iszlám szent könyve"
+    ],
+    [
+     "kalifa",
+     "Mohamed utódja, vallási és világi vezető"
+    ],
+    [
+     "Kába",
+     "Mekka legszentebb szentélye"
+    ],
+    [
+     "hidzsra",
+     "a Medinába költözés, az időszámítás kezdete"
+    ]
+   ],
+   "magyarazat": "A Korán a szent könyv, a kalifa a vezető, a Kába a szentély, a hidzsra a 622-es költözés."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "Az iszlám öt pillére közül a ramadán hónapjához a ___ kapcsolódik.",
+   "opciok": [
+    "böjt",
+    "zarándoklat",
+    "alamizsna",
+    "napi ima"
+   ],
+   "helyes": 0,
+   "magyarazat": "A ramadánban napkeltétől napnyugtáig böjtölnek. A zarándoklat (Mekkába) külön pillér."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "Mohamed első kinyilatkoztatása",
+     "ev": "610"
+    },
+    {
+     "t": "Jeruzsálem elfoglalása",
+     "ev": "638"
+    },
+    {
+     "t": "Átkelés az Ibériai-félszigetre",
+     "ev": "711"
+    },
+    {
+     "t": "A poitiers-i csata",
+     "ev": "732"
+    }
+   ],
+   "magyarazat": "610, 638, 711, 732."
+  },
+  {
+   "id": "q6",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "A térképen az arab terjeszkedés nyugati megállítási pontja:",
+   "opciok": [
+    "Poitiers",
+    "Mekka",
+    "Bagdad",
+    "Granada"
+   ],
+   "helyes": 0,
+   "magyarazat": "Poitiersnél 732-ben Martell Károly frankjai állították meg őket; Granada csak 1492-ben esett el."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "A forrásban egy arab hadvezér keresztez egy szorost Hispánia felé, róla kapta nevét a hely. Melyik évszám illik?",
+   "opciok": [
+    "711",
+    "632",
+    "1054",
+    "476"
+   ],
+   "helyes": 0,
+   "magyarazat": "711-ben Tárik átkelt Gibraltárnál (Tárik sziklája) az Ibériai-félszigetre."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "Poitiers-nél (732) a bizánciak állították meg az arabokat.",
+   "helyes": false,
+   "magyarazat": "Hamis. A frankok győztek (Martell Károly); a bizánciak Konstantinápolynál (717–718) védekeztek sikeresen."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mi jellemzi helyesen az iszlám Jézusról alkotott képét?",
+   "opciok": [
+    "prófétaként tiszteli, de Isten fiának nem tartja",
+    "Isten fiának tartja",
+    "egyáltalán nem ismeri el",
+    "az utolsó prófétának tartja"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az iszlám Jézust prófétának tekinti; az utolsó próféta Mohamed."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "Az iszlám két fő irányzata a szunniták és a ___.",
+   "opciok": [
+    "síiták",
+    "farizeusok",
+    "ariánusok",
+    "bencések"
+   ],
+   "helyes": 0,
+   "magyarazat": "A szunniták és a síiták az iszlám két ága; a farizeusok zsidó irányzat voltak."
+  }
+ ]
+}

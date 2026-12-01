@@ -1,0 +1,159 @@
+{
+ "lecke": "hideghaboru-rakosi-diktatura",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "Szabad választás, kisgazda győzelem",
+     "ev": "1945"
+    },
+    {
+     "t": "Kovács Béla elhurcolása, kékcédulás választás",
+     "ev": "1947"
+    },
+    {
+     "t": "Az MDP megalakulása",
+     "ev": "1948"
+    },
+    {
+     "t": "Kommunista alkotmány, Rajk-per",
+     "ev": "1949"
+    },
+    {
+     "t": "Nagy Imre első miniszterelnöksége",
+     "ev": "1953"
+    }
+   ],
+   "magyarazat": "1945 szabad választás → 1947 Kovács Béla/kékcédulás választás → 1948 MDP → 1949 alkotmány és Rajk-per → 1953 Nagy Imre."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik pártok egyesüléséből jött létre 1948-ban a Magyar Dolgozók Pártja?",
+   "opciok": [
+    "kisgazdák és szociáldemokraták",
+    "kommunisták és szociáldemokraták",
+    "kommunisták és kisgazdák",
+    "kommunisták és a Nemzeti Parasztpárt"
+   ],
+   "helyes": 1,
+   "magyarazat": "Az MKP és az SZDP egyesüléséből jött létre az MDP (1948. június). A kisgazdák nem vettek részt az egyesülésben."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a fogalmat a jelentésével!",
+   "parok": [
+    [
+     "szalámitaktika",
+     "az ellenfelek szeletenkénti felszámolása"
+    ],
+    [
+     "beszolgáltatás",
+     "a termény kötelező, hatósági áron való átadása"
+    ],
+    [
+     "internálás",
+     "bírói ítélet nélküli táborba zárás"
+    ],
+    [
+     "kollektivizálás",
+     "az egyéni gazdaságok kényszerű beolvasztása a téeszekbe"
+    ]
+   ],
+   "magyarazat": "Az internálás nem börtönbüntetés (nincs bírósági ítélet). A beszolgáltatás kötelező átadás, a kollektivizálás kényszerű téeszesítés."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A Rákosi-korszak politikai rendőrsége az ___ volt.",
+   "opciok": [
+    "ÁVH",
+    "KGB",
+    "Gestapo",
+    "Határőrség"
+   ],
+   "helyes": 0,
+   "magyarazat": "Az Államvédelmi Hatóság (ÁVH) székháza az Andrássy út 60. volt; vezetője Péter Gábor."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Melyik szakkifejezés illik a leírásra: „az egyetlen párt az állam minden szervét irányítja”?",
+   "opciok": [
+    "pártállam",
+    "többpártrendszer",
+    "jogállam",
+    "koalíció"
+   ],
+   "helyes": 0,
+   "magyarazat": "A pártállamban a döntések a párt vezetésében születnek, az állami intézmények csak végrehajtják őket."
+  },
+  {
+   "id": "q6",
+   "lepes": 3,
+   "tipus": "igazhamis",
+   "k": "1949. május 15-én több párt indult önálló listával a választáson.",
+   "helyes": false,
+   "magyarazat": "Hamis. A Népfront egyetlen közös listával indult, a választás formális volt."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "Mi az „új szakasz” politikájának egyik eleme 1953-ban?",
+   "opciok": [
+    "az internálótáborok felszámolása",
+    "a kollektivizálás felgyorsítása",
+    "újabb államosítási hullám",
+    "a nehézipar további erőltetése"
+   ],
+   "helyes": 0,
+   "magyarazat": "Nagy Imre lassította a nehézipart és a kollektivizálást, megszüntette az internálótáborokat. A gyorsítás Rákosi politikája volt."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Melyik állítás igaz az 1945-ös választásra?",
+   "opciok": [
+    "A Független Kisgazdapárt nyerte kb. 57%-kal",
+    "A kommunisták nyerték meg",
+    "Egypárti lista indult",
+    "A szociáldemokraták kaptak abszolút többséget"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kommunisták nem nyertek, hatalomra jutásukat szovjet támogatás és szalámitaktika tette lehetővé."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A kékcédulás választás szabad és tisztességes volt.",
+   "helyes": false,
+   "magyarazat": "Hamis. A kommunisták csalást alkalmaztak, és az ellenzéki Magyar Függetlenségi Párt mandátumait megsemmisítették."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "A Rákosi-korszak gazdaságpolitikájának fő célja a ___ erőltetett fejlesztése volt.",
+   "opciok": [
+    "nehézipar",
+    "könnyűipar",
+    "turizmus",
+    "szolgáltatások"
+   ],
+   "helyes": 0,
+   "magyarazat": "A szovjet minta a nehézipart favorizálta, a fogyasztási cikkeket gyártó ágazatok emiatt elmaradtak."
+  }
+ ]
+}

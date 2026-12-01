@@ -1,0 +1,38 @@
+{
+  "lecke": "hideghaboru-1956",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "Az 1956-os forradalom és szabadságharc szakaszai",
+      "lepes": 1,
+      "magyarazat": "A forradalom békés tüntetésként indult, fegyveres felkeléssé vált, rövid győzelem után a szovjet túlerő leverte, majd megtorlás következett.",
+      "kerdes": "Melyik szakaszban vált a forradalom szabadságharccá?",
+      "forras": "OH-TOR12TB, 40–41., 44–46., 48., 51., 54. o. (PDF-oldal)",
+      "lepesek": [
+        {"ev": "október 23.", "nev": "Tüntetésből felkelés", "leiras": "diáktüntetés a Bem téren, csatlakozik a munkásság; harc a Rádiónál"},
+        {"ev": "október 24–28.", "nev": "Fegyveres harc", "leiras": "szovjet beavatkozás; Nagy Imre kormányfő, de még statáriumot hirdet"},
+        {"ev": "október 28. – november 3.", "nev": "A forradalom győzelme", "leiras": "tűzszünet, ÁVH megszüntetése, szovjet kivonulás Budapestről, koalíciós kormány"},
+        {"ev": "november 4.", "nev": "Szovjet támadás", "leiras": "a túlerővel szemben a felkelők még napokig ellenállnak (pl. Corvin köz)"},
+        {"ev": "1957-től", "nev": "Megtorlás", "leiras": "perek, internálás; 1958-ban kivégzik Nagy Imrét és társait"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "osszevetes",
+      "cim": "A forradalom követelései és a Nagy Imre-kormány lépései",
+      "lepes": 4,
+      "magyarazat": "Nagy Imre néhány nap alatt a forradalom követeléseinek többségét elfogadta. A semlegesség és a kilépés a Varsói Szerződésből már a szovjet tömb egységét fenyegette.",
+      "kerdes": "Melyik lépés volt a szovjet vezetés számára a legkevésbé elfogadható, és miért?",
+      "forras": "OH-TOR12TB, 40., 44–46., 51. o. (PDF-oldal)",
+      "oszlopok": ["A forradalom követelése", "A Nagy Imre-kormány lépése"],
+      "sorok": [
+        {"szempont": "Kormányfő", "ertekek": ["Nagy Imre legyen a miniszterelnök", "október 24-én kinevezik"]},
+        {"szempont": "Demokrácia", "ertekek": ["valódi demokrácia, többpártrendszer", "a többpártrendszer ígérete, november 1-jétől koalíciós kormány"]},
+        {"szempont": "A terror vége", "ertekek": ["Rákosiék bíróság elé állítása", "az ÁVH megszüntetése (október 28.)"]},
+        {"szempont": "Szovjet csapatok", "ertekek": ["a szovjet befolyás megszüntetése", "kivonulás Budapestről (október 30.)"]},
+        {"szempont": "Függetlenség", "ertekek": ["nemzeti függetlenség", "kilépés a Varsói Szerződésből, semlegesség (november 1.)"]}
+      ]
+    }
+  ]
+}

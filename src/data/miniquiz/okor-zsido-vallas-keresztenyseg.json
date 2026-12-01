@@ -1,0 +1,155 @@
+{
+ "lecke": "okor-zsido-vallas-keresztenyseg",
+ "kerdesek": [
+  {
+   "id": "q1",
+   "lepes": 0,
+   "tipus": "valaszt",
+   "k": "Melyik vallásból alakult ki a kereszténység?",
+   "opciok": [
+    "a zsidó vallásból",
+    "a görög vallásból",
+    "az egyiptomi vallásból",
+    "az iszlámból"
+   ],
+   "helyes": 0,
+   "magyarazat": "Jézus és első tanítványai zsidók voltak, a kereszténység a zsidó vallásból nőtt ki Júdeában."
+  },
+  {
+   "id": "q2",
+   "lepes": 0,
+   "tipus": "igazhamis",
+   "k": "A zsidó vallás monoteista, azaz egyetlen Istent tisztel.",
+   "helyes": true,
+   "magyarazat": "Igaz. A zsidók egyetlen Istenben hittek, és ez a görög–római politeizmustól megkülönböztette őket."
+  },
+  {
+   "id": "q3",
+   "lepes": 1,
+   "tipus": "parosit",
+   "k": "Párosítsd a személyt a szerepével!",
+   "parok": [
+    [
+     "Mózes",
+     "átvette a Tízparancsolatot a Sínai-hegyen"
+    ],
+    [
+     "Dávid",
+     "Jeruzsálemet tette fővárossá"
+    ],
+    [
+     "Salamon",
+     "felépítette a jeruzsálemi templomot"
+    ],
+    [
+     "Pál",
+     "a pogányok apostola"
+    ]
+   ],
+   "magyarazat": "Mózes a Tízparancsolat, Dávid Jeruzsálem, Salamon a templom, Pál a nem zsidók közötti misszió neve."
+  },
+  {
+   "id": "q4",
+   "lepes": 1,
+   "tipus": "hianyzo",
+   "k": "A zsidók által várt, Istentől küldött szabadító neve: ___.",
+   "opciok": [
+    "Messiás",
+    "próféta",
+    "apostol",
+    "püspök"
+   ],
+   "helyes": 0,
+   "magyarazat": "A Messiás a várt szabadító. A próféták éppen az ő eljövetelét hirdették, a két fogalmat gyakran keverik."
+  },
+  {
+   "id": "q5",
+   "lepes": 2,
+   "tipus": "valaszt",
+   "k": "Egy térképvázlaton melyik város azonosítható Jézus kereszthalálának helyszíneként?",
+   "opciok": [
+    "Jeruzsálem",
+    "Róma",
+    "Alexandria",
+    "Konstantinápoly"
+   ],
+   "helyes": 0,
+   "magyarazat": "Jézust Jeruzsálemben feszítették keresztre. Róma Péterhez, Konstantinápoly Constantinushoz kötődik."
+  },
+  {
+   "id": "q6",
+   "lepes": 2,
+   "tipus": "sorrend",
+   "k": "Tedd időrendbe!",
+   "elemek": [
+    {
+     "t": "A jeruzsálemi templom lerombolása Titus által",
+     "ev": "Kr. u. 70"
+    },
+    {
+     "t": "A milánói rendelet",
+     "ev": "313"
+    },
+    {
+     "t": "A niceai zsinat",
+     "ev": "325"
+    },
+    {
+     "t": "A kereszténység államvallás lesz",
+     "ev": "380"
+    }
+   ],
+   "magyarazat": "70 (templom), 313 (milánói), 325 (Nicaea), 380 (államvallás, Theodosius)."
+  },
+  {
+   "id": "q7",
+   "lepes": 3,
+   "tipus": "valaszt",
+   "k": "A forrás szerint: „Ne legyenek más isteneid rajtam kívül!” Mit mutat ez?",
+   "opciok": [
+    "egyistenhitet",
+    "többistenhitet",
+    "császárkultuszt",
+    "természetvallást"
+   ],
+   "helyes": 0,
+   "magyarazat": "A kizárólagos Isten-hit a monoteizmus; a Tízparancsolat első parancsa."
+  },
+  {
+   "id": "q8",
+   "lepes": 4,
+   "tipus": "igazhamis",
+   "k": "A milánói rendelettel (313) a kereszténység államvallás lett.",
+   "helyes": false,
+   "magyarazat": "Hamis. 313-ban szabad vallásgyakorlást kaptak; államvallás 380-ban lett, Theodosius alatt."
+  },
+  {
+   "id": "q9",
+   "lepes": 4,
+   "tipus": "valaszt",
+   "k": "Mi az oka a keresztények üldözésének?",
+   "opciok": [
+    "megtagadták a császárkultuszt és az állami istenek tiszteletét",
+    "mert zsidók voltak",
+    "mert a Római Birodalom kereszténység-ellenes volt a kezdetektől",
+    "mert nem fizettek adót"
+   ],
+   "helyes": 0,
+   "magyarazat": "A keresztények csak egy Istent ismertek el, ezért megtagadták a császárkultuszt, ezt az állam lázadásnak tekintette."
+  },
+  {
+   "id": "q10",
+   "lepes": 5,
+   "tipus": "hianyzo",
+   "k": "A Biblia két része: az Ószövetség és az ___.",
+   "opciok": [
+    "Újszövetség",
+    "Tóra",
+    "evangélium",
+    "zsoltár"
+   ],
+   "helyes": 0,
+   "magyarazat": "A keresztény Biblia Ószövetség + Újszövetség; az evangélium csak az Újszövetség része."
+  }
+ ]
+}

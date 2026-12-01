@@ -1,0 +1,38 @@
+{
+  "lecke": "koraujkor-mohacs-harom-reszre-szakadas",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "folyamat",
+      "cim": "Mohácstól Buda elestéig – hogyan szakadt három részre az ország?",
+      "lepes": 1,
+      "magyarazat": "A vereség után a két király harca behívta a törököt az ország belügyeibe. Mivel sem a Habsburgok, sem az oszmánok nem tudták kiszorítani egymást, az ország végül kettészakadt, majd három részre hullott.",
+      "kerdes": "Miért volt végzetes, hogy Szapolyai János a szultánhoz fordult segítségért?",
+      "forras": "OH-TOR10TB, 44–47. o. (PDF-oldal)",
+      "lepesek": [
+        { "ev": "1526. aug. 29.", "nev": "Mohácsi csata", "leiras": "a magyar sereg teljes veresége; elesik a király, sok főpap és báró" },
+        { "ev": "1526. nov.–dec.", "nev": "Kettős királyválasztás", "leiras": "Székesfehérváron Szapolyai Jánost, Pozsonyban Habsburg Ferdinándot választják" },
+        { "ev": "1528", "nev": "Szapolyai a szultánhoz fordul", "leiras": "Szulejmán elfogadja a felajánlkozást, beleszólhat a belső harcokba" },
+        { "ev": "1529–1532", "nev": "Hatalmi egyensúly", "leiras": "Bécs ostroma kudarcot vall; Kőszegnél egyik nagyhatalom sem vállalja a döntő csatát" },
+        { "ev": "1538", "nev": "Váradi béke", "leiras": "a két király elismeri egymást; Szapolyai halála után Ferdinánd örökölne" },
+        { "ev": "1541", "nev": "Buda török kézre kerül", "leiras": "a Tiszától keletre eső rész Izabelláé és János Zsigmondé – az ország három részre szakad" }
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "folyamat",
+      "cim": "A várháborúk kora (1541–1568)",
+      "lepes": 1,
+      "magyarazat": "Az egyesítési kísérletek újabb török támadásokat hoztak. A várak kitartása időt rabolt az oszmán seregtől, és végül új egyensúly alakult ki a két nagyhatalom között.",
+      "kerdes": "Miért nem volt hiábavaló egy-egy vár hősi védelme akkor sem, ha végül elesett?",
+      "forras": "OH-TOR10TB, 48. o. (PDF-oldal)",
+      "lepesek": [
+        { "ev": "1541", "nev": "Gyalui egyezmény", "leiras": "Fráter György átadná a keleti országrészt, ha Ferdinánd visszafoglalja Budát" },
+        { "ev": "1551", "nev": "A keleti országrész átadása", "leiras": "Ferdinánd zsoldosai árulónak hiszik és megölik Fráter Györgyöt" },
+        { "ev": "1552", "nev": "A nagy török hadjárat", "leiras": "elesik Drégely, Temesvár, Szolnok; Eger Dobó István vezetésével kitart" },
+        { "ev": "1566", "nev": "Szigetvár ostroma", "leiras": "Zrínyi Miklós hősi halált hal, az ostrom alatt meghal Szulejmán szultán" },
+        { "ev": "1568", "nev": "Drinápolyi béke", "leiras": "a két nagyhatalom elismeri a kialakult helyzetet" }
+      ]
+    }
+  ]
+}

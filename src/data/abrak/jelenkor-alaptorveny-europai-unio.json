@@ -1,0 +1,52 @@
+{
+  "lecke": "jelenkor-alaptorveny-europai-unio",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "szerkezet",
+      "cim": "Magyarország államszervezete az Alaptörvény szerint",
+      "lepes": 1,
+      "magyarazat": "Az államszervezet középpontja a választók által megválasztott Országgyűlés: ez választja a miniszterelnököt, a köztársasági elnököt és a független szervek vezetőit, tagjait.",
+      "kerdes": "Melyik intézmény ellenőrizheti, hogy egy törvény összhangban van-e az Alaptörvénnyel?",
+      "forras": "OH-TOR12TB, 146., 148–150. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Országgyűlés", "leiras": "199 képviselő; törvényalkotás, sarkalatos törvényekhez kétharmad kell", "kiemel": true}]},
+        {"elemek": [
+          {"nev": "Miniszterelnök és Kormány", "leiras": "konstruktív bizalmatlansági indítvánnyal leváltható"},
+          {"nev": "Köztársasági elnök", "leiras": "aláírja a törvényeket; egyszeri halasztó vétó"},
+          {"nev": "Alkotmánybíróság", "leiras": "megsemmisítheti az Alaptörvénnyel ellentétes jogszabályt"},
+          {"nev": "Alapvető jogok biztosa", "leiras": "kivizsgálja az alapjogokat sértő visszásságokat"}
+        ]},
+        {"elemek": [{"nev": "Választópolgárok", "leiras": "négyévente: 106 egyéni választókerületi és 93 listás mandátum"}]}
+      ],
+      "kotok": [
+        {"felirat": "választja", "irany": "le"},
+        {"felirat": "a választók megválasztják az Országgyűlést", "irany": "fel"}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "Az Európai Unió fő intézményei",
+      "lepes": 2,
+      "magyarazat": "Az EU-ban a tagállamok kormányai (Európai Tanács, EU Tanácsa) és a polgárok (Európai Parlament) is képviselve vannak, a Bizottság pedig az uniós döntések végrehajtásáért felel.",
+      "kerdes": "Melyik intézményben ülnek a tagállamok állam- és kormányfői, és melyikben a szakminiszterek?",
+      "forras": "OH-TOR12TB, 164. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Európai Tanács", "leiras": "a tagállamok állam- és kormányfői; a legfontosabb kérdések, fő irányok", "kiemel": true}]},
+        {"elemek": [
+          {"nev": "Európai Unió Tanácsa", "leiras": "a tagállamok szakminiszterei; döntések és jogszabályok"},
+          {"nev": "Európai Parlament", "leiras": "közvetlenül, öt évre választott képviselők; a Tanáccsal együtt alkotja a jogszabályokat, ellenőriz"}
+        ]},
+        {"elemek": [
+          {"nev": "Európai Bizottság", "leiras": "tagállamonként egy biztos; végrehajtás, jogszabályjavaslat"},
+          {"nev": "Európai Unió Bírósága", "leiras": "Luxembourg; uniós jogi ügyek, tagállamok közti viták"}
+        ]}
+      ],
+      "kotok": [
+        {"felirat": "kijelöli a fő irányokat", "irany": "le"},
+        {"felirat": "a Bizottság elnökét az Európai Tanács javasolja, a Parlament választja", "irany": "le"}
+      ]
+    }
+  ]
+}

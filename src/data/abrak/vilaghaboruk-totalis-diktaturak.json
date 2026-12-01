@@ -1,0 +1,49 @@
+{
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "abrak": [
+    {
+      "id": "a1",
+      "tipus": "osszevetes",
+      "cim": "Két totális diktatúra: náci Németország és sztálini Szovjetunió",
+      "lepes": 1,
+      "magyarazat": "Az ideológia és a tulajdonviszonyok eltértek, a hatalomgyakorlás módszerei viszont nagyon hasonlítottak. Ezért nevezzük mindkettőt totális diktatúrának.",
+      "kerdes": "Melyik sorban hasonlít legjobban a két rendszer, és melyikben különbözik leginkább?",
+      "forras": "OH-TOR11TB, 153., 155–156., 158., 169., 174–175. o. (PDF-oldal)",
+      "oszlopok": ["Náci Németország", "Sztálini Szovjetunió"],
+      "sorok": [
+        {"szempont": "Ideológia", "ertekek": ["fajelmélet, antiszemitizmus, keleti élettér", "osztályharc, proletárdiktatúra, világforradalom"]},
+        {"szempont": "Vezér", "ertekek": ["Hitler, a Führer (1934-től)", "Sztálin, személyi kultusz"]},
+        {"szempont": "Párt", "ertekek": ["egyedül a náci párt (NSDAP)", "egyedül a kommunista párt"]},
+        {"szempont": "Gazdaság", "ertekek": ["magántulajdon marad, de erős állami irányítás; közmunka, fegyverkezés", "államosítás, ötéves tervek, nehézipar, kollektivizálás"]},
+        {"szempont": "Terror", "ertekek": ["SS, Gestapo, koncentrációs táborok", "koncepciós perek, tisztogatások, Gulag"]}
+      ]
+    },
+    {
+      "id": "a2",
+      "tipus": "szerkezet",
+      "cim": "Hogyan épült fel a náci hatalom?",
+      "lepes": 2,
+      "magyarazat": "A hatalom felülről lefelé épült: minden a Führer és a párt kezében volt, a társadalom önálló szervezeteit felszámolták.",
+      "kerdes": "Miért volt fontos a nácik számára, hogy a szakszervezeteket és az egyleteket is megszüntessék?",
+      "forras": "OH-TOR11TB, 172. és 174. o. (PDF-oldal)",
+      "szintek": [
+        {"elemek": [{"nev": "Führer (Hitler)", "leiras": "1934-ben egyesítette az elnöki és a kancellári hatalmat", "kiemel": true}]},
+        {"elemek": [{"nev": "Náci párt (NSDAP)", "leiras": "az egyetlen párt; a többit szétverték"}]},
+        {"elemek": [
+          {"nev": "SS és Gestapo", "leiras": "erőszakszervezet és titkos államrendőrség"},
+          {"nev": "Propaganda", "leiras": "a sajtó és a művészet a rendszert dicsőíti, tömeggyűlések"},
+          {"nev": "Náci szervezetek", "leiras": "gyerektől az idősekig kötelező részvétel"}
+        ]},
+        {"elemek": [
+          {"nev": "Német társadalom", "leiras": "szakszervezetek, diákszervezetek, egyletek megszüntetve"},
+          {"nev": "Üldözöttek", "leiras": "ellenzékiek koncentrációs táborba; zsidók jogfosztása (1935)"}
+        ]}
+      ],
+      "kotok": [
+        {"felirat": "minden hatalom a vezéré és a párté", "irany": "le"},
+        {"felirat": "eszközei", "irany": "le"},
+        {"felirat": "ellenőrzik, megfélemlítik", "irany": "le"}
+      ]
+    }
+  ]
+}
