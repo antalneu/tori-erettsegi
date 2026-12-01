@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Böngészős füsttesztek (Playwright + rendszer-Chrome): 320/390/1280 px, világos és sötét mód.
 Használat: python3 scripts/smoke.py [--shots]   (képernyőképek: work/shots/)"""
-import json, sys, threading, http.server, functools, re
+import json, sys, os, threading, http.server, functools, re
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -65,7 +65,7 @@ def main():
     if maps: routes += ['#/terkepek/' + m['id'] for m in maps]
     srv = serve(); base = f'http://127.0.0.1:{srv.server_address[1]}/index.html'
     with sync_playwright() as p:
-        br = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        br = p.chromium.launch(executable_path=next((x for x in ('/usr/bin/google-chrome', '/opt/pw-browsers/chromium') if os.path.exists(x)), None), args=['--no-sandbox'])
         for w in (320, 390, 1280):
             for scheme in ('light', 'dark'):
                 ctx = br.new_context(viewport={'width': w, 'height': 800}, color_scheme=scheme)

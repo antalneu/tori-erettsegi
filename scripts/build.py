@@ -25,7 +25,7 @@ def jload(name, default=None):
 
 def fonts_css():
     out = []
-    for fam, stem in (('Literata', 'literata'), ('Source Sans 3', 'source-sans-3')):
+    for fam, stem in (('Literata', 'literata'), ('Inter', 'inter')):
         for style in ('normal', 'italic'):
             for sub, rng in (('latin', LATIN), ('latin-ext', LATIN_EXT)):
                 f = SRC / 'fonts' / f'{stem}-{sub}-wght-{style}.woff2'
