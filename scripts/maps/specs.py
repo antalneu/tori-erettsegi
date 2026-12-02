@@ -46,7 +46,7 @@ def trianon():
     m.water()
     old = unary_union(list(h.values()))
     m.outline(old, 'm-old')
-    m.outline(h['hu'], 'm-new')
+    m.outline(h['hu'], 'm-new key')   # a térkép kiemelt eleme: az új határ
     L = m.label
     L('TRIANONI\nMAGYARORSZÁG', 19.3, 46.85, 'big', dx=-26.0)
     L('CSEHSZLOVÁKIA', 19.6, 48.75, 'country')
@@ -92,7 +92,7 @@ def ketpolusu():
     from shapely.geometry import box as bx
     x0, y0 = m.xy(9.5, 55.5); x1, y1 = m.xy(23.5, 40.5)
     curtain = pw.boundary.intersection(pwest.buffer(1.2)).intersection(bx(min(x0, x1) - 40, min(y0, y1), max(x0, x1) + 40, max(y0, y1)))
-    m.add(f'<path class="m-front curtain" d="{m.d_line(curtain, 0.8)}"/>')
+    m.add(f'<path class="m-front curtain key" d="{m.d_line(curtain, 0.8)}"/>')
     L = m.label
     L('SZOVJETUNIÓ', 33, 57.5, 'big'); L('LENGYEL-\nORSZÁG', 19.3, 52.2, 'country', dx=-12.8, dy=20.3); L('NDK', 12.0, 51.7, 'country', size=11)
     L('NSZK', 9.2, 50.6, 'country', size=11, dx=-13.9, dy=-14.6); L('CSEHSZLO-\nVÁKIA', 16.4, 49.55, 'country', size=10.5); L('MAGYAR-\nORSZÁG', 19.3, 47.15, 'country', size=10.5, dx=1.5, dy=20.0)
@@ -103,8 +103,8 @@ def ketpolusu():
     L('ÍRORSZÁG', -8.0, 53.2, 'country', size=9.5); L('NORVÉGIA', 9.0, 61.5, 'country', size=11); L('SVÉD-\nORSZÁG', 15.5, 62.8, 'country', size=11)
     L('FINN-\nORSZÁG', 26.2, 63.0, 'country', size=11); L('DÁNIA', 9.2, 56.2, 'country', size=9.5); L('GÖRÖG-\nORSZÁG', 22.0, 39.4, 'country', size=10.5)
     L('TÖRÖKORSZÁG', 33.5, 39.2, 'country'); L('BELGIUM', 4.5, 50.75, 'country', size=8.5, anchor='end', dx=-17.6, dy=-0.2); L('HOLLANDIA', 5.6, 52.4, 'country', size=8.5)
-    L('Vasfüggöny', 11.6, 49.0, 'note', size=11, rotate=-62, opt=True)
-    L('Atlanti-óceán', -9.5, 46.5, 'sea', rotate=-70); L('Északi-tenger', 3.5, 56.3, 'sea'); L('Földközi-tenger', 5.5, 38.4, 'sea')
+    L('Vasfüggöny', 11.6, 49.0, 'note', size=11, rotate=-62, opt=True, key=True)
+    L('Atlanti-óceán', -9.5, 46.5, 'sea', rotate=-70); L('Északi-tenger', 3.5, 56.3, 'sea', dx=-2.5); L('Földközi-tenger', 5.5, 38.4, 'sea')
     L('Fekete-tenger', 34.5, 43.3, 'sea'); L('Balti-\ntenger', 19.2, 57.0, 'sea', size=10.5)
     C = m.city
     C('Moszkva', 37.62, 55.75, 'r', 'capital', opt=True); C('Berlin', 13.40, 52.52, 'tr', 'capital'); C('Budapest', 19.04, 47.50, 'r', 'capital', size=9.5, opt=True)
@@ -131,7 +131,7 @@ def gorog_perzsa():
     L('GÖRÖGORSZÁG', 21.7, 39.65, 'country'); L('PERZSA BIRODALOM\n(Kis-Ázsia)', 29.0, 38.9, 'country')
     L('Égei-tenger', 25.3, 38.9, 'sea'); L('Földközi-tenger', 24.5, 35.7, 'sea'); L('Fekete-\ntenger', 29.3, 41.6, 'sea', size=10.5)
     C = m.city
-    C('Athén', 23.73, 37.98, 'b', 'capital'); C('Spárta', 22.43, 37.07, 'b'); C('Olümpia', 21.63, 37.64, 'l'); C('Delphoi', 22.50, 38.48, 'l')
+    C('Athén', 23.73, 37.98, 'br', 'capital'); C('Spárta', 22.43, 37.07, 'b'); C('Olümpia', 21.63, 37.64, 'l'); C('Delphoi', 22.50, 38.48, 'l')
     C('Olümposz', 22.35, 40.09, 'l', 'star', cls='small'); C('Milétosz', 27.28, 37.53, 'r'); C('Epheszosz', 27.34, 37.94, 'r')
     C('Marathón, Kr. e. 490', 23.97, 38.15, 'r', 'battle', cls='small'); C('Thermopülai,\nKr. e. 480', 22.54, 38.80, 'l', 'battle', cls='small')
     C('Szalamisz, Kr. e. 480', 23.48, 37.95, 'bl', 'battle', cls='small'); C('Plataiai, Kr. e. 479', 23.27, 38.22, 'tl', 'battle', cls='small')
@@ -203,13 +203,13 @@ def honfoglalas():
     m.region(kb, 'f')
     m.hatch(P((28.6, 45.6), (30.2, 46.2), (32.0, 46.4), (33.6, 47.0), (34.6, 48.0), (33.0, 48.9), (30.6, 48.9), (28.5, 48.3), (27.0, 47.2)), 'c')
     m.water()
-    m.line([(31.2, 47.6), (27.6, 48.4), (25.0, 48.9), (23.03, 48.83), (21.5, 48.0), (20.0, 47.4)], 'm-route a', arrow=True)
+    m.line([(31.2, 47.6), (27.6, 48.4), (25.0, 48.9), (23.03, 48.83), (21.5, 48.0), (20.0, 47.4)], 'm-route a key', arrow=True)   # kiemelt: a honfoglalás útja
     for dst in [(11.7, 45.45), (10.9, 48.37), (11.99, 51.36)]:
         m.line([(19.0, 47.4), ((19 + dst[0]) / 2, (47.4 + dst[1]) / 2 + 0.6), dst], 'm-route b', arrow=True)
     m.line([(20.0, 46.6), (22.5, 44.4), (25.5, 42.8), (27.3, 41.45)], 'm-route c', arrow=True)
     L = m.label
     L('ETELKÖZ', 31.2, 47.25, 'country', size=11); L('KÁRPÁT-\nMEDENCE', 19.6, 46.75, 'country', size=11)
-    L('Honfoglalás\n895–900', 25.6, 49.6, 'note', size=11)
+    L('Honfoglalás\n895–900', 25.6, 49.6, 'note', size=11, key=True)
     L('Adriai-tenger', 15.4, 43.1, 'sea', size=10.5, rotate=-38); L('Fekete-tenger', 34.0, 43.3, 'sea'); L('Égei-tenger', 25.0, 39.8, 'sea', size=10.5)
     L('Északi-tenger', 5.5, 54.6, 'sea', size=10.5)
     C = m.city
@@ -235,9 +235,9 @@ def arpad():
     L('Szászföld', 24.6, 45.95, 'region'); L('Adriai-tenger', 14.9, 44.3, 'sea', size=10.5, rotate=-40, dx=8.4, dy=-8.7)
     L('Duna', 18.92, 46.25, 'sea', size=10.5, rotate=80); L('Tisza', 20.3, 46.75, 'sea', size=10.5, rotate=-70)
     C = m.city
-    C('Esztergom', 18.74, 47.79, 'tl', 'capital'); C('Székesfehérvár', 18.41, 47.19, 'l', 'capital'); C('Buda', 19.04, 47.50, 'r', 'capital')
-    C('Visegrád', 18.97, 47.79, 'tr', size=10); C('Pannonhalma', 17.76, 47.55, 'tl', size=10); C('Sopron', 16.59, 47.68, 'l', size=10)
-    C('Veszprém', 17.91, 47.09, 'b', size=10); C('Pécs', 18.23, 46.07, 'l'); C('Kalocsa', 18.98, 46.53, 'r', size=10); C('Eger', 20.38, 47.90, 'r')
+    C('Esztergom', 18.74, 47.79, 'tl', 'capital'); C('Székesfehérvár', 18.41, 47.19, 'l', 'capital', dy=-3.0); C('Buda', 19.04, 47.50, 'r', 'capital')
+    C('Visegrád', 18.97, 47.79, 'tr', size=10); C('Pannonhalma', 17.76, 47.55, 'b', size=10); C('Sopron', 16.59, 47.68, 'l', size=10)
+    C('Veszprém', 17.91, 47.09, 'b', size=10); C('Pécs', 18.23, 46.07, 'l'); C('Kalocsa', 18.98, 46.53, 'r', size=10); C('Eger', 20.38, 47.90, 'l')
     C('Kassa', 21.26, 48.72, 'r'); C('Gyulafehérvár', 23.58, 46.07, 'l'); C('Kolozsvár', 23.60, 46.77, 'b'); C('Nagyszeben', 24.15, 45.79, 'b')
     C('Zágráb', 15.98, 45.81, 'b'); C('Muhi, 1241', 20.93, 47.98, 'r', 'battle', cls='small')
     return m
@@ -384,21 +384,21 @@ def vh1():
         [(24.1, 56.95), (26.5, 55.9), (26.8, 54.9), (26.0, 53.13), (26.1, 52.1), (25.3, 50.75), (25.15, 50.08), (25.6, 49.55), (25.0, 48.6), (25.6, 47.9)],
         [(10.5, 46.55), (10.6, 46.26), (11.1, 45.85), (11.5, 45.88), (12.0, 46.4), (13.0, 46.6), (13.58, 46.25), (13.62, 45.94), (13.55, 45.82)],
         [(19.6, 40.55), (20.8, 41.0), (21.33, 41.03), (22.73, 41.18), (23.6, 41.0), (23.9, 40.78)]]
-    for f in fronts: m.line(f, 'm-front', smooth=True)
+    for f in fronts: m.line(f, 'm-front key', smooth=True)   # kiemelt: a frontvonalak
     L = m.label
     L('NÉMET\nBIRODALOM', 10.3, 51.6, 'country'); L('FRANCIAORSZÁG', 2.2, 46.9, 'country'); L('NAGY-BRITANNIA', -1.8, 52.9, 'country', size=10.5)
     L('OROSZ BIRODALOM', 33.0, 55.0, 'big'); L('OSZMÁN\nBIRODALOM', 34.0, 39.2, 'country'); L('OSZTRÁK–MAGYAR\nMONARCHIA', 18.4, 47.9, 'country', size=11)
     L('OLASZORSZÁG', 12.4, 42.5, 'country', size=10.5, rotate=0); L('ROMÁNIA', 25.6, 44.75, 'country', size=10); L('BULGÁRIA', 25.2, 42.6, 'country', size=10)
-    L('SZERBIA', 20.9, 43.7, 'country', size=9.5); L('SPANYOL-\nORSZÁG', -3.8, 40.2, 'country', size=11); L('SVÁJC', 8.0, 46.85, 'country', size=9, dx=5.0)
+    L('SZERBIA', 20.9, 43.7, 'country', size=9.5); L('SPANYOL-\nORSZÁG', -3.8, 40.2, 'country', size=11); L('SVÁJC', 8.0, 46.85, 'country', size=9, dx=8.0)
     L('SKANDINÁVIA', 15.2, 60.2, 'country', size=10.5)
-    L('Nyugati front', 1.3, 49.85, 'note', size=11, anchor='end'); L('Keleti front', 27.6, 53.6, 'note', size=11, anchor='start'); L('Olasz front', 11.2, 45.4, 'note', size=10.5, anchor='end')
-    L('Szaloniki front', 22.0, 40.4, 'note', size=10)
+    L('Nyugati front', 1.3, 49.85, 'note', size=11, anchor='end', key=True); L('Keleti front', 27.6, 53.6, 'note', size=11, anchor='start', key=True); L('Olasz front', 11.2, 45.4, 'note', size=10.5, anchor='end', key=True)
+    L('Szaloniki front', 22.0, 40.4, 'note', size=10, key=True)
     L('Északi-tenger', 3.6, 56.0, 'sea', size=10.5); L('Földközi-tenger', 17.0, 35.9, 'sea', size=10.5); L('Fekete-tenger', 34.5, 43.3, 'sea', size=10.5)
     L('Balti-\ntenger', 19.0, 57.3, 'sea', size=10.5); L('Atlanti-óceán', -9.0, 45.5, 'sea', rotate=-70)
     C = m.city
     C('Doberdó', 13.55, 45.84, 'b', 'battle', cls='small'); C('Szarajevó, 1914', 18.41, 43.86, 'l', 'star', cls='small'); C('Przemyśl', 22.77, 49.78, 'r', 'battle', cls='small')
     C('Verdun', 5.38, 49.16, 'r', 'battle', cls='small')
-    L('Otrantói-szoros', 19.0, 39.9, 'sea', size=9.5)
+    L('Otrantói-szoros', 19.0, 39.9, 'sea', size=9.5, dy=2.0)
     return m
 
 
@@ -504,7 +504,7 @@ def eu():
     m.add(f'<path class="m-bord" d="{m.d_line(unary_union(bl).intersection(m.land.buffer(-0.6)))}"/>')
     m.water()
     L = m.label
-    L('NAGY-\nBRITANNIA\n(1973–2020)', -1.9, 53.0, 'country', size=10); L('MAGYAR-\nORSZÁG', 18.6, 47.3, 'country', size=9, dx=-12.6); L('NÉMET-\nORSZÁG', 10.4, 51.0, 'country', size=11)
+    L('NAGY-\nBRITANNIA\n(1973–2020)', -1.9, 53.0, 'country', size=10); L('MAGYAR-\nORSZÁG', 18.6, 47.3, 'country', size=9, dx=-14.6, dy=14.0); L('NÉMET-\nORSZÁG', 10.4, 51.0, 'country', size=11)
     L('FRANCIA-\nORSZÁG', 2.4, 46.8, 'country'); L('OLASZ-\nORSZÁG', 12.6, 42.9, 'country', size=10.5); L('SPANYOL-\nORSZÁG', -3.7, 40.2, 'country')
     L('LENGYEL-\nORSZÁG', 19.3, 52.2, 'country', size=11); L('OROSZORSZÁG', 32.0, 57.5, 'country'); L('UKRAJNA', 31.0, 49.2, 'country', size=11)
     L('TÖRÖKORSZÁG', 32.0, 39.2, 'country', size=11); L('NORVÉGIA', 9.0, 61.5, 'country', size=10.5); L('SVÁJC', 8.1, 46.8, 'country', size=8.5)

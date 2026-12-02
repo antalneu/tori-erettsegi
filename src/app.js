@@ -625,21 +625,23 @@ function lessonLexika(l) {
 /* ---- ok-okozati SVG folyamatábra ---- */
 /* ---- térkép: mindig teljes szélességben, olvasható feliratokkal ---- */
 function legendSym(j) {
-  const c = `--c:var(${esc(j.szin || '--map-text')})`;
+  /* a minták a térkép jeleivel azonosak; "kiemel": a térkép egyetlen narancs eleme */
+  const K = j.kiemel ? ' key' : '';
+  const c = `--c:var(${esc(j.kiemel ? '--map-key' : (j.szin || '--map-text'))})`;
   const svg = (inner) => `<svg class="lg-sym" viewBox="0 0 28 14" aria-hidden="true" style="${c}">${inner}</svg>`;
   switch (j.jel) {
-    case 'nyil': return svg('<path d="M2,7H21" class="lg-l"/><path d="M19,2.5L26,7L19,11.5Z" class="lg-f"/>');
-    case 'vonal': return svg('<path d="M2,7H26" class="lg-l w"/>');
-    case 'szaggatott': return svg('<path d="M2,7H26" class="lg-l w dash"/>');
-    case 'hatar-regi': return svg('<path d="M1,7H27" class="lg-l w dash dk"/>');
-    case 'hatar-uj': return svg('<path d="M1,7H27" class="lg-l w dk"/>');
-    case 'csata': return svg('<path d="M9,2L19,12M19,2L9,12" class="lg-x"/>');
-    case 'csillag': return svg('<path transform="translate(14 7.5) scale(1.05)" d="M0,-6L1.8,-1.9L6,-1.9L2.6,0.7L3.8,5L0,2.4L-3.8,5L-2.6,0.7L-6,-1.9L-1.8,-1.9Z" class="lg-star"/>');
-    case 'kozpont': return svg('<circle cx="14" cy="7" r="4.6" class="lg-pt"/><circle cx="14" cy="7" r="1.8" class="lg-pti"/>');
+    case 'nyil': return svg(`<path d="M2,7H21" class="lg-l${K}"/><path d="M19,2.5L26,7L19,11.5Z" class="lg-f${K}"/>`);
+    case 'vonal': return svg(`<path d="M2,7H26" class="lg-l w${K}"/>`);
+    case 'szaggatott': return svg(`<path d="M2,7H26" class="lg-l w dash${K}"/>`);
+    case 'hatar-regi': return svg(`<path d="M1,7H27" class="lg-l thin dash${K || ' dk'}"/>`);
+    case 'hatar-uj': return svg(`<path d="M1,7H27" class="lg-l w${K || ' dk'}"/>`);
+    case 'csata': return svg('<path d="M10,3L18,11M18,3L10,11" class="lg-x"/>');
+    case 'csillag': return svg('<path transform="translate(14 7.4)" d="M0,-4.5L1.35,-1.43L4.5,-1.43L1.95,0.53L2.85,3.75L0,1.8L-2.85,3.75L-1.95,0.53L-4.5,-1.43L-1.35,-1.43Z" class="lg-star"/>');
+    case 'kozpont': return svg('<circle cx="14" cy="7" r="3.6" class="lg-pt"/><circle cx="14" cy="7" r="1.4" class="lg-pti"/>');
     case 'sraff': return `<i class="tint sraff" style="${c}"></i>`;
     case 'terulet-f': return '<i class="tint f"></i>';
     case 'terulet-ex': return `<i class="tint ex" style="${c}"></i>`;
-    default: return `<i class="tint" style="${c}"></i>`;
+    default: { const m = /^--map-([a-e])$/.exec(j.szin || ''); return `<i class="tint" style="${c}${m ? `;--m:var(--map-mix-${m[1]})` : ''}"></i>`; }
   }
 }
 function mapFigureHTML(m, inLesson) {
@@ -669,6 +671,17 @@ function fitMapLabels(svg) {
     setAll(t, 'font-size', fs.toFixed(1)); setAll(t, 'transform', t._tr);
     const h = halo.get(t); if (h && h._sw) h.setAttribute('stroke-width', Math.max(h._sw, 2.4 / k).toFixed(1));
   });
+  /* jelek keskeny kijelzőn: képernyőn is kb. 5–8 px maradjanak; a saját feliratuk ugyanannyival kijjebb kerül */
+  const sym = Math.max(1, 0.85 / k); const syms = [];
+  svg.querySelectorAll('circle.m-pt,circle.m-pt-in').forEach(c => { if (c._r0 == null) c._r0 = +c.getAttribute('r') || 0; c.setAttribute('r', (c._r0 * sym).toFixed(2)); if (c.classList.contains('m-pt')) syms.push([+c.getAttribute('cx'), +c.getAttribute('cy'), c._r0, c.getAttribute('cx') + ',' + c.getAttribute('cy')]); });
+  svg.querySelectorAll('.m-battle,.m-star').forEach(g => { if (g._t0 == null) g._t0 = (g.getAttribute('transform') || '').replace(/\s*scale\([^)]*\)/, ''); g.setAttribute('transform', sym > 1 ? `${g._t0} scale(${sym.toFixed(2)})` : g._t0); const m = /translate\(([-\d.]+)[ ,]+([-\d.]+)\)/.exec(g._t0); if (m) syms.push([+m[1], +m[2], 4.5, +m[1] + ',' + +m[2]]); });
+  texts.forEach(t => {
+    if (t._x0 == null) { t._x0 = +t.getAttribute('x'); t._y0 = +t.getAttribute('y'); t._tx = [...t.querySelectorAll(':scope > tspan[x]')].map(ts => +ts.getAttribute('x')); t._own = null;
+      if (!/rotate/.test(t._tr)) { const an = t.getAttribute('text-anchor') || 'start', ay = t._y0 - t._fs * 0.35; let bd = 15;
+        syms.forEach(([x, y, r, k0]) => { const d = Math.hypot(x - t._x0, y - ay); if (d < bd && (an === 'middle' ? Math.abs(x - t._x0) < 2 : an === 'end' ? x > t._x0 : x < t._x0)) { bd = d; t._own = [x, y, r, an, k0]; } }); } }
+    let ox = 0, oy = 0; if (t._own) { const [x, y, r, an] = t._own, gr = r * (sym - 1); if (an === 'middle') oy = (t._y0 > y ? 1 : -1) * gr; else ox = (an === 'end' ? -1 : 1) * gr; }
+    setAll(t, 'x', (t._x0 + ox).toFixed(1)); setAll(t, 'y', (t._y0 + oy).toFixed(1)); t.querySelectorAll(':scope > tspan[x]').forEach((ts, i) => ts.setAttribute('x', (t._tx[i] + ox).toFixed(1)));
+  });
   if (k > 0.9) return;
   const box = (t) => { try { const b = t.getBBox(); return { x: b.x, y: b.y, w: b.width, h: b.height }; } catch (e) { return null; } };
   /* minden elem négyszög (sarokpontokkal), így az elforgatott feliratok (folyók, tengerek, frontvonalak) ütközése is pontos; metszés: elválasztó tengelyek */
@@ -677,10 +690,13 @@ function fitMapLabels(svg) {
   const hit = (P, Q) => { for (const R of [P, Q]) for (let i = 0; i < 4; i++) { const [x1, y1] = R[i], [x2, y2] = R[(i + 1) % 4], nx = y2 - y1, ny = x1 - x2; let a0 = 1e9, a1 = -1e9, b0 = 1e9, b1 = -1e9; for (const [x, y] of P) { const v = x * nx + y * ny; if (v < a0) a0 = v; if (v > a1) a1 = v; } for (const [x, y] of Q) { const v = x * nx + y * ny; if (v < b0) b0 = v; if (v > b1) b1 = v; } if (a1 <= b0 || b1 <= a0) return false; } return true; };
   const tol = 1 / k, outside = (Q) => Q.some(([x, y]) => x < vb.x - tol || y < vb.y - tol || x > vb.x + vb.width + tol || y > vb.y + vb.height + tol);
   const pad = 1.5 / k;
-  const dots = [...svg.querySelectorAll('circle')].map(c => { const r = +c.getAttribute('r') || 0; return r && r < 12 ? quad({ x: +c.getAttribute('cx') - r, y: +c.getAttribute('cy') - r, w: 2 * r, h: 2 * r }) : null; }).filter(Boolean);
+  // pontjelek (város, főváros, csata, csillag) mint akadályok; a felirat a saját jelét nem kerüli
+  const dots = [], dotKey = [];
+  svg.querySelectorAll('circle.m-pt').forEach(c => { const r = +c.getAttribute('r') || 0; if (r && r < 12) { dots.push(quad({ x: +c.getAttribute('cx') - r, y: +c.getAttribute('cy') - r, w: 2 * r, h: 2 * r })); dotKey.push(c.getAttribute('cx') + ',' + c.getAttribute('cy')); } });
+  syms.filter(d => d[2] === 4.5).forEach(([x, y]) => { const r = 4.5 * sym; dots.push(quad({ x: x - r, y: y - r, w: 2 * r, h: 2 * r })); dotKey.push(x + ',' + y); });
   // a területi (nagybetűs, dőlt, nagy) feliratok szinte a helyükön maradnak, hogy ne kerüljenek rossz ország fölé; a pontok nevei csak kicsit mozdulhatnak
   const isArea = (t) => t._fs >= 14 || /italic/.test(t.getAttribute('font-style') || '') || isCaps(t);
-  const order = texts.map(t => ({ t, b: box(t), area: isArea(t), rot: /rotate/.test(t._tr) })).filter(o => o.b).sort((a, b) => (b.area - a.area) || (b.b.w * b.b.h - a.b.w * a.b.h));
+  const order = texts.map(t => ({ t, b: box(t), area: isArea(t), rot: /rotate/.test(t._tr), own: t._own ? t._own[4] : null })).filter(o => o.b).sort((a, b) => (b.area - a.area) || (b.b.w * b.b.h - a.b.w * a.b.h));
   const placed = []; const numbered = [];
   const tryPlace = (o, b) => {
     const h = b.h; const cand = [[0, 0]];
@@ -692,7 +708,8 @@ function fitMapLabels(svg) {
     let best = null, bestScore = 1e9;
     for (const [dx, dy] of cand) {
       const nq = rotQ(quad({ x: b.x + dx - pad, y: b.y + dy - pad, w: b.w + 2 * pad, h: b.h + 2 * pad }), o.rot ? o.t._tr : '');
-      let sc = 0; placed.forEach(p => { if (hit(nq, p)) sc += 10; }); dots.forEach(d => { if (hit(nq, d)) sc += o.area ? 1 : 3; });
+      const tq = rotQ(quad({ x: b.x + dx + 0.5, y: b.y + dy + 0.2 * b.h, w: b.w - 1, h: 0.6 * b.h }), o.rot ? o.t._tr : '');   // szűk (betűtest) doboz: a saját jelére nem csúszhat rá
+      let sc = 0; placed.forEach(p => { if (hit(nq, p)) sc += 10; }); dots.forEach((d, i) => { if (hit(o.own === dotKey[i] ? tq : nq, d)) sc += o.area ? 4 : 10; });
       if (outside(nq)) sc += 10;   // a rajz széle levágná
       sc += (Math.abs(dx) + Math.abs(dy)) / (h * 4);
       if (sc < bestScore) { bestScore = sc; best = [dx, dy, nq]; }
@@ -714,32 +731,37 @@ function fitMapLabels(svg) {
   if (!numbered.length) return;
   const R = 8 / k; const items = []; const R0 = (d) => (d[1][0] - d[0][0]) / 2;   // a pont-négyszög fél szélessége = a kör sugara
   numbered.sort((a, b) => (a.b.y - b.b.y) || (a.b.x - b.b.x)).forEach((o, i) => {
-    const t = o.t; const name = [...t.querySelectorAll('tspan')].map(x => x.textContent.replace(/-$/, '')).join(t.querySelectorAll('tspan').length > 1 && /-$/.test(t.querySelector('tspan').textContent) ? '' : ' ').trim() || t.textContent.trim();
+    const t = o.t; const ln = [...t.querySelectorAll(':scope > tspan[x]')]; const name = (ln.length > 1 ? ln.map(x => x.textContent.replace(/-$/, '')).join(/-$/.test(ln[0].textContent) ? '' : ' ') : t.textContent).trim();
     t.style.display = 'none'; const h = halo.get(t); if (h) h.style.display = 'none';
     const anchor = t.getAttribute('text-anchor') || 'start'; const b = o.b;
     const near = dots.map(d => ({ d, dist: Math.hypot(d[0][0] + R0(d) - (anchor === 'end' ? b.x + b.w : anchor === 'middle' ? b.x + b.w / 2 : b.x), d[0][1] + R0(d) - (b.y + b.h * 0.6)) })).sort((p, q) => p.dist - q.dist)[0];
     /* a számjelölő helye: spirálisan egyre távolabb a ponttól / a felirat közepétől; a takarás mértéke sokba kerül, a távolság kevésbé */
-    let pts;
+    let pts, ax = 0, ay = 0, ar = 0;
     {
       const nearDot = !o.area && !o.rot && near && near.dist < 2.5 * b.h;
       const c0 = rotQ([[b.x + b.w / 2, b.y + b.h / 2]], o.rot ? t._tr : '')[0];   // elforgatott feliratnál a valódi (elforgatott) közép
-      const bx = nearDot ? near.d[0][0] + R0(near.d) : c0[0], by = nearDot ? near.d[0][1] + R0(near.d) : c0[1], g0 = nearDot ? R0(near.d) + R + 1 / k : 0;
+      const bx = nearDot ? near.d[0][0] + R0(near.d) : c0[0], by = nearDot ? near.d[0][1] + R0(near.d) : c0[1], g0 = nearDot ? R0(near.d) + R + 1 / k : 0; ax = bx; ay = by; ar = nearDot ? R0(near.d) : 0;
       pts = g0 ? [] : [[bx, by, 0]];
-      for (let r = 0; r <= 6; r++) { const rr = g0 + (g0 ? r : r + 1) * R * 0.9, n = Math.max(8, Math.round(2 * Math.PI * rr / (R * 1.1))); for (let i = 0; i < n; i++) { const an = i * 2 * Math.PI / n; pts.push([bx + rr * Math.cos(an), by + rr * Math.sin(an), rr - g0]); } }
+      for (let r = 0; r <= 9; r++) { const rr = g0 + (g0 ? r : r + 1) * R * 0.9, n = Math.max(8, Math.round(2 * Math.PI * rr / (R * 1.1))); for (let i = 0; i < n; i++) { const an = i * 2 * Math.PI / n; pts.push([bx + rr * Math.cos(an), by + rr * Math.sin(an), rr - g0]); } }
     }
     const aabb = (Q) => { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const [x, y] of Q) { if (x < x0) x0 = x; if (y < y0) y0 = y; if (x > x1) x1 = x; if (y > y1) y1 = y; } return [x0, y0, x1, y1]; };
     const ovA = (m, q) => Math.max(0, Math.min(m[2], q[2]) - Math.max(m[0], q[0])) * Math.max(0, Math.min(m[3], q[3]) - Math.max(m[1], q[1]));
-    let cx = pts[0][0], cy = pts[0][1], bs = 1e9;
-    pts.forEach(([x, y, d]) => {
-      const bq = quad({ x: x - R, y: y - R, w: 2 * R, h: 2 * R }), mb = [x - R, y - R, x + R, y + R]; let sc = d / R * 0.12;
-      placed.forEach(p => { if (hit(bq, p)) sc += 2 + 10 * ovA(mb, aabb(p)) / (4 * R * R); });
-      dots.forEach(p => { if (hit(bq, p)) sc += 1.5; });
-      if (outside(bq)) sc += 30;
-      if (sc < bs) { bs = sc; cx = x; cy = y; }
-    });
-    placed.push(quad({ x: cx - R, y: cy - R, w: 2 * R, h: 2 * R }));
-    const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'mnum');
-    g.innerHTML = `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${R.toFixed(1)}"/><text x="${cx.toFixed(1)}" y="${(cy + R * 0.38).toFixed(1)}" font-size="${(R * 1.15).toFixed(1)}" text-anchor="middle">${i + 1}</text>`;
+    const search = (Rm) => { let bx = pts[0][0], by = pts[0][1], bs = 1e9;
+      pts.forEach(([x, y, d]) => {
+        const bq = quad({ x: x - Rm, y: y - Rm, w: 2 * Rm, h: 2 * Rm }), mb = [x - Rm, y - Rm, x + Rm, y + Rm]; let sc = Math.pow(d / R, 1.6) * 0.3;   // a jelölő maradjon a helye közelében
+        placed.forEach(p => { if (hit(bq, p)) sc += 6 + 10 * ovA(mb, aabb(p)) / (4 * Rm * Rm); });
+        dots.forEach(p => { if (hit(bq, p)) sc += 1.5; });
+        if (outside(bq)) sc += 30;
+        if (sc < bs) { bs = sc; bx = x; by = y; }
+      }); return [bx, by, bs, Rm]; };
+    let [cx, cy, bs, Rn] = search(R);
+    if (bs >= 6) { const r2 = search(R * 0.78); if (r2[2] < bs) [cx, cy, bs, Rn] = r2; }   // zsúfolt helyen kisebb jelölő
+    placed.push(quad({ x: cx - Rn, y: cy - Rn, w: 2 * Rn, h: 2 * Rn }));
+    const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'mnum'); const dd = Math.hypot(cx - ax, cy - ay); g.dataset.d = (dd * k).toFixed(0);
+    // ha a jelölő nem fért a helye mellé, vékony mutatóvonal köti oda (terület esetén egy kis ponttal a felirat helyén)
+    let lead = ''; if (dd * k > 16) { const ux = (ax - cx) / dd, uy = (ay - cy) / dd, e = ar ? ar + 1 / k : 0;
+      lead = `<line class="mnum-ln" x1="${(cx + ux * Rn).toFixed(1)}" y1="${(cy + uy * Rn).toFixed(1)}" x2="${(ax - ux * e).toFixed(1)}" y2="${(ay - uy * e).toFixed(1)}"/>${ar ? '' : `<circle class="mnum-pt" cx="${ax.toFixed(1)}" cy="${ay.toFixed(1)}" r="${(2 / k).toFixed(1)}"/>`}`; }
+    g.innerHTML = lead + `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${Rn.toFixed(1)}"/><text x="${cx.toFixed(1)}" y="${(cy + Rn * 0.38).toFixed(1)}" font-size="${(Rn * 1.15).toFixed(1)}" text-anchor="middle">${i + 1}</text>`;
     svg.appendChild(g); items.push(`<li><span class="mn" aria-hidden="true">${i + 1}</span>${esc(name.replace(/\s+/g, ' '))}</li>`);
   });
   if (fig) fig.insertAdjacentHTML('afterend', `<ol class="map-nums" aria-label="A térképen számmal jelölt nevek">${items.join('')}</ol>`);
@@ -796,7 +818,7 @@ function glossData() {
 function glossify(root) {
   if (!root) return;
   const { re, byKey } = glossData(); const used = new Set(); let count = 0;
-  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => { const p = n.parentElement; if (!p || p.closest('a,button,h1,h2,h3,h4,summary,.gl-pop,.chip,svg,textarea,.tl-strip,.notice.ok,.lx-box.tint,.lx-era,.lx-tl-y,.lx-lbl')) return NodeFilter.FILTER_REJECT; return n.nodeValue.trim().length > 2 ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT; } });
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => { const p = n.parentElement; if (!p || p.closest('a,button,h1,h2,h3,h4,summary,.gl-pop,.chip,svg,.legend,textarea,.tl-strip,.notice.ok,.lx-box.tint,.lx-era,.lx-tl-y,.lx-lbl')) return NodeFilter.FILTER_REJECT; return n.nodeValue.trim().length > 2 ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT; } });
   const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
   for (const n of nodes) {
     if (count >= 30) break;
@@ -1499,7 +1521,7 @@ function viewTerkepek(main, parts) {
     setTitle(m.cim);
     main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/terkepek">Térképek</a></nav><h1>${esc(m.cim)}</h1>
     ${mapFigureHTML(m, false)}
-    <div class="card" style="margin-top:12px"><h2>Mit figyelj meg?</h2>${list(m.figyelj)}</div>
+    <section class="lx-box tint map-watch" aria-labelledby="mw-h"><h2 id="mw-h" class="lx-lbl nb">${SV('target')} Mit figyelj meg?</h2>${list(m.figyelj)}</section>
     <p class="small muted">Saját, egyszerűsített vázlattérkép – a határok közelítők. Az érettségin a történelmi atlaszt használhatod. ${m.forras ? 'Alap: ' + esc(m.forras) : ''}</p>
     ${(m.leckek || []).filter(x => L[x]).length ? `<h2>Kapcsolódó leckék</h2><ul>${m.leckek.filter(x => L[x]).map(x => `<li>${lessonLink(x)}</li>`).join('')}</ul>` : ''}`;
     $$('.map-figure svg', main).forEach(s => { s.setAttribute('aria-hidden', 'true'); s.setAttribute('focusable', 'false'); });

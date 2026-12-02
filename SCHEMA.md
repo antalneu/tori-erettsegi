@@ -92,12 +92,18 @@ Minden tartalom MAGYARUL. Minden fájl UTF-8 JSON, a `src/data/` alatt. Minden �
 ```json
 [{"id":"romai-birodalom","cim":"A Római Birodalom legnagyobb kiterjedése","temakor":"t1","leckek":["..."],
   "svg":"maps/romai-birodalom.svg","alt":"rövid leírás képernyőolvasónak",
-  "figyelj":["Mit figyelj meg? 1. pont","..."],"jelmagyarazat":[{"szin":"--map-a","cimke":"..."}],"forras":"..."}]
+  "figyelj":["Mit figyelj meg? 1. pont","..."],
+  "jelmagyarazat":[{"szin":"--map-a","cimke":"...","jel":"nyil|vonal|szaggatott|hatar-regi|hatar-uj|csata|csillag|kozpont|sraff|terulet-f|terulet-ex","kiemel":true}],"forras":"..."}]
 ```
-SVG: saját rajz (pl. Natural Earth közkincs partvonal + saját, közelítő történelmi határ-poligonok), `viewBox`, szélesség nélkül,
-színek CSS-változókkal (`var(--map-land)`, `var(--map-sea)`, `var(--map-a)`…`var(--map-e)`, `var(--map-line)`, `var(--map-text)`), hogy sötét módban is működjön.
+SVG: saját rajz (pl. Natural Earth közkincs partvonal + saját, közelítő történelmi határ-poligonok), `viewBox` (800 egység széles), szélesség nélkül.
+**Szín csak osztállyal / CSS-változóval** (`var(--map-*)`, lásd DESIGN.md „Térképek”), rögzített hex szín nem lehet – a `validate.py` hibát jelez rá. Osztályok: `m-sea`, `m-land`, `m-lake`, `m-riv`, `m-bord`, `m-reg a–e|f` (+`ex`), `m-hatch` + `pattern.hp`, `m-old`, `m-new`, `m-front` (+`curtain`), `m-route a–e` (+`dash`), `marker.mk`, `m-pt` (+`cap`), `m-pt-in`, `m-battle`, `m-star`, `m-lbl` + `big|country|region|sea|city|small|note` (+`b`, `opt`).
+- `jel` hiányában a jelmagyarázat-minta területi kitöltés (`--map-mix-<betű>` keveréssel, mint a térképen).
+- **Kiemelés:** térképenként legfeljebb egyféle elem kaphat `key` osztályt (narancs; útvonalnál a nyílhegy `mk key`), és pontosan a hozzá tartozó jelmagyarázat-sor kap `"kiemel": true`-t. A `validate.py` ellenőrzi.
+- **Feliratméret:** öt lépcső – 15 / 13 / 12 / 11 / 10 egység (nagy terület / ország / táj, víz / város, megjegyzés / kisebb hely, csata). 10 alá nem megy.
+- **Évszám:** a 3–4 jegyű szám, évszám-tartomány és a „Kr. e.” utáni szám `<tspan class="y">`-ba kerül (Geist Mono); a többsoros feliratok sorai `<tspan x dy>` elemek maradnak. A `render.py` `years()`/`tspans()` ugyanezt állítja elő.
+- **Jelek:** város `r="3"`, főváros `r="3.6"` + belső `r="1.4"`, csata ±4 egységes X, csillag 9 egység.
 
-Feliratok: az asztali (800 egység széles) rajzon egyetlen felirat sem fedhet másikat, és nem lóghat ki a rajzból. Keskeny kijelzőn a `fitMapLabels()` felnagyítja a feliratokat, kis eltolással szétválasztja őket (az elforgatott folyó- és tengerneveket valódi, elforgatott alakjukkal számolva), ami így sem fér el: a víz- és mellékfeliratok elmaradnak, a többi helyére számjelölő kerül, a név pedig a térkép alatti számozott listába. A rajzból kilógó felirat is ütközésnek számít. Ha egy SVG-t kézzel javítasz, a `scripts/maps/specs.py` megfelelő hívását is igazítsd (`dx`, `dy`, `pos`), hogy újrarajzoláskor ne vesszen el.
+Feliratok: az asztali (800 egység széles) rajzon egyetlen felirat sem fedhet másikat, és nem lóghat ki a rajzból. Keskeny kijelzőn a `fitMapLabels()` felnagyítja a feliratokat, kis eltolással szétválasztja őket (az elforgatott folyó- és tengerneveket valódi, elforgatott alakjukkal számolva), ami így sem fér el: a víz- és mellékfeliratok elmaradnak, a többi helyére számjelölő kerül, a név pedig a térkép alatti számozott listába. A rajzból kilógó felirat is ütközésnek számít. Pontjelet sem takarhat felirat. Ha a számjelölő nem fér a helye mellé, vékony mutatóvonal köti oda. Ha egy SVG-t kézzel javítasz, a `scripts/maps/specs.py` megfelelő hívását is igazítsd (`dx`, `dy`, `pos`, `key`), hogy újrarajzoláskor ne vesszen el.
 
 ## 5. `feladatok-megoldas-<kod>.json` – hivatalos-feladat ügynökök
 A feladatlista és képek a `src/data/feladatok-index.json`-ban (a fő szál készíti: id, kod, sorszam, resz, oldalak, kepek, kereso).

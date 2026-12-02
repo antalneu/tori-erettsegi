@@ -296,6 +296,11 @@ def main():
         if 'viewBox' not in s: err(f'térkép {m["id"]}: nincs viewBox')
         if re.search(r'<svg[^>]*\swidth="\d', s): warn(f'térkép {m["id"]}: fix szélesség az <svg>-n')
         if re.search(r'<(image|script|foreignObject)', s): err(f'térkép {m["id"]}: tiltott elem (image/script)')
+        if re.search(r'(?:fill|stroke|stop-color|color)\s*[:=]\s*"?#[0-9a-fA-F]{3,8}', s): err(f'térkép {m["id"]}: rögzített hex szín – csak var(--map-…) tokent használj')
+        kinds = {c for c in re.findall(r'class="(m-[a-z]+)[^"]*\bkey\b', s) if c != 'm-lbl'}
+        kl = [x for x in m.get('jelmagyarazat', []) if x.get('kiemel')]
+        if len(kinds) > 1 or len(kl) > 1: err(f'térkép {m["id"]}: legfeljebb egy kiemelt (narancs) elem lehet: {sorted(kinds)}')
+        if bool(kinds) != bool(kl): err(f'térkép {m["id"]}: a „key” elem és a jelmagyarázat „kiemel” jelzése nem egyezik')
         if not m.get('figyelj'): err(f'térkép {m["id"]}: nincs „mit figyelj meg?”')
         for lid in m.get('leckek', []):
             if lid not in L: err(f'térkép {m["id"]}: ismeretlen lecke {lid}')

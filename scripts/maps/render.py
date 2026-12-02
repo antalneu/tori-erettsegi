@@ -188,7 +188,7 @@ class Map:
                 d += f'C{c1[0]:.1f},{c1[1]:.1f} {c2[0]:.1f},{c2[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}'
         else:
             d = 'M' + 'L'.join(f'{x:.1f},{y:.1f}' for x, y in pts)
-        col = next((c for c in cls.split()[1:] if len(c) == 1), 'x')
+        col = 'key' if 'key' in cls.split() else next((c for c in cls.split()[1:] if len(c) == 1), 'x')
         mid = f'{self.id}-arr-{col}'
         mk = f' marker-end="url(#{mid})"' if arrow else ''
         if arrow and mid not in ''.join(self.defs):
@@ -202,37 +202,56 @@ class Map:
         elif kind == 'capital':
             self.add(f'<circle class="m-pt cap" cx="{x:.1f}" cy="{y:.1f}" r="3.6"/><circle class="m-pt-in" cx="{x:.1f}" cy="{y:.1f}" r="1.4"/>')
         elif kind == 'star':
-            self.add(f'<path class="m-star" transform="translate({x:.1f} {y:.1f})" d="M0,-6L1.8,-1.9L6,-1.9L2.6,0.7L3.8,5L0,2.4L-3.8,5L-2.6,0.7L-6,-1.9L-1.8,-1.9Z"/>')
+            self.add(f'<path class="m-star" transform="translate({x:.1f} {y:.1f})" d="M0,-4.5L1.35,-1.43L4.5,-1.43L1.95,0.53L2.85,3.75L0,1.8L-2.85,3.75L-1.95,0.53L-4.5,-1.43L-1.35,-1.43Z"/>')
         else:
-            self.add(f'<circle class="m-pt" cx="{x:.1f}" cy="{y:.1f}" r="2.6"/>')
+            self.add(f'<circle class="m-pt" cx="{x:.1f}" cy="{y:.1f}" r="3"/>')
         return x, y
 
-    def label(self, text, lon, lat, cls='city', anchor='middle', dx=0, dy=0, size=None, rotate=0, opt=False):
+    def label(self, text, lon, lat, cls='city', anchor='middle', dx=0, dy=0, size=None, rotate=0, opt=False, key=False):
         x, y = self.xy(lon, lat); x += dx; y += dy
-        fs = size or {'country': 13, 'big': 15, 'region': 12, 'sea': 12, 'city': 11.5, 'small': 10.5, 'note': 11}[cls]
+        fs = step(size or {'country': 13, 'big': 15, 'region': 12, 'sea': 12, 'city': 11, 'small': 10, 'note': 11}[cls])
         lines = text.split('\n')
-        tsp = ''.join(f'<tspan x="{x:.1f}" dy="{(0 if i == 0 else 1.1):.2f}em">{esc(l)}</tspan>' for i, l in enumerate(lines)) if len(lines) > 1 else esc(text)
+        tsp = tspans(lines, x)
         y0 = y - (len(lines) - 1) * fs * 0.55
         rot = f' transform="rotate({rotate} {x:.1f} {y:.1f})"' if rotate else ''
         style = ' font-style="italic"' if cls in ('region', 'sea') else ''
-        self.add(f'<text class="m-lbl {cls}{" opt" if opt else ""}" x="{x:.1f}" y="{y0:.1f}" font-size="{fs}" text-anchor="{anchor}"{style}{rot}>{tsp}</text>')
+        self.add(f'<text class="m-lbl {cls}{" opt" if opt else ""}{" key" if key else ""}" x="{x:.1f}" y="{y0:.1f}" font-size="{fs:g}" text-anchor="{anchor}"{style}{rot}>{tsp}</text>')
 
     def city(self, name, lon, lat, pos='r', kind='city', cls='city', opt=False, **kw):
         self.point(lon, lat, kind)
         off = 6.5 if kind != 'battle' else 7.5
         a = {'r': ('start', off, 4), 'l': ('end', -off, 4), 't': ('middle', 0, -7), 'b': ('middle', 0, 14), 'tr': ('start', 4, -5), 'tl': ('end', -4, -5), 'br': ('start', 4, 12), 'bl': ('end', -4, 12)}[pos]
         x, y = self.xy(lon, lat); x += kw.get('dx', 0); y += kw.get('dy', 0)   # csak a felirat mozdul, a pont nem
-        fs = kw.get('size') or (11.5 if cls == 'city' else 10.5)
+        fs = step(kw.get('size') or (11 if cls == 'city' else 10))
         lines = name.split('\n')
         ax, dx, dy = a
-        tsp = ''.join(f'<tspan x="{x + dx:.1f}" dy="{(0 if i == 0 else 1.1):.2f}em">{esc(l)}</tspan>' for i, l in enumerate(lines)) if len(lines) > 1 else esc(name)
-        self.add(f'<text class="m-lbl {cls}{" b" if kind == "battle" else ""}{" opt" if opt else ""}" x="{x + dx:.1f}" y="{y + dy:.1f}" font-size="{fs}" text-anchor="{ax}">{tsp}</text>')
+        tsp = tspans(lines, x + dx)
+        self.add(f'<text class="m-lbl {cls}{" b" if kind == "battle" else ""}{" opt" if opt else ""}" x="{x + dx:.1f}" y="{y + dy:.1f}" font-size="{fs:g}" text-anchor="{ax}">{tsp}</text>')
 
     def svg(self, title, alt):
         body = ''.join(self.parts)
         defs = f'<defs>{"".join(self.defs)}</defs>' if self.defs else ''
         return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" class="nmap" role="img" aria-label="{esc(alt)}">'
                 f'<title>{esc(title)}</title>{defs}{body}</svg>')
+
+
+# feliratméret: legfeljebb 5 lépcső (15 / 13 / 12 / 11 / 10 egység), 10 alá nem megy
+def step(fs):
+    return 15 if fs >= 14 else 13 if fs >= 12.5 else 12 if fs >= 11.75 else 11 if fs >= 10.75 else 10
+
+
+# évszám (3–4 jegyű szám vagy tartomány, ill. a „Kr. e.” utáni szám) külön tspan-ba – a CSS Geist Monóval, másodlagos színnel írja;
+# a „Kr. e.”, a zárójel és a hónap/nap marad a felirat betűjével
+_YEAR = re.compile(r'(?:(?<=Kr\. e\. )\d{1,4}|(?<!\d)\d{3,4}(?:–\d{3,4})?)(?!\d)')
+
+
+def years(line):
+    return _YEAR.sub(lambda m: f'<tspan class="y">{m.group(0)}</tspan>', esc(line))
+
+
+def tspans(lines, x):
+    if len(lines) == 1: return years(lines[0])
+    return ''.join(f'<tspan x="{x:.1f}" dy="{(0 if i == 0 else 1.1):.2f}em">{years(l)}</tspan>' for i, l in enumerate(lines))
 
 
 def esc(s):

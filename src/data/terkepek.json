@@ -143,7 +143,8 @@
    {
     "szin": "--map-a",
     "cimke": "A honfoglalás útvonala a Vereckei-hágón át",
-    "jel": "nyil"
+    "jel": "nyil",
+    "kiemel": true
    },
    {
     "szin": "--map-text",
@@ -465,7 +466,8 @@
    {
     "szin": "--map-a",
     "cimke": "A frontvonalak a háború derekán (közelítő)",
-    "jel": "vonal"
+    "jel": "vonal",
+    "kiemel": true
    },
    {
     "szin": "--map-a",
@@ -524,7 +526,8 @@
    {
     "szin": "--map-text",
     "cimke": "Az 1920-as új határ",
-    "jel": "hatar-uj"
+    "jel": "hatar-uj",
+    "kiemel": true
    }
   ],
   "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
@@ -665,7 +668,8 @@
    {
     "szin": "--map-text",
     "cimke": "A vasfüggöny vonala",
-    "jel": "szaggatott"
+    "jel": "szaggatott",
+    "kiemel": true
    }
   ],
   "forras": "Saját rajz; alaptérkép: Natural Earth (közkincs), a történelmi határok közelítők"
