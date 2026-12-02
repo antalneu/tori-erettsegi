@@ -1414,21 +1414,38 @@ main:has(.lx){max-width:1080px}
 .lx-net svg{display:block;width:100%;height:auto;overflow:visible}
 .lx-net .nt-m{display:none}
 @media (max-width:560px){.lx-net .nt-d{display:none}.lx-net .nt-m{display:block}.lx-net{padding:14px 12px}}
-.lx-net line,.lx-legend line,.lx-rel line{stroke-width:1.8;fill:none}
+.lx-rel line{stroke-width:1.8;fill:none}
 .e-csalad{stroke:var(--p-walnut)}
 .e-szerelem{stroke:var(--p-rose)}
 .e-konfliktus{stroke:var(--p-orange);stroke-dasharray:6 4}
 .e-szovetseg{stroke:var(--p-steel)}
 .e-hatalom{stroke:var(--p-mauve);stroke-dasharray:1.5 3.5;stroke-linecap:round}
 .e-egyeb{stroke:var(--lx-line2)}
-.lx-net .nd rect{fill:var(--p-sand-soft);stroke:var(--p-sand)}
-.lx-net .nd text{font:500 12px var(--lx-sans);fill:var(--ink)}
-.lx-net .nd.hero rect{fill:var(--p-ink);stroke:var(--p-ink)}
-.lx-net .nd.hero text{fill:var(--bg)}
-.lx-net .el{font:400 10.5px var(--lx-sans);fill:var(--lx-ink2);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+/* szereplőábra: „buboréktó” – a szereplők kövek egy organikus körvonalú tóban, vonalak és nyilak nélkül */
+.lx-net{--pond:color-mix(in srgb,var(--ink) 5%,var(--card));--stone:color-mix(in srgb,var(--ink) 2.5%,var(--bg));--tc:var(--muted)}
+.lx-net .t-csalad{--tc:var(--p-walnut)} .lx-net .t-szerelem{--tc:var(--p-rose)} .lx-net .t-konfliktus{--tc:var(--p-orange)} .lx-net .t-szovetseg{--tc:var(--p-steel)} .lx-net .t-hatalom{--tc:var(--p-mauve)} .lx-net .t-egyeb{--tc:var(--muted)}
+.lx-net .pond{fill:var(--pond);stroke:color-mix(in srgb,var(--ink) 42%,transparent);stroke-width:1.1;filter:drop-shadow(0 0 7px color-mix(in srgb,var(--ink) 13%,transparent))}
+.lx-net .pond-g{stroke:none} .lx-net .pd-dot{fill:color-mix(in srgb,var(--ink) 11%,transparent)}
+.lx-net .bridge{fill:color-mix(in srgb,var(--tc) 26%,var(--pond))} .lx-net g.bridge circle{fill:color-mix(in srgb,var(--tc) 45%,var(--pond))}
+.lx-net .b-csalad{--tc:var(--p-walnut)} .lx-net .b-szerelem{--tc:var(--p-rose)} .lx-net .b-konfliktus{--tc:var(--p-orange)} .lx-net .b-szovetseg{--tc:var(--p-steel)} .lx-net .b-hatalom{--tc:var(--p-mauve)} .lx-net .b-egyeb{--tc:var(--muted)}
+.lx-net .st-o{fill:var(--stone);stroke:var(--tc);stroke-width:1.6;filter:drop-shadow(0 2px 6px color-mix(in srgb,var(--ink) 16%,transparent))}
+.lx-net .st-i{fill:none;stroke:color-mix(in srgb,var(--ink) 6%,transparent);stroke-width:1}
+.lx-net .st-m{fill:color-mix(in srgb,var(--tc) 15%,var(--stone))}
+.lx-net .st-mt{fill:var(--lx-ink2);font-family:var(--lx-sans);font-weight:600;letter-spacing:.03em}
+.lx-net .st-n{fill:var(--ink);font-family:var(--lx-sans);font-weight:600;letter-spacing:-.005em}
+.lx-net .st-c{fill:var(--lx-ink2);font-family:var(--lx-sans);font-weight:400;paint-order:stroke;stroke:var(--pond);stroke-width:3.5px;stroke-linejoin:round}
+.lx-net .hr{fill:var(--ink);filter:drop-shadow(0 2px 8px color-mix(in srgb,var(--ink) 22%,transparent))}
+.lx-net .hr-g{fill:none;stroke:color-mix(in srgb,var(--ink) 12%,transparent);stroke-width:5}
+.lx-net .hr-m{fill:var(--card);font-family:var(--lx-sans);font-weight:550;letter-spacing:.03em}
+.lx-net .hr-n{fill:var(--ink);font-family:var(--lx-sans);font-weight:650;letter-spacing:-.01em;paint-order:stroke;stroke:var(--pond);stroke-width:3.5px;stroke-linejoin:round}
+.lx-legend svg{width:14px;height:14px;flex:none;overflow:visible}
+.lx-legend svg[viewBox="0 0 30 14"]{width:30px}
+.lx-legend .lg-hero{fill:var(--ink)}
+.lx-legend .lg-st{fill:color-mix(in srgb,var(--ink) 2.5%,var(--bg));stroke:var(--tc,var(--lx-line2));stroke-width:1.6}
+.lx-legend .lg-br{fill:color-mix(in srgb,var(--ink) 14%,var(--card))}
+.lx-legend .t-csalad{--tc:var(--p-walnut)} .lx-legend .t-szerelem{--tc:var(--p-rose)} .lx-legend .t-konfliktus{--tc:var(--p-orange)} .lx-legend .t-szovetseg{--tc:var(--p-steel)} .lx-legend .t-hatalom{--tc:var(--p-mauve)} .lx-legend .t-egyeb{--tc:var(--muted)}
 .lx-legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0 0;padding:0;font-size:.75rem;color:var(--muted)}
 .lx-legend li{display:inline-flex;align-items:center;gap:6px}
-.lx-legend svg{width:28px;height:8px}
 .lx-net-b{display:grid;grid-template-columns:1fr;gap:6px 24px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
 @media (min-width:700px){.lx-net-b{grid-template-columns:1fr 1fr}}
 .lx-cast{margin:4px 0 0}
