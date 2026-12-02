@@ -177,8 +177,10 @@ function showStorageBanner() {
 }
 
 /* ============ Téma ============ */
+const THEME_KEY = 'erettsegi:theme';   // a két tantárgy és a közös kezdőoldal közös témabeállítása
 function applyTheme() {
   const t = S.settings.theme || 'auto';
+  try { if (storageOK) localStorage.setItem(THEME_KEY, t); } catch (e) {}
   if (t === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', t);
   const btn = $('#theme-btn');
   if (btn) { const lab = { auto: 'Téma: rendszer szerint', light: 'Téma: világos', dark: 'Téma: sötét' }[t]; btn.setAttribute('aria-label', lab + ' (váltás)'); btn.title = lab; btn.innerHTML = SV(t === 'dark' ? 'moon' : t === 'light' ? 'sun' : 'auto'); }
@@ -366,7 +368,7 @@ const subjectSwitch = () => `<nav class="switch" aria-label="Tantárgy"><a href=
 /* hol tart a diák egy leckében: az első még végig nem olvasott fejezet (régi mentésnél a lépés) */
 function lxNextT(l) { const C = lxChaptersT(l), ch = lessonState(l.id).ch || [], n = C.filter(c => ch.includes(c.id)).length; return { C, ch, n, next: C.find(c => !ch.includes(c.id)) || null }; }
 function lessonHrefT(l) { const x = lxNextT(l), st = lessonState(l.id).steps; return `#/tananyag/${l.id}` + (x.n && x.next ? '/' + x.next.id : (!x.n && st.length && !lessonDone(l.id) ? '/' + STEP_SLUGS[[0, 1, 2, 3, 4, 5, 6].find(i => !st.includes(i)) ?? 0] : '')); }
-const stepDots = (id) => { const x = lxNextT(L[id]); return `<ol class="dots" aria-label="${x.n} / ${x.C.length} fejezet kész">${x.C.map(c => `<li class="${x.n && x.next && c.id === x.next.id ? 'cur' : x.ch.includes(c.id) ? 'on' : ''}" title="${esc(c.t)}"></li>`).join('')}</ol>`; };
+const stepDots = (id) => { const x = lxNextT(L[id]); return `<span class="sr-only">${x.n} / ${x.C.length} fejezet kész</span><ol class="dots" aria-hidden="true">${x.C.map(c => `<li class="${x.n && x.next && c.id === x.next.id ? 'cur' : x.ch.includes(c.id) ? 'on' : ''}" title="${esc(c.t)}"></li>`).join('')}</ol>`; };
 const stageCard = (nx, label) => { const x = lxNextT(nx.l), href = lessonHrefT(nx.l); return `<div class="stage-card"><span class="label">${esc(label)}</span><a class="stage-t" href="${href}">${esc(nx.l.cim)}</a><p class="stage-m">${esc(tkName(nx.l.temakor))} · ${x.n ? `${x.n}/${x.C.length} fejezet kész · következik: ${esc(x.next ? x.next.t : 'Lecke kész')}` : `${x.C.length} fejezet`} · kb. ${lessonMinutesLeft(nx.l)} perc</p><div class="stage-f">${stepDots(nx.l.id)}<a class="btn primary" href="${href}">${lessonState(nx.l.id).steps.length || x.n ? 'Folytatás' : 'Megnyitás'}</a></div></div>`; };
 const row = (href, k, t, sub, m) => `<li><a class="row" href="${esc(href)}"><span class="row-k">${k}</span><span class="row-t">${t}${sub ? `<small>${sub}</small>` : ''}</span><span class="row-m">${m || ''}<span class="row-a" aria-hidden="true">→</span></span></a></li>`;
 function viewHome(main) {
@@ -391,9 +393,9 @@ function viewHome(main) {
   <section class="split wide rv today-card" aria-labelledby="ma-cim"><div class="split-l"><h2 id="ma-cim">Mai terv</h2><p>Kb. ${tot} perc: egy leckerész, ismétlőkártyák és egy hivatalos feladat. A „Kezdés” végigvezet a három lépésen.</p></div>
     <div class="split-r">${t && t.done ? '<p class="notice ok">A mai tervet teljesítetted. Ha van még kedved, folytathatod a leckét vagy ismételhetsz.</p>' : ''}<ol class="rows plan-list">${items.map((i, n) => { const dn = t && (t.done || n < t.idx); return `<li class="${dn ? 'done' : ''}"><a class="row" href="${esc(i.href)}"><span class="row-k">${kinds[i.t] || ''}</span><span class="row-t">${esc(i.label.replace(/^(Lecke|Hivatalos feladat): /, ''))}<small>${esc(i.sub)}</small></span><span class="row-m">${i.perc} perc${dn ? '<span class="sr-only">; kész</span>' : ''}<span class="row-a" aria-hidden="true">→</span></span></a></li>`; }).join('')}</ol></div></section>
   <section class="split band wide rv" aria-labelledby="ov-h"><div class="split-l"><h2 id="ov-h">Haladás</h2><p>Elsajátítás korszakonként: a végigolvasott leckerészekből, a visszakérdezésekből és a hivatalos feladatokból számolva.</p><a class="btn" href="#/haladas">Részletek</a></div>
-    <div class="split-r"><dl class="spec"><div><dt>Kész lecke</dt><dd>${done} <small>/ ${LESSONS.length}</small></dd><span class="progress" aria-hidden="true"><span style="width:${pct(done, LESSONS.length)}%"></span></span></div>
-    <div><dt>Napos sorozat</dt><dd>${streak()} <small>nap</small></dd><span></span></div><div><dt>Heti cél</dt><dd>${wkDone} <small>/ ${goal} tanulónap</small></dd><span class="week-dots" aria-hidden="true">${wk.map(x => `<span class="${x.on ? 'on' : ''}">${'HKSCPSV'[(x.d.getDay() + 6) % 7]}</span>`).join('')}</span></div>
-    <div><dt>Esedékes kártya</dt><dd>${due}</dd><span></span></div></dl></div></section>
+    <div class="split-r"><dl class="spec"><div><dt>Kész lecke</dt><dd>${done} <small>/ ${LESSONS.length}</small></dd><dd class="progress" aria-hidden="true"><span style="width:${pct(done, LESSONS.length)}%"></span></dd></div>
+    <div><dt>Napos sorozat</dt><dd>${streak()} <small>nap</small></dd><dd aria-hidden="true"></dd></div><div><dt>Heti cél</dt><dd>${wkDone} <small>/ ${goal} tanulónap</small></dd><dd class="week-dots" aria-hidden="true">${wk.map(x => `<span class="${x.on ? 'on' : ''}">${'HKSCPSV'[(x.d.getDay() + 6) % 7]}</span>`).join('')}</dd></div>
+    <div><dt>Esedékes kártya</dt><dd>${due}</dd><dd aria-hidden="true"></dd></div></dl></div></section>
   <section class="split wide rv" aria-labelledby="tk-h"><div class="split-l"><h2 id="tk-h">Korszakok</h2><p>${LESSONS.length} lecke hét korszakban, a követelmény minden pontjához.</p><a class="btn" href="#/tananyag">Minden lecke</a></div>
     <div class="split-r"><ol class="rows">${eras.map(e => row(`#/tananyag#tk-${e.tk.id}`, esc(tkYears(e.tk.id)), esc(e.tk.cim), `${e.d}/${e.ls.length} kész · ${e.lab[0]}`, `${Math.round(e.m * 100)}%`)).join('')}</ol></div></section>
   ${upcoming.length ? `<section class="split wide rv" aria-labelledby="up-h"><div class="split-l"><h2 id="up-h">Soron következő</h2><p>Az ajánlott sorrend szerinti következő leckék.</p></div><div class="split-r"><ol class="rows">${upcoming.map(l => row(`#/tananyag/${l.id}`, `kb. ${lessonMinutesLeft(l)} perc`, esc(l.cim), esc(tkName(l.temakor)), '')).join('')}</ol></div></section>` : ''}
@@ -427,6 +429,8 @@ function viewTananyag(main, parts) {
   const anchor = (location.hash.split('#')[2] || ''); if (anchor) { const el = document.getElementById(anchor); if (el) setTimeout(() => { el.scrollIntoView(); el.focus({ preventScroll: true }); }, 0); }
 }
 function fmtY(y) { return y < 0 ? `Kr. e. ${-y}` : String(y); }
+/* tengelyfelirat vízszintes helye: a jel fölött középen, de az ábra szélén belül marad (11 px-es monospace betű ~6,6 px/karakter) */
+function lxLblX(x, lab, W0) { const w = String(lab).length * 6.6; return Math.min(Math.max(x, w / 2 + 1), W0 - w / 2 - 1); }
 
 /* ============ Lecke: közös tanulási rendszer (LX) ============
    Egy lecke = egy oldal, három szakaszban: Megértés → Alkalmazás → Ismétlés (ugyanaz a váz, mint az irodalom oldalon).
@@ -471,7 +475,7 @@ function lxAxis(pts, y0, y1, label, caption) {
     cand.forEach(c => { const d = dots.find(z => z.y === c.y); if (!d) dots.push(Object.assign({}, c)); else if (c.key) d.key = true; });
     let s = `<svg class="${cls}" viewBox="0 0 ${W0} 84" role="img" aria-label="${esc(label)}"><line class="ax" x1="${pad}" y1="42" x2="${W0 - pad}" y2="42"/>`;
     dots.forEach(d => { if (!marks.some(m => m.y === d.y)) s += `<circle class="dot sm${d.key ? ' key' : ''}" cx="${d.x.toFixed(1)}" cy="42" r="3"/>`; });
-    marks.forEach((m, i) => { const up = i % 2 === 0, mx = m.x.toFixed(1), mk = m.key || dots.some(d => d.y === m.y && d.key); s += `<g><line class="tk" x1="${mx}" y1="${up ? 27 : 42}" x2="${mx}" y2="${up ? 42 : 57}"/><circle class="dot${mk ? ' key' : ''}" cx="${mx}" cy="42" r="4.5"/><text x="${mx}" y="${up ? 19 : 72}" text-anchor="middle">${fmtY(m.y)}</text></g>`; });
+    marks.forEach((m, i) => { const up = i % 2 === 0, mx = m.x.toFixed(1), mk = m.key || dots.some(d => d.y === m.y && d.key); s += `<g><line class="tk" x1="${mx}" y1="${up ? 27 : 42}" x2="${mx}" y2="${up ? 42 : 57}"/><circle class="dot${mk ? ' key' : ''}" cx="${mx}" cy="42" r="4.5"/><text x="${lxLblX(m.x, fmtY(m.y), W0).toFixed(1)}" y="${up ? 19 : 72}" text-anchor="middle">${fmtY(m.y)}</text></g>`; });
     return s + '</svg>';
   };
   return `<figure class="lx-axis">${svg(640, 40, 'ax-d')}${svg(340, 50, 'ax-m')}${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>`;
@@ -479,7 +483,7 @@ function lxAxis(pts, y0, y1, label, caption) {
 function lxEraT(l) {
   const tks = [...D.tematika.temakorok].sort((a, b) => a.sorszam - b.sorszam), cur = tks.findIndex(t => t.id === l.temakor);
   if (cur < 0) return '';
-  return `<span class="lx-lbl">Hol tartunk a korszakok sorában?</span><ol class="lx-era fit" style="--n:${tks.length}" aria-label="A ${tks.length} korszak időrendben; ez a lecke: ${esc(tks[cur].cim)}">${tks.map((t, i) => `<li${i === cur ? ' class="on" aria-current="true"' : Math.abs(i - cur) > 1 ? ' class="far"' : ''}><b>${pad2(t.sorszam)}</b>${esc(t.cim)}${tkYears(t.id) ? `<br><span style="font-size:.6875rem;opacity:.8">${esc(tkYears(t.id))}</span>` : ''}</li>`).join('')}</ol><p class="lx-era-n">${tks.length} korszakból a kiemelt és a szomszédai.</p>`;
+  return `<span class="lx-lbl">Hol tartunk a korszakok sorában?</span><ol class="lx-era fit" style="--n:${tks.length}" aria-label="A ${tks.length} korszak időrendben; ez a lecke: ${esc(tks[cur].cim)}">${tks.map((t, i) => `<li${i === cur ? ' class="on" aria-current="true"' : Math.abs(i - cur) > 1 ? ' class="far"' : ''}><b>${pad2(t.sorszam)}</b>${esc(t.cim)}${tkYears(t.id) ? `<br><span style="font-size:.6875rem">${esc(tkYears(t.id))}</span>` : ''}</li>`).join('')}</ol><p class="lx-era-n">${tks.length} korszakból a kiemelt és a szomszédai.</p>`;
 }
 function lxYearT(s) {
   const m = String(s).match(/(Kr\.\s?e\.\s?)?(\d{1,4})(\.\s?(?:sz|század))?/); if (!m) return null;
@@ -667,9 +671,13 @@ function fitMapLabels(svg) {
   });
   if (k > 0.9) return;
   const box = (t) => { try { const b = t.getBBox(); return { x: b.x, y: b.y, w: b.width, h: b.height }; } catch (e) { return null; } };
-  const hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+  /* minden elem négyszög (sarokpontokkal), így az elforgatott feliratok (folyók, tengerek, frontvonalak) ütközése is pontos; metszés: elválasztó tengelyek */
+  const quad = (b) => [[b.x, b.y], [b.x + b.w, b.y], [b.x + b.w, b.y + b.h], [b.x, b.y + b.h]];
+  const rotQ = (q, tr) => { const m = /rotate\(([-\d.]+)(?:[ ,]+([-\d.]+)[ ,]+([-\d.]+))?\)/.exec(tr || ''); if (!m) return q; const a = +m[1] * Math.PI / 180, cx = +(m[2] || 0), cy = +(m[3] || 0), c = Math.cos(a), sn = Math.sin(a); return q.map(([x, y]) => [cx + (x - cx) * c - (y - cy) * sn, cy + (x - cx) * sn + (y - cy) * c]); };
+  const hit = (P, Q) => { for (const R of [P, Q]) for (let i = 0; i < 4; i++) { const [x1, y1] = R[i], [x2, y2] = R[(i + 1) % 4], nx = y2 - y1, ny = x1 - x2; let a0 = 1e9, a1 = -1e9, b0 = 1e9, b1 = -1e9; for (const [x, y] of P) { const v = x * nx + y * ny; if (v < a0) a0 = v; if (v > a1) a1 = v; } for (const [x, y] of Q) { const v = x * nx + y * ny; if (v < b0) b0 = v; if (v > b1) b1 = v; } if (a1 <= b0 || b1 <= a0) return false; } return true; };
+  const tol = 1 / k, outside = (Q) => Q.some(([x, y]) => x < vb.x - tol || y < vb.y - tol || x > vb.x + vb.width + tol || y > vb.y + vb.height + tol);
   const pad = 1.5 / k;
-  const dots = [...svg.querySelectorAll('circle')].map(c => { const r = +c.getAttribute('r') || 0; return r && r < 12 ? { x: +c.getAttribute('cx') - r, y: +c.getAttribute('cy') - r, w: 2 * r, h: 2 * r } : null; }).filter(Boolean);
+  const dots = [...svg.querySelectorAll('circle')].map(c => { const r = +c.getAttribute('r') || 0; return r && r < 12 ? quad({ x: +c.getAttribute('cx') - r, y: +c.getAttribute('cy') - r, w: 2 * r, h: 2 * r }) : null; }).filter(Boolean);
   // a területi (nagybetűs, dőlt, nagy) feliratok szinte a helyükön maradnak, hogy ne kerüljenek rossz ország fölé; a pontok nevei csak kicsit mozdulhatnak
   const isArea = (t) => t._fs >= 14 || /italic/.test(t.getAttribute('font-style') || '') || isCaps(t);
   const order = texts.map(t => ({ t, b: box(t), area: isArea(t), rot: /rotate/.test(t._tr) })).filter(o => o.b).sort((a, b) => (b.area - a.area) || (b.b.w * b.b.h - a.b.w * a.b.h));
@@ -683,11 +691,11 @@ function fitMapLabels(svg) {
     }
     let best = null, bestScore = 1e9;
     for (const [dx, dy] of cand) {
-      const nb = { x: b.x + dx - pad, y: b.y + dy - pad, w: b.w + 2 * pad, h: b.h + 2 * pad };
-      let sc = 0; placed.forEach(p => { if (hit(nb, p)) sc += 10; }); dots.forEach(d => { if (hit(nb, d)) sc += o.area ? 1 : 3; });
-      if (nb.x < vb.x || nb.y < vb.y || nb.x + nb.w > vb.x + vb.width || nb.y + nb.h > vb.y + vb.height) sc += 4;
+      const nq = rotQ(quad({ x: b.x + dx - pad, y: b.y + dy - pad, w: b.w + 2 * pad, h: b.h + 2 * pad }), o.rot ? o.t._tr : '');
+      let sc = 0; placed.forEach(p => { if (hit(nq, p)) sc += 10; }); dots.forEach(d => { if (hit(nq, d)) sc += o.area ? 1 : 3; });
+      if (outside(nq)) sc += 10;   // a rajz széle levágná
       sc += (Math.abs(dx) + Math.abs(dy)) / (h * 4);
-      if (sc < bestScore) { bestScore = sc; best = [dx, dy, nb]; }
+      if (sc < bestScore) { bestScore = sc; best = [dx, dy, nq]; }
     }
     return [best, bestScore];
   };
@@ -698,26 +706,39 @@ function fitMapLabels(svg) {
       if (nfs >= fs - 0.05) break;
       setAll(o.t, 'font-size', nfs.toFixed(1)); const nb = box(o.t); if (!nb) break; const r = tryPlace(o, nb); best = r[0]; sc = r[1];
     }
-    if (sc >= 10 && o.rot && o.t.classList.contains('opt')) { o.t.style.display = 'none'; return; }
-    if (sc >= 10 && !o.rot) { if (o.t.classList.contains('sea') || o.t.classList.contains('opt')) { o.t.style.display = 'none'; return; } numbered.push(o); return; } // így sem fér el: szám kerül a helyére, a név a térkép alatti listába
+    // így sem fér el: a víz- és mellékfeliratok elmaradnak, a többi helyére szám kerül, a név a térkép alatti listába
+    if (sc >= 10) { if (o.t.classList.contains('sea') || o.t.classList.contains('opt')) { o.t.style.display = 'none'; const hh = halo.get(o.t); if (hh) hh.style.display = 'none'; return; } numbered.push(o); return; }
     if (best && (best[0] || best[1])) setAll(o.t, 'transform', `${o.t._tr} translate(${best[0].toFixed(1)} ${best[1].toFixed(1)})`.trim());
-    placed.push(best ? best[2] : o.b);
+    placed.push(best ? best[2] : rotQ(quad(o.b), o.rot ? o.t._tr : ''));
   });
   if (!numbered.length) return;
-  const R = 8 / k; const items = [];
+  const R = 8 / k; const items = []; const R0 = (d) => (d[1][0] - d[0][0]) / 2;   // a pont-négyszög fél szélessége = a kör sugara
   numbered.sort((a, b) => (a.b.y - b.b.y) || (a.b.x - b.b.x)).forEach((o, i) => {
     const t = o.t; const name = [...t.querySelectorAll('tspan')].map(x => x.textContent.replace(/-$/, '')).join(t.querySelectorAll('tspan').length > 1 && /-$/.test(t.querySelector('tspan').textContent) ? '' : ' ').trim() || t.textContent.trim();
     t.style.display = 'none'; const h = halo.get(t); if (h) h.style.display = 'none';
     const anchor = t.getAttribute('text-anchor') || 'start'; const b = o.b;
-    const near = dots.map(d => ({ d, dist: Math.hypot(d.x + d.w / 2 - (anchor === 'end' ? b.x + b.w : anchor === 'middle' ? b.x + b.w / 2 : b.x), d.y + d.h / 2 - (b.y + b.h * 0.6)) })).sort((p, q) => p.dist - q.dist)[0];
+    const near = dots.map(d => ({ d, dist: Math.hypot(d[0][0] + R0(d) - (anchor === 'end' ? b.x + b.w : anchor === 'middle' ? b.x + b.w / 2 : b.x), d[0][1] + R0(d) - (b.y + b.h * 0.6)) })).sort((p, q) => p.dist - q.dist)[0];
+    /* a számjelölő helye: spirálisan egyre távolabb a ponttól / a felirat közepétől; a takarás mértéke sokba kerül, a távolság kevésbé */
     let pts;
-    if (!o.area && near && near.dist < 2.5 * b.h) { const dx = near.d.x + near.d.w / 2, dy = near.d.y + near.d.h / 2, g = near.d.w / 2 + R + 1 / k; pts = [[dx + g, dy], [dx - g, dy], [dx, dy - g], [dx, dy + g], [dx + g * 0.75, dy - g * 0.75], [dx - g * 0.75, dy - g * 0.75], [dx + g * 0.75, dy + g * 0.75], [dx - g * 0.75, dy + g * 0.75]]; }
-    else { const mx = b.x + b.w / 2, my = b.y + b.h / 2; pts = [[mx, my]]; for (let r = 1; r <= 1; r++) for (const [ux, uy] of [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, 1], [1, -1], [-1, -1]]) pts.push([mx + ux * r * 2.1 * R, my + uy * r * 2.1 * R]); }
-    if (o.rot) pts = [[b.x + b.w / 2, b.y + b.h / 2]];
+    {
+      const nearDot = !o.area && !o.rot && near && near.dist < 2.5 * b.h;
+      const c0 = rotQ([[b.x + b.w / 2, b.y + b.h / 2]], o.rot ? t._tr : '')[0];   // elforgatott feliratnál a valódi (elforgatott) közép
+      const bx = nearDot ? near.d[0][0] + R0(near.d) : c0[0], by = nearDot ? near.d[0][1] + R0(near.d) : c0[1], g0 = nearDot ? R0(near.d) + R + 1 / k : 0;
+      pts = g0 ? [] : [[bx, by, 0]];
+      for (let r = 0; r <= 6; r++) { const rr = g0 + (g0 ? r : r + 1) * R * 0.9, n = Math.max(8, Math.round(2 * Math.PI * rr / (R * 1.1))); for (let i = 0; i < n; i++) { const an = i * 2 * Math.PI / n; pts.push([bx + rr * Math.cos(an), by + rr * Math.sin(an), rr - g0]); } }
+    }
+    const aabb = (Q) => { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const [x, y] of Q) { if (x < x0) x0 = x; if (y < y0) y0 = y; if (x > x1) x1 = x; if (y > y1) y1 = y; } return [x0, y0, x1, y1]; };
+    const ovA = (m, q) => Math.max(0, Math.min(m[2], q[2]) - Math.max(m[0], q[0])) * Math.max(0, Math.min(m[3], q[3]) - Math.max(m[1], q[1]));
     let cx = pts[0][0], cy = pts[0][1], bs = 1e9;
-    pts.forEach(([x, y], n) => { const bb = { x: x - R, y: y - R, w: 2 * R, h: 2 * R }; let sc = n * 0.05; placed.forEach(p => { if (hit(bb, p)) sc += 10; }); if (bb.x < vb.x || bb.y < vb.y || bb.x + bb.w > vb.x + vb.width || bb.y + bb.h > vb.y + vb.height) sc += 5; if (sc < bs) { bs = sc; cx = x; cy = y; } });
-    if (!o.rot) placed.push({ x: cx - R, y: cy - R, w: 2 * R, h: 2 * R });
-    const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'mnum'); if (o.rot) g.setAttribute('transform', t._tr);
+    pts.forEach(([x, y, d]) => {
+      const bq = quad({ x: x - R, y: y - R, w: 2 * R, h: 2 * R }), mb = [x - R, y - R, x + R, y + R]; let sc = d / R * 0.12;
+      placed.forEach(p => { if (hit(bq, p)) sc += 2 + 10 * ovA(mb, aabb(p)) / (4 * R * R); });
+      dots.forEach(p => { if (hit(bq, p)) sc += 1.5; });
+      if (outside(bq)) sc += 30;
+      if (sc < bs) { bs = sc; cx = x; cy = y; }
+    });
+    placed.push(quad({ x: cx - R, y: cy - R, w: 2 * R, h: 2 * R }));
+    const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'mnum');
     g.innerHTML = `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${R.toFixed(1)}"/><text x="${cx.toFixed(1)}" y="${(cy + R * 0.38).toFixed(1)}" font-size="${(R * 1.15).toFixed(1)}" text-anchor="middle">${i + 1}</text>`;
     svg.appendChild(g); items.push(`<li><span class="mn" aria-hidden="true">${i + 1}</span>${esc(name.replace(/\s+/g, ' '))}</li>`);
   });
@@ -1451,10 +1472,12 @@ function lexView(main, opts) {
   const form = $('#lf'); form.elements.q.value = q0; form.elements.temakor.value = tk0;
   const draw = () => {
     const v = Object.fromEntries(new FormData(form)); const nq = norm(v.q);
-    const res = items.filter(i => (!v.temakor || i.temakor === v.temakor) && (!nq || norm(i.nev + ' ' + (i.def || i.szerep || '')).includes(nq))).sort((a, b) => a.nev.localeCompare(b.nev, 'hu'));
+    // betűrend és betűcsoport ugyanazon kulcs szerint: a sorszám (I., IV.), a zárójeles előtag ((Szapolyai), (Hunyadi)) és a nyitó idézőjel nem számít
+    const key = (n) => n.replace(/^(?:[IVXL]+\.\s*|\(.*?\)\s*)+/, '').replace(/^[^\p{L}\d]+/u, '');
+    const res = items.filter(i => (!v.temakor || i.temakor === v.temakor) && (!nq || norm(i.nev + ' ' + (i.def || i.szerep || '')).includes(nq))).sort((a, b) => key(a.nev).localeCompare(key(b.nev), 'hu') || a.nev.localeCompare(b.nev, 'hu'));
     $('#lc').textContent = `${res.length} találat`;
     let letter = '';
-    $('#ll').innerHTML = res.map(i => { const fl = i.nev.replace(/^[IVXL]+\.\s*|^\(.*?\)\s*/, '').charAt(0).toUpperCase(); let h = ''; if (fl !== letter) { letter = fl; h = `<h2 style="margin:.8em 0 .2em">${esc(fl)}</h2>`; } return h + rowFn(i); }).join('');
+    $('#ll').innerHTML = res.map(i => { const c0 = key(i.nev).charAt(0).toLocaleUpperCase('hu'), fl = { Á: 'A', É: 'E', Í: 'I', Ó: 'O', Ő: 'Ö', Ú: 'U', Ű: 'Ü' }[c0] || c0; /* a magyar betűrendben Á = A, É = E stb. */ let h = ''; if (fl !== letter) { letter = fl; h = `<h2 style="margin:.8em 0 .2em">${esc(fl)}</h2>`; } return h + rowFn(i); }).join('');
     const qs = new URLSearchParams(Object.entries(v).filter(([, x]) => x)); history.replaceState(null, '', '#/' + route + (qs.toString() ? '?' + qs : ''));
   };
   form.oninput = draw; form.onsubmit = e => e.preventDefault(); draw();
@@ -1707,6 +1730,8 @@ document.addEventListener('keydown', (e) => {
 $('#theme-btn').onclick = () => { const order = ['auto', 'light', 'dark']; const cur = S.settings.theme || 'auto'; save('settings', Object.assign({}, S.settings, { theme: order[(order.indexOf(cur) + 1) % 3] })); applyTheme(); toast($('#theme-btn').title); };
 $('#v-close').onclick = () => $('#viewer').close();
 $('#drawer-nav').innerHTML = $('#side-nav').innerHTML;
+/* a másik tantárgyban választott téma itt is érvényes */
+(() => { let sh = null; try { sh = localStorage.getItem(THEME_KEY); } catch (e) {} if (['auto', 'light', 'dark'].includes(sh) && sh !== (S.settings.theme || 'auto')) save('settings', Object.assign({}, S.settings, { theme: sh })); })();
 applyTheme(); showStorageBanner();
 window.addEventListener('hashchange', () => { if (location.hash && !location.hash.startsWith('#/')) return; render(); });
 window.addEventListener('storage', (e) => { if (e.key && e.key.startsWith(PREFIX)) { KEYS.forEach(k => { S[k] = load(k); }); } });

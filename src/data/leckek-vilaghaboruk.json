@@ -2203,7 +2203,7 @@
         "vilaghaboruk-totalis-diktaturak"
       ]
     },
-    "jellemzes": "A második világháború (1939–1945) a történelem legpusztítóbb háborúja volt: a becslések szerint 50–70 millió ember halt meg (a tankönyv kb. 52 milliót ír), az áldozatok többsége civil. A háborút a totális diktatúrák terjeszkedése robbantotta ki: Hitler a versailles-i rendszer lerombolására és keleti élettér megszerzésére törekedett, a nyugati hatalmak sokáig engedékenyek voltak (megbékítési politika, München 1938), a **Molotov–Ribbentrop-paktum** (1939. augusztus 23.) pedig szabad kezet adott Németországnak Lengyelország ellen.\n\nA háború elején a németek **villámháborúval** sorra legyőzték ellenfeleiket (Lengyelország, Dánia, Norvégia, a Benelux-államok, Franciaország). 1941-ben a Szovjetunió megtámadásával és Pearl Harbor bombázásával a háború valóban világméretűvé vált. A fordulópontok (Midway, El-Alamein, **Sztálingrád**, Kurszk) után a szövetségesek kerültek fölénybe; 1944-ben **Normandiában** megnyílt a második front. Európában 1945. május 8–9-én, Ázsiában a **Hirosima** és Nagaszaki elleni atomtámadás után, 1945. szeptember 2-án ért véget a háború.\n\nA második világháború **totális háború** volt: a hátország teljes mozgósítása, a civil lakosság elleni tömeges erőszak (városok bombázása, megtorlások, népirtás – holokauszt), a hadifoglyokkal szembeni embertelen bánásmód és a hadijog (hágai egyezmények) tömeges megsértése jellemezte. A megszállt országokban **ellenállási mozgalmak** és **partizánháború** bontakozott ki.",
+    "jellemzes": "A második világháború (1939–1945) a történelem legpusztítóbb háborúja volt: a becslések szerint 50–70 millió ember halt meg (a tankönyv kb. 52 milliót ír), az áldozatok többsége civil. A háborút a totális diktatúrák terjeszkedése robbantotta ki: Hitler a versailles-i rendszer lerombolására és keleti élettér megszerzésére törekedett, a nyugati hatalmak sokáig engedékenyek voltak (megbékítési politika, München 1938), a **Molotov–Ribbentrop-paktum** (1939. augusztus 23.) pedig szabad kezet adott Németországnak Lengyelország ellen.\n\nA háború elején a németek **villámháborúval** sorra legyőzték ellenfeleiket (Lengyelország, Dánia, Norvégia, a Benelux-államok, Franciaország). 1941-ben a Szovjetunió megtámadásával és Pearl Harbor bombázásával a háború valóban világméretűvé vált. A németek 1941 szeptemberében körülzárták **Leningrádot** (ma Szentpétervár); a város blokádja 1944 januárjáig tartott, a lakosok közül több százezren éhen haltak. A fordulópontok (Midway, El-Alamein, **Sztálingrád**, Kurszk) után a szövetségesek kerültek fölénybe; 1944-ben **Normandiában** megnyílt a második front. Európában 1945. május 8–9-én, Ázsiában a **Hirosima** és Nagaszaki elleni atomtámadás után, 1945. szeptember 2-án ért véget a háború.\n\nA második világháború **totális háború** volt: a hátország teljes mozgósítása, a civil lakosság elleni tömeges erőszak (városok bombázása, megtorlások, népirtás – holokauszt), a hadifoglyokkal szembeni embertelen bánásmód és a hadijog (hágai egyezmények) tömeges megsértése jellemezte. A megszállt országokban **ellenállási mozgalmak** és **partizánháború** bontakozott ki.",
     "miert": [
       {
         "ok": "Hitler a versailles-i béke felszámolására és keleti „élettér” megszerzésére törekedett; 1938-ban bekebelezte Ausztriát, a müncheni konferencián megkapta a Szudéta-vidéket, 1939 márciusában megszállta Csehországot.",
@@ -2670,6 +2670,10 @@
       {
         "allitas": "szovjet–finn háború 1939. nov. 30. – 1940. márc. 13.",
         "hol": "https://en.wikipedia.org/wiki/Winter_War"
+      },
+      {
+        "allitas": "Leningrád blokádja 1941. szeptember 8. – 1944. január 27.; a civil áldozatok többsége éhen halt (becslések: több százezer – egymillió fő)",
+        "hol": "https://en.wikipedia.org/wiki/Siege_of_Leningrad"
       }
     ],
     "ellenorizetlen": [

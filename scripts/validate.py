@@ -255,6 +255,21 @@ def main():
         pool += ' | ' + ' | '.join(norm(e.get('cim', '') + ' ' + e.get('cimke', '')) for e in tl)
         pool += ' | ' + ' | '.join(norm(json.dumps(content.get(l, {}), ensure_ascii=False)) for l in lids)
         tot = hit = 0; missing = []
+        pool = re.sub(r'\s+', ' ', pool.replace('-', ' '))   # „Kamenyec-Podolszkij” ~ „Kamenyec Podolszk”
+        clean = lambda x: re.sub(r'\s+', ' ', norm(x).replace('-', ' ')).strip()
+        # gyűjtőfogalmak és körülírt elemek: ezek közül mindnek szerepelnie kell
+        ALIAS = {'Hanza kereskedelmi hálózat': ['Hanza'],
+                 'Magyarország miniszterelnökei a rendszerváltoztatás óta': ['Antall József', 'Horn Gyula', 'Orbán Viktor', 'Gyurcsány Ferenc']}
+        def text_ok(item):
+            base = re.split(r',', item)[0]
+            plain = re.sub(r'\(.*?\)', '', base).strip()
+            if plain in ALIAS: return all(clean(a) in pool for a in ALIAS[plain])
+            if '/' in plain: return all(clean(x) in pool for x in plain.split('/') if x.strip())   # Párizs/Versailles
+            alts = [plain]
+            for par in re.findall(r'\((.*?)\)', base):
+                if par[:1].isupper(): alts.append(par)                               # Leningrád (Szentpétervár), de nem: Szibéria (munkatáborok)
+                alts.append(par + ' ' + re.sub(r'\b[IVX]+\.\s*', '', plain))          # I. (Hunyadi) Mátyás → Hunyadi Mátyás
+            return any(clean(a) and clean(a) in pool for a in alts) or (not alts[0].strip() and clean(item) in pool)
         for tkid, d in (lex.get('temakorok') or {}).items():
             for kind in ('fogalmak', 'szemelyek', 'evszamok', 'topografia'):
                 for item in d.get(kind, []):
@@ -262,10 +277,11 @@ def main():
                     if kind == 'evszamok':
                         m = re.match(r'^((?:Kr\.\s?[eu]\.\s?)?\d{1,4})', item.strip())
                         yk = norm(m.group(1)).replace(' ', '') if m else ''
-                        ok = bool(yk) and any(norm(e.get('cimke', '')).replace(' ', '').startswith(yk) for e in tl if e.get('kulcs'))
+                        ys = (yk, re.sub(r'^kr\.u\.', '', yk)) if yk else ()           # az idővonal a Kr. u. éveket előtag nélkül írja
+                        ok = bool(yk) and any(norm(e.get('cimke', '')).replace(' ', '').startswith(ys) for e in tl if e.get('kulcs'))
+                        if not m: ok = text_ok(re.sub(r'\(.*?\)', '', item))       # évszám nélküli elem: szöveges egyezés
                     else:
-                        key = re.sub(r'\s+', ' ', norm(re.sub(r'\(.*?\)', '', re.split(r',', item)[0]))).strip() or norm(item)
-                        ok = bool(key) and key in pool
+                        ok = text_ok(item)
                     if ok: hit += 1
                     else: missing.append(f'{tkid}/{kind}: {item}')
         print(f'Kerettantervi lexika lefedettsége (szöveges egyezés): {hit}/{tot}')

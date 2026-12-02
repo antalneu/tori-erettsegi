@@ -97,6 +97,8 @@ Minden tartalom MAGYARUL. Minden fájl UTF-8 JSON, a `src/data/` alatt. Minden �
 SVG: saját rajz (pl. Natural Earth közkincs partvonal + saját, közelítő történelmi határ-poligonok), `viewBox`, szélesség nélkül,
 színek CSS-változókkal (`var(--map-land)`, `var(--map-sea)`, `var(--map-a)`…`var(--map-e)`, `var(--map-line)`, `var(--map-text)`), hogy sötét módban is működjön.
 
+Feliratok: az asztali (800 egység széles) rajzon egyetlen felirat sem fedhet másikat, és nem lóghat ki a rajzból. Keskeny kijelzőn a `fitMapLabels()` felnagyítja a feliratokat, kis eltolással szétválasztja őket (az elforgatott folyó- és tengerneveket valódi, elforgatott alakjukkal számolva), ami így sem fér el: a víz- és mellékfeliratok elmaradnak, a többi helyére számjelölő kerül, a név pedig a térkép alatti számozott listába. A rajzból kilógó felirat is ütközésnek számít. Ha egy SVG-t kézzel javítasz, a `scripts/maps/specs.py` megfelelő hívását is igazítsd (`dx`, `dy`, `pos`), hogy újrarajzoláskor ne vesszen el.
+
 ## 5. `feladatok-megoldas-<kod>.json` – hivatalos-feladat ügynökök
 A feladatlista és képek a `src/data/feladatok-index.json`-ban (a fő szál készíti: id, kod, sorszam, resz, oldalak, kepek, kereso).
 Az ügynök kiegészítése:

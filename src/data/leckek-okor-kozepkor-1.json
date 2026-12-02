@@ -379,7 +379,7 @@
       },
       {
         "oldal": "9a",
-        "cim": "Az ókori görög kultúra , Kr. e. 8–5. század"
+        "cim": "Az ókori görög kultúra, Kr. e. 8–5. század"
       }
     ]
   },
@@ -426,7 +426,7 @@
       "A római városok, utak és vízvezetékek nyomai ma is láthatók egész Európában, Magyarországon is (Aquincum)."
     ],
     "osszefuggesek": {
-      "magyar": "A Dunántúl a Római Birodalom **Pannónia** provinciájához tartozott. **Aquincum** (ma Budapest-Óbuda) Kr. u. 103-tól Alsó-Pannónia székhelye volt: légiós tábor a limes mentén, két amfiteátrum (katonai és polgári), vízvezeték, fürdők maradványai láthatók. **Savaria** (Szombathely) szintén jelentős római város volt.",
+      "magyar": "A Dunántúl a Római Birodalom **Pannónia** provinciájához tartozott. **Aquincum** (ma Budapest-Óbuda) Kr. u. 103-tól Alsó-Pannónia székhelye volt: légiós tábor a limes mentén, két amfiteátrum (katonai és polgári), vízvezeték, fürdők maradványai láthatók. **Savaria** (Szombathely) szintén jelentős római város volt. Az 5. század első felében a Kárpát-medence a **Hun Birodalom** központja lett; Attila halála (453) után a birodalom gyorsan felbomlott.",
       "egyetemes": "A görög építészet a poliszok közösségi életét (templom, agora, színház), a római a birodalom szervezettségét és a városi tömegek igényeit szolgálta. A római minták Bizáncban, majd a középkori és újkori Európában éltek tovább."
     },
     "fogalmak": [
@@ -737,13 +737,17 @@
       {
         "allitas": "Savaria: római város Pannóniában, a mai Szombathely (a lecke csak ennyit állít)",
         "hol": "https://en.wikipedia.org/wiki/Savaria ; https://en.wikipedia.org/wiki/Pannonia"
+      },
+      {
+        "allitas": "Az 5. század első felében a hunok birodalmának központja a Kárpát-medence; Attila halála 453, utána a birodalom felbomlik",
+        "hol": "https://en.wikipedia.org/wiki/Huns"
       }
     ],
     "ellenorizetlen": [],
     "atlasz": [
       {
         "oldal": "9a",
-        "cim": "Az ókori görög kultúra , Kr. e. 8–5. század"
+        "cim": "Az ókori görög kultúra, Kr. e. 8–5. század"
       },
       {
         "oldal": "6c",
@@ -970,7 +974,7 @@
       "cim": "Hogyan oldj meg térképes feladatot a vallások elterjedéséről?",
       "lepesek": [
         "Olvasd el a térkép címét és jelmagyarázatát: mit jelölnek a színek, nyilak, számok (pl. Pál térítőútjai, keresztény közösségek a 4. századig)?",
-        "Tájékozódj: keresd meg a Földközi-tengert, majd a keleti partvidéken Palesztinát (Júdea, Jeruzsálem, Betlehem), délen Egyiptomot (Alexandria), nyugaton Itáliát (Róma), a Boszporusznál Konstantinápolyt.",
+        "Tájékozódj: keresd meg a Földközi-tengert, majd a keleti partvidéken Palesztinát (Júdea, Jeruzsálem, Betlehem), délen Egyiptomot (a Nílus völgye, Alexandria), nyugaton Itáliát (Róma), a Boszporusznál Konstantinápolyt.",
         "Olvasd el az állításokat, és húzd alá a helyszínre utaló kulcsszót: „Jézus halála” → Jeruzsálem; „születése” → Betlehem; „Szent Péter első püspöke” → Róma; „a vallást engedélyező császárról kapta a nevét” → Konstantinápoly.",
         "Ha a térképen nincs név, csak szám, használd az atlaszt (a vizsgán megengedett!) a földrajzi helyzet egyeztetésére.",
         "Időrendi kérdésnél gondold végig: zsidó előzmények (Ábrahám, Mózes, Dávid) → Jézus (1. sz.) → apostoli misszió → üldözések → 313 → 325 → 380.",
@@ -1163,6 +1167,10 @@
       {
         "allitas": "Saul (kb. Kr. e. 1047–1010), Dávid (kb. 1008–970), Salamon (kb. 970–931), kettészakadás kb. Kr. e. 930 – Kr. e. 11–10. század",
         "hol": "https://en.wikipedia.org/wiki/Kingdom_of_Israel_(united_monarchy)"
+      },
+      {
+        "allitas": "Egyiptom a Nílus völgyében; Alexandria a Nílus-delta nyugati szélén, a Földközi-tenger partján",
+        "hol": "https://en.wikipedia.org/wiki/Alexandria"
       }
     ],
     "ellenorizetlen": [],

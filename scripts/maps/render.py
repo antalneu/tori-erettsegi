@@ -221,7 +221,7 @@ class Map:
         self.point(lon, lat, kind)
         off = 6.5 if kind != 'battle' else 7.5
         a = {'r': ('start', off, 4), 'l': ('end', -off, 4), 't': ('middle', 0, -7), 'b': ('middle', 0, 14), 'tr': ('start', 4, -5), 'tl': ('end', -4, -5), 'br': ('start', 4, 12), 'bl': ('end', -4, 12)}[pos]
-        x, y = self.xy(lon, lat)
+        x, y = self.xy(lon, lat); x += kw.get('dx', 0); y += kw.get('dy', 0)   # csak a felirat mozdul, a pont nem
         fs = kw.get('size') or (11.5 if cls == 'city' else 10.5)
         lines = name.split('\n')
         ax, dx, dy = a

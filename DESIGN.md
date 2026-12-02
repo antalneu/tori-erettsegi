@@ -116,6 +116,8 @@ A `/* UI-SUBJ-BEGIN */` sor adja a tantárgyi árnyalatot:
 - **Kontraszt:** az ellenőrzött tokenek hexa értékek maradtak.
 - **Mozgáscsökkentés:** a `prefers-reduced-motion` minden animációt és áttűnést kikapcsol.
 
+**Közös téma.** A világos/sötét/rendszer szerinti beállítás a két tantárgyban és a közös kezdőoldalon közös: a választás az `erettsegi:theme` kulcsba is bekerül, és a másik tantárgy betöltéskor ezt veszi át (a saját beállítását is frissítve). Külön, egymástól független oldalként futtatva is működik, ott egyszerűen nincs mit átvenni.
+
 ## Mozgás
 Truffle-görbék: `cubic-bezier(.22,1,.36,1)` és `(.16,1,.3,1)`. Rövid beúszás oldalváltáskor, görgetésre előtűnő szakaszok, finom hover-átmenetek, haladássáv-növekedés. `prefers-reduced-motion` mindent kikapcsol; alapállapotban minden látszik.
 

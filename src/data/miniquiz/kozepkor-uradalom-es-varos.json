@@ -35,18 +35,18 @@
     ],
     [
      "robot",
-     "földesúr"
+     "földesúr: munkajáradék"
     ],
     [
      "kilenced",
-     "földesúr (Magyarország)"
+     "földesúr: terményjáradék"
     ],
     [
      "kapuadó",
      "király"
     ]
    ],
-   "magyarazat": "A tized az egyházé, a robot és a kilenced a földesúré, a kapuadó a királyé."
+   "magyarazat": "A tized az egyházé, a robot (ingyenes munka, munkajáradék) és a kilenced (a termés kilencede, terményjáradék) a földesúré, a kapuadó a királyé."
   },
   {
    "id": "q4",

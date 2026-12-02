@@ -2,6 +2,8 @@
 
 Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet nélkül is működő HTML-oldal.
 
+Élő változat (közös oldal a magyarral): https://antalneu.github.io/magyar-erettsegi-kozepszint/tori/
+
 - 44 lecke a követelmény minden pontjához (7 lépéses felépítés, mini-kvízek, ok–okozati láncok, 87 saját vázlatábra)
 - „Ma” oldal napi tervvel, sorozattal, heti céllal, Leitner-kártyákkal és tanulási tervvel
 - a legutóbbi 6 hivatalos írásbeli feladatsor (eredeti feladatlapok és útmutatók), saját szavas megoldásokkal
