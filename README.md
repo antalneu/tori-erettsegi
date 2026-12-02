@@ -24,6 +24,7 @@ Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet n�
 | `scripts/validate.py` | adatellenőrzés (lefedettség, évszámok, pontszámok, sémák) |
 | `scripts/smoke.py` | böngészős tesztek 320/390/1280 px-en, világos és sötét módban |
 | `scripts/maps/` | térképrajzoló (Natural Earth + térképenkénti tartalom) |
+| `TERKEP-PROMPT.md` | prompt a térképek újratervezéséhez a közös arculatra |
 
 ## Használat
 
