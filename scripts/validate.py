@@ -40,6 +40,7 @@ def year_of(label):
 
 
 NET_TYPES = {'csalad', 'szerelem', 'konfliktus', 'szovetseg', 'hatalom', 'egyeb'}
+CC_TER = {'politikai', 'gazdasagi', 'tarsadalmi', 'nemzetkozi', 'katonai', 'technikai', 'eszmei', 'vallasi', 'kulturalis'}
 TEXT_CHECKS = [
     (re.compile(r'\b(1[0-9]{3}|[1-9][0-9]{2})-(1[0-9]{3}|[0-9]{2,3})\b'), 'évszám-intervallum kötőjellel (nagykötőjel – kell)'),
     (re.compile(r'Kr\.e\.|Kr\. e\.(?=\d)|Kr\.u\.'), 'Kr. e./Kr. u. írásmód (szóközzel: „Kr. e. 490”)'),
@@ -397,6 +398,26 @@ def main():
                     while st:
                         for y in adj[st.pop()] - seen: seen.add(y); st.append(y)
                     if seen != set(adj): err(f'{w}: nincs kapcsolatban a központi szereplővel: {", ".join(sorted(set(adj) - seen))}')
+            # ok–okozat ábra: okok [idő, terület, címke, magyarázat] (hosszu/rovid/kivalto), következmények (rovid/hosszu)
+            cc = t.get('okokozat')
+            w = f'szóbeli {t.get("id")} ok–okozat'
+            if cc is None and t in tt: err(f'{w}: hiányzik')
+            if cc is not None:
+                if not (isinstance(cc, dict) and isinstance(cc.get('esemeny'), str) and cc['esemeny'].strip() and isinstance(cc.get('ido'), str) and cc['ido'].strip()):
+                    err(f'{w}: hiányzó esemény vagy időpont'); cc = {}
+                for side, idos, order in (('okok', ('hosszu', 'rovid', 'kivalto'), 'hosszú → rövid → kiváltó'), ('kov', ('rovid', 'hosszu'), 'rövid → hosszú')):
+                    rows = cc.get(side) or []
+                    if not 4 <= len(rows) <= 7: err(f'{w}: {len(rows)} elem a(z) {side} oldalon (4–7 kell)')
+                    ok_rows = [x for x in rows if isinstance(x, list) and len(x) == 4 and x[0] in idos and x[1] in CC_TER and all(isinstance(y, str) and y.strip() for y in x[2:])]
+                    for x in rows:
+                        if x not in ok_rows: err(f'{w}: hibás elem {x!r}')
+                    for x in ok_rows:
+                        if len(x[2]) > 48: err(f'{w}: túl hosszú címke (legfeljebb 48 karakter): {x[2]}')
+                        if not 30 <= len(x[3]) <= 320: err(f'{w}: a magyarázat 30–320 karakter legyen: {x[2]}')
+                    if [idos.index(x[0]) for x in ok_rows] != sorted(idos.index(x[0]) for x in ok_rows): err(f'{w}: a(z) {side} sorrendje {order} legyen')
+                    if not any(x[0] == 'hosszu' for x in ok_rows): err(f'{w}: nincs hosszú távú elem a(z) {side} oldalon')
+                    if not any(x[0] == 'rovid' for x in ok_rows): err(f'{w}: nincs rövid távú elem a(z) {side} oldalon')
+                if sum(1 for x in cc.get('okok') or [] if isinstance(x, list) and x and x[0] == 'kivalto') > 1: err(f'{w}: legfeljebb egy kiváltó ok')
             sf = t.get('szim_forras')
             if sf is not None and not (isinstance(sf, dict) and all(isinstance(sf.get(k), str) and sf.get(k).strip() for k in ('cim', 'szoveg', 'kerdes'))):
                 err(f'szóbeli {t.get("id")}: hibás szimulátor-forrás')

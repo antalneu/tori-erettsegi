@@ -271,6 +271,80 @@
     "cim": "Periklész gyászbeszéde (Thuküdidész művéből, saját átirat)",
     "szoveg": "Államunkat demokráciának nevezik, mert nem kevesek, hanem a többség érdekében kormányzunk. A magánügyekben a törvény előtt mindenki egyenlő, a közéletben pedig nem a származás, hanem a rátermettség számít: a szegénység senkit sem akadályoz abban, hogy a városnak hasznára legyen.",
     "kerdes": "Milyen elveket emel ki a szónok az athéni államberendezkedésből? Vesd össze a demokrácia valós működésével: kik voltak kizárva a politikai jogokból?"
+   },
+   "okokozat": {
+    "esemeny": "Az athéni demokrácia virágkora",
+    "ido": "Kr. e. 5. század közepe",
+    "okok": [
+     [
+      "hosszu",
+      "tarsadalmi",
+      "A démosz harca az arisztokráciával",
+      "A kereskedők, kézművesek és parasztok a Kr. e. 7–6. századtól részt követeltek a hatalomban, írott törvényeket és az adósrabszolgaság eltörlését kívánták."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Szolón és Kleiszthenész reformjai",
+      "Szolón eltörölte az adósrabszolgaságot (Kr. e. 594), Kleiszthenész lakóhely szerinti phülékre osztotta a polgárokat, és létrehozta az ötszázak tanácsát (Kr. e. 508)."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Győzelem a perzsák felett",
+      "Marathón (Kr. e. 490) és Szalamisz (Kr. e. 480) után Athén lett a görögök vezető hatalma, a déloszi szövetség (Kr. e. 478) élén."
+     ],
+     [
+      "rovid",
+      "katonai",
+      "A flotta és a szegény polgárok",
+      "A hajókon evezősként szolgáló thétészek a város védelmének kulcsai lettek, ezért politikai súlyuk is megnőtt."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Ephialtész reformja (Kr. e. 462)",
+      "Az arisztokratikus areioszpagosz jogköre a vérbíráskodásra szűkült, a döntések a népgyűléshez és az esküdtbírósághoz kerültek."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Népgyűlés, tanács, sorsolás",
+      "A polgárok maguk döntöttek a népgyűlésen; a tisztségek többségét sorsolták, ami a polgárok egyenlőségét fejezte ki."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Napidíj: a szegények is részt vesznek",
+      "Periklész napidíjat vezetett be a tisztviselőknek és az esküdteknek, így a szegényebb polgárok is vállalhattak közszerepet."
+     ],
+     [
+      "rovid",
+      "kulturalis",
+      "Kulturális virágzás",
+      "A szövetségi pénzből épült újjá az Akropolisz (Parthenón); Athén lett „Hellasz iskolája”, a dráma, a filozófia és a művészetek központja."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Zárt polgárság",
+      "A polgárjogi törvény (Kr. e. 451) után csak az lehetett polgár, akinek mindkét szülője athéni volt; a nők, a metoikoszok és a rabszolgák kimaradtak."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Háború Spártával, válság",
+      "A déloszi szövetség athéni birodalommá vált; a feszültség a peloponnészoszi háborúhoz (Kr. e. 431–404) és a demokrácia válságához vezetett."
+     ],
+     [
+      "hosszu",
+      "eszmei",
+      "A modern demokrácia mintája",
+      "A polgárok egyenlőségének és a hatalom ellenőrzésének eszméje az újkorban, már képviseleti formában, a modern demokráciák alapja lett."
+     ]
+    ]
    }
   },
   {
@@ -525,6 +599,80 @@
     "cim": "Középkori városi kiváltságlevelek jellemző pontjai (saját összefoglaló)",
     "szoveg": "A város polgárai maguk választják bírájukat és esküdtjeiket, és csak saját bíróságuk előtt felelnek. Vásárt tarthatnak, és meghatározott vámoktól mentesek. Aki egy évet és egy napot háborítatlanul a városban élt, azt korábbi földesura többé nem követelheti vissza. Adójukat évente egy összegben fizetik az uralkodónak.",
     "kerdes": "Milyen jogokat kaptak a polgárok? Miért volt az uralkodó érdeke a városok kiváltságolása?"
+   },
+   "okokozat": {
+    "esemeny": "A városok újjászületése és a távolsági kereskedelem",
+    "ido": "11–15. század",
+    "okok": [
+     [
+      "hosszu",
+      "gazdasagi",
+      "Mezőgazdasági fejlődés",
+      "A nehézeke, a háromnyomásos gazdálkodás és a vízimalom terjedésével nőtt a termés, a falvak már többletet termeltek."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Népességnövekedés",
+      "A több élelem nyomán gyarapodott a népesség; a földön feleslegessé vált munkaerő egy része a városokba költözött."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Árutermelés",
+      "A kézművesség elvált a mezőgazdaságtól: a mesterek a piacon cserélték termékeiket élelemre, ehhez állandó piachely kellett."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Keresztes háborúk, keleti kapcsolatok",
+      "A keresztes hadjáratok (1096-tól) fellendítették a földközi-tengeri, levantei kereskedelmet; Velence és Genova meggazdagodott."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Biztonságos, forgalmas helyek",
+      "Püspöki székhelyek, várak, kolostorok mellett, római városok helyén, révek, kikötők és útkereszteződések mentén nőttek a városok."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Városi kiváltságok, önkormányzat",
+      "A polgárok pénzért vagy harcban szabad bíró- és tanácsválasztást, saját bíróságot, vásártartást, árumegállító jogot szereztek."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Új réteg: a polgárság",
+      "Patríciusok, céhes mesterek, plebejusok: a polgárság a rendi társadalom új rétege lett; „a városi levegő szabaddá tesz”."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Céhek",
+      "A céhek szabályozták a minőséget, az árat és a munkát; védték a mestereket a versenytől, de hosszú távon fékezték az újításokat."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Pénzgazdálkodás, bankok",
+      "Aranypénz (firenzei forint, 1252), bankok, váltó, kettős könyvvitel jelent meg: ezek a kapitalizmus csírái."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Összekapcsolódó Európa",
+      "A levantei luxuskereskedelem és a Hanza tömegáru-kereskedelme a champagne-i vásárokon és Flandriában találkozott."
+     ],
+     [
+      "hosszu",
+      "kulturalis",
+      "Egyetemek, írásbeliség",
+      "A városokban alakultak az első egyetemek (Bologna, Párizs), terjedt az írásbeliség, felépültek a gótikus székesegyházak."
+     ]
+    ]
    }
   },
   {
@@ -740,8 +888,8 @@
      [
       "gama",
       "kolumbusz",
-      "konfliktus",
-      "portugál vetélytárs; keleti tengeri út Indiába (1497–1499)"
+      "egyeb",
+      "a portugál versenytárs; ő jutott el valóban Indiába, keleti úton (1497–1499)"
      ],
      [
       "vespucci",
@@ -774,6 +922,80 @@
     "cim": "Kolumbusz hajónaplója, 1492. október 12. (saját átirat)",
     "szoveg": "Hajnalban partot értünk. A lakosok fegyvertelenül és barátságosan jöttek elénk, apró aranydíszeket viseltek, és mindenféle holmit szívesen elcseréltek üveggyöngyökre. Úgy gondolom, jó szolgák lennének, és könnyen megtérítenénk őket, mert nem látszanak semmilyen vallást követni.",
     "kerdes": "Mit árul el a forrás az európaiak szándékairól? Milyen következményekkel járt a találkozás az őslakosok számára?"
+   },
+   "okokozat": {
+    "esemeny": "A földrajzi felfedezések",
+    "ido": "1488–1522",
+    "okok": [
+     [
+      "hosszu",
+      "gazdasagi",
+      "Drága keleti áruk",
+      "A fűszer, a selyem és a drágakő az oszmán és arab közvetítő kereskedők miatt nagyon drága volt; közvetlen tengeri utat kerestek Indiába."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Nemesfémhiány",
+      "A bővülő európai kereskedelemhez kevés volt az arany és az ezüst; a felfedezőket a meggazdagodás reménye is hajtotta."
+     ],
+     [
+      "rovid",
+      "technikai",
+      "Új hajózási eszközök",
+      "A karavella, az iránytű, az asztrolábium és a pontosabb térképek lehetővé tették a nyílt óceáni hajózást."
+     ],
+     [
+      "rovid",
+      "eszmei",
+      "A Föld gömb alakú",
+      "A Föld gömb alakjának ismerete miatt gondolhatta Kolumbusz, hogy nyugat felé hajózva Indiába ér."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Uralkodói támogatás, hittérítés",
+      "A portugál (Tengerész Henrik) és a spanyol korona szervezte és finanszírozta az utakat; a kereszténység terjesztése is cél volt."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "nemzetkozi",
+      "Gyarmatbirodalmak",
+      "Cortés az Azték, Pizarro az Inka Birodalmat döntötte meg; Spanyolország és Portugália gyarmatbirodalmat épített."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Az őslakosok pusztulása, rabszolgaság",
+      "A járványok, a kényszermunka és az erőszak tizedelte az indiánokat; helyükre afrikai rabszolgákat hurcoltak (háromszög-kereskedelem)."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Kolumbuszi csere",
+      "Amerikából kukorica, burgonya, paradicsom, dohány, kakaó került Európába, Amerikába ló, szarvasmarha, búza és cukornád."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Árforradalom",
+      "Az amerikai ezüst özöne tartós áremelkedést okozott: nyertek a vállalkozók és árutermelők, vesztettek a rögzített jövedelműek."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Világkereskedelem, korai kapitalizmus",
+      "A súlypont az Atlanti-óceánra került (Antwerpen, Amszterdam, London); manufaktúrák, részvénytársaságok, tőzsdék jöttek létre."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Kettéváló Európa",
+      "Nyugaton erősödött a polgárság, Kelet-Közép-Európában a nyugati élelmiszer-kereslet a majorság és a robot bővüléséhez vezetett (második jobbágyság)."
+     ]
+    ]
    }
   },
   {
@@ -1042,6 +1264,80 @@
     "cim": "Luther 95 tételéből (saját átirat)",
     "szoveg": "Tévednek a búcsúhirdetők, amikor azt mondják, hogy a pápai búcsú minden büntetés alól feloldoz. Emberi tanítást hirdetnek, akik szerint a lélek kiröppen a tisztítótűzből, mihelyt a pénz megcsendül a ládában. Minden igazán bűnbánó keresztény búcsúlevél nélkül is bocsánatot nyer. Jobban teszi, aki a szegénynek ad, mint aki búcsút vásárol.",
     "kerdes": "Mit bírál Luther? Milyen tanítást állít szembe a búcsúval, és miért talált ez gyorsan követőkre?"
+   },
+   "okokozat": {
+    "esemeny": "A reformáció",
+    "ido": "1517-től",
+    "okok": [
+     [
+      "hosszu",
+      "vallasi",
+      "Az egyház elvilágiasodása",
+      "A főpapok fejedelmi módon éltek, az egyház óriási birtokokkal rendelkezett, a pápai udvar sok adót szedett."
+     ],
+     [
+      "hosszu",
+      "eszmei",
+      "Humanizmus és előfutárok",
+      "Erasmus a bibliai szövegekhez való visszatérést sürgette; Wyclif és Husz János (†1415) már korábban bírálta az egyházat."
+     ],
+     [
+      "rovid",
+      "technikai",
+      "Könyvnyomtatás",
+      "A nyomtatás révén a röpiratok és a bibliafordítások gyorsan és tömegesen terjedtek."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "A német fejedelmek érdekei",
+      "A fejedelmek az egyházi birtokokra és a római adók megszüntetésére vágytak, ezért támogatták Luthert a császárral és a pápával szemben."
+     ],
+     [
+      "kivalto",
+      "vallasi",
+      "Búcsúcédulák, 95 tétel (1517)",
+      "A Szent Péter-bazilika építésére hirdetett búcsú ellen Luther 1517. október 31-én 95 tételben lépett fel."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "vallasi",
+      "Új protestáns egyházak",
+      "Létrejött az evangélikus, a református és az anglikán egyház; a nyugati kereszténység egysége felbomlott."
+     ],
+     [
+      "rovid",
+      "vallasi",
+      "Katolikus megújulás",
+      "A tridenti zsinat (1545–1563) megerősítette a tanítást és papnevelést írt elő; a jezsuiták (1540) iskolákkal és hittérítéssel erősítették a hitet."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Vallásháborúk",
+      "Német parasztháború (1525), Szent Bertalan-éj (1572), harmincéves háború (1618–1648): a hit politikai harcok eszköze lett."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Vallásbékék",
+      "Augsburg (1555): akié a föld, azé a vallás; a nantes-i edictum (1598) türelmet adott a hugenottáknak; Erdélyben a tordai országgyűlés (1568)."
+     ],
+     [
+      "hosszu",
+      "kulturalis",
+      "Anyanyelvi kultúra, iskolák",
+      "Bibliafordítások (Luther; Károli Gáspár: Vizsolyi Biblia, 1590), anyanyelvű igehirdetés, protestáns és jezsuita iskolák."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Polgári munkaerkölcs",
+      "Kálvin tanítása a szorgalmas, takarékos munkát és a sikert a kiválasztottság jelének tekintette, ez kedvezett a vállalkozásnak."
+     ]
+    ]
    }
   },
   {
@@ -1300,6 +1596,80 @@
     "cim": "Tanúvallomás egy brit parlamenti bizottság előtt, 1832 (saját átirat)",
     "szoveg": "– Hánykor mentek a lányai a gyárba, amikor sok volt a munka? – Néhány hétig hajnali háromkor indultak, és este tíz, fél tizenegy körül végeztek. – Mennyi szünetet kaptak? – Reggelire negyed órát, ebédre fél órát. – Mi történt, ha elkéstek? – Levonták a bérük negyedét, és meg is verték őket.",
     "kerdes": "Milyen munkakörülményeket mutat be a forrás? Milyen társadalmi és politikai válaszok születtek erre a problémára?"
+   },
+   "okokozat": {
+    "esemeny": "Az ipari forradalom",
+    "ido": "18. század vége – 1913",
+    "okok": [
+     [
+      "hosszu",
+      "gazdasagi",
+      "Mezőgazdasági forradalom",
+      "A vetésforgó, az új növények és a bekerítések több élelmet termeltek kevesebb munkással; a felszabaduló munkaerő a városokba ment."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Tőke a kereskedelemből és a gyarmatokból",
+      "A gyarmati és kereskedelmi haszon tőkét halmozott fel; fejlett bankrendszer finanszírozta a vállalkozásokat."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Szén, vasérc, nagy piac",
+      "Angliában bőven volt szén és vasérc, a növekvő népesség és a gyarmatok nagy piacot jelentettek."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Alkotmányos monarchia, szabadalom",
+      "A politikai biztonság és a szabadalmi védelem ösztönözte a vállalkozókat és a feltalálókat."
+     ],
+     [
+      "kivalto",
+      "technikai",
+      "Egymást hívó találmányok",
+      "A repülő vetélő (1733) után fonalhiány lépett fel, erre születtek a fonógépek; Watt gőzgépe (1769) pedig bármilyen gépet meghajthatott."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "gazdasagi",
+      "Gépi nagyipar, gyárak",
+      "A kézi munkát gépek váltották fel; a gőzgép miatt a gyárakat már nem kellett folyók mellé építeni."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Közlekedési forradalom",
+      "Gőzhajó (1807), vasút (1825, 1830): olcsóbb, gyorsabb szállítás, amely maga is keresletet teremtett szén és vas iránt."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Munkásság és burzsoázia",
+      "Kialakult a bérből élő ipari munkásság és a gyárakat birtokló burzsoázia; hosszú munkaidő, gyermekmunka, nyomornegyedek."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Városiasodás",
+      "Gyorsan nőttek az ipari városok; a zsúfoltság és a rossz higiénia járványokat okozott."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Munkásmozgalom, szociális törvények",
+      "Géprombolás, szakszervezetek, chartizmus, szocialista eszmék; az államok munkásvédelmi törvényekkel, Bismarck biztosítási rendszerével feleltek."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Új nagyhatalmak, gyarmati verseny",
+      "A második hullámban Németország és az USA vette át a vezetést; a nyersanyagokért és piacokért folyó verseny a világháború egyik forrása lett."
+     ]
+    ]
    }
   },
   {
@@ -1553,6 +1923,86 @@
     "cim": "Ferenc József kiáltványa népeihez, 1914. július 28. (saját átirat)",
     "szoveg": "Leghőbb kívánságom volt, hogy hátralévő éveimet a béke műveinek szentelhessem. A Gondviselés másként döntött. Egy gyűlölködő ellenfél ármánykodása arra kényszerít, hogy monarchiám becsületének és biztonságának védelmében hosszú békeévek után fegyvert ragadjak. Mindent megfontoltam és meggondoltam.",
     "kerdes": "Hogyan indokolja az uralkodó a háborút? Mi volt a háború valódi kiváltó oka, és melyek a mélyebb okai?"
+   },
+   "okokozat": {
+    "esemeny": "Az első világháború",
+    "ido": "1914–1918",
+    "okok": [
+     [
+      "hosszu",
+      "gazdasagi",
+      "Német–angol versengés",
+      "A gyorsan iparosodó Németország gyarmatokat és piacokat akart, flottaépítése fenyegette a brit tengeri fölényt."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Német–francia ellentét",
+      "Franciaország vissza akarta szerezni az 1871-ben elvesztett Elzász-Lotaringiát (revans)."
+     ],
+     [
+      "hosszu",
+      "eszmei",
+      "Nacionalizmus a Balkánon",
+      "A Monarchia és Oroszország érdekei ütköztek; Szerbia a délszlávok egyesítésére törekedett, Oroszország pánszláv politikát folytatott."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Szövetségi rendszerek",
+      "A hármas szövetség (1882) és az antant (1904, 1907) miatt egy helyi konfliktus láncreakcióval világháborúvá válhatott."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Balkáni válságok",
+      "Bosznia annektálása (1908) és a balkáni háborúk (1912–1913) a Balkánt „Európa lőporos hordójává” tették."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Szarajevói merénylet (1914. június 28.)",
+      "Gavrilo Princip lelőtte Ferenc Ferdinánd trónörököst; a Monarchia ultimátuma után július 28-án hadat üzent Szerbiának."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "katonai",
+      "Állóháború, anyagcsaták",
+      "A villámháború kudarca (Marne, 1914) után lövészárkokban, óriási veszteséggel folyt a harc (Verdun, Somme, 1916)."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Totális háború, hátország",
+      "Hadigazdaság, jegyrendszer, nők a gyárakban, propaganda, cenzúra; az éhezés és a drágaság a háború végén forradalmakhoz vezetett."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Óriási emberveszteség",
+      "Mintegy 10 millió katona halt meg, milliók lettek rokkantak, özvegyek és árvák."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Négy birodalom bukása",
+      "Összeomlott a német, az osztrák–magyar, az orosz és az oszmán birodalom; a Monarchia helyén nemzetállamok jöttek létre."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Párizs környéki békék",
+      "Versailles (1919), Trianon (1920): a vesztesekre súlyos feltételeket kényszerítettek, a határok új ellentéteket szültek; megalakult a Népszövetség."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Egy újabb háború csírái",
+      "A béketeremtés hibái, a revíziós törekvések és a diktatúrák megerősödése egy újabb világháború felé vitték Európát."
+     ]
+    ]
    }
   },
   {
@@ -1816,6 +2266,86 @@
     "cim": "A nürnbergi törvények, 1935 (saját összefoglaló)",
     "szoveg": "Birodalmi polgár csak német vagy rokon vérű állampolgár lehet; teljes politikai joga csak neki van. Tilos a házasságkötés zsidók és német vagy rokon vérű állampolgárok között; a törvény ellenére kötött házasság érvénytelen. Zsidó nem foglalkoztathat háztartásában 45 évesnél fiatalabb német nőt.",
     "kerdes": "Milyen ideológia tükröződik a törvényekben? Hogyan vezetett a jogfosztás a népirtáshoz?"
+   },
+   "okokozat": {
+    "esemeny": "A nemzetiszocialista diktatúra",
+    "ido": "1933–1945",
+    "okok": [
+     [
+      "hosszu",
+      "nemzetkozi",
+      "A versailles-i béke sérelmei",
+      "Területvesztés, jóvátétel, a hadsereg korlátozása és a háborús bűnösség kimondása mély sérelmet okozott a német társadalomban."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "A weimari köztársaság gyengesége",
+      "A demokráciát sokan a vereséggel azonosították; gyenge koalíciós kormányok, szélsőséges pártok és utcai erőszak jellemezték."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Hiperinfláció (1923)",
+      "Elszegényedtek a középrétegek, és megrendült a bizalom a polgári rendben."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Gazdasági világválság (1929)",
+      "Mintegy 6 millió munkanélküli; a tömegek a szélsőséges pártokhoz fordultak, az NSDAP 1932 júliusában a legerősebb párt lett (37%)."
+     ],
+     [
+      "rovid",
+      "eszmei",
+      "Antikommunizmus, nacionalizmus",
+      "A kommunistáktól való félelem miatt a nagytőke és a konzervatív elit egy része Hitlert támogatta; a propaganda egyszerű ellenségképeket kínált."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Hitler kancellár (1933. január 30.)",
+      "Hindenburg elnök alkotmányos úton nevezte ki kancellárrá Hitlert; a konzervatívok azt hitték, kordában tarthatják."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Totális diktatúra",
+      "Reichstag-tűz, felhatalmazási törvény, egypártrendszer (1933), Führer-állam (1934): néhány hónap alatt megszűnt a demokrácia."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Terror és propaganda",
+      "Gestapo, SS, koncentrációs táborok; Goebbels propagandája, könyvégetés, Hitlerjugend: a rendszer az élet minden területét uralni akarta."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Fegyverkezés, eltűnő munkanélküliség",
+      "A közmunkák és főleg a fegyverkezés felszívta a munkanélküliséget; a négyéves terv (1936) a háborúra készített fel."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "A zsidóság jogfosztása",
+      "Bojkott (1933), nürnbergi törvények (1935), kristályéjszaka (1938): a fokozatos kirekesztés a népirtás előszobája lett."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "A második világháború",
+      "Anschluss, müncheni egyezmény, Csehország megszállása után Lengyelország lerohanása (1939. szeptember 1.) kirobbantotta a világháborút."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Holokauszt",
+      "A „végső megoldás” (Wannsee, 1942) nyomán mintegy 6 millió zsidót gyilkoltak meg; romák, fogyatékkal élők és politikai foglyok is áldozatul estek."
+     ]
+    ]
    }
   },
   {
@@ -2047,7 +2577,7 @@
      [
       "gorbacsov",
       "sztalin",
-      "konfliktus",
+      "egyeb",
       "a sztálini rendszer lebontója; peresztrojka és glasznoszty (1985-től)"
      ],
      [
@@ -2063,6 +2593,80 @@
     "cim": "Churchill fultoni beszéde, 1946 (saját átirat)",
     "szoveg": "A Balti-tenger melletti Stettintől az Adriai-tenger melletti Triesztig vasfüggöny ereszkedett le a kontinensre. Mögötte fekszenek Közép- és Kelet-Európa régi államainak fővárosai, és mindegyik egyre erősebb moszkvai ellenőrzés alá kerül.",
     "kerdes": "Milyen folyamatra figyelmeztet a szónok? Hogyan válaszolt erre az Egyesült Államok, és hogyan alakult ki a kétpólusú világ?"
+   },
+   "okokozat": {
+    "esemeny": "A hidegháború",
+    "ido": "1947–1991",
+    "okok": [
+     [
+      "hosszu",
+      "eszmei",
+      "Ellentétes ideológiák",
+      "A liberális demokrácia és piacgazdaság állt szemben a kommunista egypártrendszerrel és tervgazdasággal; csak a közös ellenség tartotta össze a szövetségeseket."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Két szuperhatalom",
+      "A háború után az USA és a Szovjetunió maradt a két világhatalom, a meggyengült Európában hatalmi űr keletkezett."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Érdekszférák (Jalta, Potsdam)",
+      "Kelet-Közép-Európa a Vörös Hadsereg megszállása alá került, ahol a Szovjetunió fokozatosan kommunista hatalmat épített ki."
+     ],
+     [
+      "rovid",
+      "katonai",
+      "Atomfegyver",
+      "Az amerikai (1945), majd a szovjet atombomba (1949) fegyverkezési versenyt indított; a közvetlen háborút a kölcsönös elrettentés akadályozta."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Truman-elv és Marshall-terv (1947)",
+      "Az USA meghirdette a kommunizmus feltartóztatását és segélyt kínált; a Szovjetunió elutasíttatta, a szembenállás nyílttá vált."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Kettéosztott Európa és Németország",
+      "Vasfüggöny, két német állam (1949), berlini fal (1961): a kontinens négy évtizedre két részre szakadt."
+     ],
+     [
+      "rovid",
+      "katonai",
+      "Katonai tömbök, fegyverkezési verseny",
+      "NATO (1949) és Varsói Szerződés (1955); atom- és hidrogénbomba, interkontinentális rakéták, űrverseny."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Helyettesítő háborúk, válságok",
+      "Korea (1950–1953), Vietnam, kubai rakétaválság (1962): a világ többször a nagy háború szélére került."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Két gazdasági rendszer versenye",
+      "A Marshall-terv és a nyugati integráció gyors növekedést hozott, a KGST tervgazdasága lemaradt; a fegyverkezés felőrölte a szovjet gazdaságot."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "A szovjet tömb felbomlása",
+      "Gorbacsov reformjai után 1989-ben rendszerváltások, a berlini fal leomlása; 1991-ben megszűnt a Varsói Szerződés és a Szovjetunió."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Magyarország sorsa",
+      "Hazánk a szovjet tömb tagja lett: 1956 leverése, a kádári enyhülés, majd 1989-ben a határnyitás és a rendszerváltás."
+     ]
+    ]
    }
   },
   {
@@ -2334,6 +2938,80 @@
     "cim": "István király Intelmei Imre herceghez (saját átirat)",
     "szoveg": "A különböző vidékekről érkező vendégek különféle nyelveket, szokásokat, tudást és fegyvereket hoznak magukkal, ezek pedig díszítik és erősítik az országot. Mert az egynyelvű és egyszokású ország gyenge és esendő. Ezért fiam, bánj jóakarattal a jövevényekkel, és tartsd őket tisztességben.",
     "kerdes": "Milyen tanácsot ad István fiának, és miért? Hogyan kapcsolódik ez az államalapítás nyugati mintáihoz?"
+   },
+   "okokozat": {
+    "esemeny": "Az államalapítás",
+    "ido": "kb. 972–1038",
+    "okok": [
+     [
+      "hosszu",
+      "katonai",
+      "A kalandozások vége (955)",
+      "Az augsburgi vereség után a zsákmányszerző hadjáratok nem folytathatók; a régi életmód válságba került."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Két keresztény nagyhatalom között",
+      "A Német-római Császárság és Bizánc szomszédságában csak keresztény államként maradhatott fenn a magyarság."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Letelepedés, földművelés",
+      "A magyarság egyre inkább letelepedett és földművelővé vált, ez területi alapú, állandó hatalmi szervezetet kívánt."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Géza nyugati politikája",
+      "Géza (kb. 972–997) nyugati térítőket hívott, Quedlinburgba követeket küldött (973), fiát a bajor Gizellával házasította össze."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Koppány legyőzése (997)",
+      "Géza halála után István az elsőszülött fiú öröklésének elvével legyőzte a szeniorátusra hivatkozó Koppányt."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Független keresztény királyság",
+      "István a pápa küldte koronával lett király (1000/1001); az ország nem lett a császár hűbérese."
+     ],
+     [
+      "rovid",
+      "vallasi",
+      "Egyházszervezet",
+      "Tíz egyházmegye (köztük az esztergomi és a kalocsai érsekség), kolostorok, tized, templomépítés: a kereszténység megszilárdult."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Vármegyék, királyi birtok",
+      "A föld nagy része királyi birtok lett; az ispánok vezette vármegyék biztosították a jövedelmet és a katonaságot."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Törvények, magántulajdon",
+      "István két törvénykönyve védte a magántulajdont és a keresztény erkölcsöt, büntette a pogány szokásokat."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "A magyarság fennmaradása",
+      "Magyarország a nyugati keresztény Európa része lett; ez biztosította a magyarság fennmaradását a Kárpát-medencében."
+     ],
+     [
+      "hosszu",
+      "kulturalis",
+      "Írásbeliség, nyugati műveltség",
+      "Az egyház közvetítette az írásbeliséget, a latin műveltséget és a nyugati gazdálkodási ismereteket."
+     ]
+    ]
    }
   },
   {
@@ -2587,6 +3265,80 @@
     "cim": "I. Károly rendelete a kapuadóról, 1336 (saját átirat)",
     "szoveg": "Mivel a pénz évenkénti kötelező beváltása súlyos terhet jelent a népnek, elrendeljük, hogy a jövőben a beváltás helyett minden olyan kapu után, amelyen szénával vagy gabonával megrakott szekér be- és kijárhat, évente tizennyolc dénárt fizessenek.",
     "kerdes": "Milyen gazdasági intézkedést mutat be a forrás? Miért volt előnyös a királynak és az alattvalóknak? Milyen más reformokat vezetett be Károly?"
+   },
+   "okokozat": {
+    "esemeny": "I. Károly uralkodása",
+    "ido": "1301/1308–1342",
+    "okok": [
+     [
+      "hosszu",
+      "politikai",
+      "A királyi hatalom meggyengülése",
+      "A 13. század második felében a nagy földadományok után a nagybirtokosok hatalma megnőtt, a királyé csökkent."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Elfogyó királyi birtokok",
+      "A királyi birtokok nagy része elveszett, ezért a királyi hatalomnak új jövedelemforrásokra volt szüksége."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Tartományúri anarchia",
+      "Csák Máté, Aba Amadé, Kán László és mások kiskirályként uralkodtak: saját vár, hadsereg, bíráskodás."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Támogatók: városok, egyház, nemesek",
+      "A rend helyreállítását várók Károly mellé álltak, ez adta harcának erejét a tartományurakkal szemben."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Az Árpád-ház kihalása (1301)",
+      "III. András halála után trónharc kezdődött (Vencel, Ottó, Anjou Károly); Károlyt a pápa támogatta."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Egységes ország, erős király",
+      "Rozgony (1312) és Csák Máté halála (1321) után az 1320-as évek elejére egyesítette az országot; székhelye Visegrád lett."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Új arisztokrácia: honorbirtok",
+      "Hívei tisztséghez kötött, visszavehető honorbirtokot kaptak; a bárók a királytól függtek, és bandériumot állítottak."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Bányareform, aranyforint",
+      "A bányabér harmada a földesúré lett, ezért feltárták az érclelőhelyeket; 1325-től értékálló aranyforintot vertek."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Kapuadó és harmincad",
+      "A pénzrontás helyett telkenkénti kapuadó (1336), a külkereskedelemre harmincadvám: állandó királyi bevétel."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Dinasztikus külpolitika",
+      "Lengyel házasság, visegrádi királytalálkozó (1335); fia, Lajos később a lengyel trónt is megszerezte (1370)."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Erős kincstár Nagy Lajosnak",
+      "A rendezett jövedelmek és a tekintélyes ország alapozták meg I. (Nagy) Lajos uralkodását."
+     ]
+    ]
    }
   },
   {
@@ -2870,6 +3622,80 @@
     "cim": "III. Callixtus pápa bullája, 1456 (saját összefoglaló)",
     "szoveg": "A pápa elrendelte, hogy a keresztény világ templomaiban minden nap délben harangozzanak, és a hívek imádkozzanak a törökkel harcoló keresztényekért. A rendelet még a döntő ütközet előtt született; a nándorfehérvári győzelem híre után a déli harangszó a diadal emlékévé vált.",
     "kerdes": "Mire emlékeztet a déli harangszó? Miért volt európai jelentőségű a nándorfehérvári diadal?"
+   },
+   "okokozat": {
+    "esemeny": "A Hunyadiak kora",
+    "ido": "1441–1490",
+    "okok": [
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Oszmán veszély",
+      "A 14. század végére az Oszmán Birodalom elérte a déli határt; Nikápoly (1396) után védekezésre kellett berendezkedni."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Hunyadi János birtokai",
+      "Az ország legnagyobb birtokosaként saját zsoldos sereget tarthatott, ez tette a török elleni harc vezetőjévé."
+     ],
+     [
+      "rovid",
+      "katonai",
+      "Hadi sikerek, Nándorfehérvár",
+      "A hosszú hadjárat (1443–1444) és a nándorfehérvári diadal (1456) a Hunyadiakat a török elleni harc jelképévé tette."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "A köznemesség támogatása",
+      "A bárók hatalmától tartó köznemesség Hunyadi János fiában látta a nemzeti királyt."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "V. László halála (1457)",
+      "Hunyadi László kivégzése után V. László váratlanul meghalt; 1458. január 24-én Mátyást királlyá választották."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "nemzetkozi",
+      "Megállított oszmán előrenyomulás",
+      "A nándorfehérvári diadal mintegy hét évtizedre megállította a török terjeszkedést; a déli harangszó ennek emléke."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Központosított királyi hatalom",
+      "Mátyás háttérbe szorította a bárókat, hű köznemesekre támaszkodott, ritkán hívott össze országgyűlést."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Adóreform, nagy jövedelem",
+      "Az 1467-es kincstári adó és a szinte évenkénti hadiadó többszörösére emelte a bevételt, de elégedetlenséget szült."
+     ],
+     [
+      "rovid",
+      "katonai",
+      "Fekete sereg",
+      "Az állandó zsoldos hadsereg függetlenné tette a királyt a bárók bandériumaitól; nyugati hódítások: Morvaország, Szilézia, Bécs (1485)."
+     ],
+     [
+      "hosszu",
+      "kulturalis",
+      "Reneszánsz udvar",
+      "Beatrix (1476), budai és visegrádi palota, corvinák, Janus Pannonius: az Itálián kívüli reneszánsz egyik első központja."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Széthulló központi hatalom 1490 után",
+      "Mátyás halála után a bárók gyenge királyt választottak, a fekete sereg felbomlott – ez vezetett végül Mohácshoz."
+     ]
+    ]
    }
   },
   {
@@ -3143,6 +3969,80 @@
     "cim": "II. József nyelvrendelete, 1784 (saját összefoglaló)",
     "szoveg": "A holt latin nyelv helyett a birodalom hivatalos nyelve a német legyen, mert ezt értik a legtöbben, és ez teszi egységessé a kormányzást. A hivatalokban meghatározott határidő – néhány év – után csak az maradhat, aki németül tud.",
     "kerdes": "Mi volt a rendelet célja? Hogyan fogadták a magyar rendek, és milyen hatása lett a magyar nyelv ügyére?"
+   },
+   "okokozat": {
+    "esemeny": "Magyarország a Habsburg Monarchiában",
+    "ido": "1711–1790",
+    "okok": [
+     [
+      "hosszu",
+      "nemzetkozi",
+      "A török kiűzése (1686–1699)",
+      "A felszabadító háborúk után az ország a Habsburgok uralma alá került; a pusztítás miatt nagy területek elnéptelenedtek."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "A Rákóczi-szabadságharc (1703–1711)",
+      "Kiderült, hogy a Habsburgok erővel nem olvaszthatják be az országot, a rendek pedig nem szakadhatnak el a birodalomtól."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Szatmári béke (1711)",
+      "Amnesztia és a rendi jogok tiszteletben tartása: kompromisszum a dinasztia és a rendek között."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Pragmatica Sanctio (1722–1723)",
+      "A rendek elfogadták a nőági öröklést, cserébe az uralkodó megígérte, hogy az országot saját törvényei szerint kormányozza."
+     ],
+     [
+      "rovid",
+      "eszmei",
+      "Felvilágosult abszolutizmus",
+      "Mária Terézia és II. József reformokkal akarta erősíteni a birodalmat és növelni az alattvalók jólétét."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "tarsadalmi",
+      "Újranépesülés",
+      "Belső vándorlás, spontán bevándorlás és szervezett betelepítés: a népesség a század végére nagyjából megkétszereződött."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Kettős vámhatár (1754)",
+      "Magyarország a Monarchia mezőgazdasági és nyersanyag-termelő része lett, ipara lassan fejlődött."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Úrbéri rendelet, Ratio Educationis",
+      "Mária Terézia rendeletben szabályozta egységesen a jobbágyterheket (1767) és az oktatást (1777)."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "II. József rendeletei és visszavonásuk",
+      "Türelmi és jobbágyrendelet, de német hivatali nyelv és kerületek: a rendi ellenállás miatt 1790-ben szinte mindet visszavonta."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Soknemzetiségű ország",
+      "A magyarság aránya 40% körülire csökkent: ez lett a 19. századi nemzetiségi kérdés gyökere."
+     ],
+     [
+      "hosszu",
+      "kulturalis",
+      "Nemzeti ébredés",
+      "A nyelvrendelet elleni tiltakozás, Bessenyei fellépése (1772) és a nyelvújítás elindította a nemzeti mozgalmat – a reformkor előzményét."
+     ]
+    ]
    }
   },
   {
@@ -3393,6 +4293,80 @@
     "cim": "Széchenyi István: Hitel, 1830 (saját átirat)",
     "szoveg": "A birtokos nemes földjét nem adhatja el szabadon és nem terhelheti meg adósságként, mert az ősiség a családé tartja. Így senki sem ad neki kölcsönt, hitel nélkül pedig nincs befektetés és fejlődés. Sokan azt hiszik, Magyarország volt; én azt szeretném hinni: lesz!",
     "kerdes": "Milyen akadályát látja Széchenyi a gazdasági fejlődésnek? Milyen reformokat javasolt, és miben különbözött Kossuth programjától?"
+   },
+   "okokozat": {
+    "esemeny": "A reformkor",
+    "ido": "1825/1830–1848",
+    "okok": [
+     [
+      "hosszu",
+      "gazdasagi",
+      "Feudális akadályok",
+      "Az ősiség miatt a nemesi birtokra nem adtak hitelt, a robotmunka nem volt hatékony, a nemesség nem adózott."
+     ],
+     [
+      "hosszu",
+      "eszmei",
+      "Liberalizmus és nacionalizmus",
+      "Nyugatról érkeztek az egyéni szabadság, a törvény előtti egyenlőség, a nemzeti nyelv és kultúra felemelésének eszméi."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Nyugati példák",
+      "Az angol és a francia fejlődés megmutatta az ország elmaradottságát; Széchenyi nyugati utazásain ezt maga is látta."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Konjunktúra, majd válság",
+      "A napóleoni háborúk alatti gabonakonjunktúra utáni válság rádöbbentette a birtokosokat a változás szükségességére."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Az 1825-ös országgyűlés, Hitel (1830)",
+      "Széchenyi egyévi jövedelmét ajánlotta fel a tudós társaság alapítására; a Hitel megfogalmazta a reformok programját."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Reformországgyűlések",
+      "Önkéntes örökváltság (1840), a magyar államnyelv (1844); a reformok lassan, a felsőtábla és Bécs fékezése mellett haladtak."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Gazdasági alkotások",
+      "Lánchíd, gőzhajózás, Hengermalom, Tisza-szabályozás, Védegylet (1844): megindult a modernizáció."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Pártok, nyilvánosság",
+      "Pesti Hírlap (1841), Konzervatív Párt (1846), Ellenzéki Párt és Ellenzéki Nyilatkozat (1847)."
+     ],
+     [
+      "rovid",
+      "kulturalis",
+      "Nemzeti kultúra",
+      "Himnusz, Szózat, Pesti Magyar Színház (1837), Akadémia, nyelvújítás: kibontakozott a modern magyar nemzeti kultúra."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Nemzetiségi mozgalmak",
+      "A magyar nyelv térnyerése kiváltotta a horvát, szlovák, román és szerb nemzeti mozgalmakat."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Az áprilisi törvények programja",
+      "A reformkor kidolgozta azt a polgári átalakulási programot, amelyet 1848-ban az áprilisi törvények valósítottak meg."
+     ]
+    ]
    }
   },
   {
@@ -3594,7 +4568,7 @@
       "petofi",
       "kossuth",
       "egyeb",
-      "a pesti forradalom vezéralakja; Nemzeti dal (1848. március 15.)"
+      "Pesten az utcán kivívta, amit Kossuth Pozsonyban követelt; Nemzeti dal, 12 pont (március 15.)"
      ],
      [
       "jokai",
@@ -3645,6 +4619,80 @@
     "cim": "A 12 pont, 1848. március 15. (részlet, mai helyesírással)",
     "szoveg": "„1. Kívánjuk a sajtó szabadságát, censura eltörlését. 2. Felelős minisztériumot Buda-Pesten. 3. Évenkénti országgyűlést Pesten. 4. Törvény előtti egyenlőséget polgári és vallási tekintetben.” (…) „12. Unió Erdéllyel.”",
     "kerdes": "Mely követelések valósultak meg az áprilisi törvényekben? Hogyan változott meg az ország alkotmányos berendezkedése?"
+   },
+   "okokozat": {
+    "esemeny": "A pesti forradalom és az áprilisi törvények",
+    "ido": "1848. március–április",
+    "okok": [
+     [
+      "hosszu",
+      "politikai",
+      "A reformkor programja",
+      "Két évtized alatt kidolgozták a polgári átalakulás céljait: jobbágyfelszabadítás, közteherviselés, népképviselet, felelős kormány."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "A rendi rend válsága",
+      "A jobbágyrendszer és a rendi kiváltságok gátolták a fejlődést, a reformok az országgyűlésen elakadtak."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Népek tavasza",
+      "Februárban Párizsban forradalom döntötte meg a királyságot, márciusban a német és itáliai államokban is mozgalmak indultak."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Kossuth felirati javaslata (március 3.)",
+      "Felelős kormányt, népképviseletet és alkotmányt követelt a birodalom többi népének is."
+     ],
+     [
+      "kivalto",
+      "nemzetkozi",
+      "Bécsi forradalom (március 13.)",
+      "Metternich megbukott; a hírre a márciusi ifjak a 19-re tervezett népgyűlés helyett már március 15-én cselekedtek."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Sajtószabadság, 12 pont",
+      "Cenzúra nélkül kinyomtatták a 12 pontot és a Nemzeti dalt; a Helytartótanács eltörölte a cenzúrát, kiszabadult Táncsics."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Batthyány-kormány",
+      "Március 17-én kinevezték az első felelős magyar miniszterelnököt; az országgyűlés gyorsan megalkotta a törvényeket."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Áprilisi törvények (április 11.)",
+      "Népképviseleti országgyűlés, felelős kormány, nemzetőrség, unió Erdéllyel: polgári alkotmányos monarchia."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Jobbágyfelszabadítás, közteherviselés",
+      "Az úrbéres föld a jobbágyé lett állami kárpótlással; megszűnt az egyházi tized, kimondták a közteherviselést és az ősiség eltörlését."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Rendezetlen viszony a birodalommal",
+      "A hadügy és a külügy kérdése nyitva maradt; az udvar később ezt használta fel a törvények visszavonására."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Nemzetiségi szembenállás",
+      "A kollektív nemzetiségi jogok elutasítása miatt horvátok, szerbek és románok fordultak a magyar kormány ellen – ez is a szabadságharchoz vezetett."
+     ]
+    ]
    }
   },
   {
@@ -3907,6 +4955,80 @@
     "cim": "Deák Ferenc húsvéti cikke, 1865 (saját átirat)",
     "szoveg": "Nem akarjuk a birodalom fennállását veszélyeztetni. Készek vagyunk törvényes úton saját törvényeinket a birodalom biztonságának követelményeivel összhangba hozni, de alkotmányunkat és törvényes önállóságunkat nem adhatjuk fel.",
     "kerdes": "Milyen alapon ajánlott megegyezést Deák? Mit tartalmazott a kiegyezés, és miért bírálta Kossuth?"
+   },
+   "okokozat": {
+    "esemeny": "A kiegyezés",
+    "ido": "1867",
+    "okok": [
+     [
+      "hosszu",
+      "politikai",
+      "A neoabszolutizmus kudarca",
+      "A központosító, németesítő Bach-rendszert a passzív ellenállás és a pénzhiány megbénította."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Birodalmi kudarcok",
+      "Solferino (1859) után Lombardia elveszett, pénzügyi csőd fenyegetett; Ferenc József alkotmányos kísérletekre kényszerült."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Deák húsvéti cikke (1865)",
+      "Deák az 1848-as törvényekből indult ki, de jelezte: a birodalom biztonsága összeegyeztethető a magyar alkotmánnyal."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Nincs külső segítség",
+      "Kossuth Duna-konföderációs terve (1862) és a külföldi segítség reménye nem talált elég támogatást."
+     ],
+     [
+      "kivalto",
+      "katonai",
+      "Königgrätz (1866)",
+      "A porosz vereség után Ausztria kiszorult a német ügyekből; Ferenc Józsefnek szüksége lett a magyarok támogatására."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Osztrák–Magyar Monarchia",
+      "Két egyenrangú állam közös uralkodóval; közös a hadügy, a külügy és az ezeket fedező pénzügy, a delegációk ellenőrzésével."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Helyreállt alkotmányosság",
+      "Felelős magyar kormány (Andrássy Gyula), országgyűlés; Ferenc Józsefet 1867. június 8-án megkoronázták."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Kiegészítő törvények (1868)",
+      "Horvát–magyar kiegyezés, nemzetiségi törvény (egyéni jogok), népoktatási törvény: tankötelezettség 6–12 éves korig."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Gyors gazdasági fejlődés",
+      "Vasútépítés, Budapest világvárossá válása (1873), malomipar, gépipar: felgyorsult a polgárosodás."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Közjogi vita: 67-esek és 48-asok",
+      "Kossuth Kasszandra-levele szerint a nemzet a hanyatló birodalomhoz kötötte sorsát; a pártok a kiegyezéshez való viszony szerint tagolódtak."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Megoldatlan nemzetiségi kérdés",
+      "A nemzetiségek nem kaptak kollektív jogokat; a feszültség a Monarchia felbomlásához is hozzájárult."
+     ]
+    ]
    }
   },
   {
@@ -4167,6 +5289,80 @@
     "cim": "Klebelsberg Kuno gondolatai a kultúrpolitikáról (saját összefoglaló)",
     "szoveg": "A megcsonkított országot ma nem a kard, hanem a kultúra tarthatja meg és emelheti fel. Ha a magyar nép műveltebb lesz szomszédainál, ez a „kultúrfölény” pótolhatja azt, amit a háborúban és a békekötéssel elvesztettünk.",
     "kerdes": "Milyen célt tűz ki a kultúrpolitika? Milyen konkrét intézkedések valósultak meg, és hogyan illeszkedtek a bethleni konszolidációba?"
+   },
+   "okokozat": {
+    "esemeny": "A Horthy-rendszer",
+    "ido": "1920–1944",
+    "okok": [
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Vesztes világháború",
+      "A Monarchia felbomlott, az ország súlyos gazdasági és politikai válságba került."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Forradalmak, Tanácsköztársaság",
+      "Az őszirózsás forradalom és a Tanácsköztársaság (1919) terrorja után a társadalom nagy része rendet és a régi értékek védelmét várta."
+     ],
+     [
+      "rovid",
+      "katonai",
+      "A Nemzeti Hadsereg",
+      "A Szegeden szervezett hadsereg fővezéreként Horthy 1919. november 16-án bevonult Budapestre, és a rend erejeként lépett fel."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Trianon (1920)",
+      "A történelmi ország területének kétharmadát elvesztették; a revízió minden politikai irányzat közös célja lett."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Kormányzóválasztás (1920. március 1.)",
+      "A nemzetgyűlés Horthyt kormányzóvá választotta; az államforma királyság maradt, de király nélkül."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Korlátozott parlamentarizmus",
+      "Volt többpártrendszer és parlament, de a szűk választójog és a vidéki nyílt szavazás miatt mindig a kormánypárt nyert."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Bethleni konszolidáció",
+      "Népszövetségi kölcsön (1924), Magyar Nemzeti Bank, pengő (1927): megszilárdult a gazdaság."
+     ],
+     [
+      "rovid",
+      "kulturalis",
+      "Klebelsberg kultúrpolitikája",
+      "Több ezer tanterem és tanítói lakás épült, fejlesztették a vidéki egyetemeket (Szeged, Pécs, Debrecen), külföldön Collegium Hungaricumok nyíltak."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Konzervált egyenlőtlenségek",
+      "Megmaradt a nagybirtok és a „hárommillió koldus” szegénysége; a zsidótörvények (1938, 1939) a jogfosztás útjára léptek."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Jobbratolódás",
+      "A világválság után Gömbös német–olasz orientációja és a nyilasmozgalom erősödése jobbra tolta a rendszert."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Revízió Németország oldalán",
+      "A bécsi döntések (1938, 1940) a náci Németország támogatásával születtek – ez a háborúba sodródáshoz vezetett."
+     ]
+    ]
    }
   },
   {
@@ -4441,6 +5637,80 @@
     "cim": "Horthy Miklós rádiószózata, 1944. október 15. (saját összefoglaló)",
     "szoveg": "A kormányzó kijelentette: minden józanul gondolkodó számára világos, hogy Németország elvesztette a háborút. Ezért közölte a német birodalom képviselőjével, hogy Magyarország fegyverszünetet köt korábbi ellenfeleivel, és beszünteti velük szemben az ellenségeskedést.",
     "kerdes": "Miért és milyen előzmények után próbált Magyarország kilépni a háborúból? Miért bukott el a kiugrási kísérlet, és mi következett utána?"
+   },
+   "okokozat": {
+    "esemeny": "Magyarország a második világháborúban",
+    "ido": "1941–1945",
+    "okok": [
+     [
+      "hosszu",
+      "nemzetkozi",
+      "A revízió célja",
+      "A trianoni határok módosítását csak Németország és Olaszország támogatásával látták elérhetőnek."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Gazdasági függés Németországtól",
+      "A világválság után a német piac vette fel a magyar mezőgazdasági termékeket, az ország gazdasága Németországhoz kötődött."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Bécsi döntések, háromhatalmi egyezmény",
+      "A területgyarapodások ára a csatlakozás volt a háromhatalmi egyezményhez (1940. november)."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Teleki Pál halála (1941. április 3.)",
+      "A Jugoszlávia elleni német támadás előtt Teleki öngyilkos lett; a háborúból való kimaradás kísérlete kudarcot vallott."
+     ],
+     [
+      "kivalto",
+      "katonai",
+      "Kassa bombázása (1941. június 26.)",
+      "Ismeretlen repülőgépek bombázták Kassát; Bárdossy László másnap bejelentette a hadiállapotot a Szovjetunióval."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "katonai",
+      "A doni katasztrófa (1943)",
+      "A 2. magyar hadsereg nagyjából fele elesett, megsebesült vagy fogságba került."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Német megszállás (1944. március 19.)",
+      "A Kállay-féle hintapolitikára Hitler megszállással válaszolt; Sztójay Döme kormánya alakult."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Holokauszt",
+      "A magyar hatóságok közreműködésével kb. 434–437 ezer embert deportáltak vidékről, többségüket Auschwitzba; Budapesten a nyilasok folytatták a terrort."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Kiugrási kísérlet, nyilas uralom",
+      "Az 1944. október 15-i fegyverszüneti kísérlet kudarcot vallott; Szálasi hatalomátvétele után az ország hadszíntér lett."
+     ],
+     [
+      "hosszu",
+      "tarsadalmi",
+      "Óriási veszteség",
+      "Több mint 900 ezer emberi áldozat, elpusztult nemzeti vagyon, lerombolt Budapest; civilek elhurcolása (malenkij robot)."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Szovjet megszállás, elvesztett revízió",
+      "A visszacsatolt területek elvesztek; az ország a szovjet érdekszférába került."
+     ]
+    ]
    }
   },
   {
@@ -4725,6 +5995,80 @@
     "cim": "Az 1949. évi XX. törvény (alkotmány) első paragrafusai",
     "szoveg": "„1. § Magyarország népköztársaság. 2. § (1) A Magyar Népköztársaság a munkások és dolgozó parasztok állama.”",
     "kerdes": "Mit árul el a szöveg az új állam jellegéről? Mennyiben tért el a valóság az alkotmány szövegétől?"
+   },
+   "okokozat": {
+    "esemeny": "A Rákosi-diktatúra",
+    "ido": "1948/1949–1956",
+    "okok": [
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Szovjet megszállás, érdekszféra",
+      "A győztes nagyhatalmak megegyezése Magyarországot a szovjet érdekszférába sorolta; a Vörös Hadsereg az országban maradt."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Kommunista kézben a belügy",
+      "A koalíciós kormányban a Magyar Kommunista Párt megszerezte a belügyminisztériumot és a politikai rendőrséget."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Szalámitaktika",
+      "Kovács Béla elhurcolása, Nagy Ferenc lemondatása, a kékcédulás választás (1947): az ellenfelek szeletenkénti felszámolása."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "A hidegháború kezdete",
+      "A Truman-elv és a Marshall-terv után Moszkva felgyorsította befolyási övezete szovjetizálását."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "A fordulat éve (1948)",
+      "A kommunista és a szociáldemokrata párt egyesült (MDP); 1949-ben egylistás választás és szovjet mintájú alkotmány következett."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Pártállam és terror",
+      "Egypártrendszer, ÁVH, koncepciós perek (Mindszenty, Rajk, 1949), internálás, kitelepítések (1951)."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Államosítás, tervgazdaság",
+      "Bankok és üzemek államosítása (1947–1949), első ötéves terv: erőltetett nehézipar, „a vas és acél országa”."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Kollektivizálás, beszolgáltatás",
+      "Erőszakos tsz-szervezés, kuláküldözés, padlássöprés: a parasztság elszegényedett."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Nyomor és félelem",
+      "Alacsony életszínvonal, hiány, békekölcsön, munkaverseny; a magánéletet is áthatotta a gyanakvás."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Új szakasz (1953)",
+      "Sztálin halála után Nagy Imre enyhítette a terrort és javította az ellátást, de Rákosi 1955-ben leváltatta."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Út 1956-hoz",
+      "A diktatúra elleni elégedetlenség és a Nagy Imre-féle reform emléke vezetett a forradalomhoz."
+     ]
+    ]
    }
   },
   {
@@ -4981,6 +6325,86 @@
     "cim": "Az egyetemisták 16 pontjából, 1956. október 22. (saját összefoglaló)",
     "szoveg": "Az egyetemisták követelték a szovjet csapatok kivonását, új kormányt Nagy Imre vezetésével, a felelős vezetők bíróság elé állítását, több párt részvételével tartott általános, egyenlő és titkos választást, valamint a szólás- és sajtószabadságot.",
     "kerdes": "Mit követeltek a forradalom résztvevői? Melyik követelés teljesült a forradalom napjaiban, és mi akadályozta meg a többit?"
+   },
+   "okokozat": {
+    "esemeny": "Az 1956-os forradalom és szabadságharc",
+    "ido": "1956. október 23. – november 4.",
+    "okok": [
+     [
+      "hosszu",
+      "politikai",
+      "A Rákosi-diktatúra",
+      "Terror, koncepciós perek, kitelepítések; az erőltetett iparosítás és a kollektivizálás miatti nyomor."
+     ],
+     [
+      "hosszu",
+      "eszmei",
+      "Nemzeti sérelmek",
+      "Szovjet megszállás, a szovjet minta kényszerű követése, a nemzeti hagyományok háttérbe szorítása."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Az SZKP XX. kongresszusa (1956. február)",
+      "Hruscsov titkos beszéde leleplezte Sztálin bűneit, megrendült a sztálinista vezetők tekintélye."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Reményt keltő változások",
+      "Nagy Imre reformjainak emléke, a Petőfi Kör vitái, Rajk László újratemetése (október 6.), Rákosi menesztése (július)."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Lengyel október",
+      "Gomułka szovjet beavatkozás nélkül került a lengyel párt élére – ez a magyarokat is bátorította."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Tüntetés és sortűz a Rádiónál (október 23.)",
+      "A lengyelek melletti tüntetésből tömegtüntetés lett; Gerő elutasító beszéde után az ÁVH a Rádiónál a tömegbe lőtt."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "politikai",
+      "Többpártrendszer, semlegesség",
+      "Az ÁVH feloszlatása, többpártrendszer (október 30.), kilépés a Varsói Szerződésből és semlegesség (november 1.)."
+     ],
+     [
+      "rovid",
+      "katonai",
+      "Szovjet beavatkozás (november 4.)",
+      "A szovjet hadsereg leverte a forradalmat; a fegyveres ellenállás november 11-ig, a munkástanácsoké az év végéig tartott."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Menekülés és megtorlás",
+      "Mintegy 200 ezer ember menekült el; kb. 229 kivégzés, több mint 20 ezer elítélt; Nagy Imrét 1958-ban kivégezték."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "A Kádár-rendszer kiépülése",
+      "A szovjet fegyverekkel hatalomra jutott Kádár a megtorlás után engedményekkel (életszínvonal, magánszabadság) szilárdította meg hatalmát."
+     ],
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Megrendült szovjet rendszer",
+      "Az első nagy népfelkelés megmutatta, hogy a szovjet típusú rendszert csak fegyverrel lehet fenntartani."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "1989: újratemetés, köztársaság",
+      "Nagy Imre újratemetése (1989. június 16.) a rendszerváltás jelképe lett; október 23. ma nemzeti ünnep."
+     ]
+    ]
    }
   },
   {
@@ -5237,6 +6661,80 @@
     "cim": "Kádár János mondása, 1961 (közismert szállóige)",
     "szoveg": "„Aki nincs ellenünk, az velünk van.”",
     "kerdes": "Milyen politikai irányváltást jelez a mondat? Hogyan jelent meg ez a hétköznapokban (amnesztia, „gulyáskommunizmus”, „3T”)?"
+   },
+   "okokozat": {
+    "esemeny": "A Kádár-korszak",
+    "ido": "1956–1989",
+    "okok": [
+     [
+      "hosszu",
+      "nemzetkozi",
+      "Szovjet fegyverek",
+      "Kádár a szovjet beavatkozás segítségével jutott hatalomra; a szovjet csapatok 1991-ig az országban maradtak."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "1956 tanulsága",
+      "A forradalom megmutatta a vezetésnek, hogy a rákosista módszerekkel nem lehet tartósan kormányozni az országot."
+     ],
+     [
+      "rovid",
+      "politikai",
+      "Megtorlás, hatalomszilárdítás",
+      "Kivégzések, börtön, internálás, munkásőrség (1957): a félelem légköre megtörte az ellenállást."
+     ],
+     [
+      "rovid",
+      "nemzetkozi",
+      "Desztalinizáció, enyhülés",
+      "Hruscsov politikája, majd a hetvenes évek nemzetközi enyhülése mozgásteret adott a reformoknak."
+     ],
+     [
+      "kivalto",
+      "politikai",
+      "Amnesztia (1963), „aki nincs ellenünk…”",
+      "Az elszigeteltség feloldására és a társadalom megnyerésére tett engedményekkel kezdődött a konszolidáció."
+     ]
+    ],
+    "kov": [
+     [
+      "rovid",
+      "tarsadalmi",
+      "Kádári alku",
+      "A társadalom lemondott a politikai szabadságról és 1956 vállalásáról, cserébe nyugalmat és javuló életszínvonalat kapott."
+     ],
+     [
+      "rovid",
+      "gazdasagi",
+      "Új gazdasági mechanizmus (1968)",
+      "Piaci elemek a tervgazdaságban; 1972 után szovjet és hazai nyomásra visszafogták."
+     ],
+     [
+      "rovid",
+      "tarsadalmi",
+      "Gulyáskommunizmus",
+      "Lakótelepek, televízió, Trabant, hétvégi ház, balatoni nyaralás: a „legvidámabb barakk”, sokszor túlmunka árán."
+     ],
+     [
+      "rovid",
+      "kulturalis",
+      "A „három T”",
+      "Támogatott, tűrt, tiltott: szélesebb mozgástér, de cenzúra és öncenzúra."
+     ],
+     [
+      "hosszu",
+      "gazdasagi",
+      "Eladósodás",
+      "Az olajválságok után a jólétet nyugati hitelekből finanszírozták: 1989-re kb. 20 milliárd dollár bruttó adósság."
+     ],
+     [
+      "hosszu",
+      "politikai",
+      "Válság és rendszerváltás",
+      "Az 1980-as években megerősödött az ellenzék (MDF, Fidesz, SZDSZ), 1988-ban Kádárt leváltották; a válság a rendszerváltáshoz vezetett."
+     ]
+    ]
    }
   }
  ],
