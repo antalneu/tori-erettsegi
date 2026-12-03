@@ -59,7 +59,7 @@ def main():
     t0 = idx['feladatok'][6]['id']; t1 = idx['feladatok'][14]['id']
     routes = ['#/', '#/tananyag', '#/tananyag#tk-t5', '#/tananyag/vilaghaboruk-trianon/attekintes', '#/tananyag/vilaghaboruk-trianon/fogalmak', '#/kereses?q=kisantant&t=Lecke', '#/proba', '#/felmeres', '#/felmeres/t4', '#/gyakorlas/esszeiro', '#/gyakorlas/esszeiro/K2612-15', '#/gyakorlas/mintaesszek', f'#/tananyag/{l0}', f'#/tananyag/{l0}/fogalmak', f'#/tananyag/{l0}/modszer', f'#/tananyag/{l0}/onellenorzes',
               '#/gyakorlas', '#/gyakorlas/kifejtos', '#/gyakorlas/forras', '#/gyakorlas/kartyak', '#/gyakorlas/evszam', '#/gyakorlas/diagnozis',
-              '#/erettsegi', f'#/erettsegi/{t0}', f'#/erettsegi/{t1}', '#/szobeli', '#/szobeli/e1', '#/idovonal', '#/fogalomtar', '#/szemelyek',
+              '#/erettsegi', f'#/erettsegi/{t0}', f'#/erettsegi/{t1}', '#/szobeli', '#/szobeli/e1', '#/szobeli/m6', '#/szobeli/huzas', '#/idovonal', '#/fogalomtar', '#/szemelyek',
               '#/terkepek', '#/haladas', '#/vizsga', '#/terv', '#/kereses?q=tatarjaras', '#/kovetelmeny', '#/nincs-ilyen', '#/tananyag/nincs-ilyen-lecke', '#/%E0%A4%A']
     maps = json.loads((ROOT / 'src' / 'data' / 'terkepek.json').read_text(encoding='utf-8')) if (ROOT / 'src' / 'data' / 'terkepek.json').exists() else []
     if maps: routes += ['#/terkepek/' + m['id'] for m in maps]
@@ -269,7 +269,7 @@ def main():
             if page.is_hidden('#banner'): fail(f'settings validálás: a hibás {list(bad)} mezőt nem utasította el')
         # 2. import: szöveges próba/szóbeli/esszé-adat elutasítva
         page.evaluate("localStorage.clear()"); page.goto(base + '#/haladas'); page.reload(); page.wait_for_selector('#imp-go')
-        for key, val in (('oral', {'e1': {'best': '<img src=x onerror=window.__xss=1>', 'max': 3}}), ('proba', {'26okt': {'start': 1, 'scores': {'a': '<b>'}}}), ('proba', {'26okt': {'start': 1, 'choice': 'xx'}}), ('essays', {'K2612-13': {'total': '<b>'}}), ('settings', {'dailyMin': '<b>'}), ('quiz', {'a#b': 'talan'})):
+        for key, val in (('oral', {'e1': {'best': '<img src=x onerror=window.__xss=1>', 'max': 3}}), ('proba', {'26okt': {'start': 1, 'scores': {'a': '<b>'}}}), ('proba', {'26okt': {'start': 1, 'choice': 'xx'}}), ('essays', {'K2612-13': {'total': '<b>'}}), ('settings', {'dailyMin': '<b>'}), ('quiz', {'a#b': 'talan'}), ('szim', {'hist': [{'id': '<b>', 'ts': 1, 'pont': 0, 'max': 8}]}), ('szim', {'cur': {'id': 'e1', 'phase': 'x', 'ps': 1, 'pl': 30}}), ('szim', {'hist': [{'id': 'e1', 'ts': 1, 'pont': 9, 'max': 8}]})):
             page.fill('#imp-code', json.dumps({'app': 'tortkozep', 'v': 1, 'data': {key: val}})); page.click('#imp-go'); page.wait_for_timeout(80)
             if 'Hibás formájú' not in page.inner_text('#imp-msg'): fail(f'import: hibás {key} adatot elfogadott')
         # 3. import után a régi (lecke:index) kulcsok is átállnak
@@ -303,6 +303,25 @@ def main():
         if page.get_attribute('#es-clock', 'aria-live') != 'off': fail('esszéíró: az óra nem „néma” a képernyőolvasónak')
         page.evaluate("location.hash='#/'"); page.wait_for_timeout(150)
         if page.evaluate("window.__iv.size"): fail('időzítő: az esszéíró óráját navigáláskor nem állította le')
+        # 7b. szereplőháló a tételoldalon; tételhúzás: húzás → felkészülési óra → navigáláskor leáll → a jegyzet megmarad → felelet → önértékelés mentve
+        page.evaluate("location.hash='#/szobeli/e1'"); page.wait_for_selector('.sz-net svg.nt-m')
+        if len(page.query_selector_all('.sz-net .lx-cast > div')) < 3 or not page.query_selector('.sz-net svg[role=img][aria-label]'): fail('szereplőháló: hiányzik az ábra vagy a szöveges lista')
+        page.evaluate("localStorage.removeItem('tortkozep.v1.szim'); location.hash='#/szobeli/huzas'"); page.wait_for_selector('#sim-draw'); page.click('#sim-draw'); page.wait_for_selector('#sim-clock')
+        if not page.evaluate("window.__iv.size"): fail('tételhúzás: a felkészülés órája nem indult')
+        if not page.query_selector('.sim-src blockquote'): fail('tételhúzás: nincs szöveges forrás')
+        page.fill('#sim-notes', '<img src=x onerror=window.__xss=1> jegyzet'); page.wait_for_timeout(600)
+        page.evaluate("location.hash='#/terv'"); page.wait_for_timeout(150)
+        if page.evaluate("window.__iv.size"): fail('időzítő: a tételhúzás óráját navigáláskor nem állította le')
+        page.evaluate("location.hash='#/szobeli/huzas'"); page.wait_for_selector('#sim-notes')
+        if 'jegyzet' not in page.input_value('#sim-notes'): fail('tételhúzás: a jegyzet nem maradt meg')
+        page.click('#sim-ans'); page.wait_for_selector('#sim-stop')
+        if page.evaluate("window.__xss"): fail('XSS: tételhúzás-jegyzet')
+        page.click('#sim-stop'); page.wait_for_selector('.sim-eval'); page.click('label[for=sc1]'); page.wait_for_timeout(80)
+        h = page.evaluate("(JSON.parse(localStorage.getItem('tortkozep.v1.szim') || '{}').hist) || []")
+        if not h or h[-1].get('pont') != 1: fail(f'tételhúzás: az önértékelés nem mentődött ({h})')
+        if page.evaluate("window.__iv.size"): fail('tételhúzás: az értékelésnél még fut óra')
+        page.click('#sim-new'); page.wait_for_selector('#sim-draw')
+        if 'Eddigi húzásaid' not in page.inner_text('main'): fail('tételhúzás: nincs előzménylista')
         # 8. kész esszé megnyitása nem számít tanulónapnak és nem ír
         page.evaluate("localStorage.setItem('tortkozep.v1.settings', JSON.stringify({onboarded:true, days:[]})); localStorage.setItem('tortkozep.v1.essays', JSON.stringify({'K2612-13': {text:'x', scores:{0:1}, total:1, done:true}}))")
         page.evaluate("location.hash='#/gyakorlas/esszeiro/K2612-13'"); page.reload(); page.wait_for_selector('#es-total'); page.wait_for_timeout(100)

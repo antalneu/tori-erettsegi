@@ -171,7 +171,107 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: okor-athen-demokracia"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "periklesz",
+      "Periklész",
+      "sztratégosz (Kr. e. 443–429 között évről évre újraválasztva), a demokrácia virágkorának vezetője"
+     ],
+     [
+      "kleiszthenesz",
+      "Kleiszthenész",
+      "a demokrácia megalapozója: phülék, ötszázak tanácsa, cserépszavazás (Kr. e. 508)"
+     ],
+     [
+      "szolon",
+      "Szolón",
+      "törvényhozó: vagyoni rendek, az adósrabszolgaság eltörlése (Kr. e. 594)"
+     ],
+     [
+      "ephialtesz",
+      "Ephialtész",
+      "demokrata politikus, az arisztokrata Areioszpagosz megfosztója jogköreitől (Kr. e. 462)"
+     ],
+     [
+      "themisztoklesz",
+      "Themisztoklész",
+      "hadvezér, a flottaépítés kezdeményezője, a szalamiszi győző (Kr. e. 480)"
+     ],
+     [
+      "kimon",
+      "Kimón",
+      "arisztokrata hadvezér, a Spártával való együttműködés híve"
+     ],
+     [
+      "pheidiasz",
+      "Pheidiász",
+      "szobrász, a Parthenón szobrainak alkotója"
+     ],
+     [
+      "aszpaszia",
+      "Aszpaszia",
+      "Milétoszból származó, művelt nő, Periklész élettársa"
+     ]
+    ],
+    "l": [
+     [
+      "kleiszthenesz",
+      "periklesz",
+      "csalad",
+      "anyja nagybátyja; Periklész anyja, Agariszté Kleiszthenész unokahúga volt"
+     ],
+     [
+      "szolon",
+      "kleiszthenesz",
+      "egyeb",
+      "elődje; Szolón vagyoni rendjei után Kleiszthenész a lakóhely szerinti beosztást vezette be"
+     ],
+     [
+      "ephialtesz",
+      "periklesz",
+      "szovetseg",
+      "pályatársa; együtt vitték keresztül az Areioszpagosz jogköreinek elvételét (Kr. e. 462)"
+     ],
+     [
+      "themisztoklesz",
+      "periklesz",
+      "egyeb",
+      "elődje; a flottaépítés növelte az evezősként szolgáló szegény polgárok politikai súlyát"
+     ],
+     [
+      "kimon",
+      "periklesz",
+      "konfliktus",
+      "politikai ellenfele; cserépszavazással száműzték (Kr. e. 461)"
+     ],
+     [
+      "kimon",
+      "ephialtesz",
+      "konfliktus",
+      "ellenfele; Ephialtész reformját Kimón távollétében fogadták el"
+     ],
+     [
+      "pheidiasz",
+      "periklesz",
+      "szovetseg",
+      "barátja; az Akropolisz építkezéseinek irányítója"
+     ],
+     [
+      "aszpaszia",
+      "periklesz",
+      "szerelem",
+      "élettársa; házában a kor gondolkodói is megfordultak"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Periklész gyászbeszéde (Thuküdidész művéből, saját átirat)",
+    "szoveg": "Államunkat demokráciának nevezik, mert nem kevesek, hanem a többség érdekében kormányzunk. A magánügyekben a törvény előtt mindenki egyenlő, a közéletben pedig nem a származás, hanem a rátermettség számít: a szegénység senkit sem akadályoz abban, hogy a városnak hasznára legyen.",
+    "kerdes": "Milyen elveket emel ki a szónok az athéni államberendezkedésből? Vesd össze a demokrácia valós működésével: kik voltak kizárva a politikai jogokból?"
+   }
   },
   {
    "id": "e2",
@@ -318,7 +418,114 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: kozepkor-uradalom-es-varos"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "polgar",
+      "Polgár (céhes mester)",
+      "a város teljes jogú lakója: házat és műhelyt birtokol, részt vesz a város önkormányzatában",
+      "Polgár"
+     ],
+     [
+      "foldesur",
+      "Földesúr (városúr)",
+      "világi vagy egyházi nagybirtokos, akinek földjén a város létrejött"
+     ],
+     [
+      "uralkodo",
+      "Uralkodó",
+      "király vagy fejedelem, a városi kiváltságlevelek kiadója"
+     ],
+     [
+      "legeny",
+      "Legény és inas",
+      "a műhely bérért dolgozó, illetve tanuló tagjai; a legény vándorévek után lehetett mester"
+     ],
+     [
+      "kereskedo",
+      "Távolsági kereskedő",
+      "a vásárok, a Hanza és az itáliai városok kereskedelmének szereplője"
+     ],
+     [
+      "jobbagy",
+      "Szökött jobbágy",
+      "a városba menekülő vidéki paraszt"
+     ],
+     [
+      "medici",
+      "Medici család",
+      "firenzei bankárcsalád: hitel, váltó, pénzváltás"
+     ],
+     [
+      "polo",
+      "Marco Polo",
+      "velencei kereskedő, ázsiai útjáról szóló beszámolója Európa-szerte ismert lett (1271–1295)"
+     ]
+    ],
+    "l": [
+     [
+      "foldesur",
+      "polgar",
+      "konfliktus",
+      "a város egykori ura; a polgárok önkormányzatot és kiváltságokat vívtak ki tőle, akár pénzért, akár harccal"
+     ],
+     [
+      "uralkodo",
+      "polgar",
+      "szovetseg",
+      "kiváltságlevelet ad; a városi adó és a kölcsön a királyi kincstárt erősíti"
+     ],
+     [
+      "uralkodo",
+      "foldesur",
+      "konfliktus",
+      "riválisa; a városokkal ellensúlyozza a nagyurak hatalmát"
+     ],
+     [
+      "polgar",
+      "legeny",
+      "hatalom",
+      "mestere; a céh szabja meg a munkaidőt, az árat és a minőséget"
+     ],
+     [
+      "kereskedo",
+      "polgar",
+      "szovetseg",
+      "üzleti partnere; vásárokon, árumegállító joggal cserélnek árut"
+     ],
+     [
+      "jobbagy",
+      "polgar",
+      "egyeb",
+      "beköltöző; „a városi levegő szabaddá tesz”: egy év és egy nap után szabad lett"
+     ],
+     [
+      "foldesur",
+      "jobbagy",
+      "hatalom",
+      "földesura; egy évig visszakövetelhette szökött jobbágyát"
+     ],
+     [
+      "medici",
+      "kereskedo",
+      "szovetseg",
+      "bankárcsalád; hitellel és váltóval segíti a távolsági kereskedelmet"
+     ],
+     [
+      "polo",
+      "kereskedo",
+      "egyeb",
+      "velencei kereskedőcsalád fia; útja a keleti áruk és piacok világát mutatta be"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Középkori városi kiváltságlevelek jellemző pontjai (saját összefoglaló)",
+    "szoveg": "A város polgárai maguk választják bírájukat és esküdtjeiket, és csak saját bíróságuk előtt felelnek. Vásárt tarthatnak, és meghatározott vámoktól mentesek. Aki egy évet és egy napot háborítatlanul a városban élt, azt korábbi földesura többé nem követelheti vissza. Adójukat évente egy összegben fizetik az uralkodónak.",
+    "kerdes": "Milyen jogokat kaptak a polgárok? Miért volt az uralkodó érdeke a városok kiváltságolása?"
+   }
   },
   {
    "id": "e3",
@@ -472,7 +679,102 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: koraujkor-felfedezesek-korai-kapitalizmus"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "kolumbusz",
+      "Kolumbusz Kristóf",
+      "genovai hajós, aki nyugat felé hajózva Indiát kereste, és Amerikába jutott (1492)",
+      "Kolumbusz"
+     ],
+     [
+      "izabella",
+      "Kasztíliai Izabella",
+      "kasztíliai királynő, Aragóniai Ferdinánd felesége"
+     ],
+     [
+      "henrik",
+      "Tengerész Henrik",
+      "portugál herceg, az Afrika menti felfedezőutak szervezője"
+     ],
+     [
+      "gama",
+      "Vasco da Gama",
+      "portugál hajós, Afrikát megkerülve elérte Indiát (1498)"
+     ],
+     [
+      "vespucci",
+      "Amerigo Vespucci",
+      "firenzei hajós, róla kapta nevét Amerika"
+     ],
+     [
+      "magellan",
+      "Ferdinánd Magellán",
+      "portugál származású hajós spanyol szolgálatban, az első földkörüli út vezetője"
+     ],
+     [
+      "cortes",
+      "Hernán Cortés",
+      "spanyol hódító (konkvisztádor), az Azték Birodalom leigázója"
+     ],
+     [
+      "pizarro",
+      "Francisco Pizarro",
+      "spanyol hódító, az Inka Birodalom leigázója"
+     ]
+    ],
+    "l": [
+     [
+      "izabella",
+      "kolumbusz",
+      "hatalom",
+      "megbízója; a kasztíliai korona finanszírozta az első utat (1492)"
+     ],
+     [
+      "henrik",
+      "gama",
+      "egyeb",
+      "a portugál felfedezések elindítója; Afrika partjainak módszeres feltárása"
+     ],
+     [
+      "gama",
+      "kolumbusz",
+      "konfliktus",
+      "portugál vetélytárs; keleti tengeri út Indiába (1497–1499)"
+     ],
+     [
+      "vespucci",
+      "kolumbusz",
+      "egyeb",
+      "kortársa; felismerte, hogy új kontinensről van szó"
+     ],
+     [
+      "magellan",
+      "kolumbusz",
+      "egyeb",
+      "a nyugati út folytatója; az első földkörüli út (1519–1522), amelyet Magellán halála után Elcano fejezett be"
+     ],
+     [
+      "cortes",
+      "kolumbusz",
+      "egyeb",
+      "a nyomában járó hódító; az Azték Birodalom leigázása (1519–1521)"
+     ],
+     [
+      "pizarro",
+      "cortes",
+      "egyeb",
+      "hódítótársa; az Inka Birodalom leigázása (1532–1533)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Kolumbusz hajónaplója, 1492. október 12. (saját átirat)",
+    "szoveg": "Hajnalban partot értünk. A lakosok fegyvertelenül és barátságosan jöttek elénk, apró aranydíszeket viseltek, és mindenféle holmit szívesen elcseréltek üveggyöngyökre. Úgy gondolom, jó szolgák lennének, és könnyen megtérítenénk őket, mert nem látszanak semmilyen vallást követni.",
+    "kerdes": "Mit árul el a forrás az európaiak szándékairól? Milyen következményekkel járt a találkozás az őslakosok számára?"
+   }
   },
   {
    "id": "e4",
@@ -628,7 +930,119 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: koraujkor-reformacio-katolikus-megujulas"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "luther",
+      "Luther Márton",
+      "Ágoston-rendi szerzetes, wittenbergi teológiaprofesszor, a reformáció elindítója (1517)",
+      "Luther"
+     ],
+     [
+      "leo",
+      "X. Leó pápa",
+      "Medici-pápa, a Szent Péter-bazilika építésére hirdetett búcsú gazdája"
+     ],
+     [
+      "karoly",
+      "V. Károly",
+      "német-római császár és spanyol király, a katolikus egység védelmezője"
+     ],
+     [
+      "frigyes",
+      "Bölcs Frigyes",
+      "szász választófejedelem, Luther védelmezője"
+     ],
+     [
+      "kalvin",
+      "Kálvin János",
+      "genfi reformátor, az eleve elrendelés tanának hirdetője"
+     ],
+     [
+      "henrik",
+      "VIII. Henrik",
+      "angol király, az anglikán egyház megalapítója (1534)"
+     ],
+     [
+      "loyola",
+      "Loyolai Szent Ignác",
+      "a jezsuita rend alapítója (1540)"
+     ],
+     [
+      "pazmany",
+      "Pázmány Péter",
+      "jezsuita, esztergomi érsek, a magyar katolikus megújulás vezetője"
+     ],
+     [
+      "karoli",
+      "Károli Gáspár",
+      "református lelkész, az első teljes magyar nyelvű Biblia (vizsolyi Biblia, 1590) fordítója"
+     ]
+    ],
+    "l": [
+     [
+      "leo",
+      "luther",
+      "konfliktus",
+      "kiközösítette; pápai bulla (1520), majd kiközösítés (1521)"
+     ],
+     [
+      "karoly",
+      "luther",
+      "konfliktus",
+      "birodalmi átok alá vetette; wormsi birodalmi gyűlés (1521)"
+     ],
+     [
+      "frigyes",
+      "luther",
+      "szovetseg",
+      "védelmezője; Wartburg várában rejtette el, itt fordította le Luther németre az Újszövetséget"
+     ],
+     [
+      "kalvin",
+      "luther",
+      "egyeb",
+      "a reformáció második nemzedéke; Genf, eleve elrendelés (predesztináció)"
+     ],
+     [
+      "henrik",
+      "luther",
+      "konfliktus",
+      "vitairatot írt ellene (1521); később maga is szakított Rómával"
+     ],
+     [
+      "leo",
+      "henrik",
+      "szovetseg",
+      "a „hit védelmezője” címet adta neki (1521)"
+     ],
+     [
+      "loyola",
+      "luther",
+      "konfliktus",
+      "a katolikus megújulás alakja; a jezsuita rend az oktatással és a hittérítéssel szállt szembe a reformációval"
+     ],
+     [
+      "pazmany",
+      "loyola",
+      "egyeb",
+      "rendjének tagja; jezsuitaként a magyarországi katolikus megújulás vezetője"
+     ],
+     [
+      "karoli",
+      "kalvin",
+      "egyeb",
+      "követője; református lelkészként fordította le a Bibliát"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Luther 95 tételéből (saját átirat)",
+    "szoveg": "Tévednek a búcsúhirdetők, amikor azt mondják, hogy a pápai búcsú minden büntetés alól feloldoz. Emberi tanítást hirdetnek, akik szerint a lélek kiröppen a tisztítótűzből, mihelyt a pénz megcsendül a ládában. Minden igazán bűnbánó keresztény búcsúlevél nélkül is bocsánatot nyer. Jobban teszi, aki a szegénynek ad, mint aki búcsút vásárol.",
+    "kerdes": "Mit bírál Luther? Milyen tanítást állít szembe a búcsúval, és miért talált ez gyorsan követőkre?"
+   }
   },
   {
    "id": "e5",
@@ -791,7 +1205,102 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: ujkor-ipari-forradalom"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "watt",
+      "James Watt",
+      "skót mérnök, a hatékony, forgómozgást adó gőzgép megalkotója (1769, 1780-as évek)",
+      "Watt"
+     ],
+     [
+      "newcomen",
+      "Thomas Newcomen",
+      "angol vaskereskedő és feltaláló, a bányákban vizet szivattyúzó légköri gőzgép megalkotója (1712)"
+     ],
+     [
+      "boulton",
+      "Matthew Boulton",
+      "birminghami gyáros, Watt üzlettársa"
+     ],
+     [
+      "kay",
+      "John Kay",
+      "a repülő vetélő feltalálója (1733)"
+     ],
+     [
+      "arkwright",
+      "Richard Arkwright",
+      "a vízikerékkel hajtott fonógép és a gyárrendszer úttörője"
+     ],
+     [
+      "stephenson",
+      "George Stephenson",
+      "a gőzmozdony és a vasút úttörője"
+     ],
+     [
+      "edison",
+      "Thomas Edison",
+      "amerikai feltaláló: izzólámpa, fonográf, erőmű"
+     ],
+     [
+      "puskas",
+      "Puskás Tivadar",
+      "magyar feltaláló, a telefonközpont és a Telefonhírmondó megalkotója"
+     ]
+    ],
+    "l": [
+     [
+      "newcomen",
+      "watt",
+      "egyeb",
+      "elődje; Watt egy Newcomen-gép modelljének javítása közben jött rá, hogyan lehet hatékonyabbá tenni"
+     ],
+     [
+      "boulton",
+      "watt",
+      "szovetseg",
+      "üzlettársa; birminghami üzemükben sorozatban gyártották a gőzgépet"
+     ],
+     [
+      "arkwright",
+      "watt",
+      "egyeb",
+      "kortársa, a gyárrendszer úttörője; fonodáiban később gőzgép is dolgozott"
+     ],
+     [
+      "kay",
+      "arkwright",
+      "egyeb",
+      "előfutára; a gyorsabb szövés után a fonás lett a szűk keresztmetszet"
+     ],
+     [
+      "stephenson",
+      "watt",
+      "egyeb",
+      "a gőzgépet a közlekedésbe vitte; Liverpool–Manchester vasút (1830)"
+     ],
+     [
+      "edison",
+      "watt",
+      "egyeb",
+      "a második hullám: elektromosság; izzólámpa (1879), New York-i erőmű (1882)"
+     ],
+     [
+      "puskas",
+      "edison",
+      "szovetseg",
+      "munkatársa; a telefonközpont ötlete, majd Budapesten a Telefonhírmondó (1893)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Tanúvallomás egy brit parlamenti bizottság előtt, 1832 (saját átirat)",
+    "szoveg": "– Hánykor mentek a lányai a gyárba, amikor sok volt a munka? – Néhány hétig hajnali háromkor indultak, és este tíz, fél tizenegy körül végeztek. – Mennyi szünetet kaptak? – Reggelire negyed órát, ebédre fél órát. – Mi történt, ha elkéstek? – Levonták a bérük negyedét, és meg is verték őket.",
+    "kerdes": "Milyen munkakörülményeket mutat be a forrás? Milyen társadalmi és politikai válaszok születtek erre a problémára?"
+   }
   },
   {
    "id": "e6",
@@ -944,7 +1453,107 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: vilaghaboruk-elso-vilaghaboru"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "ferencjozsef",
+      "Ferenc József",
+      "osztrák császár (1848–1916), 1867-től megkoronázott magyar király; aláírta a Szerbiának szóló hadüzenetet"
+     ],
+     [
+      "ferdinand",
+      "Ferenc Ferdinánd",
+      "osztrák–magyar trónörökös"
+     ],
+     [
+      "princip",
+      "Gavrilo Princip",
+      "boszniai szerb diák, a szarajevói merénylő"
+     ],
+     [
+      "vilmos",
+      "II. Vilmos",
+      "német császár, a központi hatalmak vezető uralkodója"
+     ],
+     [
+      "tisza",
+      "Tisza István",
+      "magyar miniszterelnök (1913–1917)"
+     ],
+     [
+      "karoly",
+      "IV. Károly",
+      "az utolsó magyar király (1916–1918)"
+     ],
+     [
+      "wilson",
+      "Woodrow Wilson",
+      "az Egyesült Államok elnöke, a 14 pont szerzője"
+     ],
+     [
+      "clemenceau",
+      "Georges Clemenceau",
+      "francia miniszterelnök, a párizsi békekonferencia elnöke"
+     ]
+    ],
+    "l": [
+     [
+      "ferdinand",
+      "ferencjozsef",
+      "csalad",
+      "unokaöccse, a trónörökös; Szarajevóban meggyilkolták (1914. június 28.)"
+     ],
+     [
+      "princip",
+      "ferdinand",
+      "konfliktus",
+      "merénylője; a szerb titkos társaság, a Fekete Kéz támogatásával"
+     ],
+     [
+      "vilmos",
+      "ferencjozsef",
+      "szovetseg",
+      "szövetségese; feltétel nélküli támogatást ígért a Szerbia elleni fellépéshez (1914. július)"
+     ],
+     [
+      "tisza",
+      "ferencjozsef",
+      "hatalom",
+      "miniszterelnöke; előbb ellenezte, majd elfogadta a hadüzenetet"
+     ],
+     [
+      "karoly",
+      "ferencjozsef",
+      "csalad",
+      "utódja, öccsének unokája; trónra lépése (1916) után titkos különbéke-kísérlete kudarcot vallott"
+     ],
+     [
+      "wilson",
+      "vilmos",
+      "konfliktus",
+      "ellenfele; az USA hadba lépése (1917), 14 pont (1918)"
+     ],
+     [
+      "clemenceau",
+      "vilmos",
+      "konfliktus",
+      "ellenfele; a versailles-i béke (1919) kemény feltételei"
+     ],
+     [
+      "wilson",
+      "clemenceau",
+      "szovetseg",
+      "szövetségese; a békekonferencián eltérő célokkal"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Ferenc József kiáltványa népeihez, 1914. július 28. (saját átirat)",
+    "szoveg": "Leghőbb kívánságom volt, hogy hátralévő éveimet a béke műveinek szentelhessem. A Gondviselés másként döntött. Egy gyűlölködő ellenfél ármánykodása arra kényszerít, hogy monarchiám becsületének és biztonságának védelmében hosszú békeévek után fegyvert ragadjak. Mindent megfontoltam és meggondoltam.",
+    "kerdes": "Hogyan indokolja az uralkodó a háborút? Mi volt a háború valódi kiváltó oka, és melyek a mélyebb okai?"
+   }
   },
   {
    "id": "e7",
@@ -1106,7 +1715,108 @@
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: vilaghaboruk-totalis-diktaturak",
     "lecke: vilaghaboruk-holokauszt"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "hitler",
+      "Adolf Hitler",
+      "a nemzetiszocialista párt vezetője, kancellár (1933), majd a Führer (1934–1945)",
+      "Hitler"
+     ],
+     [
+      "hindenburg",
+      "Paul von Hindenburg",
+      "birodalmi elnök (1925–1934), az első világháború tábornagya"
+     ],
+     [
+      "goring",
+      "Hermann Göring",
+      "Hitler helyettese, a légierő főparancsnoka"
+     ],
+     [
+      "goebbels",
+      "Joseph Goebbels",
+      "propagandaminiszter"
+     ],
+     [
+      "himmler",
+      "Heinrich Himmler",
+      "az SS és a német rendőrség vezetője"
+     ],
+     [
+      "rohm",
+      "Ernst Röhm",
+      "a rohamosztag (SA) vezetője"
+     ],
+     [
+      "eichmann",
+      "Adolf Eichmann",
+      "SS-tiszt, a zsidók deportálásának szervezője"
+     ],
+     [
+      "stauffenberg",
+      "Claus von Stauffenberg",
+      "német tiszt, a Hitler elleni merénylet végrehajtója"
+     ]
+    ],
+    "l": [
+     [
+      "hindenburg",
+      "hitler",
+      "hatalom",
+      "kancellárrá nevezte ki (1933. január 30.); halála (1934) után Hitler egyesítette a kancellári és az elnöki hatalmat"
+     ],
+     [
+      "goring",
+      "hitler",
+      "hatalom",
+      "helyettese; légierő, négyéves terv, a porosz titkosrendőrség (Gestapo) létrehozója"
+     ],
+     [
+      "goebbels",
+      "hitler",
+      "hatalom",
+      "propagandaminisztere; sajtó, rádió, film, könyvégetés (1933)"
+     ],
+     [
+      "himmler",
+      "hitler",
+      "hatalom",
+      "az SS vezetője; rendőrség, koncentrációs táborok, népirtás"
+     ],
+     [
+      "rohm",
+      "hitler",
+      "konfliktus",
+      "régi harcostárs, az SA vezetője; a „hosszú kések éjszakáján” megölték (1934)"
+     ],
+     [
+      "himmler",
+      "rohm",
+      "konfliktus",
+      "riválisa; az SS hajtotta végre a leszámolást"
+     ],
+     [
+      "eichmann",
+      "himmler",
+      "hatalom",
+      "beosztottja; a deportálások szervezője, 1944-ben Magyarországon is"
+     ],
+     [
+      "stauffenberg",
+      "hitler",
+      "konfliktus",
+      "merényletet kísérelt meg ellene (1944. július 20.)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "A nürnbergi törvények, 1935 (saját összefoglaló)",
+    "szoveg": "Birodalmi polgár csak német vagy rokon vérű állampolgár lehet; teljes politikai joga csak neki van. Tilos a házasságkötés zsidók és német vagy rokon vérű állampolgárok között; a törvény ellenére kötött házasság érvénytelen. Zsidó nem foglalkoztathat háztartásában 45 évesnél fiatalabb német nőt.",
+    "kerdes": "Milyen ideológia tükröződik a törvényekben? Hogyan vezetett a jogfosztás a népirtáshoz?"
+   }
   },
   {
    "id": "e8",
@@ -1263,7 +1973,97 @@
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: hideghaboru-ketpolusu-vilag",
     "lecke: hideghaboru-ketpolusu-vilag-felbomlasa"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "sztalin",
+      "Joszif Sztálin",
+      "a Szovjetunió diktátora (1920-as évek végétől 1953-ig)",
+      "Sztálin"
+     ],
+     [
+      "truman",
+      "Harry S. Truman",
+      "az Egyesült Államok elnöke (1945–1953)"
+     ],
+     [
+      "churchill",
+      "Winston Churchill",
+      "brit miniszterelnök a háborúban, majd ellenzéki vezető"
+     ],
+     [
+      "hruscsov",
+      "Nyikita Hruscsov",
+      "szovjet pártvezető (1953–1964)"
+     ],
+     [
+      "kennedy",
+      "John F. Kennedy",
+      "az Egyesült Államok elnöke (1961–1963)"
+     ],
+     [
+      "gorbacsov",
+      "Mihail Gorbacsov",
+      "az utolsó szovjet pártvezető (1985–1991)"
+     ],
+     [
+      "reagan",
+      "Ronald Reagan",
+      "az Egyesült Államok elnöke (1981–1989)"
+     ]
+    ],
+    "l": [
+     [
+      "truman",
+      "sztalin",
+      "konfliktus",
+      "ellenfele; feltartóztatási politika: Truman-elv, Marshall-terv (1947)"
+     ],
+     [
+      "churchill",
+      "sztalin",
+      "konfliktus",
+      "volt szövetségese; a „vasfüggöny” beszéd (1946)"
+     ],
+     [
+      "churchill",
+      "truman",
+      "szovetseg",
+      "szövetségese; a fultoni beszéd Truman jelenlétében hangzott el"
+     ],
+     [
+      "hruscsov",
+      "sztalin",
+      "egyeb",
+      "utódja; a sztálini bűnök leleplezése az SZKP XX. kongresszusán (1956)"
+     ],
+     [
+      "kennedy",
+      "hruscsov",
+      "konfliktus",
+      "ellenfele; berlini fal (1961), kubai rakétaválság (1962)"
+     ],
+     [
+      "gorbacsov",
+      "sztalin",
+      "konfliktus",
+      "a sztálini rendszer lebontója; peresztrojka és glasznoszty (1985-től)"
+     ],
+     [
+      "reagan",
+      "gorbacsov",
+      "egyeb",
+      "előbb ellenfele, majd tárgyalópartnere; a közepes hatótávolságú rakéták felszámolása (1987)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Churchill fultoni beszéde, 1946 (saját átirat)",
+    "szoveg": "A Balti-tenger melletti Stettintől az Adriai-tenger melletti Triesztig vasfüggöny ereszkedett le a kontinensre. Mögötte fekszenek Közép- és Kelet-Európa régi államainak fővárosai, és mindegyik egyre erősebb moszkvai ellenőrzés alá kerül.",
+    "kerdes": "Milyen folyamatra figyelmeztet a szónok? Hogyan válaszolt erre az Egyesült Államok, és hogyan alakult ki a kétpólusú világ?"
+   }
   },
   {
    "id": "m1",
@@ -1427,7 +2227,114 @@
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: kozepkor-allamalapitas",
     "lecke: kozepkor-honfoglalas-kalandozasok"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "istvan",
+      "I. (Szent) István",
+      "fejedelem (997), majd az első magyar király (1000/1001–1038)",
+      "István"
+     ],
+     [
+      "geza",
+      "Géza fejedelem",
+      "a keresztény térítés és a nyugati nyitás elindítója"
+     ],
+     [
+      "gizella",
+      "Gizella",
+      "bajor hercegnő, István felesége"
+     ],
+     [
+      "imre",
+      "Imre herceg",
+      "István fia és kijelölt örököse"
+     ],
+     [
+      "koppany",
+      "Koppány",
+      "somogyi úr, az Árpád-nemzetség tagja"
+     ],
+     [
+      "gyula",
+      "Gyula",
+      "Erdély ura"
+     ],
+     [
+      "szilveszter",
+      "II. Szilveszter pápa",
+      "tudós pápa (999–1003), a korábbi Gerbert"
+     ],
+     [
+      "otto",
+      "III. Ottó",
+      "német-római császár"
+     ]
+    ],
+    "l": [
+     [
+      "geza",
+      "istvan",
+      "csalad",
+      "apja; fejedelemként megkezdte a térítést és a hatalom központosítását"
+     ],
+     [
+      "gizella",
+      "istvan",
+      "szerelem",
+      "felesége; kíséretével bajor lovagok és papok érkeztek"
+     ],
+     [
+      "imre",
+      "istvan",
+      "csalad",
+      "fia; neki szóltak az Intelmek, 1031-ben meghalt"
+     ],
+     [
+      "gizella",
+      "imre",
+      "csalad",
+      "anyja"
+     ],
+     [
+      "koppany",
+      "istvan",
+      "konfliktus",
+      "rokona és ellenfele; a nemzetség legidősebb tagjaként (szeniorátus) igényelte a hatalmat, Veszprémnél vereséget szenvedett (997)"
+     ],
+     [
+      "gyula",
+      "istvan",
+      "konfliktus",
+      "anyai nagybátyja; István megtörte erdélyi hatalmát (1003)"
+     ],
+     [
+      "szilveszter",
+      "istvan",
+      "szovetseg",
+      "koronát küldött; a koronázás 1000 karácsonyán vagy 1001 elején"
+     ],
+     [
+      "otto",
+      "istvan",
+      "szovetseg",
+      "támogatta a királyság létrejöttét; a keresztény császárság eszméje"
+     ],
+     [
+      "szilveszter",
+      "otto",
+      "szovetseg",
+      "egykori tanítója; Ottó juttatta a pápai trónra (999)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "István király Intelmei Imre herceghez (saját átirat)",
+    "szoveg": "A különböző vidékekről érkező vendégek különféle nyelveket, szokásokat, tudást és fegyvereket hoznak magukkal, ezek pedig díszítik és erősítik az országot. Mert az egynyelvű és egyszokású ország gyenge és esendő. Ezért fiam, bánj jóakarattal a jövevényekkel, és tartsd őket tisztességben.",
+    "kerdes": "Milyen tanácsot ad István fiának, és miért? Hogyan kapcsolódik ez az államalapítás nyugati mintáihoz?"
+   }
   },
   {
    "id": "m2",
@@ -1579,7 +2486,108 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: kozepkor-anjou-karoly"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "karoly",
+      "I. Károly (Károly Róbert)",
+      "Anjou-házi magyar király (1301/1308–1342)",
+      "Károly"
+     ],
+     [
+      "andras",
+      "III. András",
+      "az utolsó Árpád-házi király (†1301)"
+     ],
+     [
+      "csak",
+      "Csák Máté",
+      "tartományúr, a Felvidék nyugati részének ura"
+     ],
+     [
+      "aba",
+      "Aba Amadé",
+      "tartományúr az ország északkeleti részén"
+     ],
+     [
+      "kan",
+      "Kán László",
+      "erdélyi vajda, tartományúr"
+     ],
+     [
+      "erzsebet",
+      "Łokietek Erzsébet",
+      "lengyel királylány, Károly felesége"
+     ],
+     [
+      "lokietek",
+      "Łokietek Ulászló",
+      "lengyel király (1320–1333)"
+     ],
+     [
+      "lajos",
+      "I. (Nagy) Lajos",
+      "Károly fia, magyar (1342) és lengyel (1370) király"
+     ]
+    ],
+    "l": [
+     [
+      "andras",
+      "karoly",
+      "egyeb",
+      "elődje; halála után kezdődött a harc a trónért"
+     ],
+     [
+      "csak",
+      "karoly",
+      "konfliktus",
+      "a legerősebb tartományúr; haláláig (1321) uralta területét"
+     ],
+     [
+      "aba",
+      "karoly",
+      "konfliktus",
+      "tartományúr; fiait Károly Rozgonynál legyőzte (1312)"
+     ],
+     [
+      "kan",
+      "karoly",
+      "konfliktus",
+      "tartományúr; a Szent Koronát csak 1310-ben adta ki, ekkor koronázták meg vele Károlyt"
+     ],
+     [
+      "erzsebet",
+      "karoly",
+      "szerelem",
+      "felesége (1320)"
+     ],
+     [
+      "lokietek",
+      "karoly",
+      "szovetseg",
+      "apósa és szövetségese; a lengyel–magyar szövetség fia, Kázmér idején is megmaradt (visegrádi királytalálkozó, 1335)"
+     ],
+     [
+      "lokietek",
+      "erzsebet",
+      "csalad",
+      "apja"
+     ],
+     [
+      "lajos",
+      "karoly",
+      "csalad",
+      "fia és utódja (1342)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "I. Károly rendelete a kapuadóról, 1336 (saját átirat)",
+    "szoveg": "Mivel a pénz évenkénti kötelező beváltása súlyos terhet jelent a népnek, elrendeljük, hogy a jövőben a beváltás helyett minden olyan kapu után, amelyen szénával vagy gabonával megrakott szekér be- és kijárhat, évente tizennyolc dénárt fizessenek.",
+    "kerdes": "Milyen gazdasági intézkedést mutat be a forrás? Miért volt előnyös a királynak és az alattvalóknak? Milyen más reformokat vezetett be Károly?"
+   }
   },
   {
    "id": "m3",
@@ -1744,7 +2752,125 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: kozepkor-hunyadiak-torokellenes-harcok"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "matyas",
+      "I. (Hunyadi) Mátyás",
+      "magyar király (1458–1490), Hunyadi János fia",
+      "Mátyás"
+     ],
+     [
+      "janos",
+      "Hunyadi János",
+      "hadvezér, erdélyi vajda, kormányzó (1446–1452)"
+     ],
+     [
+      "laszlo",
+      "Hunyadi László",
+      "Hunyadi János idősebb fia"
+     ],
+     [
+      "vlaszlo",
+      "V. László",
+      "gyermekként megkoronázott magyar király, személyesen 1453-tól uralkodott (†1457)"
+     ],
+     [
+      "mehmed",
+      "II. Mehmed",
+      "oszmán szultán, Konstantinápoly elfoglalója (1453)"
+     ],
+     [
+      "kapisztran",
+      "Kapisztrán János",
+      "ferences szerzetes, a keresztes sereg toborzója"
+     ],
+     [
+      "beatrix",
+      "Aragóniai Beatrix",
+      "nápolyi királylány, Mátyás második felesége"
+     ],
+     [
+      "vitez",
+      "Vitéz János",
+      "humanista főpap, esztergomi érsek"
+     ],
+     [
+      "kinizsi",
+      "Kinizsi Pál",
+      "hadvezér, temesi ispán"
+     ]
+    ],
+    "l": [
+     [
+      "janos",
+      "matyas",
+      "csalad",
+      "apja; nándorfehérvári diadal (1456)"
+     ],
+     [
+      "laszlo",
+      "matyas",
+      "csalad",
+      "bátyja; V. László kivégeztette (1457)"
+     ],
+     [
+      "vlaszlo",
+      "matyas",
+      "konfliktus",
+      "fogságba vetette; halála után Mátyást királlyá választották (1458)"
+     ],
+     [
+      "vlaszlo",
+      "laszlo",
+      "konfliktus",
+      "kivégeztette (1457)"
+     ],
+     [
+      "mehmed",
+      "matyas",
+      "konfliktus",
+      "ellenfele; Mátyás visszafoglalta Jajcát (1463)"
+     ],
+     [
+      "mehmed",
+      "janos",
+      "konfliktus",
+      "ellenfele; Nándorfehérvár ostroma (1456)"
+     ],
+     [
+      "kapisztran",
+      "janos",
+      "szovetseg",
+      "harcostársa; a keresztes sereg toborzója Nándorfehérvárnál"
+     ],
+     [
+      "beatrix",
+      "matyas",
+      "szerelem",
+      "felesége (1476); vele erősödött a reneszánsz hatás az udvarban"
+     ],
+     [
+      "vitez",
+      "matyas",
+      "szovetseg",
+      "nevelője, kancellárja; később összeesküvést szőtt ellene (1471)"
+     ],
+     [
+      "kinizsi",
+      "matyas",
+      "hatalom",
+      "hadvezére; kenyérmezei győzelem (1479)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "III. Callixtus pápa bullája, 1456 (saját összefoglaló)",
+    "szoveg": "A pápa elrendelte, hogy a keresztény világ templomaiban minden nap délben harangozzanak, és a hívek imádkozzanak a törökkel harcoló keresztényekért. A rendelet még a döntő ütközet előtt született; a nándorfehérvári győzelem híre után a déli harangszó a diadal emlékévé vált.",
+    "kerdes": "Mire emlékeztet a déli harangszó? Miért volt európai jelentőségű a nándorfehérvári diadal?"
+   }
   },
   {
    "id": "m4",
@@ -1906,7 +3032,118 @@
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: koraujkor-rakoczi-ujranepesules",
     "lecke: koraujkor-maria-terezia-ii-jozsef"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "maria",
+      "Mária Terézia",
+      "magyar királynő (1740–1780), felvilágosult abszolutista reformer"
+     ],
+     [
+      "karoly",
+      "III. Károly",
+      "magyar király (1711–1740)"
+     ],
+     [
+      "rakoczi",
+      "II. Rákóczi Ferenc",
+      "erdélyi fejedelem, a Habsburg-ellenes szabadságharc vezetője (1703–1711)"
+     ],
+     [
+      "karolyi",
+      "Károlyi Sándor",
+      "Rákóczi tábornoka"
+     ],
+     [
+      "frigyes",
+      "II. (Nagy) Frigyes",
+      "porosz király"
+     ],
+     [
+      "jozsef",
+      "II. József",
+      "magyar király (1780–1790), a „kalapos király”"
+     ],
+     [
+      "lipot",
+      "II. Lipót",
+      "magyar király (1790–1792)"
+     ],
+     [
+      "bessenyei",
+      "Bessenyei György",
+      "író, a magyar felvilágosodás elindítója"
+     ],
+     [
+      "martinovics",
+      "Martinovics Ignác",
+      "a magyar jakobinus mozgalom vezetője"
+     ]
+    ],
+    "l": [
+     [
+      "karoly",
+      "maria",
+      "csalad",
+      "apja; a Pragmatica Sanctio (1723) biztosította lánya trónöröklését"
+     ],
+     [
+      "rakoczi",
+      "karoly",
+      "konfliktus",
+      "ellenfele; nem fogadta el a szatmári békét (1711), emigrált"
+     ],
+     [
+      "karolyi",
+      "rakoczi",
+      "egyeb",
+      "tábornoka; ő kötötte meg a szatmári békét (1711)"
+     ],
+     [
+      "frigyes",
+      "maria",
+      "konfliktus",
+      "ellenfele; elfoglalta Sziléziát, osztrák örökösödési háború (1740–1748)"
+     ],
+     [
+      "jozsef",
+      "maria",
+      "csalad",
+      "fia, társuralkodója (1765-től), utódja (1780)"
+     ],
+     [
+      "lipot",
+      "maria",
+      "csalad",
+      "fia; bátyja halála után kompromisszumot kötött a rendekkel (1790)"
+     ],
+     [
+      "jozsef",
+      "lipot",
+      "csalad",
+      "bátyja; halála előtt (1790) rendeleteinek nagy részét visszavonta"
+     ],
+     [
+      "bessenyei",
+      "maria",
+      "hatalom",
+      "testőre; Bécsben ismerte meg a felvilágosodást, Ágis tragédiája (1772)"
+     ],
+     [
+      "martinovics",
+      "lipot",
+      "hatalom",
+      "titkos ügynöke; később a jakobinus mozgalom vezetője, kivégezték (1795)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "II. József nyelvrendelete, 1784 (saját összefoglaló)",
+    "szoveg": "A holt latin nyelv helyett a birodalom hivatalos nyelve a német legyen, mert ezt értik a legtöbben, és ez teszi egységessé a kormányzást. A hivatalokban meghatározott határidő – néhány év – után csak az maradhat, aki németül tud.",
+    "kerdes": "Mi volt a rendelet célja? Hogyan fogadták a magyar rendek, és milyen hatása lett a magyar nyelv ügyére?"
+   }
   },
   {
    "id": "m5",
@@ -2061,7 +3298,102 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: ujkor-reformkor"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "szechenyi",
+      "Széchenyi István",
+      "a reformkor elindítója: Hitel (1830), Akadémia, Lánchíd, gőzhajózás",
+      "Széchenyi"
+     ],
+     [
+      "kossuth",
+      "Kossuth Lajos",
+      "ügyvéd, újságíró, a liberális ellenzék vezéralakja"
+     ],
+     [
+      "wesselenyi",
+      "Wesselényi Miklós",
+      "erdélyi főnemes, ellenzéki politikus"
+     ],
+     [
+      "kolcsey",
+      "Kölcsey Ferenc",
+      "költő, országgyűlési követ, a Himnusz szerzője (1823)"
+     ],
+     [
+      "deak",
+      "Deák Ferenc",
+      "Zala megyei követ, az ellenzék vezetője az országgyűlésen"
+     ],
+     [
+      "batthyany",
+      "Batthyány Lajos",
+      "főnemes, a felsőházi ellenzék vezetője"
+     ],
+     [
+      "eotvos",
+      "Eötvös József",
+      "író, centralista politikus"
+     ],
+     [
+      "metternich",
+      "Metternich",
+      "osztrák kancellár, a konzervatív rend őre"
+     ]
+    ],
+    "l": [
+     [
+      "kossuth",
+      "szechenyi",
+      "konfliktus",
+      "vitapartnere; a reformok üteméről és módjáról vitáztak, mégis Kossuth nevezte őt „a legnagyobb magyar”-nak (1840)"
+     ],
+     [
+      "wesselenyi",
+      "szechenyi",
+      "szovetseg",
+      "barátja; közös utazások, az erdélyi reformellenzék vezetője"
+     ],
+     [
+      "kolcsey",
+      "wesselenyi",
+      "szovetseg",
+      "barátja; védője a hűtlenségi perben"
+     ],
+     [
+      "deak",
+      "szechenyi",
+      "szovetseg",
+      "reformtársa; a liberális ellenzék vezére az országgyűlésen"
+     ],
+     [
+      "batthyany",
+      "kossuth",
+      "szovetseg",
+      "szövetségese; a felsőházi ellenzék vezetője"
+     ],
+     [
+      "eotvos",
+      "szechenyi",
+      "egyeb",
+      "a fiatalabb reformnemzedék tagja; centralista, A falu jegyzője (1845)"
+     ],
+     [
+      "metternich",
+      "kossuth",
+      "konfliktus",
+      "ellenfele; a bécsi kormányzat Kossuthot (1837) és Wesselényit is perbe fogta"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Széchenyi István: Hitel, 1830 (saját átirat)",
+    "szoveg": "A birtokos nemes földjét nem adhatja el szabadon és nem terhelheti meg adósságként, mert az ősiség a családé tartja. Így senki sem ad neki kölcsönt, hitel nélkül pedig nincs befektetés és fejlődés. Sokan azt hiszik, Magyarország volt; én azt szeretném hinni: lesz!",
+    "kerdes": "Milyen akadályát látja Széchenyi a gazdasági fejlődésnek? Milyen reformokat javasolt, és miben különbözött Kossuth programjától?"
+   }
   },
   {
    "id": "m6",
@@ -2212,7 +3544,108 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: ujkor-1848-forradalom-aprilisi-torvenyek"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "kossuth",
+      "Kossuth Lajos",
+      "Pest megyei követ a pozsonyi országgyűlésen, 1848-ban pénzügyminiszter",
+      "Kossuth"
+     ],
+     [
+      "petofi",
+      "Petőfi Sándor",
+      "költő, a márciusi ifjak vezéralakja"
+     ],
+     [
+      "jokai",
+      "Jókai Mór",
+      "író, márciusi ifjú"
+     ],
+     [
+      "irinyi",
+      "Irinyi József",
+      "márciusi ifjú, a 12 pont megfogalmazója"
+     ],
+     [
+      "tancsics",
+      "Táncsics Mihály",
+      "radikális író, politikai fogoly"
+     ],
+     [
+      "batthyany",
+      "Batthyány Lajos",
+      "az első felelős magyar kormány miniszterelnöke"
+     ],
+     [
+      "ferdinand",
+      "V. Ferdinánd",
+      "magyar király (1835–1848)"
+     ],
+     [
+      "metternich",
+      "Metternich",
+      "osztrák kancellár"
+     ]
+    ],
+    "l": [
+     [
+      "petofi",
+      "kossuth",
+      "egyeb",
+      "a pesti forradalom vezéralakja; Nemzeti dal (1848. március 15.)"
+     ],
+     [
+      "jokai",
+      "petofi",
+      "szovetseg",
+      "barátja; ő olvasta fel a 12 pontot"
+     ],
+     [
+      "irinyi",
+      "petofi",
+      "szovetseg",
+      "márciusi ifjú társa; a 12 pont megfogalmazója"
+     ],
+     [
+      "tancsics",
+      "petofi",
+      "egyeb",
+      "a tömeg kiszabadította budai fogságából (március 15.)"
+     ],
+     [
+      "batthyany",
+      "kossuth",
+      "szovetseg",
+      "a kormány vezetője; az első felelős magyar kormányban Kossuth a pénzügyminiszter"
+     ],
+     [
+      "ferdinand",
+      "kossuth",
+      "hatalom",
+      "királya; szentesítette az áprilisi törvényeket (1848. április 11.)"
+     ],
+     [
+      "ferdinand",
+      "batthyany",
+      "hatalom",
+      "kinevezte miniszterelnökké (1848. március 17.)"
+     ],
+     [
+      "metternich",
+      "kossuth",
+      "konfliktus",
+      "ellenfele; a bécsi forradalom (március 13.) megbuktatta"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "A 12 pont, 1848. március 15. (részlet, mai helyesírással)",
+    "szoveg": "„1. Kívánjuk a sajtó szabadságát, censura eltörlését. 2. Felelős minisztériumot Buda-Pesten. 3. Évenkénti országgyűlést Pesten. 4. Törvény előtti egyenlőséget polgári és vallási tekintetben.” (…) „12. Unió Erdéllyel.”",
+    "kerdes": "Mely követelések valósultak meg az áprilisi törvényekben? Hogyan változott meg az ország alkotmányos berendezkedése?"
+   }
   },
   {
    "id": "m7",
@@ -2373,7 +3806,108 @@
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: ujkor-kiegyezes-dualista-allam",
     "lecke: ujkor-szabadsagharc"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "deak",
+      "Deák Ferenc",
+      "a „haza bölcse”, a kiegyezés kidolgozója: húsvéti cikk (1865)",
+      "Deák"
+     ],
+     [
+      "ferencjozsef",
+      "Ferenc József",
+      "osztrák császár, 1867-től megkoronázott magyar király"
+     ],
+     [
+      "andrassy",
+      "Andrássy Gyula",
+      "az első miniszterelnök a kiegyezés után (1867–1871)"
+     ],
+     [
+      "kossuth",
+      "Kossuth Lajos",
+      "emigráns politikus"
+     ],
+     [
+      "teleki",
+      "Teleki László",
+      "a Határozati Párt vezetője (1861)"
+     ],
+     [
+      "eotvos",
+      "Eötvös József",
+      "vallás- és közoktatásügyi miniszter"
+     ],
+     [
+      "haynau",
+      "Haynau",
+      "osztrák táborszernagy, a megtorlás irányítója (1849)"
+     ],
+     [
+      "erzsebet",
+      "Erzsébet királyné",
+      "Ferenc József felesége"
+     ]
+    ],
+    "l": [
+     [
+      "ferencjozsef",
+      "deak",
+      "egyeb",
+      "tárgyalópartnere; 1867. június 8-án magyar királlyá koronázták"
+     ],
+     [
+      "andrassy",
+      "deak",
+      "szovetseg",
+      "szövetségese; a kiegyezés utáni első miniszterelnök"
+     ],
+     [
+      "kossuth",
+      "deak",
+      "konfliktus",
+      "bírálója; Kasszandra-levél (1867): a birodalom bukása a nemzetet is magával rántja"
+     ],
+     [
+      "teleki",
+      "deak",
+      "konfliktus",
+      "vitapartnere; Határozati Párt kontra Felirati Párt (1861)"
+     ],
+     [
+      "eotvos",
+      "deak",
+      "szovetseg",
+      "barátja; népiskolai törvény (1868)"
+     ],
+     [
+      "haynau",
+      "ferencjozsef",
+      "hatalom",
+      "tábornoka; a megtorlás (1849): aradi vértanúk"
+     ],
+     [
+      "erzsebet",
+      "ferencjozsef",
+      "szerelem",
+      "felesége; magyarbarát királyné"
+     ],
+     [
+      "erzsebet",
+      "andrassy",
+      "szovetseg",
+      "bizalmasa; a kiegyezés támogatója"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Deák Ferenc húsvéti cikke, 1865 (saját átirat)",
+    "szoveg": "Nem akarjuk a birodalom fennállását veszélyeztetni. Készek vagyunk törvényes úton saját törvényeinket a birodalom biztonságának követelményeivel összhangba hozni, de alkotmányunkat és törvényes önállóságunkat nem adhatjuk fel.",
+    "kerdes": "Milyen alapon ajánlott megegyezést Deák? Mit tartalmazott a kiegyezés, és miért bírálta Kossuth?"
+   }
   },
   {
    "id": "m8",
@@ -2538,7 +4072,102 @@
     "lecke: vilaghaboruk-konszolidacio-kulturpolitika",
     "lecke: vilaghaboruk-trianon",
     "lecke: vilaghaboruk-forradalmak-1918-1920"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "horthy",
+      "Horthy Miklós",
+      "kormányzó (1920–1944)",
+      "Horthy"
+     ],
+     [
+      "kun",
+      "Kun Béla",
+      "a Tanácsköztársaság vezetője (1919)"
+     ],
+     [
+      "karoly",
+      "IV. Károly",
+      "az utolsó magyar király"
+     ],
+     [
+      "bethlen",
+      "Bethlen István",
+      "miniszterelnök (1921–1931)"
+     ],
+     [
+      "klebelsberg",
+      "Klebelsberg Kuno",
+      "vallás- és közoktatásügyi miniszter (1922–1931)"
+     ],
+     [
+      "gombos",
+      "Gömbös Gyula",
+      "miniszterelnök (1932–1936)"
+     ],
+     [
+      "teleki",
+      "Teleki Pál",
+      "miniszterelnök (1920–1921, 1939–1941)"
+     ],
+     [
+      "apponyi",
+      "Apponyi Albert",
+      "a párizsi magyar békeküldöttség vezetője (1920)"
+     ]
+    ],
+    "l": [
+     [
+      "kun",
+      "horthy",
+      "konfliktus",
+      "ellenfele; a Tanácsköztársaság bukása után Horthy vonult be Budapestre (1919. november)"
+     ],
+     [
+      "karoly",
+      "horthy",
+      "konfliktus",
+      "egykori királya; két visszatérési kísérletét meghiúsította (1921)"
+     ],
+     [
+      "bethlen",
+      "horthy",
+      "hatalom",
+      "miniszterelnöke; konszolidáció (1921–1931)"
+     ],
+     [
+      "klebelsberg",
+      "bethlen",
+      "hatalom",
+      "minisztere; iskolaépítés, népiskolák, „kultúrfölény”"
+     ],
+     [
+      "gombos",
+      "horthy",
+      "hatalom",
+      "miniszterelnöke; jobbratolódás, német–olasz orientáció"
+     ],
+     [
+      "teleki",
+      "horthy",
+      "hatalom",
+      "miniszterelnöke; numerus clausus (1920), Kárpátalja (1939) és Észak-Erdély (1940) visszacsatolása"
+     ],
+     [
+      "apponyi",
+      "horthy",
+      "egyeb",
+      "a békeküldöttség vezetője; trianoni béke (1920. június 4.)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Klebelsberg Kuno gondolatai a kultúrpolitikáról (saját összefoglaló)",
+    "szoveg": "A megcsonkított országot ma nem a kard, hanem a kultúra tarthatja meg és emelheti fel. Ha a magyar nép műveltebb lesz szomszédainál, ez a „kultúrfölény” pótolhatja azt, amit a háborúban és a békekötéssel elvesztettünk.",
+    "kerdes": "Milyen célt tűz ki a kultúrpolitika? Milyen konkrét intézkedések valósultak meg, és hogyan illeszkedtek a bethleni konszolidációba?"
+   }
   },
   {
    "id": "m9",
@@ -2700,7 +4329,119 @@
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: vilaghaboruk-magyarorszag-haboruban",
     "lecke: vilaghaboruk-holokauszt"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "horthy",
+      "Horthy Miklós",
+      "kormányzó (1920–1944)",
+      "Horthy"
+     ],
+     [
+      "teleki",
+      "Teleki Pál",
+      "miniszterelnök (1939–1941)"
+     ],
+     [
+      "bardossy",
+      "Bárdossy László",
+      "miniszterelnök (1941–1942)"
+     ],
+     [
+      "kallay",
+      "Kállay Miklós",
+      "miniszterelnök (1942–1944)"
+     ],
+     [
+      "jany",
+      "Jány Gusztáv",
+      "a 2. magyar hadsereg parancsnoka"
+     ],
+     [
+      "hitler",
+      "Adolf Hitler",
+      "német diktátor"
+     ],
+     [
+      "sztojay",
+      "Sztójay Döme",
+      "miniszterelnök a német megszállás után (1944)"
+     ],
+     [
+      "szalasi",
+      "Szálasi Ferenc",
+      "a nyilaskeresztes párt vezetője"
+     ],
+     [
+      "wallenberg",
+      "Raoul Wallenberg",
+      "svéd diplomata, embermentő"
+     ]
+    ],
+    "l": [
+     [
+      "teleki",
+      "horthy",
+      "hatalom",
+      "miniszterelnöke; öngyilkos lett a Jugoszlávia elleni német támadás előtt (1941. április 3.)"
+     ],
+     [
+      "bardossy",
+      "horthy",
+      "hatalom",
+      "miniszterelnöke; a hadiállapot kimondása a Szovjetunióval (1941. június 27.)"
+     ],
+     [
+      "kallay",
+      "horthy",
+      "hatalom",
+      "miniszterelnöke; „hintapolitika”, titkos tárgyalások a nyugati szövetségesekkel"
+     ],
+     [
+      "jany",
+      "horthy",
+      "hatalom",
+      "a 2. hadsereg parancsnoka; doni katasztrófa (1943. január)"
+     ],
+     [
+      "hitler",
+      "horthy",
+      "konfliktus",
+      "szövetségese, majd megszállója; német megszállás (1944. március 19.)"
+     ],
+     [
+      "sztojay",
+      "horthy",
+      "hatalom",
+      "miniszterelnöke a megszállás után; a vidéki zsidóság deportálása (1944)"
+     ],
+     [
+      "hitler",
+      "sztojay",
+      "hatalom",
+      "kikényszerítette a kinevezését (1944. március)"
+     ],
+     [
+      "szalasi",
+      "horthy",
+      "konfliktus",
+      "megbuktatója; a kiugrási kísérlet (1944. október 15.) után német segítséggel vette át a hatalmat"
+     ],
+     [
+      "wallenberg",
+      "szalasi",
+      "konfliktus",
+      "embermentő a nyilas terror idején; védlevelekkel és védett házakkal zsidók ezreit mentette"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Horthy Miklós rádiószózata, 1944. október 15. (saját összefoglaló)",
+    "szoveg": "A kormányzó kijelentette: minden józanul gondolkodó számára világos, hogy Németország elvesztette a háborút. Ezért közölte a német birodalom képviselőjével, hogy Magyarország fegyverszünetet köt korábbi ellenfeleivel, és beszünteti velük szemben az ellenségeskedést.",
+    "kerdes": "Miért és milyen előzmények után próbált Magyarország kilépni a háborúból? Miért bukott el a kiugrási kísérlet, és mi következett utána?"
+   }
   },
   {
    "id": "m10",
@@ -2866,7 +4607,125 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: hideghaboru-rakosi-diktatura"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "rakosi",
+      "Rákosi Mátyás",
+      "az MDP vezetője (1948–1956), a kommunista diktatúra első embere",
+      "Rákosi"
+     ],
+     [
+      "sztalin",
+      "Joszif Sztálin",
+      "a Szovjetunió diktátora"
+     ],
+     [
+      "gero",
+      "Gerő Ernő",
+      "kommunista vezető, a gazdaságpolitika irányítója"
+     ],
+     [
+      "farkas",
+      "Farkas Mihály",
+      "honvédelmi miniszter"
+     ],
+     [
+      "rajk",
+      "Rajk László",
+      "kommunista belügy-, majd külügyminiszter"
+     ],
+     [
+      "mindszenty",
+      "Mindszenty József",
+      "esztergomi érsek, bíboros"
+     ],
+     [
+      "kovacs",
+      "Kovács Béla",
+      "a Független Kisgazdapárt főtitkára"
+     ],
+     [
+      "nagyf",
+      "Nagy Ferenc",
+      "kisgazda miniszterelnök (1946–1947)"
+     ],
+     [
+      "nagyi",
+      "Nagy Imre",
+      "miniszterelnök az „új szakasz” idején (1953–1955)"
+     ]
+    ],
+    "l": [
+     [
+      "sztalin",
+      "rakosi",
+      "hatalom",
+      "mintaképe és ura; Rákosi magát „Sztálin legjobb magyar tanítványának” mutatta"
+     ],
+     [
+      "gero",
+      "rakosi",
+      "hatalom",
+      "helyettese; az erőltetett iparosítás irányítója"
+     ],
+     [
+      "farkas",
+      "rakosi",
+      "hatalom",
+      "honvédelmi minisztere; a koncepciós perek egyik irányítója"
+     ],
+     [
+      "rajk",
+      "rakosi",
+      "konfliktus",
+      "áldozata; koncepciós per, kivégezték (1949)"
+     ],
+     [
+      "farkas",
+      "rajk",
+      "konfliktus",
+      "a kihallgatását irányította"
+     ],
+     [
+      "mindszenty",
+      "rakosi",
+      "konfliktus",
+      "szembeszállt vele; koncepciós perben életfogytiglanra ítélték (1949)"
+     ],
+     [
+      "kovacs",
+      "rakosi",
+      "konfliktus",
+      "a „szalámitaktika” áldozata; a szovjet hatóságok elhurcolták (1947)"
+     ],
+     [
+      "nagyf",
+      "rakosi",
+      "konfliktus",
+      "politikai ellenfele; lemondásra kényszerítették (1947)"
+     ],
+     [
+      "kovacs",
+      "nagyf",
+      "szovetseg",
+      "párttársa; Független Kisgazdapárt"
+     ],
+     [
+      "nagyi",
+      "rakosi",
+      "konfliktus",
+      "riválisa; az „új szakasz” reformjai (1953)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Az 1949. évi XX. törvény (alkotmány) első paragrafusai",
+    "szoveg": "„1. § Magyarország népköztársaság. 2. § (1) A Magyar Népköztársaság a munkások és dolgozó parasztok állama.”",
+    "kerdes": "Mit árul el a szöveg az új állam jellegéről? Mennyiben tért el a valóság az alkotmány szövegétől?"
+   }
   },
   {
    "id": "m11",
@@ -3022,7 +4881,107 @@
    "forrasok": [
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: hideghaboru-1956"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "nagy",
+      "Nagy Imre",
+      "a forradalom miniszterelnöke (1956. október 24. – november 4.)"
+     ],
+     [
+      "gero",
+      "Gerő Ernő",
+      "az MDP első titkára (1956. július – október 25.)"
+     ],
+     [
+      "kadar",
+      "Kádár János",
+      "kommunista politikus, november 4-től a szovjet támogatású kormány vezetője"
+     ],
+     [
+      "hruscsov",
+      "Nyikita Hruscsov",
+      "szovjet pártvezető"
+     ],
+     [
+      "maleter",
+      "Maléter Pál",
+      "honvédelmi miniszter (1956. november)"
+     ],
+     [
+      "mindszenty",
+      "Mindszenty József",
+      "esztergomi érsek"
+     ],
+     [
+      "pongratz",
+      "Pongrátz Gergely",
+      "a Corvin közi felkelők parancsnoka"
+     ],
+     [
+      "gimes",
+      "Gimes Miklós",
+      "újságíró, Nagy Imre munkatársa"
+     ]
+    ],
+    "l": [
+     [
+      "gero",
+      "nagy",
+      "konfliktus",
+      "a pártvezetés feje; október 23-i rádióbeszéde szította az indulatokat"
+     ],
+     [
+      "kadar",
+      "nagy",
+      "konfliktus",
+      "kormánytársa, majd ellenfele; november 4-én szovjet támogatással ellenkormányt alakított"
+     ],
+     [
+      "hruscsov",
+      "nagy",
+      "konfliktus",
+      "elrendelte a második szovjet beavatkozást (november 4.)"
+     ],
+     [
+      "hruscsov",
+      "kadar",
+      "hatalom",
+      "őt állította az új kormány élére"
+     ],
+     [
+      "maleter",
+      "nagy",
+      "szovetseg",
+      "honvédelmi minisztere; a tárgyalásokon letartóztatták (november 3.), kivégezték (1958)"
+     ],
+     [
+      "mindszenty",
+      "nagy",
+      "egyeb",
+      "a forradalom szabadította ki (október 30.); rádióbeszéd (november 3.)"
+     ],
+     [
+      "pongratz",
+      "nagy",
+      "egyeb",
+      "a Corvin közi felkelők parancsnoka; a fegyveres ellenállás egyik központja"
+     ],
+     [
+      "gimes",
+      "nagy",
+      "szovetseg",
+      "munkatársa; vele együtt végezték ki (1958. június 16.)"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Az egyetemisták 16 pontjából, 1956. október 22. (saját összefoglaló)",
+    "szoveg": "Az egyetemisták követelték a szovjet csapatok kivonását, új kormányt Nagy Imre vezetésével, a felelős vezetők bíróság elé állítását, több párt részvételével tartott általános, egyenlő és titkos választást, valamint a szólás- és sajtószabadságot.",
+    "kerdes": "Mit követeltek a forradalom résztvevői? Melyik követelés teljesült a forradalom napjaiban, és mi akadályozta meg a többit?"
+   }
   },
   {
    "id": "m12",
@@ -3177,7 +5136,108 @@
     "iskolai témakörlista: Történelem – hirdethető témakörök",
     "lecke: hideghaboru-kadar-korszak",
     "lecke: hideghaboru-rendszervaltoztatas"
-   ]
+   ],
+   "szereplok": {
+    "p": [
+     [
+      "kadar",
+      "Kádár János",
+      "az MSZMP első titkára, majd főtitkára (1956–1988)",
+      "Kádár"
+     ],
+     [
+      "nagy",
+      "Nagy Imre",
+      "az 1956-os forradalom miniszterelnöke"
+     ],
+     [
+      "hruscsov",
+      "Nyikita Hruscsov",
+      "szovjet pártvezető (1953–1964)"
+     ],
+     [
+      "brezsnyev",
+      "Leonyid Brezsnyev",
+      "szovjet pártvezető (1964–1982)"
+     ],
+     [
+      "aczel",
+      "Aczél György",
+      "a kultúrpolitika irányítója"
+     ],
+     [
+      "nyers",
+      "Nyers Rezső",
+      "gazdaságpolitikus, az új gazdasági mechanizmus kidolgozója"
+     ],
+     [
+      "grosz",
+      "Grósz Károly",
+      "miniszterelnök (1987–1988), majd pártfőtitkár"
+     ],
+     [
+      "mindszenty",
+      "Mindszenty József",
+      "esztergomi érsek"
+     ]
+    ],
+    "l": [
+     [
+      "kadar",
+      "nagy",
+      "konfliktus",
+      "kivégeztette (1958); újratemetése (1989. június 16.) a rendszerváltás jelképe lett"
+     ],
+     [
+      "hruscsov",
+      "kadar",
+      "hatalom",
+      "hatalomba juttatta (1956. november 4.)"
+     ],
+     [
+      "brezsnyev",
+      "kadar",
+      "hatalom",
+      "felettese; csehszlovákiai bevonulás (1968), a reformok fékezése"
+     ],
+     [
+      "aczel",
+      "kadar",
+      "hatalom",
+      "kultúrpolitikusa; „3T”: tiltott, tűrt, támogatott"
+     ],
+     [
+      "nyers",
+      "kadar",
+      "hatalom",
+      "gazdaságpolitikusa; az új gazdasági mechanizmus (1968)"
+     ],
+     [
+      "brezsnyev",
+      "nyers",
+      "konfliktus",
+      "a reform visszafogását sürgette; szovjet nyomásra Nyerset félreállították (1974)"
+     ],
+     [
+      "grosz",
+      "kadar",
+      "konfliktus",
+      "utódja; az 1988. májusi pártértekezleten leváltotta"
+     ],
+     [
+      "mindszenty",
+      "kadar",
+      "konfliktus",
+      "ellenfele; 1956 és 1971 között az amerikai követségen élt"
+     ]
+    ]
+   },
+   "szim_forras": {
+    "tipus": "szöveg",
+    "cim": "Kádár János mondása, 1961 (közismert szállóige)",
+    "szoveg": "„Aki nincs ellenünk, az velünk van.”",
+    "kerdes": "Milyen politikai irányváltást jelez a mondat? Hogyan jelent meg ez a hétköznapokban (amnesztia, „gulyáskommunizmus”, „3T”)?"
+   }
   }
  ],
  "forrasok": [

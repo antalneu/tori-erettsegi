@@ -39,6 +39,7 @@ def year_of(label):
     return None
 
 
+NET_TYPES = {'csalad', 'szerelem', 'konfliktus', 'szovetseg', 'hatalom', 'egyeb'}
 TEXT_CHECKS = [
     (re.compile(r'\b(1[0-9]{3}|[1-9][0-9]{2})-(1[0-9]{3}|[0-9]{2,3})\b'), 'évszám-intervallum kötőjellel (nagykötőjel – kell)'),
     (re.compile(r'Kr\.e\.|Kr\. e\.(?=\d)|Kr\.u\.'), 'Kr. e./Kr. u. írásmód (szóközzel: „Kr. e. 490”)'),
@@ -373,6 +374,33 @@ def main():
             for k in t.get('kidolgozas', []):
                 if not (isinstance(k, dict) and k.get('cim') and k.get('szoveg')): err(f'szóbeli {t.get("id")}: hibás kidolgozás-bekezdés')
             text_scan(f'szóbeli {t.get("id")}', t)
+            # szereplőháló: [azonosító, név, szerep, (rövid név)], kapcsolat: [kitől, kihez, típus, felirat]; mindenki elérhető a központi szereplőtől
+            sr = t.get('szereplok')
+            w = f'szóbeli {t.get("id")} szereplőháló'
+            if not tt or t in tt:
+                if not isinstance(sr, dict): err(f'{w}: hiányzik')
+            if isinstance(sr, dict):
+                P, Ls = sr.get('p') or [], sr.get('l') or []
+                pid = [x[0] if isinstance(x, list) and x else None for x in P]
+                if not 3 <= len(P) <= 9: err(f'{w}: {len(P)} szereplő (3–9 fér el az ábrán)')
+                for x in P:
+                    if not (isinstance(x, list) and 3 <= len(x) <= 4 and all(isinstance(y, str) and y.strip() for y in x) and re.fullmatch(r'[a-z][a-z0-9]{0,19}', x[0])): err(f'{w}: hibás szereplő {x!r}')
+                if len(pid) != len(set(pid)): err(f'{w}: ismétlődő szereplő-azonosító')
+                adj = {i: set() for i in pid}
+                for l in Ls:
+                    if not (isinstance(l, list) and len(l) == 4 and l[0] in adj and l[1] in adj and l[0] != l[1] and l[2] in NET_TYPES and isinstance(l[3], str) and l[3].strip()):
+                        err(f'{w}: hibás kapcsolat {l!r}'); continue
+                    adj[l[0]].add(l[1]); adj[l[1]].add(l[0])
+                    if len(l[3].split(';')[0]) > 70: warn(f'{w}: túl hosszú ábrafelirat (a „;” előtti rész legfeljebb 70 karakter): {l[3][:40]}…')
+                if pid and pid[0] in adj:
+                    seen, st = {pid[0]}, [pid[0]]
+                    while st:
+                        for y in adj[st.pop()] - seen: seen.add(y); st.append(y)
+                    if seen != set(adj): err(f'{w}: nincs kapcsolatban a központi szereplővel: {", ".join(sorted(set(adj) - seen))}')
+            sf = t.get('szim_forras')
+            if sf is not None and not (isinstance(sf, dict) and all(isinstance(sf.get(k), str) and sf.get(k).strip() for k in ('cim', 'szoveg', 'kerdes'))):
+                err(f'szóbeli {t.get("id")}: hibás szimulátor-forrás')
+            elif sf is None and t in tt: warn(f'szóbeli {t.get("id")}: nincs szimulátor-forrás')
         ids = [t.get('id') for t in tt + kieg]
         if len(ids) != len(set(ids)): err('szóbeli: ismétlődő tétel-azonosító')
         sors = [t['sorszam'] for t in tt if t.get('sorszam')]

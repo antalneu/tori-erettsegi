@@ -1718,3 +1718,22 @@ a.badge:hover{background:var(--btn2-hover)}
 h1 .sz-num{font-size:.45em;vertical-align:.4em;margin-right:.15em}
 .sz-kid p{max-width:var(--measure);line-height:1.65}
 .sz-kid h3{margin:1.25em 0 .35em}
+/* Szóbeli: szereplőháló a tételoldalon */
+.sz-netsec .lx-net{margin-top:10px;padding:0;border:0;background:transparent}
+/* Tételhúzás-szimulátor */
+.sim-cta{display:block;margin:16px 0 4px}
+.sim-cta .card{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.sim-start fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}
+.sim-start legend{font-weight:600;margin-bottom:8px;padding:0}
+.sim-task{margin-bottom:12px}
+.sim-task p{max-width:var(--measure)}
+.sim-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:12px}
+@media (min-width:980px){.sim-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:start}.sim-grid .sim-notes{position:sticky;top:calc(var(--top) + 72px)}}
+.sim-src{margin-bottom:12px}
+.sim-src h3{margin:.3em 0 .55em}
+.sim-q{margin:0 0 12px;padding:.15em 0 .15em 1em;border-left:2px solid var(--accent);font-family:var(--f-serif);font-style:italic;line-height:1.6;color:var(--ink-2);max-width:var(--measure)}
+.sim-notes label{display:block;margin-bottom:8px}
+.sim-notes textarea{min-height:16rem}
+.sim-notes-ro{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9375rem;line-height:1.55}
+.sim-srcbox{margin-top:12px}
+.exam-clock.over b{color:var(--bad)}

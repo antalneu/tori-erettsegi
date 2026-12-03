@@ -127,8 +127,12 @@ A tételcímek szó szerint az iskolai listából („Történelem – hirdethet
  "fogalmak":["..."],"evszamok":["..."],"szemelyek":["..."],
  "forrastipusok":["szöveges forrás","térkép","..."],
  "idobeosztas":[{"perc":"0–1","mit":"..."}],  // 15 perces felelet, az utolsó sor 15-tel végződik
- "kerdesek":["tipikus kérdés"],"hibak":["tipikus hiba"],"forrasok":["lecke: ..."]}]}
+ "kerdesek":["tipikus kérdés"],"hibak":["tipikus hiba"],"forrasok":["lecke: ..."],
+ "szereplok":{"p":[["periklesz","Periklész","rövid szerep","(rövid név)"], ...],   // az első a központi szereplő, 3–9 fő
+              "l":[["kimon","periklesz","konfliktus","ellenfele; részletek csak a listában"], ...]},
+ "szim_forras":{"tipus":"szöveg","cim":"... (saját átirat)","szoveg":"...","kerdes":"..."}}]}
 ```
+A `szereplok` a tételoldal szereplőhálója (a magyar oldal buborékos ábrájának motorja). Kapcsolattípus: `csalad`, `szerelem` (házasság, élettárs), `konfliktus`, `szovetseg`, `hatalom` (alá-/fölérendeltség), `egyeb` (előd, utód, kortárs). A felirat a „kitől” szereplő szemszögéből szól; a „;” előtti rész (legfeljebb 70 karakter) kerül az ábrára, a teljes szöveg a listába. Minden szereplőnek elérhetőnek kell lennie a központi szereplőtől. A `szim_forras` a tételhúzás-szimulátor (`#/szobeli/huzas`) szöveges forrása: rövid saját átirat vagy összefoglaló közismert forrásról; mellé a szimulátor a tétel leckéihez rendelt térképek egyikét és az atlaszlapokat adja. A szimulátor állapota a `tortkozep.v1.szim` kulcson: `{pool, len, hist:[{id,ts,ans,pont,max}], cur:{id,phase,ps,pl,map,notes,as,ae,chk}}`.
 Azonosítók: `e1`–`e8` (egyetemes), `m1`–`m12` (magyar); a `sorszam` a lista számozása (E1…, M1…). A `kiegeszito: true` tételek külön blokkban jelennek meg (jelenleg nincs ilyen).
 
 ## 7. `gyakorlas.json`, `strategia.json` – feladattípus/stratégia-ügynök
