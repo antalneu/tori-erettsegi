@@ -383,7 +383,7 @@ function viewHome(main) {
   const eras = D.tematika.temakorok.map(tk => Object.assign({ tk }, eraStats(tk)));
   const upcoming = LESSONS.filter(l => !lessonDone(l.id) && (!nx || l.id !== nx.l.id)).slice(0, 4);
   const kinds = { lecke: 'Lecke', kartya: 'Ismétlés', feladat: 'Hivatalos feladat' };
-  const QL = [['#/felmeres', 'Témakör-felmérés', '10 kérdés: hol tartasz egy korszakban'], ['#/gyakorlas/esszeiro', 'Esszéíró', 'Szószámlálóval, időre'], ['#/proba', 'Próbaérettségi', 'Teljes feladatsor, 180 perc'], ['#/szobeli', 'Szóbeli', 'Tételvázlatok, 15 perces gyakorló'], ['#/idovonal', 'Idővonal', (D.idovonal || []).length + ' esemény időrendben'], ['#/terkepek', 'Térképek', (D.terkepek || []).length + ' saját rajzolású térkép'], ['#/fogalomtar', 'Fogalomtár', 'Fogalmak magyarázattal'], ['#/szemelyek', 'Személyek', 'Ki kicsoda a tananyagban']];
+  const QL = [['#/felmeres', 'Témakör-felmérés', '10 kérdés: hol tartasz egy korszakban'], ['#/gyakorlas/esszeiro', 'Esszéíró', 'Szószámlálóval, időre'], ['#/proba', 'Próbaérettségi', 'Teljes feladatsor, 180 perc'], ['#/szobeli', 'Szóbeli', (((D.szobeli || {}).tetelek || []).length) + ' kidolgozott tétel, 15 perces gyakorló'], ['#/idovonal', 'Idővonal', (D.idovonal || []).length + ' esemény időrendben'], ['#/terkepek', 'Térképek', (D.terkepek || []).length + ' saját rajzolású térkép'], ['#/fogalomtar', 'Fogalomtár', 'Fogalmak magyarázattal'], ['#/szemelyek', 'Személyek', 'Ki kicsoda a tananyagban']];
   main.innerHTML = `
   <header class="intro">${subjectSwitch()}<span class="label">Középszintű érettségi</span><h1>Történelem</h1>
     <p class="intro-s">${greet()}. Még ${left} nap az írásbeliig. ${t && t.done ? 'A mai tervet teljesítetted.' : `Mára kb. ${tot} perc tanulást terveztünk.`}</p>
@@ -1409,7 +1409,7 @@ function oralPractice(main, t) {
       phase = 'run'; const start = Date.now();
       box.innerHTML = `<div class="exam-clock"><span>Felelet:</span> <b id="op-clock">0:00</b> / 15:00</div>${t.szempontok ? `<div class="card"><b>Szempontok</b>${list(t.szempontok)}</div>` : ''}<ol class="op-rows">${rows.map((r, i) => `<li data-r="${i}"><b>${r.a}–${r.b}. perc</b> ${inline(r.mit)}</li>`).join('')}</ol><button class="btn primary" id="op-stop">Befejeztem</button>`;
       $('#op-stop').focus({ preventScroll: true });
-      $('.grid-2.oral-content', main) && ($('.grid-2.oral-content', main).hidden = true);
+      $$('.oral-content', main).forEach(x => x.hidden = true);
       stopTimer(); const tick = () => { const el = (Date.now() - start) / 1000; $('#op-clock').textContent = fmtTime(el); const m = el / 60; $$('.op-rows li', box).forEach((li, i) => { const on = m >= rows[i].a && m < rows[i].b; li.classList.toggle('now', on); if (on && li.getAttribute('aria-current') !== 'step') li.setAttribute('aria-current', 'step'); else if (!on) li.removeAttribute('aria-current'); }); if (el >= total) { stopTimer(); announce('Letelt a 15 perc'); } }; tick(); TIMER = setInterval(tick, 1000);
       box.dataset.start = start;
     } else if (e.target.id === 'op-stop') {
@@ -1418,7 +1418,7 @@ function oralPractice(main, t) {
       box.innerHTML = `<p>Felelet hossza: <b>${fmtTime(secs)}</b> ${secs < 10 * 60 ? '<span class="chip warn">rövid – próbáld kitölteni a 15 percet</span>' : secs > 15 * 60 ? '<span class="chip bad">túl hosszú</span>' : '<span class="chip ok">jó időbeosztás</span>'}</p>
       <h3>Mit említettél meg?</h3><p class="small muted">Pipáld ki a kulcsszavakat, amelyeket a feleletben használtál.</p><ul class="checklist">${words.map((w, i) => `<li><input type="checkbox" id="kw${i}"><label for="kw${i}">${esc(w)}</label></li>`).join('')}</ul><p id="op-res" class="big-num" role="status"></p><button class="btn" id="op-again">Újra</button>`;
       const hh = $('h3', box); hh.tabIndex = -1; hh.focus({ preventScroll: true });
-      $('.grid-2.oral-content', main) && ($('.grid-2.oral-content', main).hidden = false);
+      $$('.oral-content', main).forEach(x => x.hidden = false);
       const res = () => { const n = $$('.checklist input:checked', box).length; $('#op-res').textContent = `${n}/${words.length} kulcsszó`; save('oral', Object.assign({}, S.oral, { [t.id]: { best: Math.max(n, (S.oral[t.id] || {}).best || 0), max: words.length, ts: Date.now() } })); };
       $$('.checklist input', box).forEach(c => c.onchange = res); res();
     } else if (e.target.id === 'op-again') { phase = 'ready'; draw(); $('#op-start', box).focus({ preventScroll: true }); }
@@ -1428,29 +1428,38 @@ function oralPractice(main, t) {
 /* ============ Szóbeli ============ */
 function viewSzobeli(main, parts) {
   const sz = D.szobeli || { tetelek: [] };
+  const fo = sz.tetelek.filter(t => !t.kiegeszito);
+  const kor = t => t['1849_utan'] ? '1849 után' : '1849 előtt';
+  const num = t => t.sorszam ? `<span class="sz-num" aria-hidden="true">${esc(t.sorszam)}</span>` : '';
+  const card = t => `<a class="cardlink" href="#/szobeli/${t.id}"><div class="card sz-card">${num(t)}<div><b>${esc(t.cim)}</b><div class="small muted">${esc(t.terulet)} · ${kor(t)}</div></div></div></a>`;
   if (parts[0]) {
     const t = sz.tetelek.find(x => x.id === parts[0]); if (!t) throw new NotFound();
     setTitle(t.cim);
-    main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/szobeli">Szóbeli</a></nav><h1>${esc(t.cim)}</h1>
-    <div class="row small"><span class="chip teal">${esc(t.terulet)}</span><span class="chip">${t.magyar ? 'magyar' : 'egyetemes'}</span><span class="chip">${t['1849_utan'] ? '1849 után' : '1849 előtt'}</span></div>
-    <div class="notice warn small">Ez nem hivatalos tétel: a vizsgakövetelmény tématerületei alapján készült gyakorló vázlat. A valódi tételsort az iskolád állítja össze, és csak a vizsgán ismered meg.</div>
-    ${t.szempontok && t.szempontok.length ? `<div class="card" style="margin-bottom:12px"><h2 style="margin-top:0">A tétel szempontjai (minta)</h2>${list(t.szempontok)}</div>` : ''}
+    const i = fo.indexOf(t), prev = i > 0 ? fo[i - 1] : null, next = i >= 0 && i < fo.length - 1 ? fo[i + 1] : null;
+    const kid = t.kidolgozas || [];
+    main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/szobeli">Szóbeli</a> › <span>${t.magyar ? 'Magyar történelem' : 'Egyetemes történelem'}</span></nav><h1>${t.sorszam ? `<span class="sz-num">${esc(t.sorszam)}</span> ` : ''}${esc(t.cim)}</h1>
+    <div class="row small"><span class="chip">${t.magyar ? 'magyar' : 'egyetemes'}</span><span class="chip">${kor(t)}</span><span class="chip teal">${esc(t.terulet)}</span></div>
+    <div class="notice small">A cím az iskolád kihirdetett témakörlistájából való, a kidolgozás saját gyakorlóanyag. A vizsgán a tételhez feladat és forrás(ok) is tartoznak – ezeket csak a húzáskor ismered meg, ezért a feleletben mindig a kapott forrásra építs.</div>
+    ${t.szempontok && t.szempontok.length ? `<div class="card" style="margin-bottom:12px"><h2 style="margin-top:0">A tétel szempontjai</h2>${list(t.szempontok)}</div>` : ''}
     <section class="card" style="margin-bottom:12px" aria-labelledby="op-h"><h2 id="op-h" style="margin-top:0">Felelet-gyakorló mód</h2><div id="oral-box"></div>${S.oral[t.id] ? `<p class="small muted">Legjobb eredményed: ${S.oral[t.id].best}/${S.oral[t.id].max} kulcsszó</p>` : ''}</section>
     <div class="grid-2 oral-content"><div class="card"><h2>Vázlat</h2>${list(t.vazlat)}</div><div class="card"><h2>15 perces felelet</h2><div class="table-wrap"><table><tbody>${(t.idobeosztas || []).map(r => `<tr><td style="white-space:nowrap"><b>${esc(r.perc)}</b></td><td>${inline(r.mit)}</td></tr>`).join('')}</tbody></table></div></div></div>
-    <div class="grid-2" style="margin-top:12px"><div class="card"><h3>Kulcsfogalmak</h3><p>${(t.fogalmak || []).map(esc).join(' · ')}</p><h3>Évszámok</h3><p>${(t.evszamok || []).map(esc).join(' · ')}</p><h3>Személyek</h3><p>${(t.szemelyek || []).map(esc).join(' · ')}</p></div>
+    ${kid.length ? `<section class="card sz-kid oral-content" aria-labelledby="kid-h" style="margin-top:12px"><h2 id="kid-h" style="margin-top:0">Kidolgozott tétel</h2><p class="small muted">Mintafelelet folyó szövegben (hangosan kb. 5–6 perc). A kapott forrás elemzésével és a részletek kifejtésével töltsd ki a 10–15 percet.</p>${kid.map(k => `<h3>${esc(k.cim)}</h3>${md(k.szoveg)}`).join('')}</section>` : ''}
+    <div class="grid-2" style="margin-top:12px"><div class="card"><h3>Kulcsfogalmak</h3><p>${(t.fogalmak || []).map(esc).join(' · ')}</p><h3>Évszámok</h3>${list(t.evszamok)}<h3>Személyek</h3><p>${(t.szemelyek || []).map(esc).join(' · ')}</p></div>
     <div class="card"><h3>Várható forrástípusok</h3>${list(t.forrastipusok)}<h3>Tipikus kérdések</h3>${list(t.kerdesek)}<h3>Tipikus hibák</h3>${list(t.hibak)}</div></div>
-    ${t.leckek && t.leckek.length ? `<h2>Kapcsolódó leckék</h2><ul>${t.leckek.filter(x => L[x]).map(x => `<li>${lessonLink(x)}</li>`).join('')}</ul>` : ''}`;
+    ${t.leckek && t.leckek.length ? `<h2>Kapcsolódó leckék</h2><ul>${t.leckek.filter(x => L[x]).map(x => `<li>${lessonLink(x)}</li>`).join('')}</ul>` : ''}
+    <div class="lesson-nav">${prev ? `<a class="btn" href="#/szobeli/${prev.id}">← ${esc(prev.sorszam || 'Előző')}</a>` : '<span></span>'}<a class="btn" href="#/szobeli">Összes tétel</a>${next ? `<a class="btn" href="#/szobeli/${next.id}">${esc(next.sorszam || 'Következő')} →</a>` : '<span></span>'}</div>`;
     oralPractice(main, t);
     return;
   }
   setTitle('Szóbeli');
-  const ter = [...new Set(sz.tetelek.filter(t => !t.kiegeszito).map(t => t.terulet))];
-  main.innerHTML = `<h1>Szóbeli tételvázlatok</h1>
-  <p class="lead">${sz.tetelek.filter(t => !t.kiegeszito).length} gyakorló tételvázlat a középszintű szóbeli tématerületei szerint, mindegyik 15 perces felelethez igazítva.</p>
+  const eg = fo.filter(t => !t.magyar), hu = fo.filter(t => t.magyar);
+  main.innerHTML = `<h1>Szóbeli tételek</h1>
+  <p class="lead">Az iskolád ${fo.length} kihirdetett témaköre (${eg.length} egyetemes, ${hu.length} magyar történelem) kidolgozva: szempontok, vázlat, 15 perces időbeosztás, kidolgozott mintafelelet, kulcsfogalmak, évszámok, tipikus kérdések és hibák.</p>
   <div class="notice warn">${md(sz.megjegyzes)}</div>
   <p><a href="#/vizsga">Mit tegyél a szóbelin? (vizsgastratégia) →</a> · Középszintű szóbeli vizsgák: <b>${esc(D.vizsga.szobeli_kozep.cimke)}</b></p>
-  ${ter.map(r => `<h2>${esc(r)}</h2><div class="grid-2">${sz.tetelek.filter(t => t.terulet === r && !t.kiegeszito).map(t => `<a class="cardlink" href="#/szobeli/${t.id}"><div class="card"><b>${esc(t.cim)}</b><div class="small muted">${t.magyar ? 'magyar' : 'egyetemes'} · ${t['1849_utan'] ? '1849 után' : '1849 előtt'}</div></div></a>`).join('')}</div>`).join('')}
-  ${sz.tetelek.some(t => t.kiegeszito) ? `<h2>Kiegészítő tételvázlatok</h2><p class="small muted">Gyakori témák, amelyek nem fértek bele a 21-es mintatételsorba (a valódi tételsor 20–22 tételből áll).</p><div class="grid-2">${sz.tetelek.filter(t => t.kiegeszito).map(t => `<a class="cardlink" href="#/szobeli/${t.id}"><div class="card"><b>${esc(t.cim)}</b><div class="small muted">${esc(t.terulet)} · ${t.magyar ? 'magyar' : 'egyetemes'}</div></div></a>`).join('')}</div>` : ''}`;
+  ${eg.length ? `<h2>Egyetemes történelem</h2><div class="grid-2">${eg.map(card).join('')}</div>` : ''}
+  ${hu.length ? `<h2>Magyar történelem</h2><div class="grid-2">${hu.map(card).join('')}</div>` : ''}
+  ${sz.tetelek.some(t => t.kiegeszito) ? `<h2>Kiegészítő tételvázlatok</h2><div class="grid-2">${sz.tetelek.filter(t => t.kiegeszito).map(card).join('')}</div>` : ''}`;
 }
 
 /* ============ Idővonal ============ */
@@ -1679,7 +1688,7 @@ function viewTerv(main) {
     return `<div class="week ${now ? 'now' : ''}"><div class="row"><b>${w.w + 1}. hét</b><span class="small muted">${fmtDate(w.ws)} – ${fmtDate(w.we)}</span>${now ? '<span class="chip acc">most</span>' : ''}${w.ls.length ? `<span class="chip ${done === w.ls.length ? 'ok' : ''}">${done}/${w.ls.length}</span>` : ''}</div>
     ${w.review ? `<ul><li><a href="#/proba/${(sets[(w.w - learnWeeks) % sets.length] || {}).sor}">Próbaérettségi: ${esc((sets[(w.w - learnWeeks) % sets.length] || {}).idoszak || '')}</a></li><li>A <a href="#/haladas">gyenge pontjaid</a> átnézése</li><li>Napi kártyaismétlés</li></ul>`
       : `<ul>${w.ls.map(l => `<li>${lessonLink(l.id)} <span class="small muted">kb. ${lessonMinutesLeft(l)} perc</span>${frequent(l) ? ' <span class="chip acc small">Gyakran jön</span>' : ''}</li>`).join('') || '<li class="muted">Ismétlés</li>'}</ul>`}</div>`; }).join('')}
-  <h2>A szóbelire</h2><p>Az írásbeli után a <a href="#/szobeli">szóbeli tételvázlatokkal</a> és a felelet-gyakorló móddal készülj (középszintű szóbeli: ${esc(D.vizsga.szobeli_kozep.cimke)}).</p>`;
+  <h2>A szóbelire</h2><p>Az írásbeli után a <a href="#/szobeli">kidolgozott szóbeli tételekkel</a> és a felelet-gyakorló móddal készülj (középszintű szóbeli: ${esc(D.vizsga.szobeli_kozep.cimke)}).</p>`;
   $$('[data-min]', main).forEach(b => b.onclick = () => { save('settings', Object.assign({}, S.settings, { dailyMin: +b.dataset.min })); render(); });
   $$('[data-mode]', main).forEach(b => b.onclick = () => { save('plan', Object.assign({}, S.plan, { mode: b.dataset.mode })); render(); });
 }
@@ -1693,7 +1702,7 @@ function buildIndex() {
   (D.szemelyek || []).forEach(p => idx.push({ t: 'Személy', title: p.nev, href: `#/szemelyek?q=${encodeURIComponent(p.nev)}`, text: (p.evek || '') + ' ' + p.szerep }));
   (D.idovonal || []).forEach(e => idx.push({ t: 'Évszám', title: `${e.cimke} – ${e.cim}`, href: e.lecke && L[e.lecke] ? `#/tananyag/${e.lecke}/fogalmak` : '#/idovonal', text: '' }));
   TASKS.forEach(t => idx.push({ t: 'Hivatalos feladat', title: `${t.idoszak} ${t.sorszam}. – ${t.cim || ''}`, href: `#/erettsegi/${t.id}`, text: t.kereso || '' }));
-  ((D.szobeli || {}).tetelek || []).forEach(s => idx.push({ t: 'Szóbeli', title: s.cim, href: `#/szobeli/${s.id}`, text: (s.vazlat || []).join(' ') }));
+  ((D.szobeli || {}).tetelek || []).forEach(s => idx.push({ t: 'Szóbeli', title: (s.sorszam ? s.sorszam + ' · ' : '') + s.cim, href: `#/szobeli/${s.id}`, text: [...(s.vazlat || []), ...(s.kidolgozas || []).map(k => k.szoveg)].join(' ') }));
   (D.terkepek || []).forEach(m => idx.push({ t: 'Térkép', title: m.cim, href: `#/terkepek/${m.id}`, text: (m.figyelj || []).join(' ') }));
   ((D.gyakorlas || {}).tipusok || []).forEach(g => idx.push({ t: 'Gyakorlás', title: g.cim, href: `#/gyakorlas/${g.id}`, text: g.rovid || '' }));
   idx.forEach(i => { i.nt = norm(i.title); i.nx = norm(i.text); });

@@ -117,14 +117,19 @@ Az ügynök kiegészítése:
   "tipp":"hol szoktak pontot veszíteni"}]
 ```
 
-## 6. `szobeli.json` – szóbeli-ügynök (20–22 tétel, NEM hivatalos, a követelményből)
+## 6. `szobeli.json` – az iskola kihirdetett szóbeli témakörei (20 tétel: 8 egyetemes + 12 magyar)
+A tételcímek szó szerint az iskolai listából („Történelem – hirdethető témakörök”) származnak; a kidolgozás saját, nem hivatalos.
 ```json
-{"megjegyzes":"...","tetelek":[{"id":"sz01","cim":"...","teruleta":"Nemzetközi konfliktusok és együttműködés","magyar":true,"1849_utan":false,
- "leckek":["..."],"vazlat":["..."],"fogalmak":["..."],"evszamok":["..."],"szemelyek":["..."],
+{"megjegyzes":"...","temakorlista":"...","aranyok":{...},"forrasok":["..."],"ellenorizetlen":["..."],
+ "tetelek":[{"id":"e1","sorszam":"E1","cim":"...","terulet":"Politikai intézmények, eszmék, ideológiák","magyar":false,"1849_utan":false,
+ "leckek":["..."],"szempontok":["..."],"vazlat":["**Címke:** ..."],
+ "kidolgozas":[{"cim":"Bevezetés","szoveg":"folyó szöveges mintafelelet (md)"}],
+ "fogalmak":["..."],"evszamok":["..."],"szemelyek":["..."],
  "forrastipusok":["szöveges forrás","térkép","..."],
- "idobeosztas":[{"perc":"0–1","mit":"..."}],  // 15 perces felelet
- "kerdesek":["tipikus kérdés"],"hibak":["tipikus hiba"]}]}
+ "idobeosztas":[{"perc":"0–1","mit":"..."}],  // 15 perces felelet, az utolsó sor 15-tel végződik
+ "kerdesek":["tipikus kérdés"],"hibak":["tipikus hiba"],"forrasok":["lecke: ..."]}]}
 ```
+Azonosítók: `e1`–`e8` (egyetemes), `m1`–`m12` (magyar); a `sorszam` a lista számozása (E1…, M1…). A `kiegeszito: true` tételek külön blokkban jelennek meg (jelenleg nincs ilyen).
 
 ## 7. `gyakorlas.json`, `strategia.json` – feladattípus/stratégia-ügynök
 Feladattípusonkénti gyakorló modulok (forráselemzés, térkép, táblázat/diagram, kép, rövid válasz, kifejtős/esszé) + esszésablon,

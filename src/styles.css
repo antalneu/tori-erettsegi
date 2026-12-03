@@ -1712,3 +1712,9 @@ a.badge:hover{background:var(--btn2-hover)}
 /* fejléc-kereső: a szélesedés mellett jól látható fókuszkeret is (billentyűzetes használat) */
 .topsearch input[type=search]:focus-visible{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)!important}
 /* UI-END */
+/* Szóbeli tételek: sorszám-jelvény és kidolgozott felelet */
+.sz-card{display:flex;gap:12px;align-items:flex-start}
+.sz-num{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:2.5em;height:1.9em;padding:0 .45em;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-family:var(--f-sans);font-size:.8125rem;font-weight:600;line-height:1;letter-spacing:.02em}
+h1 .sz-num{font-size:.45em;vertical-align:.4em;margin-right:.15em}
+.sz-kid p{max-width:var(--measure);line-height:1.65}
+.sz-kid h3{margin:1.25em 0 .35em}

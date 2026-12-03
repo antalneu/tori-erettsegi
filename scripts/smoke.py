@@ -59,7 +59,7 @@ def main():
     t0 = idx['feladatok'][6]['id']; t1 = idx['feladatok'][14]['id']
     routes = ['#/', '#/tananyag', '#/tananyag#tk-t5', '#/tananyag/vilaghaboruk-trianon/attekintes', '#/tananyag/vilaghaboruk-trianon/fogalmak', '#/kereses?q=kisantant&t=Lecke', '#/proba', '#/felmeres', '#/felmeres/t4', '#/gyakorlas/esszeiro', '#/gyakorlas/esszeiro/K2612-15', '#/gyakorlas/mintaesszek', f'#/tananyag/{l0}', f'#/tananyag/{l0}/fogalmak', f'#/tananyag/{l0}/modszer', f'#/tananyag/{l0}/onellenorzes',
               '#/gyakorlas', '#/gyakorlas/kifejtos', '#/gyakorlas/forras', '#/gyakorlas/kartyak', '#/gyakorlas/evszam', '#/gyakorlas/diagnozis',
-              '#/erettsegi', f'#/erettsegi/{t0}', f'#/erettsegi/{t1}', '#/szobeli', '#/szobeli/sz01', '#/idovonal', '#/fogalomtar', '#/szemelyek',
+              '#/erettsegi', f'#/erettsegi/{t0}', f'#/erettsegi/{t1}', '#/szobeli', '#/szobeli/e1', '#/idovonal', '#/fogalomtar', '#/szemelyek',
               '#/terkepek', '#/haladas', '#/vizsga', '#/terv', '#/kereses?q=tatarjaras', '#/kovetelmeny', '#/nincs-ilyen', '#/tananyag/nincs-ilyen-lecke', '#/%E0%A4%A']
     maps = json.loads((ROOT / 'src' / 'data' / 'terkepek.json').read_text(encoding='utf-8')) if (ROOT / 'src' / 'data' / 'terkepek.json').exists() else []
     if maps: routes += ['#/terkepek/' + m['id'] for m in maps]
@@ -246,7 +246,7 @@ def main():
         page.click('#es-done'); page.wait_for_timeout(100)
         if '/ 17 pont' not in page.inner_text('#es-total'): fail('esszéíró: nincs összesítés')
         # szóbeli gyakorló
-        page.goto(base + '#/szobeli/sz01'); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop'); page.click('#op-stop'); page.wait_for_selector('#op-res')
+        page.goto(base + '#/szobeli/e1'); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop'); page.click('#op-stop'); page.wait_for_selector('#op-res')
         # témakör-felmérés
         page.goto(base + '#/felmeres/t4'); page.wait_for_selector('.quiz')
         n = page.evaluate("document.querySelectorAll('#fm-list .quiz').length")
@@ -269,7 +269,7 @@ def main():
             if page.is_hidden('#banner'): fail(f'settings validálás: a hibás {list(bad)} mezőt nem utasította el')
         # 2. import: szöveges próba/szóbeli/esszé-adat elutasítva
         page.evaluate("localStorage.clear()"); page.goto(base + '#/haladas'); page.reload(); page.wait_for_selector('#imp-go')
-        for key, val in (('oral', {'sz01': {'best': '<img src=x onerror=window.__xss=1>', 'max': 3}}), ('proba', {'26okt': {'start': 1, 'scores': {'a': '<b>'}}}), ('proba', {'26okt': {'start': 1, 'choice': 'xx'}}), ('essays', {'K2612-13': {'total': '<b>'}}), ('settings', {'dailyMin': '<b>'}), ('quiz', {'a#b': 'talan'})):
+        for key, val in (('oral', {'e1': {'best': '<img src=x onerror=window.__xss=1>', 'max': 3}}), ('proba', {'26okt': {'start': 1, 'scores': {'a': '<b>'}}}), ('proba', {'26okt': {'start': 1, 'choice': 'xx'}}), ('essays', {'K2612-13': {'total': '<b>'}}), ('settings', {'dailyMin': '<b>'}), ('quiz', {'a#b': 'talan'})):
             page.fill('#imp-code', json.dumps({'app': 'tortkozep', 'v': 1, 'data': {key: val}})); page.click('#imp-go'); page.wait_for_timeout(80)
             if 'Hibás formájú' not in page.inner_text('#imp-msg'): fail(f'import: hibás {key} adatot elfogadott')
         # 3. import után a régi (lecke:index) kulcsok is átállnak
@@ -295,7 +295,7 @@ def main():
         if not page.evaluate("window.__iv.size"): fail('időzítő-teszt: a próba órája nem indult')
         page.evaluate("location.hash='#/haladas'"); page.wait_for_timeout(150)
         if page.evaluate("window.__iv.size"): fail('időzítő: a próbaórát navigáláskor nem állította le')
-        page.evaluate("location.hash='#/szobeli/sz01'"); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop')
+        page.evaluate("location.hash='#/szobeli/e1'"); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop')
         if page.evaluate("document.activeElement.id") != 'op-stop': fail('felelet-gyakorló: indítás után a fókusz nem a Befejeztem gombon')
         page.evaluate("location.hash='#/terv'"); page.wait_for_timeout(150)
         if page.evaluate("window.__iv.size"): fail('időzítő: a felelet-gyakorló óráját navigáláskor nem állította le')

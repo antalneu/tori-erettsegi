@@ -370,6 +370,13 @@ def main():
             if not ib or not re.search(r'15\D*$', ib[-1].get('perc', '')): err(f'szóbeli {t.get("id")}: az időbeosztás nem 15 percig tart')
             for k in ('vazlat', 'fogalmak', 'evszamok', 'szemelyek', 'forrastipusok', 'kerdesek', 'hibak'):
                 if not t.get(k): err(f'szóbeli {t.get("id")}: üres {k}')
+            for k in t.get('kidolgozas', []):
+                if not (isinstance(k, dict) and k.get('cim') and k.get('szoveg')): err(f'szóbeli {t.get("id")}: hibás kidolgozás-bekezdés')
+            text_scan(f'szóbeli {t.get("id")}', t)
+        ids = [t.get('id') for t in tt + kieg]
+        if len(ids) != len(set(ids)): err('szóbeli: ismétlődő tétel-azonosító')
+        sors = [t['sorszam'] for t in tt if t.get('sorszam')]
+        if len(sors) != len(set(sors)): err('szóbeli: ismétlődő sorszám')
 
     me = j('mintaesszek.json', required=False)
     if me is not None:
