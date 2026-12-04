@@ -57,7 +57,7 @@ def main():
     idx = json.loads((ROOT / 'src' / 'data' / 'feladatok-index.json').read_text(encoding='utf-8'))
     l0 = sorted(data['leckek'], key=lambda l: l['sorrend'])[0]['id']
     t0 = idx['feladatok'][6]['id']; t1 = idx['feladatok'][14]['id']
-    routes = ['#/', '#/tananyag', '#/tananyag#tk-t5', '#/tananyag/vilaghaboruk-trianon/attekintes', '#/tananyag/vilaghaboruk-trianon/fogalmak', '#/kereses?q=kisantant&t=Lecke', '#/proba', '#/felmeres', '#/felmeres/t4', '#/gyakorlas/esszeiro', '#/gyakorlas/esszeiro?hossz=hosszu&csop=tema', '#/erettsegi?resz=II-rovid', '#/gyakorlas/esszeiro/K2612-15', '#/gyakorlas/mintaesszek', f'#/tananyag/{l0}', f'#/tananyag/{l0}/fogalmak', f'#/tananyag/{l0}/modszer', f'#/tananyag/{l0}/onellenorzes',
+    routes = ['#/', '#/tananyag', '#/tananyag#tk-t5', '#/tananyag/vilaghaboruk-trianon/attekintes', '#/tananyag/vilaghaboruk-trianon/fogalmak', '#/kereses?q=kisantant&t=Lecke', '#/proba', '#/felmeres', '#/felmeres/t4', '#/gyakorlas/esszeiro', '#/gyakorlas/esszeiro?hossz=hosszu&csop=tema', '#/erettsegi?resz=II-rovid', '#/gyakorlas/esszeiro/K2612-15', '#/gyakorlas/mintaesszek', '#/gyakorlas/mintaesszek/me11', f'#/tananyag/{l0}', f'#/tananyag/{l0}/fogalmak', f'#/tananyag/{l0}/modszer', f'#/tananyag/{l0}/onellenorzes',
               '#/gyakorlas', '#/gyakorlas/kifejtos', '#/gyakorlas/forras', '#/gyakorlas/kartyak', '#/gyakorlas/evszam', '#/gyakorlas/diagnozis',
               '#/erettsegi', '#/erettsegi?mind=1', '#/tananyag/tema/t1', '#/tananyag/tema/t7', '#/kereses?q=okor', f'#/erettsegi/{t0}', f'#/erettsegi/{t1}', '#/szobeli', '#/szobeli/e1', '#/szobeli/m6', '#/szobeli/huzas', '#/idovonal', '#/fogalomtar', '#/szemelyek',
               '#/terkepek', '#/haladas', '#/vizsga', '#/terv', '#/kereses?q=tatarjaras', '#/kovetelmeny', '#/nincs-ilyen', '#/tananyag/nincs-ilyen-lecke', '#/%E0%A4%A']
@@ -245,6 +245,19 @@ def main():
         if 'jó terjedelem' not in page.inner_text('#es-wc'): fail('esszéíró: a szószámláló nem jelzi a jó terjedelmet')
         page.click('#es-done'); page.wait_for_timeout(100)
         if '/ 17 pont' not in page.inner_text('#es-total'): fail('esszéíró: nincs összesítés')
+        # esszé-útmutató: felépítés, T/K/F/E kártyák, színkapcsoló; a Gyakorlás nem ismétli a hivatalos feladatlistát
+        page.goto(base + '#/gyakorlas/kifejtos'); page.wait_for_selector('.ek-cards')
+        ec = page.evaluate("[document.querySelectorAll('.ek-card').length, document.querySelectorAll('.eb-parts>li').length, document.querySelectorAll('.ek-legend a').length, document.querySelectorAll('#eu-mebox mark[class^=ess-]').length]")
+        if ec[0] != 4 or ec[1] < 5 or ec[2] != 4 or ec[3] < 5: fail(f'esszé-útmutató: hiányos (kártyák, részek, jelmagyarázat, minta-jelölések) {ec}')
+        page.click('[data-essmk]'); page.wait_for_timeout(100)
+        if not page.evaluate("[...document.querySelectorAll('.ess-wrap')].every(w => w.classList.contains('mk-off'))"): fail('esszé-útmutató: a színkapcsoló nem rejti el a jelöléseket')
+        page.click('[data-essmk]'); page.wait_for_timeout(100)
+        page.click('#eu-me [data-me]:not([aria-pressed="true"])'); page.wait_for_timeout(100)
+        if 'Hosszú esszé' not in page.inner_text('#eu-mebox'): fail('esszé-útmutató: a hosszú minta nem jelenik meg')
+        page.click('.ek-legend a >> nth=2'); page.wait_for_timeout(150)
+        if page.evaluate("document.activeElement && document.activeElement.closest('#esz-F') ? 0 : 1"): fail('esszé-útmutató: a jelmagyarázat nem ugrik az F szemponthoz')
+        page.goto(base + '#/gyakorlas'); page.wait_for_selector('.gy-off')
+        if page.evaluate("document.querySelectorAll('main a[href*=\"temakor=\"]').length"): fail('gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista (a Feladatok menüben van)')
         # szóbeli gyakorló
         page.goto(base + '#/szobeli/e1'); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop'); page.click('#op-stop'); page.wait_for_selector('#op-res')
         # témakör-felmérés

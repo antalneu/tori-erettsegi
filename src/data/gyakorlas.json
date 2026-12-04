@@ -451,7 +451,278 @@
    "Nem ismételtem ugyanazt a gondolatot két helyen?",
    "Átnéztem a helyesírást: tulajdonnevek, kis-nagy kezdőbetű, egybe- és különírás, ly–j?",
    "A piszkozatot és a meg nem választott feladat kezdeményét egyértelműen áthúztam?"
-  ]
+  ],
+  "utmutato": {
+   "lead": "A II. részben egy rövid és egy hosszú esszét írsz. Itt azt látod, **hogyan építsd fel**, és mit néz a javító a négy szempont – **T, K, F, E** – szerint.",
+   "osszevetes": [
+    [
+     "Téma",
+     "egyetemes történelem",
+     "magyar történelem"
+    ],
+    [
+     "Terjedelem",
+     "100–130 szó",
+     "210–260 szó"
+    ],
+    [
+     "Pontszám",
+     "17 pont",
+     "33 pont"
+    ],
+    [
+     "T – tér és idő",
+     "1 időbeli + 1 térbeli elem",
+     "2 évszám + 1–2 helyszín"
+    ],
+    [
+     "K – fogalmak",
+     "legalább 3 szakfogalom",
+     "3 általános + 3 konkrét fogalom"
+    ],
+    [
+     "F – forrás",
+     "1 forrás-elem",
+     "3 forrás-elem"
+    ],
+    [
+     "E – saját ismeret",
+     "2 ismeret-elem",
+     "3 ismeret-elem + 1 kiegészítés"
+    ],
+    [
+     "Javasolt idő",
+     "kb. 20 perc",
+     "kb. 40 perc"
+    ]
+   ],
+   "pelda_tema": "Mutassa be a források és ismeretei segítségével az 1848-as áprilisi törvények legfontosabb intézkedéseit! (saját gyakorló kiírás, hosszú esszé)",
+   "felepites": [
+    {
+     "resz": "Tájolás",
+     "rovid": "15–20",
+     "hosszu": "25–35",
+     "k": [
+      "T"
+     ],
+     "mit": "Az első mondat: **mikor és hol** történik. Évszám, korszak, helyszín – ezzel már az elején megvannak a T pontok.",
+     "pelda": "[T]1848 tavaszán[/T], a [T]pesti[/T] forradalom után a [T]Pozsonyban[/T] ülésező utolsó rendi országgyűlés gyorsan elfogadta a reformtörvényeket, amelyeket V. Ferdinánd [T]1848. április 11-én[/T] szentesített."
+    },
+    {
+     "resz": "Fókusz",
+     "rovid": "10–15",
+     "hosszu": "15–20",
+     "k": [
+      "FM"
+     ],
+     "mit": "Egy mondat arról, **mit mutatsz be** – a feladat szavaival. A javító ebből látja, hogy a kérdésre felelsz, nem mellé írsz.",
+     "pelda": "Az áprilisi törvények a 12 pont követeléseinek nagy részét megvalósították, és a rendi Magyarországot polgári állammá alakították."
+    },
+    {
+     "resz": "Forrás-bekezdés",
+     "rovid": "25–30",
+     "hosszu": "60–70",
+     "k": [
+      "F",
+      "K"
+     ],
+     "mit": "Emelj ki a forrásból **egy** (hosszúnál **három**) lényeges információt, és mindegyik után írd le, **mit jelent**: okát, következményét, összefüggését.",
+     "pelda": "[F]A forrásban a 12 pont a közös teherviselést követeli[/F]; [E]ezt a VIII. törvénycikk meg is valósította: ezután a nemesség is adózott, ami a jogegyenlőség felé tett fontos lépés volt[/E]."
+    },
+    {
+     "resz": "Ismeret-bekezdés",
+     "rovid": "40–50",
+     "hosszu": "65–75",
+     "k": [
+      "E",
+      "K",
+      "T"
+     ],
+     "mit": "**Saját tudásból** további tények (rövidnél 2, hosszúnál 3), mindegyik után megállapítással. Ide sűrítsd a **szakfogalmakat** is.",
+     "pelda": "[E]Az ősiség eltörlésével (XV. tc.) a föld szabadon adható-vehető lett, ezért jelzálogként hitelt lehetett felvenni rá[/E]. A [K]népképviseleti[/K] országgyűlést [T]Pesten[/T] évente hívták össze, a [K]felelős kormány[/K] élére Batthyány Lajos került."
+    },
+    {
+     "resz": "Kiegészítés",
+     "rovid": null,
+     "hosszu": "30–40",
+     "k": [
+      "E"
+     ],
+     "mit": "Csak a hosszúban: **önálló, helyes ismeret**, amely alátámasztja az elemzést – előzmény, későbbi következmény, összehasonlítás vagy értékelés (E4).",
+     "pelda": "[E]A törvények rendezetlenül hagyták a hadsereg és a nemzetiségek ügyét, és ez a következő hónapokban súlyos konfliktusokhoz vezetett[/E]."
+    },
+    {
+     "resz": "Zárás",
+     "rovid": "10–15",
+     "hosszu": "15–20",
+     "k": [
+      "K"
+     ],
+     "mit": "Egy mondatos összegzés vagy a jelentőség kimondása. Külön pont nem jár érte, de a szöveg így lesz kerek, ami a **szövegalkotási** pontot segíti.",
+     "pelda": "Az áprilisi törvényekkel Magyarország alkotmányos, polgári állammá vált, és később a kiegyezés is ezekre a törvényekre épült."
+    }
+   ],
+   "feladatmegertes": "A javító nem külön olvassa ki, hanem az **F és E pontjaidból** számolja: ha ezek legalább felét megszerezted, 2 pont; ha kevesebbet, de legalább 1 pontot, 1 pont; ha egyet sem, 0 pont – és akkor **az egész feladat 0 pontos**, hiába szép a szöveg.",
+   "szempontok": [
+    {
+     "k": "T",
+     "nev": "Tájékozódás térben és időben",
+     "rovid": {
+      "pont": 2,
+      "bontas": "Egy időbeli és egy térbeli elem: 1 + 1 pont, a kettőt együtt pontozzák."
+     },
+     "hosszu": {
+      "pont": 4,
+      "bontas": "T1: időbeli elemek (általában két évszám) 2 pont · T2: térbeli elemek 2 pont. Ha a kért elemekből csak egy van meg, 1 pont."
+     },
+     "mit": [
+      "**Időbeli elem:** pontos évszám, évtized, évszázad, uralkodási idő vagy korszaknév (pl. 1848. április 11., a 18. század második fele, a reformkor).",
+      "**Térbeli elem:** ország, város, régió, folyó, csatatér, birodalom vagy térbeli viszony (pl. Pozsony, a Habsburg Birodalom, a Duna–Tisza köze).",
+      "Kötőjeles évszámpár (pl. 1740–1780) **egy** időbeli elemnek számít – a hosszúba ezért írj még egy évszámot.",
+      "Nem kell az útmutató példáit eltalálni: **minden helyes, a témához tartozó adat** pontot ér."
+     ],
+     "jo": "V. Ferdinánd [T]1848. április 11-én[/T] [T]Pozsonyban[/T] szentesítette a törvényeket.",
+     "rossz": "„Régen, a forradalom idején az országban…” – nincs pontos idő és hely: 0 pont.",
+     "tipp": "Tedd a tájolást az **első mondatba**, így biztosan nem marad ki. Hosszúnál két különböző évszám kell (pl. a kezdet és a vég)."
+    },
+    {
+     "k": "K",
+     "nev": "Kommunikáció, szaknyelv (fogalmak)",
+     "rovid": {
+      "pont": 4,
+      "bontas": "K1 fogalomhasználat 2 pont · K2 szövegalkotás 2 pont."
+     },
+     "hosszu": {
+      "pont": 6,
+      "bontas": "K1 általános fogalmak 2 pont · K2 konkrét, korhoz kötött fogalmak 2 pont · K3 szövegalkotás 2 pont."
+     },
+     "mit": [
+      "**Legalább három** szakszerűen használt fogalom: 2 pont; egy-két fogalom: 1 pont; egy sem: 0 pont.",
+      "**Általános fogalom:** több korszakban is értelmes (pl. reform, alkotmány, országgyűlés, adó, polgári átalakulás).",
+      "**Konkrét fogalom:** egy korhoz kötött (pl. közteherviselés, ősiség, úrbér, felelős kormány).",
+      "A fogalmat **használni** kell: a mondatból derüljön ki, hogy érted, mit jelent. A puszta felsorolás nem szakszerű használat.",
+      "**Szövegalkotás:** egész mondatok, logikus sorrend, bekezdések; legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba. Címszavas vázlatra 0 pont jár."
+     ],
+     "jo": "A [K]közteherviselés[/K] bevezetésével megszűnt a nemesség adómentessége, vagyis a [K]rendi kiváltságok[/K] egyik alapja.",
+     "rossz": "„Fogalmak: reform, ősiség, úrbér.” – felsorolás mondat nélkül: ez nem szakszerű használat.",
+     "tipp": "Vázlatkor írj fel 3–4 általános és 3–4 konkrét fogalmat, és pipáld ki, amelyiket már beleírtad."
+    },
+    {
+     "k": "F",
+     "nev": "Források használata",
+     "rovid": {
+      "pont": 3,
+      "bontas": "Egy forrás-elem: tény 1 pont + megállapítás 2 pont."
+     },
+     "hosszu": {
+      "pont": 9,
+      "bontas": "F1–F3: három forrás-elem, mindegyik tény 1 pont + megállapítás 2 pont."
+     },
+     "mit": [
+      "Válassz a forrásból (szöveg, kép, térkép, ábra, táblázat, diagram) egy **lényeges, a feladathoz tartozó** információt – ez a **tény** (1 pont).",
+      "Írd mellé, **mit jelent**: miért történt, mi lett a következménye, mivel függ össze – ez a **megállapítás** (2 pont).",
+      "Jelezd, hogy a forrásból veszed: „A forrás szerint…”, „Az ábrán látható…”, „A térkép mutatja…”.",
+      "Az **idézés vagy átfogalmazás** önmagában még nem megállapítás.",
+      "A hosszúban a három elem **három különböző** információra épüljön."
+     ],
+     "jo": "[F]A forrásban a 12 pont a közös teherviselést követeli[/F]; [E]a VIII. törvénycikk ezt megvalósította, így a nemesség is adózni kezdett[/E].",
+     "rossz": "„A forrásban az áll, hogy közös teherviselés.” – csak átírás, megállapítás nélkül: legfeljebb 1 pont.",
+     "tipp": "Minden forrásmondat után kérdezd meg magadtól: **és ez miért fontos?** A válasz a 2 pontos rész."
+    },
+    {
+     "k": "E",
+     "nev": "Történelmi ismeretek és gondolkodás (tény + megállapítás)",
+     "rovid": {
+      "pont": 6,
+      "bontas": "E1–E2: két saját ismeret-elem, mindegyik tény 1 pont + megállapítás 2 pont."
+     },
+     "hosszu": {
+      "pont": 12,
+      "bontas": "E1–E3: három ismeret-elem (1 + 2 pont) · E4: önálló kiegészítés vagy értékelés, szintén 3 pont."
+     },
+     "mit": [
+      "**Saját tudásból** hozott tény (név, esemény, törvény, adat), amely **nincs** a forrásban – 1 pont.",
+      "Hozzá **megállapítás**: ok, következmény, összefüggés vagy jelentőség – 2 pont.",
+      "**Általános, pontatlan** megállapításért („ez nagyon fontos volt”) csak 1 pont jár.",
+      "Ugyanaz a gondolat **nem ér kétszer** pontot (az F-nél és az E-nél is): hozz új tényt.",
+      "A hosszú **E4** eleme önálló kiegészítés: előzmény, későbbi következmény, összehasonlítás vagy értékelés, helyes ismeretekkel alátámasztva."
+     ],
+     "jo": "[E]Az ősiség eltörlésével (XV. tc.) a föld szabadon adható-vehető lett, ezért jelzálogként hitelt lehetett felvenni rá[/E].",
+     "rossz": "„Eltörölték az ősiséget, ami nagyon fontos volt.” – tény + általános megállapítás: 1 + 1 = 2 pont.",
+     "tipp": "Használj ok-okozati kötőszót: **ezért, emiatt, ennek következtében, mivel, így**. Ezek jelzik a javítónak, hogy megállapítás jön."
+    }
+   ],
+   "teny": {
+    "bev": "Az F és az E pontjainak nagy része a **megállapításokért** jár, nem a tényekért: rövidnél 9 pontból 6, hosszúnál 21 pontból 14. Egy elem így épül fel:",
+    "forras": "A forrás: a 12 pont 7. pontja („Úrbéri viszonyok megszüntetése”).",
+    "letra": [
+     {
+      "pont": 0,
+      "nev": "Nincs konkrét tény",
+      "pelda": "A forrás a parasztokról szól.",
+      "miert": "Nem derül ki, mi áll a forrásban."
+     },
+     {
+      "pont": 1,
+      "nev": "Csak tény",
+      "pelda": "[F]A forrás szerint a 12 pont az úrbéri viszonyok megszüntetését követelte.[/F]",
+      "miert": "Helyes tény, de nincs mellette magyarázat."
+     },
+     {
+      "pont": 2,
+      "nev": "Tény + általános megállapítás",
+      "pelda": "[F]A forrás szerint a 12 pont az úrbéri viszonyok megszüntetését követelte.[/F] Ez nagyon fontos változás volt.",
+      "miert": "A „fontos volt” nem mondja meg, miért: 1 + 1 pont."
+     },
+     {
+      "pont": 3,
+      "nev": "Tény + pontos megállapítás",
+      "pelda": "[F]A forrás szerint a 12 pont az úrbéri viszonyok megszüntetését követelte.[/F] [E]A IX. törvénycikk ezt megvalósította: a jobbágyok a telkük tulajdonosai lettek, a földesurak kárpótlását pedig az állam vállalta, így a birtokos nemesség is elfogadhatta a változást.[/E]",
+      "miert": "Megmondja a következményt és az okot is: 1 + 2 pont."
+     }
+    ],
+    "fajtak": [
+     [
+      "Ok",
+      "Miért történt?",
+      "…mert a birodalomnak több adóbevételre volt szüksége."
+     ],
+     [
+      "Következmény",
+      "Mi lett belőle?",
+      "…ennek következtében megszűnt a nemesség adómentessége."
+     ],
+     [
+      "Összefüggés",
+      "Mivel függ össze?",
+      "…ez a 12 pont 6. követelésének teljesülése volt."
+     ],
+     [
+      "Jelentőség",
+      "Miért fontos?",
+      "…ezzel a rendi társadalom jogi alapjai megszűntek."
+     ],
+     [
+      "Összehasonlítás",
+      "Miben más?",
+      "…Mária Teréziával ellentétben II. József a rendek megkerülésével kormányzott."
+     ]
+    ],
+    "jelzok": [
+     "ezért",
+     "emiatt",
+     "ennek következtében",
+     "mivel",
+     "mert",
+     "így",
+     "ezzel",
+     "vagyis",
+     "ez azt mutatja, hogy",
+     "ennek oka"
+    ],
+    "szinek": "A mintaesszékben az **F** szín a forrásból vett információt, az **E** szín a saját ismeretet és a megállapításokat jelöli. A forrás-tényhez fűzött megállapítás pontja a javításkor az F elemhez tartozik."
+   }
+  }
  },
  "diagnozis": [
   {
