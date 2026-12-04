@@ -258,6 +258,10 @@ def main():
         if page.evaluate("document.activeElement && document.activeElement.closest('#esz-F') ? 0 : 1"): fail('esszé-útmutató: a jelmagyarázat nem ugrik az F szemponthoz')
         page.goto(base + '#/gyakorlas'); page.wait_for_selector('.gy-off')
         if page.evaluate("document.querySelectorAll('main a[href*=\"temakor=\"]').length"): fail('gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista (a Feladatok menüben van)')
+        # konkrét leckebevezető: a lényeg a fejlécben, leírás kiemelésekkel, „Ezt kell tudni” kártyák (nincs „Röviden, egy perc alatt”)
+        page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek'); page.wait_for_selector('.bv-lead')
+        bv = page.evaluate("[!!document.querySelector('.lx-head .bv-lenyeg strong'), document.querySelectorAll('#sec-attekintes .bv-card').length, document.querySelectorAll('.bv-lead .hl').length, document.querySelectorAll('.bv-card .bv-k').length, /Röviden, egy perc alatt|Mit tanulsz meg[?]/.test(document.querySelector('#sec-attekintes').innerText)]")
+        if not bv[0] or bv[1] != 3 or bv[2] < 5 or bv[3] < 10 or bv[4]: fail(f'leckebevezető: hiányos vagy régi (lényeg, kártyák, kiemelések, kulcselemek, régi doboz) {bv}')
         # szóbeli gyakorló
         page.goto(base + '#/szobeli/e1'); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop'); page.click('#op-stop'); page.wait_for_selector('#op-res')
         # témakör-felmérés

@@ -9,6 +9,83 @@
         "ujkor-dualizmus-gazdasag-tarsadalom"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "Az **1914–1918-as** Nagy Háborúban az **antant** és a **központi hatalmak** tömeghadseregei négy évig harcoltak; a villámháborús tervek kudarca után **állóháború** alakult ki, a háború az Osztrák–Magyar Monarchia **vereségével és felbomlásával** végződött.",
+      "szoveg": "A nagyhatalmak két szövetségi rendszerbe tömörültek: a központi hatalmak (Németország, Osztrák–Magyar Monarchia) és az antant (Franciaország, Nagy-Britannia, Oroszország). ==Az 1914. június 28-i szarajevói merénylet után a Monarchia hadat üzent Szerbiának, és a szövetségi rendszerek miatt a háború világháborúvá szélesedett.== A német villámháborús terv a Marne-nál (1914) megbukott, a nyugati fronton lövészárkos állóháború alakult ki; új fegyvereket vetettek be (harci gáz, tank, repülőgép, tengeralattjáró). A háború totális lett: a hátország is a hadigazdaságot szolgálta. 1917-ben az USA belépett, Oroszország kilépett; 1918 novemberében a központi hatalmak fegyverszünetet kötöttek. A magyar katonák a keleti, a szerb és az olasz fronton harcoltak.",
+      "evszamok": [
+        {
+          "ev": "1914. június 28.",
+          "mi": "a szarajevói merénylet"
+        },
+        {
+          "ev": "1914. július 28.",
+          "mi": "a Monarchia hadat üzen Szerbiának"
+        },
+        {
+          "ev": "1917",
+          "mi": "az USA belépése; a bolsevik hatalomátvétel"
+        },
+        {
+          "ev": "1918. november 3.",
+          "mi": "a padovai fegyverszünet"
+        },
+        {
+          "ev": "1918. november 11.",
+          "mi": "a compiègne-i fegyverszünet – a háború vége"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "II. Vilmos",
+          "ki": "német császár"
+        },
+        {
+          "nev": "Tisza István",
+          "ki": "magyar miniszterelnök, kezdetben ellenezte a háborút"
+        },
+        {
+          "nev": "IV. Károly",
+          "ki": "az utolsó Habsburg uralkodó (1916–1918)"
+        },
+        {
+          "nev": "Woodrow Wilson",
+          "ki": "amerikai elnök, a népek önrendelkezésének hirdetője"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "antant",
+          "mi": "Franciaország, Nagy-Britannia, Oroszország szövetsége"
+        },
+        {
+          "nev": "központi hatalmak",
+          "mi": "Németország és az Osztrák–Magyar Monarchia (és szövetségeseik)"
+        },
+        {
+          "nev": "villámháború",
+          "mi": "gyors, döntő győzelemre épülő haditerv"
+        },
+        {
+          "nev": "állóháború",
+          "mi": "lövészárkokba beásott frontok, hosszú, véres harcok"
+        },
+        {
+          "nev": "hátország",
+          "mi": "a front mögötti terület, amely a háborút ellátja"
+        },
+        {
+          "nev": "totális háború",
+          "mi": "az egész társadalmat és gazdaságot a háború szolgálatába állítják"
+        }
+      ],
+      "helyszinek": [
+        "Szarajevó",
+        "Marne",
+        "Galícia",
+        "Isonzó",
+        "Doberdó"
+      ]
+    },
     "jellemzes": "Az 1914–1918 közötti háborút a kortársak **Nagy Háborúnak** nevezték, mert addig soha nem látott méretű volt: tömeghadseregek (csak az Osztrák–Magyar Monarchia mintegy 8 millió katonát mozgósított), több kontinensre kiterjedő frontok és ipari méretű pusztítás jellemezte. ==A gyorsnak tervezett **villámháború** helyett a nyugati fronton hamar **állóháború** alakult ki==: a felek lövészárok-rendszerekbe ástak be, a szögesdrót és a géppuska a védekezőnek kedvezett, a támadások óriási veszteséggel jártak. Az áttörést új fegyverekkel (harci gáz, tank, repülőgép, tengeralattjáró) próbálták kikényszeríteni.\n\n==A háború **totális** lett: a győzelemhez az egész gazdaságot és társadalmat mozgósítani kellett (**hadigazdaság**, jegyrendszer, női munka, hadikölcsön, cenzúra, propaganda).== A **hátország** kitartása ugyanolyan fontossá vált, mint a frontoké – végül a hátország összeomlása (éhezés, sztrájkok, forradalmak) döntötte el a háborút a központi hatalmak kárára. Magyarország a Monarchia részeként a vesztesek oldalán harcolt; a háború következménye a Monarchia felbomlása, forradalmak és Trianon lett.",
     "miert": [
       {
@@ -471,6 +548,80 @@
         "vilaghaboruk-elso-vilaghaboru"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "A háborús vereség után az **őszirózsás forradalom (1918)** polgári demokratikus köztársaságot hozott, majd **133 napig** kommunista **tanácsköztársaság** következett; bukása után az **ellenforradalom** győzött, és **1920-ban Horthy Miklós** lett a kormányzó.",
+      "szoveg": "1918 őszén a vereség és a Monarchia felbomlása forradalmi helyzetet teremtett. ==Az őszirózsás forradalom (1918. október 31.) után Károlyi Mihály kormánya kikiáltotta a népköztársaságot (november 16.), de nem tudta megállítani a szomszédos államok csapatainak előrenyomulását.== A Vix-jegyzék (1919. március 20.) újabb területek kiürítését követelte, ezért a kormány lemondott. Március 21-én kikiáltották a Magyarországi Tanácsköztársaságot (Kun Béla): egypártrendszert, államosításokat és vörösterrort hozott, a román hadsereg előretörése miatt augusztus 1-jén megbukott. Az ellenforradalom különítményes megtorlással torolta meg a forradalmakat; 1920. március 1-jén a nemzetgyűlés Horthy Miklóst kormányzóvá választotta.",
+      "evszamok": [
+        {
+          "ev": "1918. október 31.",
+          "mi": "az őszirózsás forradalom győzelme"
+        },
+        {
+          "ev": "1918. november 16.",
+          "mi": "a népköztársaság kikiáltása"
+        },
+        {
+          "ev": "1919. március 20.",
+          "mi": "a Vix-jegyzék"
+        },
+        {
+          "ev": "1919. március 21. – augusztus 1.",
+          "mi": "a Magyarországi Tanácsköztársaság"
+        },
+        {
+          "ev": "1920. március 1.",
+          "mi": "Horthy Miklós kormányzóvá választása"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Károlyi Mihály",
+          "ki": "az őszirózsás forradalom miniszterelnöke, majd köztársasági elnök"
+        },
+        {
+          "nev": "Kun Béla",
+          "ki": "a tanácsköztársaság tényleges vezetője"
+        },
+        {
+          "nev": "Horthy Miklós",
+          "ki": "a Nemzeti Hadsereg fővezére, 1920-tól kormányzó"
+        },
+        {
+          "nev": "Tisza István",
+          "ki": "volt miniszterelnök, a forradalom napján meggyilkolták"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "őszirózsás forradalom",
+          "mi": "az 1918. októberi polgári demokratikus forradalom"
+        },
+        {
+          "nev": "népköztársaság",
+          "mi": "az 1918. november 16-án kikiáltott köztársaság"
+        },
+        {
+          "nev": "tanácsköztársaság",
+          "mi": "1919-es kommunista diktatúra szovjet mintára"
+        },
+        {
+          "nev": "vörösterror",
+          "mi": "a tanácsköztársaság erőszakos megtorlásai"
+        },
+        {
+          "nev": "ellenforradalom",
+          "mi": "a forradalmakkal szembeforduló, a régi rendet visszaállító mozgalom"
+        },
+        {
+          "nev": "kormányzó",
+          "mi": "a király nélküli királyság államfője (Horthy, 1920–1944)"
+        }
+      ],
+      "helyszinek": [
+        "Budapest",
+        "Szeged"
+      ]
+    },
     "jellemzes": "1918 őszén a háborús vereség, a Monarchia felbomlása és a hátország kimerülése forradalmi helyzetet teremtett. Az **őszirózsás forradalom** (1918. október 28–31.) után Károlyi Mihály polgári demokratikus kormánya radikális reformokat ígért (köztársaság, általános választójog, földreform), de két lehetetlen feladattal küzdött: a győztes antant és a szomszédos államok csapatai egyre nagyobb területeket szálltak meg, miközben a gazdaság romokban hevert. A **Vix-jegyzék** (1919. március 20.) újabb kiürítési követelése megbuktatta a kormányt.\n\n==1919. március 21-én a kommunisták és a szociáldemokraták kikiáltották a **Magyarországi Tanácsköztársaságot**.== Ez proletárdiktatúra volt: egypártrendszer, államosítás, **vörösterror**. A katonai sikerek (északi hadjárat) után a román hadsereg előretörése 1919. augusztus 1-jén véget vetett a 133 napos rendszernek. Az ezt követő **ellenforradalom** Horthy Miklós Nemzeti Hadseregére támaszkodott; különítményei **fehérterrort** gyakoroltak. ==1920. március 1-jén a nemzetgyűlés Horthyt kormányzóvá választotta== – kezdetét vette a Horthy-korszak, amely konzervatív, keresztény-nemzeti, kommunistaellenes rendszer lett.",
     "miert": [
       {
@@ -898,6 +1049,75 @@
         "vilaghaboruk-forradalmak-1918-1920"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "Az **1920. június 4-én** aláírt **trianoni békediktátum** elcsatolta a történelmi Magyarország (Horvátország nélkül számolt) területének **kb. kétharmadát** és lakosságának több mint felét; **kb. 3,3 millió magyar** került a határokon túlra.",
+      "szoveg": "Az első világháborút lezáró Párizs környéki békéket a győztesek diktálták. Magyarország helyzete különösen rossz volt: a cseh, román és szerb csapatok már 1918–1919-ben megszállták a nemzetiségek lakta területeket, és az antant sokáig nem ismert el tárgyalóképes kormányt. A magyar küldöttséget (Apponyi Albert) csak 1920 januárjában hallgatták meg, Teleki Pál „vörös térképe” hiába mutatta be a magyar többségű területeket. ==A békediktátum elcsatolta a Felvidéket, Kárpátalját, Erdélyt, a Délvidéket és Horvátországot, a hadsereg létszámát 35 ezer főben korlátozta, és jóvátételt írt elő.== Az utódállamok kisantantot hoztak létre a revízió ellen; Sopron és környéke 1921-ben népszavazással Magyarországon maradt. A revízió a két világháború közötti magyar politika fő célja lett.",
+      "evszamok": [
+        {
+          "ev": "1920. január",
+          "mi": "a magyar küldöttség Párizsban"
+        },
+        {
+          "ev": "1920. június 4.",
+          "mi": "a trianoni békediktátum aláírása"
+        },
+        {
+          "ev": "1920–1921",
+          "mi": "a kisantant kialakulása"
+        },
+        {
+          "ev": "1921",
+          "mi": "nyugat-magyarországi felkelés, soproni népszavazás"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Apponyi Albert",
+          "ki": "a magyar békeküldöttség vezetője"
+        },
+        {
+          "nev": "Teleki Pál",
+          "ki": "földrajztudós, a „vörös térkép” készítője"
+        },
+        {
+          "nev": "Georges Clemenceau",
+          "ki": "francia miniszterelnök, a békekonferencia elnöke"
+        },
+        {
+          "nev": "Woodrow Wilson",
+          "ki": "amerikai elnök, a népek önrendelkezésének elve"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "békediktátum",
+          "mi": "a legyőzöttre tárgyalás nélkül ráerőltetett béke"
+        },
+        {
+          "nev": "vörös térkép",
+          "mi": "Teleki etnikai térképe: a magyar többséget pirossal jelölte"
+        },
+        {
+          "nev": "kisantant",
+          "mi": "Csehszlovákia, Románia és Jugoszlávia szövetsége a revízió ellen"
+        },
+        {
+          "nev": "revízió",
+          "mi": "a határok megváltoztatásának igénye"
+        },
+        {
+          "nev": "jóvátétel",
+          "mi": "a háborús károkért fizetendő kártérítés"
+        }
+      ],
+      "helyszinek": [
+        "Versailles (Nagy-Trianon-palota)",
+        "Felvidék",
+        "Erdély",
+        "Délvidék",
+        "Sopron"
+      ]
+    },
     "jellemzes": "Az első világháborút lezáró **Párizs környéki békéket** a győztes nagyhatalmak diktálták, a legyőzötteket nem vonták be érdemben a tárgyalásokba. Magyarország helyzete különösen kedvezőtlen volt: a háború végén a Monarchia felbomlott, a cseh, román és szerb csapatok 1918–1919-ben már megszállták a nemzetiségek lakta területeket, a forradalmak és a tanácsköztársaság miatt pedig az antant sokáig tárgyalóképes kormányt sem ismert el. A magyar küldöttséget (vezetője **Apponyi Albert**) csak 1920 januárjában hallgatták meg, amikor a határok lényegében már eldőltek.\n\nA szerződést **1920. június 4-én** írták alá Versailles-ban, a **Nagy-Trianon-palotában**. ==Magyarország elveszítette a történelmi ország (Horvátország nélkül számolt) területének mintegy kétharmadát és lakosságának több mint felét==; a megmaradt ország kb. 93 ezer km²-en mintegy 8 millió lakost számlált, miközben több mint 3 millió magyar került az új határokon túlra, sokan közvetlenül a határ mentén, tömbben.\n\nMivel a határokat nem népszavazással, hanem stratégiai, gazdasági (vasútvonalak) és politikai szempontok szerint húzták meg, a magyar közvélemény **békediktátumként** élte meg. ==Trianon a két világháború közötti magyar politika központi kérdésévé tette a **revíziót**.==",
     "miert": [
       {
@@ -1250,6 +1470,83 @@
       "elofeltetelek": [
         "vilaghaboruk-elso-vilaghaboru",
         "ujkor-polgari-nemzetallam-marxizmus"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "A két világháború között két **totális diktatúra** jött létre: a **sztálini Szovjetunió** és a **hitleri Németország**; ideológiájuk ellentétes volt (osztályharc, illetve fajelmélet), de mindkettő **egypártrendszerrel, vezérkultusszal, terrorral és propagandával** akarta ellenőrizni az élet minden területét.",
+      "szoveg": "A totális állam nemcsak a politikai hatalmat sajátítja ki, hanem a gazdaságot, a kultúrát és a magánéletet is egyetlen párt és ideológia alá vonja. ==A Szovjetunióban Sztálin tervgazdasággal, erőszakos kollektivizálással és iparosítással, a GULAG-táborokkal és koncepciós perekkel (nagy terror, 1936–1938) építette ki uralmát.== Németországban a világgazdasági válság (1929) után Hitler 1933-ban kancellár lett, felszámolta a demokráciát, a nürnbergi törvényekkel (1935) jogfosztotta a zsidókat, és háborúra készült. Olaszországban Mussolini fasizmusa volt az előkép. A két diktatúra 1939-ben a Molotov–Ribbentrop-paktummal felosztotta Kelet-Európát.",
+      "evszamok": [
+        {
+          "ev": "1922",
+          "mi": "a Szovjetunió létrejötte; Mussolini hatalomra jut"
+        },
+        {
+          "ev": "1929",
+          "mi": "a világgazdasági válság kezdete"
+        },
+        {
+          "ev": "1933",
+          "mi": "a náci hatalomátvétel"
+        },
+        {
+          "ev": "1935",
+          "mi": "a nürnbergi (faji) törvények"
+        },
+        {
+          "ev": "1936–1938",
+          "mi": "a nagy terror a Szovjetunióban"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Adolf Hitler",
+          "ki": "a náci párt vezére, 1933-tól kancellár, majd Führer"
+        },
+        {
+          "nev": "Joszif V. Sztálin",
+          "ki": "a Szovjetunió diktátora"
+        },
+        {
+          "nev": "Benito Mussolini",
+          "ki": "az olasz fasizmus vezére"
+        },
+        {
+          "nev": "Vlagyimir I. Lenin",
+          "ki": "a bolsevik hatalomátvétel vezetője, a szovjet állam alapítója"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "totális állam",
+          "mi": "az élet minden területét egy párt és ideológia alá vonó diktatúra"
+        },
+        {
+          "nev": "nemzetiszocializmus",
+          "mi": "a náci ideológia: fajelmélet, vezérelv, élettér"
+        },
+        {
+          "nev": "fajelmélet",
+          "mi": "az emberi „fajok” közti értékkülönbség áltudományos tana"
+        },
+        {
+          "nev": "személyi kultusz",
+          "mi": "a vezető emberfeletti dicsőítése"
+        },
+        {
+          "nev": "kollektivizálás",
+          "mi": "a parasztok földjének erőszakos közösbe vétele"
+        },
+        {
+          "nev": "GULAG",
+          "mi": "a szovjet kényszermunkatáborok rendszere"
+        },
+        {
+          "nev": "koncepciós per",
+          "mi": "előre megírt vádakon alapuló, kirakatszerű politikai per"
+        }
+      ],
+      "helyszinek": [
+        "München"
       ]
     },
     "jellemzes": "==A **totális állam** olyan diktatúra, amely nemcsak a politikai hatalmat sajátítja ki, hanem az élet minden területét – gazdaságot, kultúrát, oktatást, magánéletet – egyetlen ideológia és egyetlen párt ellenőrzése alá akarja vonni.== Eszközei: egypártrendszer, vezérkultusz, titkosrendőrség és terror, propaganda és cenzúra, tömegszervezetek, az ellenségkép folyamatos fenntartása.\n\nA két diktatúra ideológiája ellentétes volt: a **nemzetiszocializmus** szélsőségesen nacionalista, fajelméletre és antiszemitizmusra épülő, a magántulajdont megtartó, de a gazdaságot állami célok (fegyverkezés, élettér-háború) alá rendelő rendszer volt; a **sztálini kommunizmus** az osztályharcra hivatkozva felszámolta a magántulajdont, állami tervgazdaságot, erőltetett iparosítást és kényszerkollektivizálást hajtott végre. ==Működésük módszerei azonban sokban hasonlítottak: mindkettő milliók életét követelte (náci koncentrációs táborok és népirtás, illetve GULAG, holodomor, nagy terror).== 1939-ben a két diktatúra a Molotov–Ribbentrop-paktummal átmenetileg szövetségre lépett, majd 1941-től egymás ellen vívták a történelem legvéresebb háborúját.",
@@ -1739,6 +2036,79 @@
         "vilaghaboruk-trianon"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "**Bethlen István** miniszterelnök **1921 és 1931** között korlátozott parlamentarizmussal és népszövetségi kölcsönnel megszilárdította a trianoni Magyarországot, **Klebelsberg Kuno** pedig iskolaépítéssel és a **kultúrfölény** programjával emelte az ország műveltségét.",
+      "szoveg": "1920 után Magyarország súlyos helyzetben volt: vereség, forradalmak, Trianon, menekültek, infláció, nemzetközi elszigeteltség. ==Bethlen korlátozott parlamentáris rendszert épített ki: működött a parlament és a többpártrendszer, de a vidéki nyílt szavazás miatt a kormánypárt (Egységes Párt) mindig nyert.== A szélsőségeket visszaszorította, a szociáldemokratákkal megegyezett (Bethlen–Peyer-paktum, 1921). A népszövetségi kölcsön (1924) után létrejött a Magyar Nemzeti Bank, 1927-ben bevezették a pengőt. Klebelsberg Kuno kultuszminiszterként népiskolai programot indított (tanyasi iskolák), fejlesztette az egyetemeket (a kolozsvári egyetem Szegedre költözött), a kultúrfölénnyel akarta erősíteni a nemzetet. A világválság véget vetett a konszolidációnak, Bethlen 1931-ben lemondott.",
+      "evszamok": [
+        {
+          "ev": "1920",
+          "mi": "a numerus clausus törvény"
+        },
+        {
+          "ev": "1921–1931",
+          "mi": "Bethlen István miniszterelnöksége"
+        },
+        {
+          "ev": "1924",
+          "mi": "népszövetségi kölcsön; a Magyar Nemzeti Bank megalapítása"
+        },
+        {
+          "ev": "1927",
+          "mi": "a pengő bevezetése"
+        },
+        {
+          "ev": "1929",
+          "mi": "a gazdasági világválság kezdete"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Bethlen István",
+          "ki": "a konszolidáció miniszterelnöke"
+        },
+        {
+          "nev": "Horthy Miklós",
+          "ki": "kormányzó, az államfő"
+        },
+        {
+          "nev": "Klebelsberg Kuno",
+          "ki": "kultuszminiszter, a népiskolai program elindítója"
+        },
+        {
+          "nev": "Gömbös Gyula",
+          "ki": "jobboldali radikális miniszterelnök (1932–1936)"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "konszolidáció",
+          "mi": "a politikai és gazdasági helyzet megszilárdítása"
+        },
+        {
+          "nev": "nyílt szavazás",
+          "mi": "vidéken nyilvánosan kellett szavazni – ez a kormánypártnak kedvezett"
+        },
+        {
+          "nev": "Egységes Párt",
+          "mi": "Bethlen kormánypártja"
+        },
+        {
+          "nev": "pengő",
+          "mi": "az 1927-ben bevezetett értékálló pénz"
+        },
+        {
+          "nev": "numerus clausus",
+          "mi": "az egyetemre felvehető zsidó hallgatók arányát korlátozó törvény (1920)"
+        },
+        {
+          "nev": "kultúrfölény",
+          "mi": "Klebelsberg programja: a nemzet ereje a művelődésben rejlik"
+        }
+      ],
+      "helyszinek": [
+        "Szeged"
+      ]
+    },
     "jellemzes": "==A **konszolidáció** a politikai és gazdasági helyzet megszilárdítását jelenti.== 1920 után Magyarország súlyos helyzetben volt: elveszett háború, forradalmak, megszállás, Trianon, menekültek, infláció, nemzetközi elszigeteltség. ==A Horthy Miklós kormányzó által 1921-ben kinevezett **Bethlen István** egy évtized alatt stabilizálta az országot==: **korlátozott parlamentáris rendszert** hozott létre, amelyben formálisan működött a többpártrendszer és a parlament, de a kormánypárt (Egységes Párt) a választójog szűkítése és a vidéki nyílt szavazás révén mindig biztos többséget szerzett. A szélsőségeket – a szélsőjobboldali különítményeseket és a kommunistákat (KMP betiltva) – visszaszorította, a szociáldemokratákkal megegyezett.\n\nGazdasági téren a **népszövetségi kölcsön** (1924) révén megállította az inflációt, létrehozták a **Magyar Nemzeti Bankot** (1924), és bevezették az értékálló **pengőt** (1927). A kultúrpolitika – **Klebelsberg Kuno** vallás- és közoktatásügyi miniszter (1922–1931) irányításával – a művelődést a nemzet megmaradásának eszközeként kezelte: a „kultúrfölény” révén akarta megőrizni a magyarság súlyát a Kárpát-medencében. A rendszer konzervatív, keresztény-nemzeti, revíziós és antikommunista volt; árnyoldalai a szűk választójog, a nagybirtok megmaradása és a zsidóság egyetemi továbbtanulását korlátozó numerus clausus. A konszolidációt a gazdasági világválság (1929–1933) rendítette meg; Bethlen 1931-ben lemondott.",
     "miert": [
       {
@@ -2201,6 +2571,87 @@
       "erettsegi": "Gyakori tesztfeladat és rövid esszé. Hivatalos példák: **K2413-14** (2024. május, rövid esszé: Lengyelország megtámadása 1939 – brit karikatúra Hitlerről és Sztálinról; Molotov–Ribbentrop-paktum, a nyugati hatalmak „furcsa háborúja”), **K2511-08** (2025. május: a hágai hadijogi egyezmények megsértése – Drezda bombázása, Pearl Harbor hadüzenet nélküli megtámadása, hadifoglyokkal való bánásmód, semlegesség megsértése), **K2513-09** (2025. október: a partizánháború és a polgári lakosság elleni erőszak – Sztálin 1941-es felperzseléses parancsa, Zsukov visszaemlékezése, egy magyar katona naplója).",
       "elofeltetelek": [
         "vilaghaboruk-totalis-diktaturak"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "A **második világháború (1939–1945)** a történelem legpusztítóbb háborúja volt: a náci Németország terjeszkedése robbantotta ki, a **tengelyhatalmak** a **szövetségesekkel** (Nagy-Britannia, Szovjetunió, USA) szemben vereséget szenvedtek, az áldozatok többsége **civil** volt.",
+      "szoveg": "A nyugati hatalmak megbékítési politikája (München, 1938) és a Molotov–Ribbentrop-paktum (1939. augusztus 23.) után ==Németország 1939. szeptember 1-jén megtámadta Lengyelországot – ezzel kezdődött a háború.== A villámháború nyomán 1940-ben Franciaország elesett, de Nagy-Britannia ellenállt (angliai csata). 1941-ben Németország megtámadta a Szovjetuniót, Japán pedig Pearl Harbort, így az USA is belépett a háborúba. A fordulatot Sztálingrád (1943) és El-Alamein hozta; 1944-ben a normandiai partraszállással megnyílt a második front. Németország 1945 májusában, Japán az atombombák után szeptemberben kapitulált. A háborút háborús bűnök, a polgári lakosság bombázása és a holokauszt tette totálissá; a szövetségesek Teheránban, Jaltában és Potsdamban döntöttek a háború utáni rendről.",
+      "evszamok": [
+        {
+          "ev": "1939. szeptember 1.",
+          "mi": "Németország megtámadja Lengyelországot – a háború kezdete"
+        },
+        {
+          "ev": "1941. június 22.",
+          "mi": "Németország megtámadja a Szovjetuniót"
+        },
+        {
+          "ev": "1941. december 7.",
+          "mi": "Pearl Harbor – az USA belép a háborúba"
+        },
+        {
+          "ev": "1943. február",
+          "mi": "a sztálingrádi csata vége – fordulópont"
+        },
+        {
+          "ev": "1944. június 6.",
+          "mi": "partraszállás Normandiában"
+        },
+        {
+          "ev": "1945. május 8–9.",
+          "mi": "Németország kapitulációja"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Adolf Hitler",
+          "ki": "Németország vezére, a háború kirobbantója"
+        },
+        {
+          "nev": "Joszif V. Sztálin",
+          "ki": "a Szovjetunió vezetője"
+        },
+        {
+          "nev": "Winston Churchill",
+          "ki": "brit miniszterelnök, az ellenállás jelképe"
+        },
+        {
+          "nev": "Franklin D. Roosevelt",
+          "ki": "amerikai elnök"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "tengelyhatalmak",
+          "mi": "Németország, Olaszország, Japán és szövetségeseik"
+        },
+        {
+          "nev": "szövetségesek",
+          "mi": "a Hitler-ellenes koalíció: Nagy-Britannia, Szovjetunió, USA"
+        },
+        {
+          "nev": "villámháború",
+          "mi": "gyors, gépesített hadviselés (Lengyelország, Franciaország)"
+        },
+        {
+          "nev": "háborús bűn",
+          "mi": "a hadviselés szabályait sértő bűncselekmény, pl. civilek tömeges megölése"
+        },
+        {
+          "nev": "jaltai konferencia",
+          "mi": "a három nagyhatalom 1945. februári döntései a háború utáni rendről"
+        },
+        {
+          "nev": "ellenállás",
+          "mi": "a megszállók elleni harc, pl. partizánok"
+        }
+      ],
+      "helyszinek": [
+        "Lengyelország",
+        "Sztálingrád",
+        "El-Alamein",
+        "Normandia",
+        "Hirosima"
       ]
     },
     "jellemzes": "==A második világháború (1939–1945) a történelem legpusztítóbb háborúja volt: a becslések szerint 50–70 millió ember halt meg (a tankönyv kb. 52 milliót ír), az áldozatok többsége civil.== A háborút a totális diktatúrák terjeszkedése robbantotta ki: Hitler a versailles-i rendszer lerombolására és keleti élettér megszerzésére törekedett, a nyugati hatalmak sokáig engedékenyek voltak (megbékítési politika, München 1938), a **Molotov–Ribbentrop-paktum** (1939. augusztus 23.) pedig szabad kezet adott Németországnak Lengyelország ellen.\n\nA háború elején a németek **villámháborúval** sorra legyőzték ellenfeleiket (Lengyelország, Dánia, Norvégia, a Benelux-államok, Franciaország). ==1941-ben a Szovjetunió megtámadásával és Pearl Harbor bombázásával a háború valóban világméretűvé vált.== A németek 1941 szeptemberében körülzárták **Leningrádot** (ma Szentpétervár); a város blokádja 1944 januárjáig tartott, a lakosok közül több százezren éhen haltak. A fordulópontok (Midway, El-Alamein, **Sztálingrád**, Kurszk) után a szövetségesek kerültek fölénybe; 1944-ben **Normandiában** megnyílt a második front. Európában 1945. május 8–9-én, Ázsiában a **Hirosima** és Nagaszaki elleni atomtámadás után, 1945. szeptember 2-án ért véget a háború.\n\nA második világháború **totális háború** volt: a hátország teljes mozgósítása, a civil lakosság elleni tömeges erőszak (városok bombázása, megtorlások, népirtás – holokauszt), a hadifoglyokkal szembeni embertelen bánásmód és a hadijog (hágai egyezmények) tömeges megsértése jellemezte. A megszállt országokban **ellenállási mozgalmak** és **partizánháború** bontakozott ki.",
@@ -2711,6 +3162,87 @@
         "vilaghaboruk-masodik-vilaghaboru"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "Magyarország **1938–1941** között német és olasz segítséggel visszaszerezte elcsatolt területei egy részét; ennek ára a **háborúba sodródás** volt: a **doni katasztrófa**, a **német megszállás**, a **holokauszt** és a **nyilas uralom** után az ország 1945-re romokban hevert.",
+      "szoveg": "A revízió az első bécsi döntéssel (1938, a Felvidék déli sávja), Kárpátalja megszállásával (1939), a második bécsi döntéssel (1940, Észak-Erdély) és a Délvidék egy részének visszafoglalásával (1941) valósult meg. ==Teleki Pál öngyilkossága (1941. április) után Magyarország 1941. június 27-én belépett a Szovjetunió elleni háborúba.== A 2. magyar hadsereg 1943 januárjában a Donnál megsemmisült; Kállay Miklós kormánya titkos tárgyalásokkal próbált kiugrani (hintapolitika). Erre válaszul Németország 1944. március 19-én megszállta az országot, és megkezdődött a vidéki zsidóság deportálása. Horthy 1944. október 15-i kiugrási kísérlete kudarcot vallott, hatalomra jutottak a nyilasok (Szálasi Ferenc). Budapest ostroma után 1945 áprilisában ért véget a háború Magyarországon.",
+      "evszamok": [
+        {
+          "ev": "1938. november 2.",
+          "mi": "az első bécsi döntés"
+        },
+        {
+          "ev": "1940. augusztus 30.",
+          "mi": "a második bécsi döntés"
+        },
+        {
+          "ev": "1941. június 27.",
+          "mi": "hadiállapot a Szovjetunióval"
+        },
+        {
+          "ev": "1943. január",
+          "mi": "a 2. magyar hadsereg veresége a Donnál"
+        },
+        {
+          "ev": "1944. március 19.",
+          "mi": "Magyarország német megszállása"
+        },
+        {
+          "ev": "1944. október 15.",
+          "mi": "a kiugrási kísérlet, majd a nyilas hatalomátvétel"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Horthy Miklós",
+          "ki": "kormányzó"
+        },
+        {
+          "nev": "Teleki Pál",
+          "ki": "miniszterelnök, 1941-ben öngyilkos lett"
+        },
+        {
+          "nev": "Kállay Miklós",
+          "ki": "a kiugrást kereső hintapolitika miniszterelnöke"
+        },
+        {
+          "nev": "Szálasi Ferenc",
+          "ki": "a nyilasok vezére, „nemzetvezető”"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "revízió",
+          "mi": "a trianoni határok megváltoztatása"
+        },
+        {
+          "nev": "bécsi döntések",
+          "mi": "német–olasz döntőbíráskodás, területek visszacsatolása (1938, 1940)"
+        },
+        {
+          "nev": "kiugrási kísérlet",
+          "mi": "Horthy próbálkozása a háborúból való kilépésre (1944. október 15.)"
+        },
+        {
+          "nev": "nyilasok",
+          "mi": "a magyar szélsőjobboldali, nemzetiszocialista mozgalom"
+        },
+        {
+          "nev": "munkaszolgálat",
+          "mi": "fegyvertelen kényszermunka, főleg zsidó férfiaknak"
+        },
+        {
+          "nev": "hintapolitika (Kállay-féle kettős politika)",
+          "mi": "a németekkel szövetségben titokban a kiugrás keresése"
+        }
+      ],
+      "helyszinek": [
+        "Felvidék",
+        "Észak-Erdély",
+        "Kárpátalja",
+        "Délvidék",
+        "Don"
+      ]
+    },
     "jellemzes": "A Horthy-korszak külpolitikájának fő célja a trianoni határok revíziója volt. ==Ezt 1938 és 1941 között részben elérte – de csak a náci Németország és a fasiszta Olaszország döntőbíráskodásával és támogatásával.== Az **első bécsi döntés** (1938. november 2.) a Felvidék magyarlakta déli sávját, a **második bécsi döntés** (1940. augusztus 30.) Észak-Erdélyt juttatta vissza, 1939 márciusában a honvédség megszállta **Kárpátalját**, 1941 áprilisában pedig Jugoszlávia megtámadásakor a **Délvidék** egy részét. Az ország területe így majdnem megkétszereződött, de a cserébe vállalt kötelezettségek (háromhatalmi egyezmény, zsidótörvények, gazdasági függés) Magyarországot fokozatosan Németország csatlósává tették.\n\nA hadba lépés (1941. június 27.) után a magyar csapatok a keleti fronton harcoltak; ==1943 januárjában a **2. magyar hadsereg** a **Don-kanyarban** megsemmisítő vereséget szenvedett==. Kállay Miklós miniszterelnök ezután titokban a különbéke lehetőségét kereste („hintapolitika”), ezért Hitler 1944. március 19-én **megszállta Magyarországot**. A megszállás után kezdődött a vidéki zsidóság deportálása. Horthy 1944. október 15-i **kiugrási kísérlete** kudarcot vallott, a hatalmat Szálasi Ferenc **nyilas** pártja vette át, és a „totális háború” jegyében az országot a végsőkig hadszíntérként áldozta fel. Budapest ostroma (1944. december – 1945. február) és a harcok óriási pusztítást okoztak; a Vörös Hadsereg katonai és civil foglyok százezreit hurcolta kényszermunkára a Szovjetunióba (**malenkij robot**). A háború Magyarországon 1945 áprilisában ért véget; a második világháborúban az ország vesztesége – a holokauszt áldozataival együtt – több mint 900 ezer ember volt.",
     "miert": [
       {
@@ -3152,6 +3684,85 @@
         "vilaghaboruk-totalis-diktaturak",
         "vilaghaboruk-konszolidacio-kulturpolitika",
         "vilaghaboruk-magyarorszag-haboruban"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "A **holokauszt** az európai zsidóság náci Németország és szövetségesei által megszervezett üldözése és meggyilkolása volt: **mintegy 6 millió** zsidó vesztette életét; a magyarországi holokauszt áldozatainak száma **kb. 564 ezer**.",
+      "szoveg": "A népirtás lépésről lépésre valósult meg: előbb törvényekkel kiszorították a zsidókat a társadalomból (Németországban a nürnbergi törvények, 1935), elvették vagyonukat, megjelölték és gettókba zárták őket, végül deportálták és megsemmisítő táborokban gyilkolták meg őket. ==A wannsee-i konferencia (1942) hangolta össze a „végső megoldást”; a legnagyobb haláltábor Auschwitz-Birkenau volt.== Magyarországon a numerus clausus (1920) után három zsidótörvény (1938, 1939, 1941) korlátozta a jogaikat, a férfiakat munkaszolgálatra vitték. A német megszállás (1944. március 19.) után a magyar hatóságok közreműködésével 1944. május–júliusban kb. 434–437 ezer embert deportáltak vidékről, többségüket Auschwitzba. Embermentők (Raoul Wallenberg, Salkaházi Sára, Sztehlo Gábor) sokakat megmentettek; a nácik a romákat is üldözték (porajmos).",
+      "evszamok": [
+        {
+          "ev": "1920",
+          "mi": "a numerus clausus Magyarországon"
+        },
+        {
+          "ev": "1935",
+          "mi": "a nürnbergi törvények"
+        },
+        {
+          "ev": "1938–1941",
+          "mi": "a három magyar zsidótörvény"
+        },
+        {
+          "ev": "1942. január 20.",
+          "mi": "a wannsee-i konferencia"
+        },
+        {
+          "ev": "1944. május 15. – július 9.",
+          "mi": "a vidéki zsidóság deportálása"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Adolf Eichmann",
+          "ki": "a deportálások szervezője"
+        },
+        {
+          "nev": "Edmund Veesenmayer",
+          "ki": "Hitler teljhatalmú megbízottja Magyarországon (1944)"
+        },
+        {
+          "nev": "Raoul Wallenberg",
+          "ki": "svéd diplomata, budapesti embermentő"
+        },
+        {
+          "nev": "Salkaházi Sára",
+          "ki": "szerzetesnővér, embermentő, a nyilasok ölték meg"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "antiszemitizmus",
+          "mi": "zsidóellenesség"
+        },
+        {
+          "nev": "zsidótörvények",
+          "mi": "a zsidók jogait lépésről lépésre korlátozó törvények"
+        },
+        {
+          "nev": "gettó",
+          "mi": "elzárt városrész, ahová a zsidókat kényszerítették"
+        },
+        {
+          "nev": "deportálás",
+          "mi": "kényszerű elszállítás, itt haláltáborokba"
+        },
+        {
+          "nev": "haláltábor",
+          "mi": "tömeggyilkosságra létrehozott tábor (Auschwitz-Birkenau)"
+        },
+        {
+          "nev": "porajmos",
+          "mi": "a romák elleni náci népirtás"
+        },
+        {
+          "nev": "Világ Igaza",
+          "mi": "zsidókat mentő nem zsidó embereknek adott kitüntetés"
+        }
+      ],
+      "helyszinek": [
+        "Auschwitz-Birkenau",
+        "Kamenyec-Podolszkij",
+        "Budapest"
       ]
     },
     "jellemzes": "==A **holokauszt** (héberül soá) az európai zsidóság náci Németország és szövetségesei, kiszolgálói által végrehajtott, államilag megszervezett, szisztematikus üldözése és meggyilkolása.== Mintegy 6 millió zsidó – köztük kb. 1,5 millió gyermek – lett áldozata; a nácik a romák (porajmos), a fogyatékkal élők és más csoportok tömeges meggyilkolását is végrehajtották. A népirtás nem egyik napról a másikra történt: a faji alapú antiszemitizmus jegyében előbb kiszorították a zsidókat a társadalomból (törvények, foglalkozási tilalmak), elvették vagyonukat, megjelölték és gettókba zárták őket, végül deportálták és megsemmisítő táborokban (pl. Auschwitz-Birkenau) gázkamrákban ölték meg őket.\n\nMagyarországon a jogfosztás folyamata már 1920-ban a numerus claususszal elkezdődött, majd 1938-tól a zsidótörvények egyre szűkebb körre szorították a zsidónak minősített állampolgárok jogait. A háború alatt a munkaszolgálat, a kamenyec-podolszkiji és az újvidéki tömeggyilkosság tízezrek halálát okozta, de a magyar zsidóság nagy része 1944 márciusáig életben maradt. A **német megszállás** (1944. március 19.) után néhány hét alatt – a német Eichmann-különítmény és a magyar közigazgatás, csendőrség együttműködésével – gettókba zárták, majd 1944. május 15. és július 9. között mintegy 434–437 ezer embert deportáltak, túlnyomó részüket Auschwitzba. ==A magyarországi holokauszt áldozatainak száma meghaladta a félmilliót.== Az emlékezés kötelessége, hogy megértsük: a népirtáshoz vezető út a kirekesztéssel, a hallgatással és az állami intézmények közreműködésével kezdődik.",

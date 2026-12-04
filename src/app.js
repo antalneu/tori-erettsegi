@@ -481,7 +481,7 @@ const LX_ABRA = { szerkezet: 'intézmények és szerkezet', piramis: 'társadalm
 const lessonMaps = (l) => (D.terkepek || []).filter(m => (m.leckek || []).includes(l.id));
 function lxChaptersT(l) {
   const C = [], ab0 = (l.abrak || []).filter(a => (a.lepes || 1) === 1), maps = lessonMaps(l), o = l.onellenorzes || {};
-  C.push({ id: 'attekintes', ph: 0, step: 0, t: 'Bevezetés', sub: 'Mit tanulsz meg, és hol kérik számon az érettségin?' });
+  C.push({ id: 'attekintes', ph: 0, step: 0, t: 'Bevezetés', sub: l.bevezeto ? 'Miről szól, és mit kell biztosan tudnod belőle?' : 'Mit tanulsz meg, és hol kérik számon az érettségin?' });
   if ((l.evszamok || []).length) C.push({ id: 'idovonal', ph: 0, step: 0, t: 'Idővonal', sub: 'Mikor történt, milyen sorrendben, mennyi idő telt el közben?' });
   if (l.jellemzes) C.push({ id: 'korszak', ph: 0, step: 0, t: 'A korszak röviden', sub: 'Mi történt, és mi benne a lényeg?' });
   if ((l.miert || []).length || (l.kovetkezmenyek || []).length) C.push({ id: 'okok', ph: 0, step: 0, t: 'Okok és következmények', sub: 'Mi miért történt, és mi lett belőle hosszabb távon?' });
@@ -536,10 +536,31 @@ function lxTimeline(l) {
     + `<ol class="lx-tl">${ev.map(x => `<li${key.has(x.y) ? ' class="key"' : ''}><span class="lx-tl-y">${esc(x.e.ev)}</span><div class="lx-tl-t">${inline(x.e.esemeny)}</div></li>`).join('')}</ol>
     <p class="lx-note"><a href="#/idovonal?temakor=${l.temakor}">A korszak teljes idővonala →</a> · <a href="#/gyakorlas/evszam">Évszám-gyakorló →</a></p>`;
 }
+/* konkrét bevezető: miről szól a lecke (kiemelt kulcsmondattal), és mit kell biztosan tudni belőle */
+function bevHTML(l) {
+  const b = l.bevezeto, a = l.attekintes || {}, lx = lessonLexika(l), pre = (a.elofeltetelek || []).filter(x => L[x]);
+  const li = (k, t) => `<li><b class="bv-k">${esc(k)}</b> <span class="bv-t">${inline(t)}</span></li>`;
+  const card = (cls, ic, title, items) => items.length ? `<section class="bv-card bv-${cls}" aria-label="${title}"><h4 class="bv-ch">${SV(ic)}${title}</h4><ul class="bv-list">${items.join('')}</ul></section>` : '';
+  return `<div class="bv">
+    <div class="bv-lead prose hlx">${md(b.szoveg)}</div>
+    <h3 class="bv-h">Ezt kell tudni</h3>
+    <div class="bv-grid">
+      ${card('ev', 'cal', 'Évszámok', (b.evszamok || []).map(x => li(x.ev, x.mi)))}
+      ${card('nv', 'person', 'Személyek', (b.szemelyek || []).map(x => li(x.nev, x.ki)))}
+      ${card('fo', 'glossary', 'Fogalmak', (b.fogalmak || []).map(x => li(x.nev, x.mi)))}
+    </div>
+    ${(b.helyszinek || []).length ? `<p class="bv-hely"><b>${SV('map')}Helyszínek</b> ${b.helyszinek.map(h => `<span class="chip">${esc(h)}</span>`).join(' ')}</p>` : ''}
+    ${a.erettsegi ? `<div class="bv-er"><span class="lx-lbl nb">${SV('exam')} Így kérdezik az érettségin</span><div class="prose">${md(a.erettsegi)}</div></div>` : ''}
+    ${pre.length ? `<h3>Előtte érdemes átnézni</h3><ul class="rows">${pre.map(x => row(`#/tananyag/${x}`, pad2(L[x].sorrend), esc(L[x].cim), esc(tkName(L[x].temakor)), lessonDone(x) ? 'kész' : '')).join('')}</ul>` : ''}
+    ${Object.keys(lx).length ? `<details class="box bv-kt"><summary>A kerettanterv követelményei, amelyek ebben a leckében előfordulnak</summary><div class="inner">${Object.entries(lx).map(([lab, arr]) => `<p class="small" style="margin:.4em 0"><b>${lab}:</b> ${arr.map(x => `<span class="chip">${esc(x)}</span>`).join(' ')}</p>`).join('')}</div></details>` : ''}
+    <p class="lx-note"><a href="#/tananyag/${l.id}/onellenorzes" data-scroll="sec-onellenorzes">Tudom már: ugrás az önellenőrzésre →</a></p>
+  </div>`;
+}
 function lxBodyT(l, c) {
   const a = l.attekintes || {}, o = l.onellenorzes || {};
   switch (c.id) {
     case 'attekintes': {
+      if (l.bevezeto) return bevHTML(l);
       const quick = (l.osszefoglalas || []).slice(0, 4), lx = lessonLexika(l), pre = (a.elofeltetelek || []).filter(x => L[x]);
       return `<div class="lx-intro">${quick.length ? `<div class="lx-box tint hlx"><span class="lx-lbl nb">${SV('timer')} Röviden, egy perc alatt</span>${list(quick)}<a href="#/tananyag/${l.id}/onellenorzes" data-scroll="sec-onellenorzes">Tudom már: ugrás az önellenőrzésre →</a></div>` : ''}
         <div class="lx-box line prose"><h3>Mit tanulsz meg?</h3>${md(a.cel)}<h3>Hol jön elő az érettségin?</h3>${md(a.erettsegi)}</div></div>
@@ -587,7 +608,7 @@ function viewLesson(main, id, stepSlug) {
   let h = `<div class="lx wide" data-lid="${esc(id)}"><header class="lx-head">
   <nav class="crumbs" aria-label="Morzsamenü"><a href="#/">Kezdőlap</a> › <a href="#/tananyag">Tananyag</a> › <a href="#/tananyag/tema/${l.temakor}">${esc(tk ? tk.sorszam + '. ' + tk.cim : '')}</a></nav>
   <p class="kicker"><span>${esc(tk ? tk.sorszam + '. korszak' : '')}</span><span>${esc(tkYears(l.temakor))}</span><span>${l.sorrend}. lecke</span></p>
-  <h1 class="lesson-h1">${esc(l.cim)}</h1>${l.rovid ? `<p class="standfirst">${esc(l.rovid)}</p>` : ''}
+  <h1 class="lesson-h1">${esc(l.cim)}</h1>${l.bevezeto ? `<p class="standfirst bv-lenyeg">${inline(l.bevezeto.lenyeg)}</p>` : l.rovid ? `<p class="standfirst">${esc(l.rovid)}</p>` : ''}
   <div class="lx-meta"><span class="lx-mi lm-time">${SV('clock')}${left ? `kb. ${left} perc van hátra` : 'A lecke kész'}</span><span class="lx-mi">${C.length} fejezet</span>${setsForLesson(l.id) ? `<span class="lx-mi">${setsForLesson(l.id)}/${SETS.length} érettségin volt belőle feladat</span>` : ''}${frequent(l) ? '<span class="chip acc">Gyakran jön az érettségin</span>' : ''}</div>
   <div class="lx-go" role="group" aria-label="Gyakorold ezt a leckét">${offN.length ? `<a class="btn small primary" href="#/tananyag/${id}/onellenorzes" data-scroll="erettsegi-feladatok">${SV('target')}${offN.length} érettségi feladat${essN ? ` · ebből ${essN} esszé` : ''}</a>` : '<span class="small muted">Ehhez a leckéhez 2020 óta nem volt érettségi feladat.</span>'}<a class="btn small" href="#/tananyag/tema/${l.temakor}">A témakör összes feladata (${tkN})</a><a class="btn small ghost" href="#/gyakorlas/kartyak?lecke=${id}">Kártyák</a></div>
   <div class="lx-prog"><div class="lx-bar" aria-hidden="true"><span style="width:${pct(nSeen, C.length)}%"></span></div><span class="lx-pl"><b data-lxn>${nSeen}</b>/${C.length} fejezet kész</span></div></header>

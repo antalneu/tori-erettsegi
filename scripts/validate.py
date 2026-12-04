@@ -119,6 +119,21 @@ def main():
             if not a.get(k): err(f'{lid}: attekintes.{k} üres')
         for p in a.get('elofeltetelek', []):
             if p not in L: err(f'{lid}: ismeretlen előfeltétel {p}')
+        bv = x.get('bevezeto')
+        if not isinstance(bv, dict): err(f'{lid}: nincs konkrét bevezető (bevezeto)')
+        else:
+            for k in ('lenyeg', 'szoveg'):
+                t = bv.get(k)
+                if not isinstance(t, str) or len(t) < 60: err(f'{lid}: bevezeto.{k} hiányzik vagy túl rövid')
+                elif t.count('**') % 2 or t.count('==') % 2: err(f'{lid}: bevezeto.{k}: páratlan kiemelésjel')
+            km_check(f'{lid}: bevezeto.szoveg', bv.get('szoveg'), 1, 1)
+            for k, f1, f2 in (('evszamok', 'ev', 'mi'), ('szemelyek', 'nev', 'ki'), ('fogalmak', 'nev', 'mi')):
+                arr = bv.get(k)
+                if not isinstance(arr, list) or not (1 <= len(arr) <= 7) or not all(isinstance(e, dict) and e.get(f1) and e.get(f2) for e in arr): err(f'{lid}: bevezeto.{k} hibás (1–7 elem, {f1} + {f2})')
+            yrs = json.dumps(x.get('evszamok', []), ensure_ascii=False).replace(' ', '')
+            for e in bv.get('evszamok') or []:
+                y = re.match(r'(?:Kr\.\s?[eu]\.\s?)?\d{1,4}', str(e.get('ev', '')))
+                if not y or y.group(0).replace(' ', '') not in yrs: warn(f'{lid}: a bevezető évszáma nincs a lecke évszámai közt: {e.get("ev")}')
         o = x.get('onellenorzes') or {}
         if len(o.get('gyors', [])) < 5: warn(f'{lid}: kevés gyors kérdés ({len(o.get("gyors", []))})')
         fs = o.get('feladatok', [])

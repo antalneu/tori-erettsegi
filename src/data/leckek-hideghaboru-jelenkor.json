@@ -6,6 +6,89 @@
       "erettsegi": "Rendszeresen visszatérő téma az I. rész rövid feladataiban: térképvázlaton jelölt országok azonosítása (K2412-10: hidegháború, megszállási övezetek, vasfüggöny), korabeli karikatúra elemzése (K2511-10: karikatúra 1947-ből a kelet-nyugati szembenállásról), a német kérdés karikatúrán keresztül (K2611-10: német karikatúra 1949-ből). Esszében ritkábban, de a hidegháborús háttér a Rákosi-korszak, 1956 és a rendszerváltoztatás feladataiban is pontot ér (T2: „Magyarország a keleti tömb része volt”). Az iskolai felmérésen a tanár szerint ugyanabban a témában három külön altéma (a kétpólusú világ kialakulása, az ENSZ, a helyi háborúk és a gyarmati rendszer felbomlása) is külön feladatként vagy esszéként jöhet, és gazdasági összehasonlítás (keleti és nyugati tömb) is gyakori esszétéma; a térképhasználat itt különösen sokat segít.",
       "elofeltetelek": []
     },
+    "bevezeto": {
+      "lenyeg": "A **hidegháború (kb. 1947–1991)** a két **szuperhatalom**, az USA és a Szovjetunió globális szembenállása volt: Európát a **vasfüggöny** osztotta ketté, két katonai tömb (**NATO**, **Varsói Szerződés**) állt szemben, de az atomfegyverek miatt közvetlen háborúra nem került sor.",
+      "szoveg": "A győztes szövetségesek 1945 után hamar szembekerültek: a Szovjetunió Kelet-Közép-Európában kommunista diktatúrákat épített ki, az USA a Truman-doktrínával és a Marshall-tervvel (1947) feltartóztatta a kommunizmus terjedését. ==Németország kettészakadt: 1949-ben létrejött a nyugati NSZK és a keleti NDK, Berlinben 1961-ben felépült a fal.== 1949-ben megalakult a NATO és a KGST, 1955-ben a Varsói Szerződés. A szembenállás forró pontjai a berlini blokád (1948–1949), a koreai háború (1950–1953) és a kubai rakétaválság (1962) voltak; közben fegyverkezési és űrverseny folyt. Az 1945-ben létrejött ENSZ Biztonsági Tanácsában a nagyhatalmak vétójoggal rendelkeztek.",
+      "evszamok": [
+        {
+          "ev": "1945",
+          "mi": "az ENSZ létrejötte"
+        },
+        {
+          "ev": "1947",
+          "mi": "Truman-doktrína, Marshall-terv – a hidegháború kezdete"
+        },
+        {
+          "ev": "1949",
+          "mi": "NATO, KGST; az NSZK és az NDK megalakulása"
+        },
+        {
+          "ev": "1955",
+          "mi": "a Varsói Szerződés"
+        },
+        {
+          "ev": "1961",
+          "mi": "a berlini fal felépítése"
+        },
+        {
+          "ev": "1962",
+          "mi": "a kubai rakétaválság"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Harry S. Truman",
+          "ki": "amerikai elnök, a feltartóztatás politikája"
+        },
+        {
+          "nev": "Joszif V. Sztálin",
+          "ki": "a szovjet tömb kiépítője"
+        },
+        {
+          "nev": "Winston Churchill",
+          "ki": "a „vasfüggöny” kifejezés népszerűsítője"
+        },
+        {
+          "nev": "Nyikita Sz. Hruscsov",
+          "ki": "szovjet vezető, desztalinizáció, kubai válság"
+        },
+        {
+          "nev": "John F. Kennedy",
+          "ki": "amerikai elnök a kubai rakétaválság idején"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "hidegháború",
+          "mi": "fegyveres összecsapás nélküli szembenállás a két szuperhatalom között"
+        },
+        {
+          "nev": "szuperhatalom",
+          "mi": "világméretű katonai, gazdasági befolyású állam (USA, Szovjetunió)"
+        },
+        {
+          "nev": "vasfüggöny",
+          "mi": "a kelet- és nyugat-európai tömb közti zárt határ"
+        },
+        {
+          "nev": "Észak-atlanti Szerződés Szervezete (NATO)",
+          "mi": "a nyugati katonai szövetség (1949)"
+        },
+        {
+          "nev": "Varsói Szerződés",
+          "mi": "a szovjet tömb katonai szövetsége (1955)"
+        },
+        {
+          "nev": "Marshall-terv",
+          "mi": "amerikai újjáépítési segély Nyugat-Európának"
+        }
+      ],
+      "helyszinek": [
+        "Berlin",
+        "Korea",
+        "Kuba"
+      ]
+    },
     "jellemzes": "A **hidegháború** (kb. 1947–1991) a két **szuperhatalom**, az Egyesült Államok és a Szovjetunió globális szembenállása volt. ==„Hideg”, mert a két nagyhatalom közvetlenül soha nem háborúzott egymással: az atomfegyverek miatt egy nyílt háború mindkettőt elpusztíthatta volna.==\n\nHelyette fegyverkezési versennyel, űrversennyel, propagandával, gazdasági nyomással és harmadik országokban vívott „helyettesítő” háborúkkal (Korea, Vietnam, Afganisztán) küzdöttek. ==A világ **kétpólusúvá** vált: Európát a **vasfüggöny** osztotta ketté.== Nyugaton az USA vezette **NATO**, keleten a Szovjetunió irányította **Varsói Szerződés** és **KGST** fogta össze a szövetségeseket.\n\nA két világrend alapjaiban különbözött. Nyugaton **többpártrendszer**, szabad választások, magántulajdonon alapuló **piacgazdaság** és egyre bővülő jóléti rendszer működött. Keleten a kommunista párt egyeduralma (**pártállam**), állami tulajdon, **tervgazdaság**, cenzúra és politikai rendőrség jellemezte az életet.\n\nA szembenállás legélesebb pontja Németország és Berlin volt. A négy megszállási övezetből 1949-ben két német állam jött létre: a Németországi Szövetségi Köztársaság (NSZK) és a Német Demokratikus Köztársaság (NDK). Berlint 1961-től fal osztotta ketté.",
     "miert": [
       {
@@ -523,6 +606,89 @@
         "hideghaboru-ketpolusu-vilag"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "1945 után a szovjet megszállás alatt a kommunisták **szalámitaktikával** felszámolták ellenfeleiket, és **1948–1956** között **Rákosi Mátyás** sztálinista diktatúrát épített ki: **pártállam**, **ÁVH-terror**, koncepciós perek, államosítás, kollektivizálás és erőltetett iparosítás jellemezte.",
+      "szoveg": "Az 1945-ös szabad választást a Független Kisgazdapárt nyerte meg kb. 57%-kal, a kommunisták azonban szovjet támogatással és a politikai rendőrség birtokában egyenként felszámolták ellenfeleiket (szalámitaktika): 1947-ben letartóztatták Kovács Bélát, a kékcédulás választáson csaltak. ==1948, a „fordulat éve” után egypártrendszer jött létre (MDP), az 1949-es alkotmány szovjet mintára népköztársaságot hozott.== Az ÁVH terrorja, internálások (Recsk), kitelepítések (Hortobágy) és koncepciós perek (Mindszenty, Rajk) sújtották a társadalmat. Államosították a gyárakat, erőszakkal szervezték a téeszeket, a beszolgáltatás nyomorba döntötte a parasztságot, az erőltetett nehézipar-fejlesztés miatt romlott az életszínvonal. Sztálin halála (1953) után Nagy Imre enyhített, de 1955-ben leváltották.",
+      "evszamok": [
+        {
+          "ev": "1945. november 4.",
+          "mi": "szabad választás, a Kisgazdapárt győzelme"
+        },
+        {
+          "ev": "1947",
+          "mi": "Kovács Béla letartóztatása; kékcédulás választás"
+        },
+        {
+          "ev": "1948",
+          "mi": "az MDP megalakulása – a fordulat éve"
+        },
+        {
+          "ev": "1949",
+          "mi": "kommunista alkotmány; a Rajk-per"
+        },
+        {
+          "ev": "1953",
+          "mi": "Sztálin halála; Nagy Imre első kormánya"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Rákosi Mátyás",
+          "ki": "a diktatúra vezetője, „Sztálin legjobb tanítványa”"
+        },
+        {
+          "nev": "Kovács Béla",
+          "ki": "kisgazda főtitkár, a szovjetek hurcolták el"
+        },
+        {
+          "nev": "Mindszenty József",
+          "ki": "esztergomi érsek, koncepciós per áldozata"
+        },
+        {
+          "nev": "Rajk László",
+          "ki": "kommunista belügyminiszter, majd koncepciós per áldozata"
+        },
+        {
+          "nev": "Nagy Imre",
+          "ki": "az 1953-as enyhülés („új szakasz”) miniszterelnöke"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "szalámitaktika",
+          "mi": "az ellenfelek szeletenkénti felszámolása"
+        },
+        {
+          "nev": "pártállam",
+          "mi": "a kommunista párt irányít minden állami szervet"
+        },
+        {
+          "nev": "Államvédelmi Hatóság (ÁVH)",
+          "mi": "a terror eszköze, politikai rendőrség"
+        },
+        {
+          "nev": "koncepciós per",
+          "mi": "előre megírt vádakon alapuló politikai per"
+        },
+        {
+          "nev": "államosítás",
+          "mi": "a magántulajdonú vállalatok állami tulajdonba vétele"
+        },
+        {
+          "nev": "kollektivizálás",
+          "mi": "a parasztok kényszerítése a termelőszövetkezetekbe"
+        },
+        {
+          "nev": "beszolgáltatás",
+          "mi": "a termés kötelező, alacsony áron történő leadása az államnak"
+        }
+      ],
+      "helyszinek": [
+        "Recsk",
+        "Hortobágy",
+        "Sztálinváros"
+      ]
+    },
     "jellemzes": "1945 után Magyarország szovjet megszállás alatt állt, a Szövetséges Ellenőrző Bizottság (SZEB) élén szovjet vezetővel. Az 1945. november 4-i szabad választást a Független Kisgazdapárt nyerte meg kb. 57%-kal, mégis a Magyar Kommunista Párt – szovjet támogatással, a belügyminisztérium és a politikai rendőrség birtokában – fokozatosan felszámolták ellenfeleiket (**szalámitaktika**).\n\n1947 a fordulat éve: letartóztatták Kovács Bélát, a kisgazdák főtitkárát, a „**kékcédulás**” választást csalással torzították. 1948-ban a kommunista és a szociáldemokrata párt egyesült (**Magyar Dolgozók Pártja**, MDP), 1949-ben szovjet mintájú alkotmány nyilvánította az országot **népköztársasággá**.\n\n==A **Rákosi-diktatúra** (1948/1949–1953, illetve 1956-ig) a sztálini rendszer magyar változata volt==: a hatalom a párt szűk vezetésénél összpontosult (**pártállam**), az Államvédelmi Hatóság (**ÁVH**) félelmet keltett, koncepciós perek és internálás sújtotta a valós és vélt ellenségeket. A gazdaságban **államosítás**, **tervgazdaság**, nehézipar-központú **erőltetett iparosítás** és a parasztság erőszakos **kollektivizálása** zajlott **beszolgáltatással**. \n\nA propaganda a vezér személyi kultuszát és a „szocializmus építését” hirdette, a hétköznapokat hiány, jegyrendszer, félelem és kötelező lelkesedés jellemezte.",
     "miert": [
       {
@@ -1008,6 +1174,80 @@
         "hideghaboru-rakosi-diktatura"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "Az **1956. október 23-án** kitört **forradalom és szabadságharc** a szovjet típusú diktatúra ellen tört ki: a **többpártrendszert**, a szovjet csapatok kivonását és a **semlegességet** tűzte ki célul, de **november 4-én** a szovjet hadsereg leverte, és kemény **megtorlás** következett.",
+      "szoveg": "Sztálin halála és a desztalinizáció után, a lengyel események hatására az egyetemisták követeléseket fogalmaztak meg (16 pont). ==Október 23-án a tüntetésből forradalom lett: ledöntötték a Sztálin-szobrot, a Rádiónál fegyveres harc kezdődött.== A pesti srácok szovjet tankok ellen harcoltak; a Kossuth téri sortűz (október 25.) után Nagy Imre a forradalom mellé állt: tűzszünetet hirdetett, bejelentette a többpártrendszert (október 30.), november 1-jén kilépett a Varsói Szerződésből és kimondta a semlegességet. November 4-én a szovjet csapatok megtámadták az országot, Kádár János új kormányt alakított. A megtorlásban 229 embert végeztek ki, köztük Nagy Imrét (1958); 176–200 ezer ember menekült el az országból.",
+      "evszamok": [
+        {
+          "ev": "1956. október 23.",
+          "mi": "a forradalom kitörése"
+        },
+        {
+          "ev": "1956. október 25.",
+          "mi": "a Kossuth téri sortűz"
+        },
+        {
+          "ev": "1956. november 1.",
+          "mi": "kilépés a Varsói Szerződésből, semlegesség"
+        },
+        {
+          "ev": "1956. november 4.",
+          "mi": "a szovjet támadás; a Kádár-kormány"
+        },
+        {
+          "ev": "1958. június 16.",
+          "mi": "Nagy Imre és társainak kivégzése"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Nagy Imre",
+          "ki": "a forradalom miniszterelnöke, kivégezték"
+        },
+        {
+          "nev": "Kádár János",
+          "ki": "a szovjetek által hatalomra juttatott pártvezető"
+        },
+        {
+          "nev": "Maléter Pál",
+          "ki": "honvédelmi miniszter, kivégezték"
+        },
+        {
+          "nev": "Gerő Ernő",
+          "ki": "az MDP első titkára a forradalom kitörésekor"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "forradalom",
+          "mi": "a fennálló rendszer megdöntésére irányuló népmozgalom"
+        },
+        {
+          "nev": "szabadságharc",
+          "mi": "fegyveres harc a nemzeti függetlenségért, itt a szovjetek ellen"
+        },
+        {
+          "nev": "munkástanács",
+          "mi": "a gyárak dolgozóinak választott önkormányzata"
+        },
+        {
+          "nev": "semlegesség",
+          "mi": "katonai tömbökön kívüli állás"
+        },
+        {
+          "nev": "többpártrendszer",
+          "mi": "szabadon működő, versengő pártok"
+        },
+        {
+          "nev": "megtorlás",
+          "mi": "kivégzések, bebörtönzések, internálások a forradalom után"
+        }
+      ],
+      "helyszinek": [
+        "Budapest",
+        "Szeged"
+      ]
+    },
     "jellemzes": "Az **1956-os forradalom és szabadságharc** (október 23. – november 4., a fegyveres ellenállás november közepéig tartott) a szovjet típusú diktatúra elleni népfelkelés volt, a hidegháborús Európa egyik legnagyobb hatású eseménye. ==**Forradalom**, mert a társadalom széles rétegei a fennálló rendszer megdöntésére, többpártrendszerre, szólás- és sajtószabadságra törekedtek; **szabadságharc**, mert a szovjet csapatok kivonását és a nemzeti függetlenséget, a Varsói Szerződésből való kilépést követelték, és fegyverrel harcoltak a szovjet hadsereg ellen.==\n\nA forradalom a békés diáktüntetésből nőtt ki, az ÁVH lövései és a szovjet beavatkozás tették fegyveres felkeléssé. Nagy Imre, a reformkommunista miniszterelnök, kezdetben a rendet akarta helyreállítani, de néhány nap alatt a forradalom követeléseinek oldalára állt: tűzszünet, többpártrendszer, semlegesség. A szovjet vezetés november 4-én túlerővel leverte a forradalmat, Kádár János kormánya pedig kemény megtorlásba kezdett.",
     "miert": [
       {
@@ -1402,6 +1642,79 @@
       "erettsegi": "Az I. rész rövid feladataiban szinte minden évben szerepel: K2413-11 (téeszesítés források alapján), K2513-10 (korabeli karikatúrák: hatékonytalanság, hiány, nyugati divat), K2611-11 (kultúrpolitika, Aczél György, „tűrt” kategória), K2612-11 (vidéki utcakép: Kádár-kori „kockaházak”, állami támogatás, fürdőszoba). Esszében a Kádár-korszak társadalma, gazdasága is előfordulhat. A tanári anyag szerint az esszé ritkán kérdez egyetlen témát: általában legalább két témakört von össze (kivétel a Kádár-rendszer bukása), a kádári gazdaságpolitika és hatása a mindennapokra viszont gyakran jön vissza karikatúrákkal és forrásokkal.",
       "elofeltetelek": [
         "hideghaboru-1956"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "A **Kádár-rendszer (1956–1989)** a forradalom leverésével született és kemény megtorlással kezdődött; a 60-as évektől a **„kádári alku”** jellemezte: politikai szabadság helyett **szerény jólét**, nyugalom és a magánélet viszonylagos szabadsága.",
+      "szoveg": "Kádár János szovjet fegyverek segítségével került hatalomra; az MSZMP egypártrendszerét, a munkásőrséget és a megtorlást 1963-ban általános amnesztia követte. 1959–1961 között befejezték a téeszesítést, de a háztáji gazdálkodás engedélyezésével a falu jobban élt. ==Az 1968-as új gazdasági mechanizmus piaci elemeket vitt a tervgazdaságba, de a 70-es években visszafogták.== A kultúrpolitikát Aczél György „három T”-je (tiltott, tűrt, támogatott) jellemezte. A jólétet részben nyugati hitelekből finanszírozták, ezért az eladósodás a 80-as években válsághoz vezetett. Megszerveződött a demokratikus ellenzék, a lakiteleki találkozón (1987) a népi ellenzék; 1988-ban Kádárt leváltották a párt éléről.",
+      "evszamok": [
+        {
+          "ev": "1956–1989",
+          "mi": "a Kádár-rendszer"
+        },
+        {
+          "ev": "1958",
+          "mi": "Nagy Imre és társainak kivégzése"
+        },
+        {
+          "ev": "1963",
+          "mi": "általános amnesztia"
+        },
+        {
+          "ev": "1968",
+          "mi": "az új gazdasági mechanizmus"
+        },
+        {
+          "ev": "1988",
+          "mi": "Kádár János leváltása"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Kádár János",
+          "ki": "az MSZMP vezetője 1956–1988"
+        },
+        {
+          "nev": "Aczél György",
+          "ki": "a kultúrpolitika irányítója („három T”)"
+        },
+        {
+          "nev": "Nyers Rezső",
+          "ki": "az új gazdasági mechanizmus kidolgozója"
+        },
+        {
+          "nev": "Mihail Sz. Gorbacsov",
+          "ki": "szovjet pártvezető, reformjai a rendszer végét siettették"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "Magyar Szocialista Munkáspárt (MSZMP)",
+          "mi": "a Kádár-korszak állampártja"
+        },
+        {
+          "nev": "termelőszövetkezet (téesz)",
+          "mi": "kollektivizált mezőgazdasági üzem"
+        },
+        {
+          "nev": "háztáji",
+          "mi": "a téesztag saját kis gazdasága"
+        },
+        {
+          "nev": "új gazdasági mechanizmus",
+          "mi": "piaci elemek a tervgazdaságban (1968)"
+        },
+        {
+          "nev": "„három T”",
+          "mi": "tiltott, tűrt, támogatott – a kultúrpolitika kategóriái"
+        },
+        {
+          "nev": "gulyáskommunizmus",
+          "mi": "a viszonylagos jólét a politikai szabadság helyett"
+        }
+      ],
+      "helyszinek": [
+        "Lakitelek"
       ]
     },
     "jellemzes": "A **Kádár-rendszer** (1956–1989) a forradalom leverésével, szovjet fegyverekkel született, és első éveit kemény **megtorlás** jellemezte. Az 1960-as évek elejétől azonban Kádár János új módszerrel kormányzott: a hatalom monopóliuma (egypártrendszer, szovjet szövetség, a párt vezető szerepe) érinthetetlen maradt, de a rendszer a magánéletbe kevésbé avatkozott be, és javuló életszínvonalat kínált. ==Ez a „**kádári alku**”: a társadalom lemond a politikai szabadságról és 1956 nyílt vállalásáról, cserébe nyugalmat, szerény jólétet, háztájit, hétvégi telket, autót, nyugati utazást kap.== \n\nKádár jelszava: „aki nincs ellenünk, az velünk van”.\n\nA gazdaság **tervgazdaság** maradt, de az **új gazdasági mechanizmus** (1968) korlátozott piaci elemeket vezetett be. A „**gulyáskommunizmus**” a keleti blokk „legvidámabb barakkja” hírét hozta, de a jólétet egyre inkább nyugati hitelekből finanszírozták: a hiánygazdaság, a hatékonytalan nagyvállalatok és az **adósságspirál** az 1980-as évekre válságba sodorta a rendszert.",
@@ -1831,6 +2144,87 @@
       "elofeltetelek": [
         "hideghaboru-ketpolusu-vilag",
         "hideghaboru-kadar-korszak"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "**1989–1991** között a kétpólusú világ gyorsan és nagyrészt békésen omlott össze: Közép-Európában megbuktak a kommunista diktatúrák, leomlott a **berlini fal**, **Németország újraegyesült**, a **Szovjetunió** pedig **1991 végén felbomlott**.",
+      "szoveg": "A Szovjetunió gazdaságilag kimerült a fegyverkezési versenyben és az afganisztáni háborúban. ==Gorbacsov 1985-től peresztrojkával (átalakítás) és glasznosztyal (nyilvánosság) akarta megmenteni a rendszert, és lemondott arról, hogy katonai erővel tartsa egyben a tömböt.== Lengyelországban a Szolidaritás és a kerekasztal-tárgyalások nyitották meg az utat, Magyarország 1989-ben lebontotta a határzárat, november 9-én megnyílt a berlini fal, Csehszlovákiában bársonyos forradalom zajlott, Romániában véres felkelés buktatta meg Ceaușescut. Németország 1990. október 3-án egyesült, 1991-ben megszűnt a KGST és a Varsói Szerződés, decemberben pedig a Szovjetunió. Jugoszlávia felbomlását véres délszláv háborúk kísérték.",
+      "evszamok": [
+        {
+          "ev": "1985",
+          "mi": "Gorbacsov a szovjet kommunista párt élén"
+        },
+        {
+          "ev": "1989. november 9.",
+          "mi": "a berlini fal megnyitása"
+        },
+        {
+          "ev": "1990. október 3.",
+          "mi": "Németország újraegyesítése"
+        },
+        {
+          "ev": "1991",
+          "mi": "a KGST és a Varsói Szerződés megszűnése"
+        },
+        {
+          "ev": "1991. december",
+          "mi": "a Szovjetunió felbomlása"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Mihail Sz. Gorbacsov",
+          "ki": "az utolsó szovjet vezető, peresztrojka és glasznoszty"
+        },
+        {
+          "nev": "Lech Wałęsa",
+          "ki": "a Szolidaritás vezetője"
+        },
+        {
+          "nev": "Helmut Kohl",
+          "ki": "a német egység kancellárja"
+        },
+        {
+          "nev": "II. János Pál",
+          "ki": "lengyel pápa, a lengyel ellenzék támasza"
+        },
+        {
+          "nev": "Nicolae Ceaușescu",
+          "ki": "román diktátor, 1989-ben kivégezték"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "peresztrojka",
+          "mi": "Gorbacsov gazdasági-politikai átalakítási programja"
+        },
+        {
+          "nev": "glasznoszty",
+          "mi": "nyilvánosság, a cenzúra enyhítése"
+        },
+        {
+          "nev": "Szolidaritás",
+          "mi": "lengyel független szakszervezet és ellenzéki mozgalom"
+        },
+        {
+          "nev": "kerekasztal-tárgyalás",
+          "mi": "az állampárt és az ellenzék tárgyalása a békés átmenetről"
+        },
+        {
+          "nev": "bársonyos forradalom",
+          "mi": "a csehszlovák rendszerváltás békés forradalma"
+        },
+        {
+          "nev": "Független Államok Közössége (FÁK)",
+          "mi": "a volt szovjet tagköztársaságok laza szövetsége"
+        }
+      ],
+      "helyszinek": [
+        "Berlin",
+        "Varsó",
+        "Prága",
+        "Temesvár",
+        "Sopron"
       ]
     },
     "jellemzes": "==A kétpólusú világ 1989–1991 között meglepően gyorsan és – Románia és Jugoszlávia kivételével – nagyrészt békésen omlott össze.== A Szovjetunió gazdaságilag kimerült a fegyverkezési versenyben és az afganisztáni háborúban, a tervgazdaság nem tudott lépést tartani a nyugati technológiai fejlődéssel. ==Mihail Gorbacsov (1985-től) reformokkal (**peresztrojka** = átalakítás, **glasznoszty** = nyilvánosság) akarta megmenteni a rendszert, és lemondott arról, hogy katonai erővel tartsa egyben a tömböt.==\n\nEz lehetővé tette, hogy 1989-ben a közép-európai országokban egymás után bukjanak meg a kommunista diktatúrák: Lengyelországban kerekasztal-tárgyalások és részben szabad választás (1989. június 4.), Magyarországon tárgyalásos rendszerváltoztatás és határnyitás, az NDK-ban tömegtüntetések és a berlini fal megnyitása (1989. november 9.), Csehszlovákiában a „bársonyos forradalom”, Romániában véres felkelés. 1990. október 3-án Németország újraegyesült, 1991-ben megszűnt a Varsói Szerződés és a KGST, 1991 decemberében pedig maga a Szovjetunió is felbomlott – véget ért a hidegháború.",
@@ -2313,6 +2707,84 @@
         "hideghaboru-ketpolusu-vilag-felbomlasa"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "A magyar **rendszerváltoztatás (1989–1990)** békés, **tárgyalásos** átmenet volt a pártállamból a többpártrendszerű **parlamentáris demokráciába** és a **piacgazdaságba**; a Nemzeti Kerekasztal megegyezése után **1990 tavaszán** szabad választásokat tartottak.",
+      "szoveg": "Az 1980-as évek gazdasági válsága és a szovjet reformok idején megalakultak az ellenzéki szervezetek (MDF 1987, Fidesz és SZDSZ 1988), az MSZMP-ben pedig megerősödtek a reformerek (Pozsgay Imre, Németh Miklós). ==1989-ben a Nemzeti Kerekasztal tárgyalásain az állampárt és az ellenzék megegyezett a demokratikus intézményekről; 1989. október 23-án kikiáltották a Magyar Köztársaságot.== Nagy Imre újratemetése (1989. június 16.) és a határnyitás (szeptember 11.) a változás jelképe lett. Az 1990-es választás után Antall József alakított kormányt, köztársasági elnök Göncz Árpád lett, 1991-ben kivonultak a szovjet csapatok. A piacgazdaságra való áttérés privatizációval, kárpótlással és a külföldi tőke beáramlásával járt, de magas infláció és munkanélküliség kísérte.",
+      "evszamok": [
+        {
+          "ev": "1987",
+          "mi": "a lakiteleki találkozó, az MDF megalakulása"
+        },
+        {
+          "ev": "1989. június 16.",
+          "mi": "Nagy Imre és társainak újratemetése"
+        },
+        {
+          "ev": "1989. október 23.",
+          "mi": "a Magyar Köztársaság kikiáltása"
+        },
+        {
+          "ev": "1990",
+          "mi": "az első szabad választások; Antall-kormány"
+        },
+        {
+          "ev": "1991",
+          "mi": "a szovjet csapatok kivonulása"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Antall József",
+          "ki": "az első szabadon választott miniszterelnök"
+        },
+        {
+          "nev": "Göncz Árpád",
+          "ki": "a köztársasági elnök (1990–2000)"
+        },
+        {
+          "nev": "Pozsgay Imre",
+          "ki": "reformkommunista, 1956-ot népfelkelésnek nevezte"
+        },
+        {
+          "nev": "Németh Miklós",
+          "ki": "az utolsó MSZMP-s miniszterelnök, a határnyitás"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "rendszerváltoztatás",
+          "mi": "átmenet a diktatúrából a demokráciába és a piacgazdaságba"
+        },
+        {
+          "nev": "Nemzeti Kerekasztal",
+          "mi": "az állampárt és az ellenzék tárgyalásai 1989-ben"
+        },
+        {
+          "nev": "többpártrendszer",
+          "mi": "szabadon működő, versengő pártok"
+        },
+        {
+          "nev": "jogállam",
+          "mi": "az állam is a törvényeknek alárendelt"
+        },
+        {
+          "nev": "piacgazdaság",
+          "mi": "magántulajdonon és szabad versenyen alapuló gazdaság"
+        },
+        {
+          "nev": "privatizáció",
+          "mi": "állami vagyon magántulajdonba adása"
+        },
+        {
+          "nev": "kárpótlás",
+          "mi": "az elvett vagyonért adott részleges jóvátétel"
+        }
+      ],
+      "helyszinek": [
+        "Budapest",
+        "Lakitelek"
+      ]
+    },
     "jellemzes": "==A magyar **rendszerváltoztatás** békés, **tárgyalásos** átmenet volt a pártállami diktatúrából a többpártrendszerű parlamentáris demokráciába és a piacgazdaságba.== Az 1980-as évek gazdasági válsága és a szovjet reformok hatására megszerveződött az ellenzék (MDF 1987, Fidesz és SZDSZ 1988), az MSZMP-n belül pedig megerősödtek a reformerek (Pozsgay Imre, Németh Miklós). 1989-ben az Ellenzéki Kerekasztal és az állampárt a **Nemzeti Kerekasztal** tárgyalásain megegyezett az új, demokratikus intézményrendszer alapjairól; 1989. október 23-án kikiáltották a Magyar Köztársaságot, 1990 tavaszán pedig szabad választásokat tartottak.\n\nA gazdasági átmenet nehezebb volt: a **tervgazdaságot** a **piacgazdaság** váltotta fel, az állami vállalatok **privatizációja**, a **kárpótlás**, az árak felszabadítása, a KGST-piacok összeomlása és a nyugati piacok felé fordulás együtt járt a nagy **inflációval**, a tömeges **munkanélküliséggel** és az életszínvonal csökkenésével. A külföldi tőke korszerűsítette a gazdaságot, de sok hagyományos iparág és üzem megszűnt.",
     "miert": [
       {
@@ -2781,6 +3253,73 @@
         "hideghaboru-rendszervaltoztatas"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "Magyarország **parlamentáris köztársaság**, működését az **Alaptörvény (2012)** szabályozza a **hatalmi ágak megosztása** alapján; **2004 óta** tagja az **Európai Uniónak**, amelynek fő szervei az Európai Parlament, az Európai Bizottság, az Európai Tanács és az Európai Unió Tanácsa.",
+      "szoveg": "A legfőbb népképviseleti szerv az Országgyűlés: törvényt alkot, megválasztja a miniszterelnököt és a köztársasági elnököt, ellenőrzi a Kormányt. ==A hatalmi ágak: törvényhozó (Országgyűlés), végrehajtó (Kormány) és bírói hatalom (bíróságok, élükön a Kúriával); ezeket független szervek, például az Alkotmánybíróság egészítik ki.== Az Alaptörvényt 2011-ben fogadták el, 2012. január 1-jén lépett hatályba; a sarkalatos törvények elfogadásához kétharmados többség kell. A helyi ügyeket az önkormányzatok intézik. Az európai integráció a Montánunióval (1951) és a római szerződésekkel (1957) kezdődött, az Európai Uniót a maastrichti szerződés (1992) hozta létre; Magyarország 2004. május 1-jén csatlakozott, 2007 óta a schengeni övezet tagja.",
+      "evszamok": [
+        {
+          "ev": "1957",
+          "mi": "a római szerződés: az Európai Gazdasági Közösség"
+        },
+        {
+          "ev": "1992",
+          "mi": "a maastrichti szerződés: az Európai Unió létrehozása"
+        },
+        {
+          "ev": "1999",
+          "mi": "Magyarország belép a NATO-ba"
+        },
+        {
+          "ev": "2004",
+          "mi": "Magyarország belép az Európai Unióba"
+        },
+        {
+          "ev": "2012",
+          "mi": "az Alaptörvény hatálybalépése"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Robert Schuman",
+          "ki": "francia külügyminiszter, a Schuman-terv (1950) – az integráció elindítója"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "Alaptörvény",
+          "mi": "Magyarország alkotmánya (2012-től)"
+        },
+        {
+          "nev": "sarkalatos törvények",
+          "mi": "kétharmados többséget igénylő törvények"
+        },
+        {
+          "nev": "Alkotmánybíróság",
+          "mi": "a törvények Alaptörvénnyel való összhangját vizsgálja"
+        },
+        {
+          "nev": "népszavazás",
+          "mi": "a választópolgárok közvetlen döntése (közvetlen demokrácia)"
+        },
+        {
+          "nev": "Európai Parlament",
+          "mi": "az uniós polgárok által közvetlenül választott testület"
+        },
+        {
+          "nev": "Európai Bizottság",
+          "mi": "az EU végrehajtó szerve, javaslatot tesz és ellenőriz"
+        },
+        {
+          "nev": "schengeni egyezmény",
+          "mi": "a belső határellenőrzés megszüntetése"
+        }
+      ],
+      "helyszinek": [
+        "Brüsszel",
+        "Strasbourg",
+        "Maastricht"
+      ]
+    },
     "jellemzes": "Magyarország **parlamentáris köztársaság**: a legfőbb népképviseleti szerv az **Országgyűlés**, amely törvényt alkot, megválasztja a miniszterelnököt, a köztársasági elnököt és más tisztségviselőket, és ellenőrzi a Kormányt. ==Az államszervezet alapja a **hatalmi ágak megosztása**==: törvényhozó (Országgyűlés), végrehajtó (Kormány) és bírói hatalom (bíróságok, élén a Kúriával), amelyeket független szervek (Alkotmánybíróság, alapvető jogok biztosa, Állami Számvevőszék, ügyészség) egészítenek ki. A jogrendszer csúcsán **Magyarország Alaptörvénye** áll, amelyet az Országgyűlés 2011. április 18-án fogadott el, és 2012. január 1-jén lépett hatályba; azóta többször módosították (2026-ban is), ezért mindig a hatályos szöveget érdemes megnézni a Nemzeti Jogszabálytárban.\n\n==Magyarország 2004 óta az **Európai Unió** tagja.== Az EU 27 tagállam gazdasági és politikai közössége, amely a tagállamok által átruházott hatáskörökben közös szabályokat alkot. Főbb szervei: az **Európai Tanács** (állam- és kormányfők, általános irányok), az **Európai Unió Tanácsa** (szakminiszterek, jogalkotás), az **Európai Parlament** (közvetlenül választott képviselők, jogalkotás és költségvetés), az **Európai Bizottság** (javaslattétel, végrehajtás, a szerződések őre) és az **Európai Unió Bírósága**.",
     "miert": [
       {
@@ -3229,6 +3768,64 @@
       "cel": "Diagramok és táblázatok segítségével megérted a világ és Magyarország 1945 utáni demográfiai változásait (népességrobbanás a fejlődő világban, öregedés és fogyás Európában és Magyarországon), valamint a népmozgások fő irányait – a háború utáni kényszermigrációtól a mai munkaerő- és menekültmigrációig. A témát semlegesen, adatokra támaszkodva tárgyaljuk.",
       "erettsegi": "Rendszeres téma! K2413-12: élveszületések és halálozások grafikonja Magyarországon 1945 után (Ratkó-korszak, „Ratkó-unokák”, népességfogyás, egészségügyi okok). K2513-12: korfák 2024 – Európa, Afrika, Ázsia; a világ népességének alakulása 1950–2100. K2511-14 (rövid esszé): Európa népességének változása a 20. század második felétől, okokkal és következményekkel (táblázat 1960–2020). A tanári anyag szerint a 21. századi világ (népességrobbanás, migráció, terrorizmus, globalizáció, információs társadalom) rendszeresen visszatérő feladat, és a témához tartozó fogalmakat felismerni és használni is tudni kell.",
       "elofeltetelek": []
+    },
+    "bevezeto": {
+      "lenyeg": "1950 óta a világ népessége több mint **háromszorosára** nőtt (**8 milliárd, 2022**), a növekedés főleg Ázsiában és Afrikában zajlott; Európa és **Magyarország** társadalma viszont **öregszik és fogy**, a népmozgások pedig a globalizációval felgyorsultak.",
+      "szoveg": "A népességrobbanást a fejlődő országokban a halandóság gyors csökkenése okozta, miközben a születésszám csak később mérséklődött; a fejlett országokban alacsony a születésszám és nő a várható élettartam. ==Magyarország népessége 1980-ban tetőzött (kb. 10,7 millió), 1981 óta természetes fogyás jellemzi; a 2022-es népszámlálás 9,6 millió lakost talált.== A változásokat korfák, diagramok és táblázatok mutatják – az érettségin ezeket kell elemezni. 1945 után kitelepítések és lakosságcsere, 1956-ban tömeges menekülés jellemezte a térséget; később az EU-csatlakozás (2004) a munkavállalási migrációt erősítette, 2015-ben pedig európai migrációs válság alakult ki.",
+      "evszamok": [
+        {
+          "ev": "1954",
+          "mi": "a Ratkó-korszak születési csúcsa"
+        },
+        {
+          "ev": "1980",
+          "mi": "Magyarország népességének csúcsa (kb. 10,7 millió)"
+        },
+        {
+          "ev": "1981",
+          "mi": "a természetes fogyás kezdete"
+        },
+        {
+          "ev": "2015",
+          "mi": "az európai migrációs válság"
+        },
+        {
+          "ev": "2022",
+          "mi": "népszámlálás: 9,6 millió fő; a világ népessége 8 milliárd"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Ratkó Anna",
+          "ki": "népjóléti miniszter, a „Ratkó-korszak” névadója"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "népességrobbanás",
+          "mi": "a népesség gyors, nagyarányú növekedése"
+        },
+        {
+          "nev": "korfa",
+          "mi": "a népesség kor és nem szerinti megoszlását mutató ábra"
+        },
+        {
+          "nev": "természetes fogyás",
+          "mi": "több a halálozás, mint a születés"
+        },
+        {
+          "nev": "migráció",
+          "mi": "a népesség tartós helyváltoztatása (ki- és bevándorlás)"
+        },
+        {
+          "nev": "globalizáció",
+          "mi": "a világ gazdasági, kulturális összefonódása"
+        },
+        {
+          "nev": "integráció",
+          "mi": "a bevándorlók beilleszkedése a befogadó társadalomba"
+        }
+      ]
     },
     "jellemzes": "1945 után a világ népessége gyorsabban nőtt, mint valaha: 1950-ben kb. 2,5 milliárd, 1987-ben 5 milliárd, 2022. november 15-én (ENSZ) 8 milliárd ember élt a Földön. A növekedés üteme az 1960-as évek második felében tetőzött (évi kb. 2,1%), azóta lassul. ==A **népességrobbanás** főleg Ázsiában és Afrikában zajlott: a halandóság (orvostudomány, védőoltások, jobb élelmezés) gyorsan csökkent, a születésszám csak később.== ==Európában és a fejlett országokban ezzel szemben alacsony a születésszám, nő a várható élettartam, öregszik a társadalom, sok országban fogy a népesség.==\n\nMagyarország népessége 1980-ban tetőzött (kb. 10,7 millió), azóta folyamatosan csökken: a 2022-es népszámláláskor 9 603 634 fő, a KSH előzetes becslése szerint 2026. január 1-jén kb. 9,49 millió. A népmozgások 1945 után előbb kényszerjellegűek voltak (a németek kitelepítése, lakosságcsere, 1956-os menekülés), később a gazdasági okú migráció vált meghatározóvá: a világban a fejlődő országokból a fejlett országok felé, Európán belül keletről nyugatra.",
     "miert": [
@@ -3691,6 +4288,78 @@
       "erettsegi": "Az I. rész 12. feladata az utóbbi években többször ehhez kapcsolódott: K2612-12 (határon túli magyarok – népszámlálási táblázat 2001/2022: legnagyobb arány, Erdély, a fogyás okai: természetes fogyás, kivándorlás, asszimiláció), K2511-12 (a nemzetiségek jogai: nemzetiségi önkormányzat, diszkrimináció tilalma, nemzetiségi lista; a két legnépesebb nemzetiség), K2611-12 (nemzetiségek azonosítása leírásból: cigányság, szlovákok, lakosságcsere, kétnyelvű iskolák). A tanári anyag szerint a határon túli magyarokhoz tartozó fogalmakat és neveket forrásból felismerni kell (pl. lakosságcsere, Trianon), a cigányság (romák) helyzetét alapszinten tudni kell, mert gyakran kapcsolódik hozzá feladat.",
       "elofeltetelek": [
         "jelenkor-nepesseg-nepmozgasok"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "Trianon óta a magyarság jelentős része a **szomszédos országokban** él – létszámuk a fogyás, a kivándorlás és az **asszimiláció** miatt csökken; Magyarországon **13 elismert nemzetiség** él, a legnagyobb a **cigányság**.",
+      "szoveg": "A határon túli magyarok legnagyobb közösségei Romániában (Erdély, Partium), Szlovákiában (Felvidék), Szerbiában (Vajdaság) és Ukrajnában (Kárpátalja) élnek. 1945 után a Beneš-dekrétumok és a lakosságcsere, Romániában a Ceaușescu-rendszer elnyomása sújtotta őket; ==a romániai forradalom Temesváron, Tőkés László védelmében kezdődött (1989).== Fennmaradásukat az anyanyelvű oktatás, a saját pártok (pl. RMDSZ) és az autonómia segítheti; 2011 óta egyszerűsített honosítással magyar állampolgárságot kaphatnak. Magyarországon a nemzetiségek nemzetiségi önkormányzatokat választhatnak; a 2022-es népszámlálás szerint a legnagyobb a cigány (kb. 210 ezer) és a német (kb. 143 ezer) közösség. A romák helyzetét gyakran nehezíti a szegregáció és a diszkrimináció.",
+      "evszamok": [
+        {
+          "ev": "1945",
+          "mi": "Beneš-dekrétumok Csehszlovákiában"
+        },
+        {
+          "ev": "1946",
+          "mi": "a csehszlovák–magyar lakosságcsere-egyezmény"
+        },
+        {
+          "ev": "1989",
+          "mi": "temesvári események, a romániai forradalom"
+        },
+        {
+          "ev": "2011",
+          "mi": "egyszerűsített honosítás (kettős állampolgárság)"
+        },
+        {
+          "ev": "2022",
+          "mi": "népszámlálás: 209 909 cigány, 142 551 német nemzetiségű"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Tőkés László",
+          "ki": "temesvári református lelkész, 1989"
+        },
+        {
+          "nev": "Márton Áron",
+          "ki": "erdélyi katolikus püspök, a kommunista elnyomás áldozata"
+        },
+        {
+          "nev": "Esterházy János",
+          "ki": "felvidéki magyar politikus"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "asszimiláció",
+          "mi": "beolvadás a többségi nemzetbe"
+        },
+        {
+          "nev": "autonómia",
+          "mi": "önkormányzás, önrendelkezés egy közösség számára"
+        },
+        {
+          "nev": "kettős állampolgárság",
+          "mi": "két ország állampolgársága egyszerre"
+        },
+        {
+          "nev": "nemzetiségi önkormányzat",
+          "mi": "a nemzetiségek választott helyi és országos testülete"
+        },
+        {
+          "nev": "Beneš-dekrétum",
+          "mi": "a csehszlovákiai magyarokat és németeket jogfosztó rendeletek"
+        },
+        {
+          "nev": "szegregáció",
+          "mi": "elkülönítés, pl. lakóhelyen vagy iskolában"
+        }
+      ],
+      "helyszinek": [
+        "Erdély",
+        "Felvidék",
+        "Vajdaság",
+        "Kárpátalja"
       ]
     },
     "jellemzes": "A trianoni békeszerződés (1920) óta a magyarság jelentős része a szomszédos államokban él: Romániában (Erdély, Partium), Szlovákiában (Felvidék), Szerbiában (Vajdaság/Délvidék), Ukrajnában (Kárpátalja), Horvátországban, Szlovéniában és Ausztriában. A népszámlálások szerint e közösségek létszáma folyamatosan csökken: Romániában 2001-ben 1 434 377, 2022-es adat szerint 1 002 151 magyart írtak össze, Szlovákiában 520 528, illetve 458 467, Szerbiában 253 899, illetve 184 442 főt. ==Az okok: természetes fogyás, kivándorlás (részben Magyarországra) és **asszimiláció** (beolvadás a többségi nemzetbe, főleg vegyes házasságok és a többségi nyelvű oktatás révén).== A közösségek fennmaradásának kulcskérdései az anyanyelvű oktatás, a nyelvhasználati jogok és a különféle **autonómia**-elképzelések (pl. a székelyföldi területi autonómia igénye). Az Alaptörvény D) cikke szerint Magyarország felelősséget visel a határain kívül élő magyarok sorsáért; 2011 óta egyszerűsített honosítással megszerezhető a magyar állampolgárság (**kettős állampolgárság**).\n\nMagyarországon 13 elismert nemzetiség él: bolgár, cigány (roma), görög, horvát, lengyel, német, örmény, román, ruszin, szerb, szlovák, szlovén és ukrán. ==Az Alaptörvény szerint a nemzetiségek államalkotó tényezők==; jogaikat a nemzetiségekről szóló 2011. évi CLXXIX. törvény részletezi: anyanyelvhasználat, kultúra, anyanyelvű oktatás, helyi és országos **nemzetiségi önkormányzatok**, parlamenti képviselet (nemzetiségi lista, szószóló), a **diszkrimináció** tilalma. A 2022-es népszámláláskor a két legnépesebb nemzetiség a cigány (209 909 fő) és a német (142 551 fő) volt. A cigányság az egyetlen magyarországi nemzetiség, amelynek nincs anyaországa; helyzetét a hátrányos társadalmi-gazdasági helyzet, az iskolai lemorzsolódás és a diszkrimináció elleni küzdelem jellemzi.",

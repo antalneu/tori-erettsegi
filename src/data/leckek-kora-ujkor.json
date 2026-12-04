@@ -9,6 +9,78 @@
         "kozepkor-hunyadiak-torokellenes-harcok"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "A 15–16. században a portugálok és a spanyolok tengeri utat találtak **Indiába** és **Amerikába**; a felfedezések **világkereskedelmet**, **árforradalmat** és a **korai kapitalizmus** (manufaktúrák, bankok, tőzsde) kialakulását hozták.",
+      "szoveg": "Az oszmán terjeszkedés megnehezítette a keleti kereskedelmet, ezért a portugálok Afrika megkerülésével, a spanyolok nyugat felé keresték a közvetlen utat a fűszerekhez és a nemesfémekhez. ==1492-ben Kolumbusz elérte Amerikát, 1498-ban Vasco da Gama Indiába ért, 1519–1522-ben Magellán expedíciója megkerülte a Földet.== A konkvisztádorok meghódították az azték és az inka birodalmat, az Amerikából érkező nemesfém árforradalmat okozott. A kereskedelem súlypontja a Földközi-tengerről az Atlanti-óceánra helyeződött át; Nyugat-Európában manufaktúrák, bankok, tőzsdék és részvénytársaságok jöttek létre, Közép- és Kelet-Európában viszont megerősödött a jobbágyság (örökös jobbágyság).",
+      "evszamok": [
+        {
+          "ev": "1492",
+          "mi": "Kolumbusz eléri Amerikát"
+        },
+        {
+          "ev": "1498",
+          "mi": "Vasco da Gama megérkezik Indiába"
+        },
+        {
+          "ev": "1519–1522",
+          "mi": "Magellán expedíciója: az első Föld körüli út"
+        },
+        {
+          "ev": "1602",
+          "mi": "a holland Kelet-indiai Társaság, az első nagy részvénytársaság"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Kolumbusz Kristóf",
+          "ki": "Amerika felfedezője (1492)"
+        },
+        {
+          "nev": "Vasco da Gama",
+          "ki": "Afrikát megkerülve tengeri utat nyitott Indiába"
+        },
+        {
+          "nev": "Ferdinánd Magellán",
+          "ki": "az első Föld körüli út vezetője"
+        },
+        {
+          "nev": "Hernán Cortés",
+          "ki": "az Azték Birodalom meghódítója"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "árforradalom",
+          "mi": "az amerikai nemesfém miatti tartós, nagy áremelkedés"
+        },
+        {
+          "nev": "manufaktúra",
+          "mi": "kézi munkán és munkamegosztáson alapuló nagyüzem"
+        },
+        {
+          "nev": "tőzsde és részvény",
+          "mi": "értékpapír-kereskedelem; a részvény a vállalat tulajdonrésze"
+        },
+        {
+          "nev": "kapitalizmus",
+          "mi": "tőkén, bérmunkán és piaci versenyen alapuló gazdaság"
+        },
+        {
+          "nev": "gyarmat",
+          "mi": "idegen hatalom által meghódított és kiaknázott terület"
+        },
+        {
+          "nev": "örökös jobbágyság",
+          "mi": "Kelet-Európában a jobbágyot a földhöz kötötték"
+        }
+      ],
+      "helyszinek": [
+        "Lisszabon",
+        "Sevilla",
+        "Antwerpen",
+        "Amszterdam"
+      ]
+    },
     "jellemzes": "A 15. század végén az Atlanti-óceán partján fekvő **Portugália** és **Spanyolország** tengerre szállt: közvetlen utat kerestek a keleti fűszerekhez és a nemesfémekhez. **1488**-ban Bartolomeu Dias elérte Afrika déli csücskét, **1492**-ben Kolumbusz Kristóf a spanyol uralkodók támogatásával Amerika partjaira ért, **1498**-ban Vasco da Gama megérkezett Indiába.\n\n**1519–1522** között Magellán és Elcano expedíciója először kerülte meg a Földet. A magyar tankönyvek **1492**-től számítják az újkort.\n\n==A felfedezéseket **gyarmatosítás** és **világkereskedelem** követte, az amerikai ezüst és arany pedig **árforradalmat** (tartós áremelkedést) okozott.== A kereskedelem súlypontja a Földközi-tengerről az Atlanti-óceán partjára (Lisszabon, Sevilla, Antwerpen, Amszterdam, London) tolódott.\n\nNyugat-Európában a felhalmozott **tőke** manufaktúrákba, bankokba, részvénytársaságokba áramlott: kialakult a **korai kapitalizmus**. Az Elbától keletre – Magyarországon is – a nyugati élelmiszerkereslet a földesúri **majorságok** és az **örökös jobbágyság** megerősödéséhez vezetett. ==Európa gazdaságilag kettévált.==",
     "miert": [
       {
@@ -401,6 +473,82 @@
       "elofeltetelek": [
         "kozepkor-egyhaz-szerzetesseg",
         "kozepkor-epiteszeti-stilusok"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "Luther **1517-es** fellépésével kezdődött a **reformáció**, amely Európát katolikus és protestáns részre osztotta; a katolikus egyház a **tridenti zsinattal**, a **jezsuitákkal** és a **barokk** művészettel válaszolt.",
+      "szoveg": "Luther Márton a búcsúcédulák árusítása ellen lépett fel: szerinte az ember egyedül hit által üdvözül, és a hit egyetlen alapja a Biblia. ==Tanai gyorsan terjedtek, mert a nyomtatás és az anyanyelvű Biblia mindenkihez eljuttatta őket, a fejedelmeket pedig az egyházi vagyon is vonzotta.== Kálvin János Genfben az eleve elrendelést tanította, Angliában VIII. Henrik szakított Rómával (anglikán egyház). Magyarországon a 16. században a lakosság többsége protestáns lett (Károli Gáspár vizsolyi Bibliája, 1590), Erdélyben 1568-ban vallási türelmet hirdettek. A katolikus megújulás a tridenti zsinattal (1545–1563) és a jezsuitákkal indult; itthon Pázmány Péter vezette, eszköze az oktatás (nagyszombati egyetem, 1635) és a barokk.",
+      "evszamok": [
+        {
+          "ev": "1517",
+          "mi": "Luther 95 tétele – a reformáció kezdete"
+        },
+        {
+          "ev": "1545–1563",
+          "mi": "a tridenti zsinat"
+        },
+        {
+          "ev": "1555",
+          "mi": "augsburgi vallásbéke"
+        },
+        {
+          "ev": "1568",
+          "mi": "tordai országgyűlés: vallási türelem Erdélyben"
+        },
+        {
+          "ev": "1590",
+          "mi": "a vizsolyi Biblia (Károli Gáspár)"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Luther Márton",
+          "ki": "a reformáció elindítója, az evangélikus egyház atyja"
+        },
+        {
+          "nev": "Kálvin János",
+          "ki": "a református egyház megalapozója (Genf)"
+        },
+        {
+          "nev": "Loyolai (Szent) Ignác",
+          "ki": "a jezsuita rend alapítója"
+        },
+        {
+          "nev": "Pázmány Péter",
+          "ki": "esztergomi érsek, a magyar katolikus megújulás vezetője"
+        },
+        {
+          "nev": "Károli Gáspár",
+          "ki": "a teljes magyar Biblia fordítója"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "reformáció",
+          "mi": "egyházújító mozgalom, létrejöttek a protestáns egyházak"
+        },
+        {
+          "nev": "protestáns",
+          "mi": "a reformációból született egyházak: evangélikus, református, unitárius"
+        },
+        {
+          "nev": "ellenreformáció és katolikus megújulás",
+          "mi": "a katolikus egyház válasza: belső reform és a protestánsok visszaszorítása"
+        },
+        {
+          "nev": "jezsuiták",
+          "mi": "a katolikus megújulás élcsapata, iskolákat alapítottak"
+        },
+        {
+          "nev": "barokk",
+          "mi": "a 17. század díszes, mozgalmas, érzelmekre ható stílusa"
+        }
+      ],
+      "helyszinek": [
+        "Wittenberg",
+        "Genf",
+        "Vizsoly",
+        "Nagyszombat"
       ]
     },
     "jellemzes": "A 16. század elejére sokan bírálták a katolikus egyházat: a főpapok világias életét, az egyházi tisztségek pénzért való megszerzését és főleg a **búcsúcédulák** árusítását. **1517**-ben Luther Márton Wittenbergben közzétette 95 tételét – ezzel kezdődött a **reformáció** (megújítás). ==Luther szerint az ember **egyedül hit által** üdvözül, a hit egyetlen alapja a **Biblia**, amelyet mindenkinek a saját nyelvén kell olvasnia.==\n\nTanai a könyvnyomtatás révén gyorsan terjedtek, és a német fejedelmek egy része – politikai és anyagi okokból is – támogatta. Így jött létre az **evangélikus** (lutheránus) egyház.\n\nKálvin János Genfben még radikálisabb irányzatot alapított (**református**, kálvinista egyház, eleve elrendelés tana), Angliában pedig VIII. Henrik politikai okból szakított Rómával (**anglikán** egyház).\n\n==A katolikus egyház a **tridenti zsinaton** (1545–1563) megerősítette tanításait és belső reformokat indított – ez a **katolikus megújulás**==; a protestánsok visszaszorítására irányuló, gyakran erőszakos törekvéseket **ellenreformációnak** nevezzük. Fő eszközei a **jezsuiták** (iskolák, egyetemek, hittérítés) és a látványos **barokk** művészet voltak.\n\nMagyarországon a 16. században a lakosság nagy része protestáns lett (a mezővárosokban és Erdélyben különösen a református hit), a 17. században Pázmány Péter esztergomi érsek vezetésével a katolikus megújulás visszahódította a főnemesség jelentős részét.",
@@ -849,6 +997,87 @@
       "erettsegi": "Az egyik leggyakoribb kora újkori téma: szöveges forrásos (Brodarics István, török krónikák, levelek) és képes rövid feladatokban szinte minden évben előjön. Hivatalos példák: **2024. október, 5. feladat** (a mohácsi csata egy török forrás alapján), **2025. október, 5. feladat** (komplex tesztfeladat: a mohácsi vereség okai egy korabeli levél alapján), **2026. október, 5. feladat** (Brodarics leírásának részletei), **2026. május, 5. feladat** (Szigetvár 1566-os ostroma korabeli metszeten).",
       "elofeltetelek": [
         "kozepkor-hunyadiak-torokellenes-harcok"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "Az **1526-os mohácsi** vereség után két király harcolt a trónért, a török **1541-ben** elfoglalta **Budát**, és az ország három részre szakadt: **királyi Magyarország**, **török hódoltság** és **Erdély**.",
+      "szoveg": "Mátyás halála után a Jagellók alatt meggyengült a királyi hatalom és a déli végvárrendszer; I. Szulejmán 1521-ben elfoglalta Nándorfehérvárt. ==1526. augusztus 29-én Mohácsnál a török megsemmisítette a magyar sereget, II. Lajos menekülés közben meghalt.== A kettős királyválasztás után Szapolyai János és Habsburg I. Ferdinánd egymással is harcolt. 1541-ben a török cselvetéssel elfoglalta Budát: az ország középső része hódoltság lett, a nyugati és északi rész a Habsburgok királyi Magyarországa, a keleti részből alakult ki az Erdélyi Fejedelemség. A várháborúkban Kőszeg (1532) és Eger (1552) ellenállt, Szigetvár (1566) elesett.",
+      "evszamok": [
+        {
+          "ev": "1521",
+          "mi": "Nándorfehérvár eleste"
+        },
+        {
+          "ev": "1526. augusztus 29.",
+          "mi": "a mohácsi csata"
+        },
+        {
+          "ev": "1541",
+          "mi": "Buda eleste – az ország három részre szakad"
+        },
+        {
+          "ev": "1552",
+          "mi": "Eger sikeres védelme (Dobó István)"
+        },
+        {
+          "ev": "1566",
+          "mi": "Szigetvár eleste (Zrínyi Miklós)"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "I. Szulejmán",
+          "ki": "szultán, a mohácsi csata győztese"
+        },
+        {
+          "nev": "II. Lajos",
+          "ki": "Mohácsnál elesett király"
+        },
+        {
+          "nev": "Szapolyai János",
+          "ki": "az 1526-ban megválasztott magyar király"
+        },
+        {
+          "nev": "I. Ferdinánd",
+          "ki": "Habsburg király, Szapolyai ellenfele"
+        },
+        {
+          "nev": "Dobó István",
+          "ki": "Eger védője"
+        },
+        {
+          "nev": "Zrínyi Miklós (a szigetvári hős)",
+          "ki": "Szigetvár védője"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "kettős királyválasztás",
+          "mi": "1526 végén két királyt választottak: Szapolyait és Ferdinándot"
+        },
+        {
+          "nev": "török hódoltság",
+          "mi": "a török által megszállt középső országrész"
+        },
+        {
+          "nev": "királyi Magyarország (Magyar Királyság)",
+          "mi": "a Habsburg uralom alatti nyugati és északi rész"
+        },
+        {
+          "nev": "végvár",
+          "mi": "a török elleni határvédelem erődítménye"
+        },
+        {
+          "nev": "kettős adóztatás",
+          "mi": "a határ menti falvakat a magyar és a török is adóztatta"
+        }
+      ],
+      "helyszinek": [
+        "Mohács",
+        "Buda",
+        "Kőszeg",
+        "Eger",
+        "Szigetvár"
       ]
     },
     "jellemzes": "Mátyás halála (1490) után a Jagelló-királyok idején a királyi hatalom és a bevételek meggyengültek, a főurak pártokra szakadtak, a déli végvárrendszer leromlott. Közben az Oszmán Birodalom I. Szulejmán szultán alatt a hatalma csúcsára ért: **1521**-ben elfoglalta Nándorfehérvárt, a déli védelem kulcsát. **1526. augusztus 29-én** a Tomori Pál kalocsai érsek vezette, a töröknél jóval kisebb magyar sereg **Mohácsnál** vereséget szenvedett, II. Lajos király menekülés közben a Csele-patakba fulladt.\n\nA trónon két király osztozott (**kettős királyválasztás**): Szapolyai Jánost (1526. november, Székesfehérvár) és Habsburg Ferdinándot (1526. december, Pozsony). ==A belháború a török malmára hajtotta a vizet: **1541**-ben Szulejmán cselvetéssel elfoglalta Budát, és az ország **három részre szakadt**==: a nyugati és északi peremvidék a Habsburgok uralta **Magyar Királyság** (királyi Magyarország) lett, a középső rész **török hódoltság**, keleten pedig – török fennhatóság alatt – kialakult az **Erdélyi Fejedelemség**.\n\nA következő évtizedekben a **várháborúk** dúltak: Kőszeg (1532), **Eger (1552)** és **Szigetvár (1566)** hősi védelme lassította a török előrenyomulást; az 1568-as drinápolyi béke rögzítette a határokat. ==Kialakult a végvárrendszer, és az ország másfél évszázadra a két nagyhatalom ütközőzónája lett.==",
@@ -1301,6 +1530,78 @@
         "koraujkor-reformacio-katolikus-megujulas"
       ]
     },
+    "bevezeto": {
+      "lenyeg": "Buda eleste után a keleti országrészből jött létre az **Erdélyi Fejedelemség**, amely török fennhatóság alatt, de belügyeiben önállóan működött, és Európában egyedülálló módon **négy bevett vallás** egyenjogúságát mondta ki (**1568**).",
+      "szoveg": "A keleti országrész János Zsigmondé lett; 1570-ben lemondott a királyi címről, és erdélyi fejedelem lett, székhelye Gyulafehérvár. Erdély évi adót fizetett a szultánnak, külpolitikája a Portától függött. Politikai jogokkal három rendi nemzet rendelkezett: a magyar nemesség, a székelyek és a szászok – a románok nem. ==A tordai országgyűlés (1568) négy bevett vallást ismert el (katolikus, evangélikus, református, unitárius), az ortodox vallás megtűrt maradt.== A fejedelemség aranykora Bethlen Gábor (1613–1629) uralkodása volt; 1691-ben a Diploma Leopoldinum a Habsburg Birodalomba illesztette.",
+      "evszamok": [
+        {
+          "ev": "1541",
+          "mi": "a keleti országrész János Zsigmondé – az Erdélyi Fejedelemség kezdete"
+        },
+        {
+          "ev": "1568",
+          "mi": "tordai országgyűlés: négy bevett vallás"
+        },
+        {
+          "ev": "1570",
+          "mi": "speyeri szerződés: János Zsigmond erdélyi fejedelem"
+        },
+        {
+          "ev": "1613–1629",
+          "mi": "Bethlen Gábor fejedelemsége – Erdély aranykora"
+        },
+        {
+          "ev": "1691",
+          "mi": "Diploma Leopoldinum"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "János Zsigmond",
+          "ki": "az első erdélyi fejedelem"
+        },
+        {
+          "nev": "Báthory István",
+          "ki": "fejedelem, később lengyel király"
+        },
+        {
+          "nev": "Bocskai István",
+          "ki": "Habsburg-ellenes felkelés vezetője, a hajdúk letelepítője"
+        },
+        {
+          "nev": "Bethlen Gábor",
+          "ki": "fejedelem, Erdély aranykora"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "rendi nemzet",
+          "mi": "politikai jogokkal bíró rend: magyar nemesség, székelyek, szászok"
+        },
+        {
+          "nev": "bevett vallás",
+          "mi": "törvényesen elismert, egyenjogú felekezet"
+        },
+        {
+          "nev": "megtűrt vallás (ortodox)",
+          "mi": "gyakorolható, de nem egyenjogú vallás (a románoké)"
+        },
+        {
+          "nev": "unitárius",
+          "mi": "a Szentháromságot tagadó felekezet, Erdélyben bevett (Dávid Ferenc)"
+        },
+        {
+          "nev": "Partium",
+          "mi": "Erdélyhez kapcsolt magyarországi megyék"
+        }
+      ],
+      "helyszinek": [
+        "Gyulafehérvár",
+        "Torda",
+        "Partium",
+        "Székelyföld"
+      ]
+    },
     "jellemzes": "Buda elestével (1541) a keleti országrész Szapolyai János özvegyének, Izabellának és csecsemő fiának, **János Zsigmondnak** jutott, török fennhatóság alatt. Ebből alakult ki az **Erdélyi Fejedelemség**: a történeti Erdély és a hozzá kapcsolt magyarországi megyék (**Partium**). Az 1570-es speyeri szerződésben János Zsigmond lemondott a királyi címről, és az erdélyi fejedelem címet vette fel. Fővárosa **Gyulafehérvár** lett. Belügyeiben önálló volt, de évi adót fizetett a szultánnak, és külpolitikája a Porta (az oszmán kormány) akaratától függött.\n\n==Erdély a **népek és vallások földje** volt.== A rendi jogokkal bíró „nemzetek” a **magyar nemesség** (vármegyékben), a **székelyek** (székekben, katonáskodó szabadok) és a **szászok** (Szászföld városaiban, német ajkú polgárok) voltak – ők küldhettek követeket az országgyűlésre. A népesség jelentős részét adó, a Balkán felől folyamatosan betelepülő **románok** többnyire jobbágyok és pásztorok voltak, rendi jogaik nem voltak. A reformáció gyorsan terjedt: a szászok evangélikusok, a magyarok nagy része református lett, Kolozsvárott Dávid Ferenc vezetésével létrejött az **unitárius** egyház. ==A belső béke érdekében az **1568-as tordai országgyűlés** kimondta a vallási türelmet==: négy **bevett vallás** (katolikus, evangélikus, református, unitárius) lett, az ortodox hit **megtűrt** maradt. A 17. század elején Bocskai István, majd Bethlen Gábor (1613–1629) alatt Erdély aranykorát élte, és a magyar művelődés (iskolák, Apáczai Csere János) egyik központja lett.",
     "miert": [
       {
@@ -1685,6 +1986,78 @@
       "elofeltetelek": [
         "koraujkor-mohacs-harom-reszre-szakadas",
         "koraujkor-erdely"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "A török kiűzése (1686–1699) után a Habsburgok abszolutista módon kormányoztak, ez vezetett a **Rákóczi-szabadságharchoz (1703–1711)**, amely a **szatmári békével**, kompromisszummal zárult; a 18. században az elnéptelenedett országot **betelepítéssel** népesítették újra.",
+      "szoveg": "A Szent Liga seregei 1686-ban visszafoglalták Budát, a karlócai béke (1699) után szinte az egész ország felszabadult. A Habsburgok azonban súlyos adókkal, katonai beszállásolással és a protestánsok üldözésével sújtották az országot. ==1703-ban II. Rákóczi Ferenc vezetésével kitört a szabadságharc; az ónodi országgyűlés (1707) trónfosztotta a Habsburg-házat, de a trencséni vereség (1708) után a harc kilátástalanná vált.== Az 1711-es szatmári béke amnesztiát és a rendi alkotmány megőrzését biztosította. Ezután németek, szerbek, szlovákok és románok települtek be, illetve vándoroltak a déli és az alföldi területekre, így Magyarország soknemzetiségű országgá vált.",
+      "evszamok": [
+        {
+          "ev": "1686",
+          "mi": "Buda visszafoglalása a töröktől"
+        },
+        {
+          "ev": "1699",
+          "mi": "karlócai béke"
+        },
+        {
+          "ev": "1703–1711",
+          "mi": "a Rákóczi-szabadságharc"
+        },
+        {
+          "ev": "1707",
+          "mi": "ónodi országgyűlés: a Habsburg-ház trónfosztása"
+        },
+        {
+          "ev": "1711",
+          "mi": "szatmári béke"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "II. Rákóczi Ferenc",
+          "ki": "a szabadságharc vezetője, vezérlő fejedelem"
+        },
+        {
+          "nev": "I. Lipót",
+          "ki": "Habsburg uralkodó"
+        },
+        {
+          "nev": "Savoyai Jenő",
+          "ki": "a török elleni háború győztes hadvezére (Zenta, 1697)"
+        },
+        {
+          "nev": "Károlyi Sándor",
+          "ki": "kuruc generális, a szatmári béke megkötője"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "kuruc / labanc",
+          "mi": "Rákóczi hívei, illetve a Habsburgok hívei"
+        },
+        {
+          "nev": "trónfosztás (detronizáció)",
+          "mi": "az uralkodóház megfosztása a tróntól (Ónod, 1707)"
+        },
+        {
+          "nev": "amnesztia",
+          "mi": "közkegyelem: a felkelők nem büntethetők"
+        },
+        {
+          "nev": "betelepítés és betelepülés (bevándorlás)",
+          "mi": "szervezett telepítés, illetve önkéntes beköltözés"
+        },
+        {
+          "nev": "nemzetiség",
+          "mi": "az országban élő, nem magyar anyanyelvű közösség"
+        }
+      ],
+      "helyszinek": [
+        "Buda",
+        "Ónod",
+        "Trencsén",
+        "Szatmár"
       ]
     },
     "jellemzes": "A 17. század második felében a Habsburgok a törökkel szemben óvatosak voltak (a szentgotthárdi győzelem után a kedvezőtlen **vasvári béke**, 1664), a magyar rendekkel szemben viszont **abszolutista** módon kormányoztak.\n\n**1683**-ban a török fősereg ostrom alá vette Bécset, de a lengyel király, Sobieski János vezette európai erők felmentették. **1684**-ben XI. Ince pápa kezdeményezésére megalakult a **Szent Liga** (a Habsburg Birodalom, Lengyelország és Velence), és megindult a felszabadító háború: **1686**-ban visszafoglalták Budát, **1687**-ben a második mohácsi csatában győztek, 1697-ben Zentánál (Savoyai Jenő) döntő győzelmet arattak, az **1699-es karlócai béke** pedig a Habsburgoknak juttatta Magyarországot (a Temesköz kivételével).\n\nA felszabadítás új terhekkel járt: **1687**-ben a pozsonyi országgyűlés elismerte a Habsburgok örökösödését, és a nemesség lemondott a király elleni ellenállás jogáról. A visszaszerzett birtokokért fizetni kellett, a császári katonaság zsarolta a lakosságot, nőttek az adók, folyt az erőszakos rekatolizáció.\n\nEbből az elégedetlenségből tört ki **1703**-ban a **Rákóczi-szabadságharc**. II. Rákóczi Ferenc a paraszti (kuruc) felkelés élére állt, majd a nemességet is megnyerte. A **szécsényi országgyűlésen** (1705) rendi szövetség (konföderáció) jött létre, Rákóczi lett a **vezérlő fejedelem** egy szenátus mellett; az **ónodi országgyűlés** (1707) kimondta a Habsburg-ház **trónfosztását**.\n\nA kurucok azonban nem kaptak elegendő külföldi segítséget (XIV. Lajos nem kötött szövetséget), a hadsereg finanszírozása összeomlott, és a **trencséni vereség** (1708) után a harc kilátástalanná vált. ==Az **1711-es szatmári béke** amnesztiát adott, és megőrizte a rendi alkotmányt.==\n\nA béke utáni évtizedekben indult meg az ország **újranépesülése**: belső vándorlás, spontán bevándorlás (szerbek, románok, szlovákok, ruszinok) és szervezett **betelepítés** (németek – „svábok”). ==A népesség 1720 és 1787 között több mint háromszorosára, kb. 8 millióra nőtt, de a magyarság aránya a felénél kisebb lett: Magyarország **soknemzetiségű** országgá vált.==",
@@ -2098,6 +2471,77 @@
       "elofeltetelek": [
         "okor-athen-demokracia",
         "koraujkor-felfedezesek-korai-kapitalizmus"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "Angliában **1689-ben** alkotmányos monarchia jött létre, ahol a parlament korlátozta a királyt; a **felvilágosodás** gondolkodói a **népfelség** és a **hatalmi ágak megosztásának** elvét dolgozták ki – ezekre épült az **amerikai köztársaság** és az **Emberi és polgári jogok nyilatkozata (1789)**.",
+      "szoveg": "A 17–18. században Európában az abszolutizmus uralkodott. Angliában a polgárháború és a dicsőséges forradalom (1688) után az 1689-es Jognyilatkozat kimondta: a király a parlament beleegyezése nélkül nem vethet ki adót és nem függeszthet fel törvényt. ==A felvilágosodás az észre építve bírálta az abszolutizmust: Locke a természetes jogokat, Montesquieu a hatalmi ágak megosztását, Rousseau a népfelséget hirdette.== Az amerikai gyarmatok 1776-ban kikiáltották függetlenségüket, 1787-es alkotmányuk szövetségi köztársaságot hozott létre elnöki rendszerrel. A francia forradalom 1789-ben elfogadta az Emberi és polgári jogok nyilatkozatát.",
+      "evszamok": [
+        {
+          "ev": "1689",
+          "mi": "az angol Jognyilatkozat – az alkotmányos monarchia alapja"
+        },
+        {
+          "ev": "1748",
+          "mi": "Montesquieu: A törvények szelleméről"
+        },
+        {
+          "ev": "1776",
+          "mi": "az amerikai Függetlenségi nyilatkozat"
+        },
+        {
+          "ev": "1787",
+          "mi": "az amerikai alkotmány"
+        },
+        {
+          "ev": "1789",
+          "mi": "a francia forradalom; az Emberi és polgári jogok nyilatkozata"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "John Locke",
+          "ki": "természetes jogok: élet, szabadság, tulajdon"
+        },
+        {
+          "nev": "Charles Louis Montesquieu",
+          "ki": "a hatalmi ágak megosztása"
+        },
+        {
+          "nev": "Jean-Jacques Rousseau",
+          "ki": "népfelség, társadalmi szerződés"
+        },
+        {
+          "nev": "George Washington",
+          "ki": "az Egyesült Államok első elnöke"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "alkotmányos monarchia",
+          "mi": "a király hatalmát alkotmány és parlament korlátozza"
+        },
+        {
+          "nev": "hatalmi ágak megosztása",
+          "mi": "törvényhozó, végrehajtó és bírói hatalom szétválasztása"
+        },
+        {
+          "nev": "népfelség (népszuverenitás)",
+          "mi": "a hatalom forrása a nép"
+        },
+        {
+          "nev": "társadalmi szerződés",
+          "mi": "az állam a polgárok megállapodásán alapul"
+        },
+        {
+          "nev": "elnök és köztársaság",
+          "mi": "választott államfő, öröklött uralkodó nélkül"
+        }
+      ],
+      "helyszinek": [
+        "London",
+        "Philadelphia",
+        "Párizs"
       ]
     },
     "jellemzes": "A 17–18. században a legtöbb európai országban **abszolutizmus** uralkodott: a király (pl. XIV. Lajos Versailles-ban) korlátlanul, a rendi gyűlések nélkül kormányzott. Angliában viszont a 17. század közepén polgárháború zajlott a király és a parlament között, majd az **1688-as „dicsőséges forradalom”** után Orániai Vilmos és II. Mária csak a parlament feltételeit elfogadva lehetett uralkodó: az **1689-es Jognyilatkozat** kimondta, hogy a király a parlament beleegyezése nélkül nem függeszthet fel törvényt, nem vethet ki adót és nem tarthat állandó hadsereget békeidőben.\n\n==Kialakult az **alkotmányos monarchia**: a törvényeket a parlament hozza, a kormány a parlamenti többségre támaszkodik és annak felelős, a király „uralkodik, de nem kormányoz”.==\n\n==A 18. században a **felvilágosodás** gondolkodói az észre, a természetes emberi jogokra és a **társadalmi szerződésre** építették az állam elméletét.==\n\nLocke a természetes jogokat (élet, szabadság, tulajdon), Montesquieu a **hatalmi ágak megosztását** (1748), Rousseau a **népfelséget** (1762) hirdette; Adam Smith a **szabad verseny** gazdaságtanát írta meg (1776). Ezeket az elveket elsőként az észak-amerikai gyarmatok valósították meg: **1776**-ban kiadták a Függetlenségi nyilatkozatot, 1787-ben megalkották az alkotmányt, létrejött az **Amerikai Egyesült Államok**, az első modern, szövetségi elnöki köztársaság (első elnöke George Washington).\n\n**1789**-ben kitört a **francia forradalom**, amelynek alapdokumentuma az augusztus 26-án elfogadott **Emberi és polgári jogok nyilatkozata** lett.\n\nA forradalom a jakobinus diktatúrába (1793–1794) torkollt, majd Bonaparte Napóleon császársága (1804–1814/1815) következett, amelynek a **waterlooi csata** (1815) vetett véget.",
@@ -2584,6 +3028,73 @@
       "elofeltetelek": [
         "koraujkor-rakoczi-ujranepesules",
         "koraujkor-alkotmanyos-allamok-felvilagosodas"
+      ]
+    },
+    "bevezeto": {
+      "lenyeg": "**Mária Terézia** a magyar rendekkel együttműködve, óvatosan reformált, fia, **II. József** viszont rendeletekkel, az országgyűlés nélkül akarta modernizálni a birodalmat – reformjai többségét halála előtt visszavonta.",
+      "szoveg": "A szatmári béke után a Habsburgok és a rendek kompromisszumot kötöttek; 1723-ban a Pragmatica Sanctio elfogadta a nőági öröklést. Mária Terézia (1740–1780) trónra lépésekor a magyar rendek katonai segítséget adtak neki az osztrák örökösödési háborúban. Uralkodása alatt a kettős vámhatár (1754) a magyar gazdaságot mezőgazdasági szerepre szorította, az úrbéri rendelet (1767) egységesen szabályozta a jobbágyterheket, a Ratio Educationis (1777) az oktatást. ==II. József, a „kalapos király” (1780–1790) meg sem koronáztatta magát: türelmi rendelet (1781), német nyelvrendelet (1784), jobbágyrendelet (1785)== – a rendek ellenállása miatt halálos ágyán a türelmi és a jobbágyrendelet kivételével mindent visszavont.",
+      "evszamok": [
+        {
+          "ev": "1723",
+          "mi": "a Pragmatica Sanctio elfogadása"
+        },
+        {
+          "ev": "1740–1780",
+          "mi": "Mária Terézia uralkodása"
+        },
+        {
+          "ev": "1767",
+          "mi": "úrbéri rendelet"
+        },
+        {
+          "ev": "1780–1790",
+          "mi": "II. József uralkodása"
+        },
+        {
+          "ev": "1781",
+          "mi": "türelmi rendelet"
+        }
+      ],
+      "szemelyek": [
+        {
+          "nev": "Mária Terézia",
+          "ki": "a rendekkel együttműködő reformer uralkodó"
+        },
+        {
+          "nev": "II. József",
+          "ki": "a „kalapos király”, a felvilágosult abszolutizmus rendeletekkel"
+        },
+        {
+          "nev": "II. Frigyes",
+          "ki": "porosz király, elfoglalta Sziléziát"
+        }
+      ],
+      "fogalmak": [
+        {
+          "nev": "felvilágosult abszolutizmus",
+          "mi": "az uralkodó felülről, rendeletekkel modernizál"
+        },
+        {
+          "nev": "Pragmatica Sanctio",
+          "mi": "nőági öröklés, a birodalom oszthatatlansága"
+        },
+        {
+          "nev": "kettős vámhatár (vámrendelet)",
+          "mi": "a magyar ipart hátrányba hozó vámrendszer (1754)"
+        },
+        {
+          "nev": "úrbéri rendelet",
+          "mi": "a jobbágytelek nagyságát és a terheket szabályozta (1767)"
+        },
+        {
+          "nev": "türelmi rendelet",
+          "mi": "a protestánsok és az ortodoxok szabad vallásgyakorlata (1781)"
+        }
+      ],
+      "helyszinek": [
+        "Bécs",
+        "Pozsony",
+        "Szilézia"
       ]
     },
     "jellemzes": "A szatmári béke (1711) után a Habsburgok és a magyar rendek kompromisszumot kötöttek: a rendek elfogadták a dinasztia uralmát (1723-ban a Pragmatica Sanctióval a nőági öröklést is), a dinasztia pedig tiszteletben tartotta a rendi alkotmányt. Amikor **1740**-ben Mária Terézia trónra lépett, több nagyhatalom megtámadta (osztrák örökösödési háború, 1740–1748), és a gazdag Sziléziát II. Frigyes porosz király elfoglalta. A magyar rendek az 1741-es pozsonyi országgyűlésen katonai segítséget szavaztak meg neki, cserébe kiváltságaik megerősítéséért.\n\nA háborúk tanulsága az volt, hogy a birodalmat erősebbé, egységesebbé és jövedelmezőbbé kell tenni. ==Ez a **felvilágosult abszolutizmus**: az uralkodó a felvilágosodás egyes eszméit (közjó, oktatás, vallási türelem, ésszerű közigazgatás) felülről, rendeletekkel, a rendek megkerülésével valósítja meg.== **Mária Terézia** óvatosan, a magyar rendekkel való nyílt szakítást kerülve reformált: **kettős vámhatár** (1754), **úrbéri rendelet** (1767), **Ratio Educationis** (1777).\n\nFia, **II. József** (1780–1790), a „kalapos király” – aki meg sem koronáztatta magát – türelmetlenül, a magyar alkotmányt figyelmen kívül hagyva rendeletekkel kormányzott: **türelmi rendelet** (1781), szerzetesrendek feloszlatása, **nyelvrendelet** (1784), népszámlálás, a vármegyék helyett kerületek, **jobbágyrendelet** (1785).\n\nAz általános ellenállás és a sikertelen török háború miatt halálos ágyán (1790) – három kivételével – visszavonta rendeleteit.",
