@@ -48,6 +48,17 @@ TEXT_CHECKS = [
 ]
 
 
+def km_check(where, s, lo, hi):
+    """kulcsmondat-jelölés (==…==): páros, nem vág ketté félkövért, darabszám lo..hi"""
+    s = s or ''
+    if s.count('==') % 2: err(f'{where}: páratlan számú == jel'); return
+    km = re.findall(r'==(.+?)==', s)
+    for m in km:
+        if m.count('**') % 2: err(f'{where}: a kulcsmondat ketté vág egy félkövér részt: „{m[:50]}”')
+        if len(m) > 340: warn(f'{where}: túl hosszú kulcsmondat ({len(m)} karakter)')
+    if not lo <= len(km) <= hi: warn(f'{where}: {len(km)} kulcsmondat (várható {lo}–{hi})')
+
+
 def text_scan(where, obj):
     if isinstance(obj, str):
         for rx, msg in TEXT_CHECKS:
@@ -99,6 +110,7 @@ def main():
         if not x: err(f'nincs tartalom: {lid}'); continue
         for k, typ in need.items():
             if not isinstance(x.get(k), typ) or not x.get(k): err(f'{lid}: hiányzó/üres mező {k}')
+        km_check(f'{lid}: jellemzes', x.get('jellemzes'), 1, 2)
         for k, n in mins.items():
             if isinstance(x.get(k), list) and len(x[k]) < n: warn(f'{lid}: {k} csak {len(x[k])} (min. {n})')
         a = x.get('attekintes') or {}
@@ -374,6 +386,7 @@ def main():
                 if not t.get(k): err(f'szóbeli {t.get("id")}: üres {k}')
             for k in t.get('kidolgozas', []):
                 if not (isinstance(k, dict) and k.get('cim') and k.get('szoveg')): err(f'szóbeli {t.get("id")}: hibás kidolgozás-bekezdés')
+                else: km_check(f'szóbeli {t.get("id")} „{k["cim"]}”', k['szoveg'], 1, 1)
             text_scan(f'szóbeli {t.get("id")}', t)
             # szereplőháló: [azonosító, név, szerep, (rövid név)], kapcsolat: [kitől, kihez, típus, felirat]; mindenki elérhető a központi szereplőtől
             sr = t.get('szereplok')

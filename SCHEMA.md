@@ -70,6 +70,7 @@ Minden tartalom MAGYARUL. Minden fájl UTF-8 JSON, a `src/data/` alatt. Minden �
   "ellenorizetlen":[]
 }]
 ```
+- `jellemzes`: 1–2 **kulcsmondat** `==…==` jelöléssel – a lecke kiemelősávjának „Kulcsgondolatok” kategóriája (sárga aláhúzás). A jelölés nem vághat ketté `**…**` részt. Az évszámokat, a `szemelyek` neveit és a `fogalmak` kifejezéseit a felület magától emeli ki, ezeket nem kell jelölni.
 - Lépések a 7 lépéses lecke-szerkezetre: Áttekintés → Fogalmak → Módszer → Kidolgozott példák → Gyakori hibák → Összefoglalás → Önellenőrzés.
 - Mennyiség leckénként: 5–10 fogalom, 3–8 személy, 4–10 évszám, 3–6 ok-okozat, 2 kidolgozott példa, 3–5 hiba, 5–8 összefoglaló pont,
   5 gyors kérdés, 3 saját feladat (1 alap, 1 közepes, 1 érettségi szintű), mindegyikhez 2 tipp.
@@ -123,7 +124,7 @@ A tételcímek szó szerint az iskolai listából („Történelem – hirdethet
 {"megjegyzes":"...","temakorlista":"...","aranyok":{...},"forrasok":["..."],"ellenorizetlen":["..."],
  "tetelek":[{"id":"e1","sorszam":"E1","cim":"...","terulet":"Politikai intézmények, eszmék, ideológiák","magyar":false,"1849_utan":false,
  "leckek":["..."],"szempontok":["..."],"vazlat":["**Címke:** ..."],
- "kidolgozas":[{"cim":"Bevezetés","szoveg":"folyó szöveges mintafelelet (md)"}],
+ "kidolgozas":[{"cim":"Bevezetés","szoveg":"folyó szöveges mintafelelet (md), benne pontosan egy ==kulcsmondat=="}],
  "fogalmak":["..."],"evszamok":["..."],"szemelyek":["..."],
  "forrastipusok":["szöveges forrás","térkép","..."],
  "idobeosztas":[{"perc":"0–1","mit":"..."}],  // 15 perces felelet, az utolsó sor 15-tel végződik

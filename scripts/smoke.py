@@ -361,6 +361,36 @@ def main():
         if page.query_selector('.today-bar'): fail('mai terv: sáv a Tananyag listán')
         page.evaluate("location.hash='#/szobeli'"); page.wait_for_timeout(120)
         if page.query_selector('.today-bar'): fail('mai terv: sáv idegen oldalon')
+        # 10. kiemelések: sáv, számlálók, kulcsmondatok, kapcsolók (megőrzéssel), átfutás
+        CATS = ['ev', 'nv', 'fo', 'km']
+        for h, need in (('#/szobeli/e1', CATS), ('#/szobeli/m6', CATS), ('#/tananyag/ujkor-uj-eszmek', CATS), ('#/tananyag/vilaghaboruk-trianon', CATS)):
+            page.evaluate(f"location.hash='{h}'"); page.wait_for_selector('main .hl-bar'); page.wait_for_timeout(80)
+            r = page.evaluate('''C => { const m = document.querySelector('main'), n = {};
+              C.forEach(c => { n[c] = m.querySelectorAll('.hlx .hl-' + c).length; });
+              const cnt = [...m.querySelectorAll('.hl-bar .hl-t[data-hl]:not(.hl-sk)')].every(b => (b.hidden && !n[b.dataset.hl]) || +b.querySelector('.hl-n').textContent === n[b.dataset.hl]);
+              return { n, cnt, nested: m.querySelectorAll('.hl .hl').length, inCtl: m.querySelectorAll(':is(a,button,h1,h2,h3,summary,label) .hl').length, bars: m.querySelectorAll('.hl-bar').length,
+                       raw: /==/.test(m.innerText), sec: m.querySelectorAll('.sz-kid h3').length }; }''', CATS)
+            for c in need:
+                if not r['n'][c]: fail(f'kiemelések {h}: nincs „{c}” kiemelés')
+            if not r['cnt']: fail(f'kiemelések {h}: a számláló nem egyezik')
+            if r['nested'] or r['inCtl']: fail(f'kiemelések {h}: egymásba ágyazott ({r["nested"]}) vagy vezérlőben lévő ({r["inCtl"]}) kiemelés')
+            if r['bars'] != 1: fail(f'kiemelések {h}: {r["bars"]} kiemelősáv')
+            if r['raw']: fail(f'kiemelések {h}: nyers == jel a szövegben')
+            if h.startswith('#/szobeli') and r['sec'] and r['n']['km'] != r['sec']: fail(f'kiemelések {h}: {r["n"]["km"]} kulcsmondat {r["sec"]} szakaszra')
+        page.click('main .hl-t[data-hl="ev"]'); page.wait_for_timeout(300)
+        if not page.evaluate("document.documentElement.classList.contains('hlo-ev')") or page.get_attribute('main .hl-t[data-hl="ev"]', 'aria-pressed') != 'false': fail('kiemelések: a kategória kikapcsolása nem működik')
+        if page.evaluate("getComputedStyle(document.querySelector('main .hlx .hl-ev')).backgroundColor") != 'rgba(0, 0, 0, 0)': fail('kiemelések: kikapcsolt kategória háttere megmaradt')
+        if page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.hl') || '{}').off") != ['ev']: fail('kiemelések: a kikapcsolás nem mentődött')
+        page.reload(); page.wait_for_selector('main .hl-bar'); page.wait_for_timeout(60)
+        if page.get_attribute('main .hl-t[data-hl="ev"]', 'aria-pressed') != 'false': fail('kiemelések: újratöltés után nem maradt kikapcsolva')
+        page.click('main .hl-t[data-hl="ev"]'); page.wait_for_timeout(60)
+        if page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.hl') || '{}').off") != [] or page.evaluate("document.documentElement.classList.contains('hlo-ev')"): fail('kiemelések: a visszakapcsolás nem működik')
+        page.focus('main .hl-sk'); page.keyboard.press('Space'); page.wait_for_timeout(60)
+        if not page.evaluate("document.documentElement.classList.contains('hl-skim')") or page.get_attribute('main .hl-sk', 'aria-pressed') != 'true': fail('kiemelések: az Átfutás billentyűzettel nem kapcsolható be')
+        fade = page.evaluate("[getComputedStyle(document.querySelector('main .hlx p, main .hlx li')).color, getComputedStyle(document.querySelector('main .hlx .hl-km')).color]")
+        if fade[0] == fade[1]: fail('kiemelések: Átfutás módban a szöveg nem halványult el')
+        page.evaluate("location.hash='#/szobeli/e2'"); page.wait_for_selector('main .hl-bar'); page.wait_for_timeout(60)
+        if page.evaluate("document.documentElement.classList.contains('hl-skim')"): fail('kiemelések: az Átfutás új oldalon is bekapcsolva maradt')
         if errs: fail(f'v3 regressziós tesztek hibái: {errs[:5]}')
         ctx.close()
         # mentés tiltva
