@@ -1941,3 +1941,16 @@ h1 .sz-num{font-size:.45em;vertical-align:.4em;margin-right:.15em}
 .sim-notes-ro{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9375rem;line-height:1.55}
 .sim-srcbox{margin-top:12px}
 .exam-clock.over b{color:var(--bad)}
+
+/* Találhatóság: lecke Gyakorold-sáv, téma-hub, témaválasztó, keresés téma-kártya */
+.lx-go{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.lx-go .small.muted{align-self:center}
+#erettsegi-feladatok{scroll-margin-top:96px}
+.ch-link{display:inline-block;margin:2px 0 10px;font-size:.875rem}
+.tema-go{flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.tk-grid .card h3{margin:4px 0 6px}
+.tk-grid .progress{margin:10px 0 6px}
+.topic-card{margin:14px 0 20px}
+.topic-card h2{margin:4px 0 12px}
+.topic-card .row{flex-wrap:wrap;gap:8px}
+#fchips:empty{display:none}

@@ -59,7 +59,7 @@ def main():
     t0 = idx['feladatok'][6]['id']; t1 = idx['feladatok'][14]['id']
     routes = ['#/', '#/tananyag', '#/tananyag#tk-t5', '#/tananyag/vilaghaboruk-trianon/attekintes', '#/tananyag/vilaghaboruk-trianon/fogalmak', '#/kereses?q=kisantant&t=Lecke', '#/proba', '#/felmeres', '#/felmeres/t4', '#/gyakorlas/esszeiro', '#/gyakorlas/esszeiro?hossz=hosszu&csop=tema', '#/erettsegi?resz=II-rovid', '#/gyakorlas/esszeiro/K2612-15', '#/gyakorlas/mintaesszek', f'#/tananyag/{l0}', f'#/tananyag/{l0}/fogalmak', f'#/tananyag/{l0}/modszer', f'#/tananyag/{l0}/onellenorzes',
               '#/gyakorlas', '#/gyakorlas/kifejtos', '#/gyakorlas/forras', '#/gyakorlas/kartyak', '#/gyakorlas/evszam', '#/gyakorlas/diagnozis',
-              '#/erettsegi', f'#/erettsegi/{t0}', f'#/erettsegi/{t1}', '#/szobeli', '#/szobeli/e1', '#/szobeli/m6', '#/szobeli/huzas', '#/idovonal', '#/fogalomtar', '#/szemelyek',
+              '#/erettsegi', '#/erettsegi?mind=1', '#/tananyag/tema/t1', '#/tananyag/tema/t7', '#/kereses?q=okor', f'#/erettsegi/{t0}', f'#/erettsegi/{t1}', '#/szobeli', '#/szobeli/e1', '#/szobeli/m6', '#/szobeli/huzas', '#/idovonal', '#/fogalomtar', '#/szemelyek',
               '#/terkepek', '#/haladas', '#/vizsga', '#/terv', '#/kereses?q=tatarjaras', '#/kovetelmeny', '#/nincs-ilyen', '#/tananyag/nincs-ilyen-lecke', '#/%E0%A4%A']
     maps = json.loads((ROOT / 'src' / 'data' / 'terkepek.json').read_text(encoding='utf-8')) if (ROOT / 'src' / 'data' / 'terkepek.json').exists() else []
     if maps: routes += ['#/terkepek/' + m['id'] for m in maps]
