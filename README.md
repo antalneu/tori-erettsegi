@@ -40,7 +40,9 @@ valamint a Natural Earth GeoJSON-fájljai kellenek a `/home/claude/ne` mappában
 
 ## Közös oldal
 
-A magyar tanulóoldallal közös, egy címen elérhető változatot a magyar tároló `scripts/build-combined.mjs` szkriptje állítja össze ennek a tárolónak a `dist/site` mappájából (ilyenkor a tantárgyváltó ugyanazon a címen a magyar oldalra visz).
+A magyar tanulóoldallal közös, egy címen elérhető változatot a magyar tároló `scripts/build-combined.mjs` szkriptje állítja össze ennek a tárolónak a `dist/site` mappájából (ilyenkor a tantárgyváltó ugyanazon a címen a magyar oldalra visz). A közös változat telepíthető app is (ikon a kezdőképernyőn, internet nélkül is működik); ennek fájljait (manifest, service worker) szintén a magyar tároló építi.
+
+A Szóbeli oldal tetején a **gyengeségtérkép** színes rácsban mutatja a 20 tételt. A szín az önértékelésből, a felelet-gyakorlóból, a tételhúzás-szimulátorból és a kapcsolódó leckék visszakérdezéseiből számolódik; részletek a `SCHEMA.md` 6. pontjában.
 
 ## Források és jogok
 

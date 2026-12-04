@@ -102,7 +102,7 @@ const tkName = (id) => TK[id] ? `${TK[id].sorszam}. ${TK[id].cim}` : '';
 
 /* ============ Tárolás (localStorage, egységes előtag) ============ */
 const PREFIX = 'tortkozep.v1.';
-const KEYS = ['lessons', 'quick', 'tasks', 'official', 'leitner', 'diag', 'plan', 'settings', 'evszam', 'checklists', 'quiz', 'essays', 'proba', 'oral', 'szim'];
+const KEYS = ['lessons', 'quick', 'tasks', 'official', 'leitner', 'diag', 'plan', 'settings', 'evszam', 'checklists', 'quiz', 'essays', 'proba', 'oral', 'szim', 'rate'];
 let storageOK = true;
 try { const k = PREFIX + '__test'; localStorage.setItem(k, '1'); localStorage.removeItem(k); } catch (e) { storageOK = false; }
 const mem = {};
@@ -135,6 +135,7 @@ const VALID = {
         && (o.cur.map == null || (typeof o.cur.map === 'string' && /^[a-z0-9-]{1,60}$/.test(o.cur.map))) && (o.cur.as == null || num(o.cur.as)) && (o.cur.ae == null || num(o.cur.ae))
         && (o.cur.notes == null || (typeof o.cur.notes === 'string' && o.cur.notes.length <= 20000)) && (o.cur.chk == null || (Array.isArray(o.cur.chk) && o.cur.chk.length <= 20 && o.cur.chk.every(x => Number.isInteger(x) && x >= 0 && x < 20))))); },
   quiz: (o) => isObj(o) && Object.values(o).every(v => v === 'ok' || v === 'bad'),
+  rate: (o) => isObj(o) && Object.values(o).every(v => isObj(v) && ['ok', 'mid', 'no'].includes(v.v) && typeof v.ts === 'number' && isFinite(v.ts)),
   checklists: (o) => isObj(o) && Object.values(o).every(v => Array.isArray(v) && v.every(x => Number.isInteger(x))),
 };
 let storageWarned = [];
@@ -152,7 +153,7 @@ function load(key) {
     return {};
   }
 }
-const ACTIVITY = ['lessons', 'quick', 'tasks', 'official', 'leitner', 'quiz', 'evszam', 'essays', 'proba', 'oral', 'szim'];
+const ACTIVITY = ['lessons', 'quick', 'tasks', 'official', 'leitner', 'quiz', 'evszam', 'essays', 'proba', 'oral', 'szim', 'rate'];
 function save(key, val) {
   S[key] = val;
   if (ACTIVITY.includes(key) && S.settings) { const d = isoDay(today()); const days = Array.isArray(S.settings.days) ? S.settings.days : []; if (!days.includes(d)) { S.settings = Object.assign({}, S.settings, { days: days.concat(d).slice(-120) }); try { if (storageOK) localStorage.setItem(PREFIX + 'settings', JSON.stringify(S.settings)); } catch (e) {} } }
@@ -991,6 +992,105 @@ function hlWire(key) {
   });
 }
 /* HL-END */
+/* GY-BEGIN – Gyengeségtérkép (közös kód: töri + magyar). Minden szóbeli tételhez jelek (önértékelés, felelet-gyakorlás, szimulátor, leckekvízek)
+   súlyozott átlaga ad színt: zöld = megy, sárga = bizonytalan, piros = még nem, szürke = nincs adat. Csak leckekvíz alapján egy tétel legfeljebb sárga. */
+var GY_LV = { ok: ['Megy', '✓'], mid: ['Bizonytalan', '~'], no: ['Még nem', '!'], none: ['Nincs adat', '·'] };
+var GY_RV = { ok: 1, mid: 0.5, no: 0 };
+var GY_DAY = 86400000, GY_OLD = 21, GY_N = 0;
+function gyEsc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function gyAgo(ts, now) {
+  if (!ts) return '';
+  var d = Math.floor(((now || Date.now()) - ts) / GY_DAY);
+  return d <= 0 ? 'ma' : d === 1 ? 'tegnap' : d < 7 ? d + ' napja' : d < 60 ? Math.floor(d / 7) + ' hete' : Math.floor(d / 30) + ' hónapja';
+}
+/* Önértékelés mint jel: { v: 'ok'|'mid'|'no', ts } → jel vagy null */
+function gyRateSig(r) { return r && GY_RV.hasOwnProperty(r.v) ? { k: 'rate', v: GY_RV[r.v], w: 1, ts: r.ts || 0, txt: 'Önértékelés: ' + GY_LV[r.v][0].toLowerCase() } : null; }
+/* sig: [{ k: 'rate'|'prac'|'sim'|'quiz', v: 0..1, w: súly, ts, txt }] → { lv, score, ts, stale, sig } */
+function gyCombine(sig, now) {
+  sig = (sig || []).filter(function (s) { return s && typeof s.v === 'number' && isFinite(s.v) && s.w > 0; });
+  if (!sig.length) return { lv: 'none', score: -1, ts: 0, stale: false, sig: [] };
+  var w = 0, a = 0, ts = 0, direct = false;
+  sig.forEach(function (s) { var v = Math.max(0, Math.min(1, s.v)); w += s.w; a += v * s.w; if (s.ts > ts) ts = s.ts; if (s.k !== 'quiz') direct = true; });
+  var sc = a / w, lv = sc >= 0.75 ? 'ok' : sc >= 0.45 ? 'mid' : 'no';
+  if (!direct && lv === 'ok') lv = 'mid';
+  return { lv: lv, score: sc, ts: ts, stale: ts > 0 && (now || Date.now()) - ts > GY_OLD * GY_DAY, sig: sig };
+}
+/* Sorrend az „Ezzel foglalkozz most” listához: piros → sárga → még nem gyakorolt → régen gyakorolt zöld */
+function gyRank(r) { return r.lv === 'no' ? r.score : r.lv === 'mid' ? 1 + r.score : r.lv === 'none' ? 2 : r.stale ? 3 : -1; }
+function gyCount(items) { var c = { ok: 0, mid: 0, no: 0, none: 0 }; items.forEach(function (it) { c[it.res.lv]++; }); return c; }
+function gyTop(items, n) {
+  return items.map(function (it, i) { return { it: it, r: gyRank(it.res), i: i }; }).filter(function (x) { return x.r >= 0; })
+    .sort(function (a, b) { return a.r - b.r || a.i - b.i; }).slice(0, n).map(function (x) { return x.it; });
+}
+/* Rövid összegzés a közös kezdőoldalnak (localStorage, a tantárgy saját kulcsán) */
+function gySummary(items) {
+  var c = gyCount(items);
+  return { v: 1, ts: Date.now(), n: items.length, ok: c.ok, mid: c.mid, no: c.no, none: c.none, top: gyTop(items, 3).map(function (it) { return { n: String(it.num), t: String(it.title).slice(0, 90), h: it.href, lv: it.res.lv }; }) };
+}
+function gySave(app, items) { try { localStorage.setItem('erettsegi:gy:' + app, JSON.stringify(gySummary(items))); } catch (e) {} }
+var GY_CLOCK = '<svg class="gy-clk" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.6V8l2.3 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+function gyWhy(r, now) {
+  if (r.lv === 'none') return 'Még nem gyakoroltad, és nem is értékelted.';
+  var t = r.sig.map(function (s) { return s.txt; }).join(' · ');
+  return t + (r.ts ? ' · utoljára ' + gyAgo(r.ts, now) : '');
+}
+function gyBar(c, n) {
+  return '<div class="gy-bar" aria-hidden="true">' + ['ok', 'mid', 'no', 'none'].map(function (k) { return c[k] ? '<span class="gy-' + k + '" style="flex-grow:' + c[k] + '"></span>' : ''; }).join('') + '</div>' +
+    '<ul class="gy-leg" aria-label="Összesítés: ' + n + ' tétel">' + ['ok', 'mid', 'no', 'none'].map(function (k) { return '<li class="gy-' + k + '"><span class="gy-sw" aria-hidden="true">' + GY_LV[k][1] + '</span>' + GY_LV[k][0] + ' <b>' + c[k] + '</b></li>'; }).join('') + '</ul>';
+}
+function gyTile(it, cls) {
+  var r = it.res, l = GY_LV[r.lv];
+  return '<a class="gy-tile gy-' + r.lv + (r.stale ? ' gy-old' : '') + (cls ? ' ' + cls : '') + '" href="' + gyEsc(it.href) + '" title="' + gyEsc(it.title) + '" aria-label="' + gyEsc((it.aria || it.num + '. tétel') + ': ' + it.title + ' – ' + l[0].toLowerCase() + (r.stale ? ', régen gyakoroltad' : '')) + '">' +
+    '<span class="gy-n">' + gyEsc(cls && it.mini ? it.mini : it.num) + '</span><span class="gy-s" aria-hidden="true">' + (r.stale ? GY_CLOCK : '') + l[1] + '</span>' + (cls ? '' : '<span class="gy-tt" aria-hidden="true">' + gyEsc(it.title) + '</span>') + '</a>';
+}
+/* groups: [{ label, items: [{ id, num, title, href, act: { href, label }, res, mini?: rövid jel a teendőlistában, aria?: a tétel megnevezése felolvasáshoz }] }]
+   o: { compact: csak sáv + jelmagyarázat; more: link a részletekhez; how: magyarázó szöveg (HTML); hid: a címsor azonosítója } */
+function gyMapHTML(groups, o) {
+  o = o || {};
+  var all = [], now = Date.now(), hid = o.hid || 'gy-h';
+  groups.forEach(function (g) { all = all.concat(g.items); });
+  var c = gyCount(all), h = '<section class="gy' + (o.compact ? ' gy-compact' : '') + '" aria-labelledby="' + hid + '"><div class="gy-head"><h2 id="' + hid + '">' + (o.title || 'Gyengeségtérkép') + '</h2>' +
+    '<p class="gy-sub">' + (c.none === all.length ? 'Még nincs adat: értékeld a tételeket, vagy gyakorold őket, és a térkép kiszíneződik.' : c.ok + ' tétel megy a ' + all.length + '-ből' + (c.no ? ', ' + c.no + ' még nem' : '') + '.') + '</p></div>' + gyBar(c, all.length);
+  if (o.compact) return h + (o.more ? '<p class="gy-more"><a href="' + gyEsc(o.more) + '">A teljes térkép és a teendők a Szóbeli oldalon →</a></p>' : '') + '</section>';
+  groups.forEach(function (g) { if (g.items.length) h += (g.label ? '<h3 class="gy-gl">' + gyEsc(g.label) + '</h3>' : '') + '<div class="gy-map">' + g.items.map(function (it) { return gyTile(it); }).join('') + '</div>'; });
+  var top = gyTop(all, 5);
+  h += '<h3 class="gy-gl">Ezzel foglalkozz most</h3>';
+  if (!top.length) h += '<p class="gy-done">Minden tétel zöld, és mindet nemrég gyakoroltad. Három hét után a régen gyakorolt tételek ide visszakerülnek.</p>';
+  else {
+    if (c.none === all.length) h += '<p class="gy-sub">Kezdd azzal, hogy minden tételnél bejelölöd, mennyire megy (a tétel oldalán a „Hogy megy ez a tétel?” soron). Ez tételenként egy kattintás, és máris látod, mire figyelj.</p>';
+    h += '<ol class="gy-top">' + top.map(function (it) {
+      return '<li>' + gyTile(it, 'gy-mini') + '<div class="gy-tx"><a class="gy-tl" href="' + gyEsc(it.href) + '">' + gyEsc(it.title) + '</a><span class="gy-why">' + gyEsc(gyWhy(it.res, now)) + '</span></div>' +
+        (it.act ? '<a class="gy-act" href="' + gyEsc(it.act.href) + '">' + gyEsc(it.act.label) + '</a>' : '') + '</li>';
+    }).join('') + '</ol>';
+  }
+  if (o.how) h += '<details class="gy-how"><summary>Hogyan számolódik a szín?</summary><div>' + o.how + '</div></details>';
+  return h + '</section>';
+}
+/* Önértékelő gombsor egy tételhez. id: a tétel kulcsa; r: { v, ts } vagy undefined */
+function gyRateHTML(id, r, label) {
+  var cur = r && r.v, lid = 'gy-rl-' + (++GY_N);
+  return '<div class="gy-rate" data-gy-id="' + gyEsc(id) + '"><span class="gy-rl" id="' + lid + '">' + gyEsc(label || 'Hogy megy ez a tétel?') + '</span>' +
+    '<div class="gy-rb" role="group" aria-labelledby="' + lid + '">' + ['ok', 'mid', 'no'].map(function (k) { return '<button type="button" class="gy-rbtn gy-' + k + '" data-gy-rate="' + k + '" aria-pressed="' + (cur === k) + '"><span class="gy-sw" aria-hidden="true">' + GY_LV[k][1] + '</span>' + GY_LV[k][0] + '</button>'; }).join('') + '</div>' +
+    '<span class="gy-rt" role="status">' + (cur ? 'Utoljára ' + gyAgo(r.ts) + ' értékelted.' : 'A jelölésed a gyengeségtérképbe kerül.') + '</span></div>';
+}
+/* A gombsor működése: újrakattintás törli a jelölést; ugyanannak a tételnek minden gombsora az oldalon együtt frissül. cb(v | null) */
+function gyRateBind(root, cb) {
+  if (!root) return;
+  [].forEach.call(root.querySelectorAll('.gy-rate'), function (box) {
+    if (box.getAttribute('data-gy-on')) return; box.setAttribute('data-gy-on', '1');
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-gy-rate]') : null; if (!b) return;
+      var on = b.getAttribute('aria-pressed') !== 'true', v = on ? b.getAttribute('data-gy-rate') : null, id = box.getAttribute('data-gy-id');
+      [].forEach.call(document.querySelectorAll('.gy-rate'), function (x) {
+        if (x.getAttribute('data-gy-id') !== id) return;
+        [].forEach.call(x.querySelectorAll('[data-gy-rate]'), function (y) { y.setAttribute('aria-pressed', String(!!v && y.getAttribute('data-gy-rate') === v)); });
+        var st = x.querySelector('.gy-rt'); if (st) st.textContent = v ? 'Elmentve: ' + GY_LV[v][0].toLowerCase() + '. A gyengeségtérkép frissült.' : 'Jelölés törölve.';
+      });
+      cb(v);
+    });
+  });
+}
+/* GY-END */
 const HL_KEY = PREFIX + 'hl', HL_LAB = { ev: 'Évszámok', nv: 'Személyek', fo: 'Fogalmak', km: 'Kulcsgondolatok' };
 function hlPage(main, ctx) { $$('.hlx', main).forEach(x => hlApply(x, ctx)); hlSync(main, HL_KEY); }
 hlWire(HL_KEY);
@@ -1607,11 +1707,11 @@ function oralPractice(main, t) {
       stopTimer(); const secs = (Date.now() - +box.dataset.start) / 1000;
       const words = [...(t.fogalmak || []), ...(t.evszamok || []), ...(t.szemelyek || [])];
       box.innerHTML = `<p>Felelet hossza: <b>${fmtTime(secs)}</b> ${secs < 10 * 60 ? '<span class="chip warn">rövid – próbáld kitölteni a 15 percet</span>' : secs > 15 * 60 ? '<span class="chip bad">túl hosszú</span>' : '<span class="chip ok">jó időbeosztás</span>'}</p>
-      <h3>Mit említettél meg?</h3><p class="small muted">Pipáld ki a kulcsszavakat, amelyeket a feleletben használtál.</p><ul class="checklist">${words.map((w, i) => `<li><input type="checkbox" id="kw${i}"><label for="kw${i}">${esc(w)}</label></li>`).join('')}</ul><p id="op-res" class="big-num" role="status"></p><button class="btn" id="op-again">Újra</button>`;
+      <h3>Mit említettél meg?</h3><p class="small muted">Pipáld ki a kulcsszavakat, amelyeket a feleletben használtál.</p><ul class="checklist">${words.map((w, i) => `<li><input type="checkbox" id="kw${i}"><label for="kw${i}">${esc(w)}</label></li>`).join('')}</ul><p id="op-res" class="big-num" role="status"></p>${gyRateHTML(t.id, S.rate[t.id], 'Hogy ment a felelet?')}<button class="btn" id="op-again">Újra</button>`;
       const hh = $('h3', box); hh.tabIndex = -1; hh.focus({ preventScroll: true });
       $$('.oral-content', main).forEach(x => x.hidden = false);
-      const res = () => { const n = $$('.checklist input:checked', box).length; $('#op-res').textContent = `${n}/${words.length} kulcsszó`; save('oral', Object.assign({}, S.oral, { [t.id]: { best: Math.max(n, (S.oral[t.id] || {}).best || 0), max: words.length, ts: Date.now() } })); };
-      $$('.checklist input', box).forEach(c => c.onchange = res); res();
+      const res = (keep) => { const n = $$('.checklist input:checked', box).length; $('#op-res').textContent = `${n}/${words.length} kulcsszó`; if (keep) { save('oral', Object.assign({}, S.oral, { [t.id]: { best: Math.max(n, (S.oral[t.id] || {}).best || 0), last: n, max: words.length, ts: Date.now() } })); gySaveT(); } };
+      $$('.checklist input', box).forEach(c => c.onchange = () => res(true)); res(false); gyRateBindT(box, t);
     } else if (e.target.id === 'op-again') { phase = 'ready'; draw(); $('#op-start', box).focus({ preventScroll: true }); }
   });
 }
@@ -2191,7 +2291,27 @@ function viewSzim(main) {
 }
 
 /* ============ Szóbeli ============ */
-function viewSzobeli(main, parts) {
+/* ============ Gyengeségtérkép: a 20 szóbeli tétel színe a jelekből (közös motor: GY-blokk) ============ */
+function gyResT(t) {
+  const sig = [gyRateSig(S.rate[t.id])];
+  const o = S.oral[t.id];
+  if (o && o.max > 0) { const n = Number.isInteger(o.last) ? o.last : o.best; sig.push({ k: 'prac', v: n / o.max / 0.8, w: 1, ts: o.ts || 0, txt: `Felelet-gyakorló: ${n}/${o.max} kulcsszó` }); }
+  const h = (Array.isArray(S.szim.hist) ? S.szim.hist : []).filter(x => x.id === t.id && x.max > 0).sort((a, b) => b.ts - a.ts)[0];
+  if (h) sig.push({ k: 'sim', v: h.pont / h.max, w: 1.25, ts: h.ts, txt: `Szimulátor: ${h.pont}/${h.max} pont` });
+  let qo = 0, qn = 0;
+  (t.leckek || []).forEach(lid => (QUIZ[lid] || []).forEach(q => { const st = S.quiz[qkey(lid, q.id)]; if (st) { qn++; if (st === 'ok') qo++; } }));
+  if (qn >= 2) sig.push({ k: 'quiz', v: qo / qn, w: 0.5, ts: 0, txt: `Leckekvízek: ${qo}/${qn} jó` });
+  return gyCombine(sig);
+}
+function gyItemsT() { return ((D.szobeli || {}).tetelek || []).filter(t => !t.kiegeszito).map(t => ({ id: t.id, num: t.sorszam || t.id.toUpperCase(), title: t.cim, href: '#/szobeli/' + t.id, magyar: !!t.magyar, act: { href: '#/szobeli/' + t.id + '?gyakorlo=1', label: 'Gyakorold' }, res: gyResT(t) })); }
+function gySaveT() { gySave('tori', gyItemsT()); }
+function gyRateBindT(root, t) { gyRateBind(root, v => { const r = Object.assign({}, S.rate); if (v) r[t.id] = { v, ts: Date.now() }; else delete r[t.id]; save('rate', r); gySaveT(); }); }
+const GY_HOW_T = `<p>Minden tétel színét ezek a jelek adják együtt (súlyozott átlag):</p><ul><li><b>Önértékelés</b> a tétel oldalán: megy / bizonytalan / még nem.</li><li><b>Felelet-gyakorló</b>: hány kulcsszót említettél a legutóbbi feleletben (a kulcsszavak 80%-a már teljes értékű).</li><li><b>Tételhúzás-szimulátor</b>: a legutóbbi önértékelésed pontszáma; ez számít a legtöbbet.</li><li><b>Kapcsolódó leckék kvízei</b>: kisebb súllyal; ha csak ez van, a tétel legfeljebb sárga.</li></ul><p>Zöld: 75% fölött, sárga: 45–75%, piros: 45% alatt. A csíkos mintás csempe azt jelzi, hogy 3 hétnél régebben foglalkoztál vele.</p>`;
+function gyMapT(compact) {
+  const it = gyItemsT(); gySave('tori', it);
+  return gyMapHTML(compact ? [{ items: it }] : [{ label: 'Egyetemes történelem', items: it.filter(x => !x.magyar) }, { label: 'Magyar történelem', items: it.filter(x => x.magyar) }], compact ? { compact: true, more: '#/szobeli', title: 'Szóbeli tételek', hid: 'gy-hh' } : { how: GY_HOW_T });
+}
+function viewSzobeli(main, parts, query) {
   const sz = D.szobeli || { tetelek: [] };
   const fo = sz.tetelek.filter(t => !t.kiegeszito);
   const kor = t => t['1849_utan'] ? '1849 után' : '1849 előtt';
@@ -2205,6 +2325,7 @@ function viewSzobeli(main, parts) {
     const kid = t.kidolgozas || [];
     main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/szobeli">Szóbeli</a> › <span>${t.magyar ? 'Magyar történelem' : 'Egyetemes történelem'}</span></nav><h1>${t.sorszam ? `<span class="sz-num">${esc(t.sorszam)}</span> ` : ''}${esc(t.cim)}</h1>
     <div class="row small"><span class="chip">${t.magyar ? 'magyar' : 'egyetemes'}</span><span class="chip">${kor(t)}</span><span class="chip teal">${esc(t.terulet)}</span></div>
+    ${gyRateHTML(t.id, S.rate[t.id])}
     <div class="notice small">A cím az iskolád kihirdetett témakörlistájából való, a kidolgozás saját gyakorlóanyag. A vizsgán a tételhez feladat és forrás(ok) is tartoznak – ezeket csak a húzáskor ismered meg, ezért a feleletben mindig a kapott forrásra építs.</div>
     ${t.szempontok && t.szempontok.length ? `<div class="card" style="margin-bottom:12px"><h2 style="margin-top:0">A tétel szempontjai</h2>${list(t.szempontok)}</div>` : ''}
     <section class="card" style="margin-bottom:12px" aria-labelledby="op-h"><h2 id="op-h" style="margin-top:0">Felelet-gyakorló mód</h2><div id="oral-box"></div>${S.oral[t.id] ? `<p class="small muted">Legjobb eredményed: ${S.oral[t.id].best}/${S.oral[t.id].max} kulcsszó</p>` : ''}</section>
@@ -2218,6 +2339,8 @@ function viewSzobeli(main, parts) {
     ${t.leckek && t.leckek.length ? `<h2>Kapcsolódó leckék</h2><ul>${t.leckek.filter(x => L[x]).map(x => `<li>${lessonLink(x)}</li>`).join('')}</ul>` : ''}
     <div class="lesson-nav">${prev ? `<a class="btn" href="#/szobeli/${prev.id}">← ${esc(prev.sorszam || 'Előző')}</a>` : '<span></span>'}<a class="btn" href="#/szobeli">Összes tétel</a>${next ? `<a class="btn" href="#/szobeli/${next.id}">${esc(next.sorszam || 'Következő')} →</a>` : '<span></span>'}</div>`;
     oralPractice(main, t);
+    gyRateBindT(main, t);
+    if (query && query.get('gyakorlo')) setTimeout(() => { const g = $('#op-h', main); if (g) g.scrollIntoView({ block: 'start' }); const b = $('#op-start', main); if (b) b.focus({ preventScroll: true }); }, 60);
     ccInit(main);
     hlPage(main, { names: [...(t.szemelyek || []), ...((t.szereplok || {}).p || []).map(x => x[1])], terms: t.fogalmak || [], bold: 'fo' });
     return;
@@ -2228,6 +2351,7 @@ function viewSzobeli(main, parts) {
   <p class="lead">Az iskolád ${fo.length} kihirdetett témaköre (${eg.length} egyetemes, ${hu.length} magyar történelem) kidolgozva: szempontok, vázlat, 15 perces időbeosztás, kidolgozott mintafelelet, kulcsfogalmak, évszámok, tipikus kérdések és hibák.</p>
   <div class="notice warn">${md(sz.megjegyzes)}</div>
   <p><a href="#/vizsga">Mit tegyél a szóbelin? (vizsgastratégia) →</a> · Középszintű szóbeli vizsgák: <b>${esc(D.vizsga.szobeli_kozep.cimke)}</b></p>
+  ${gyMapT()}
   <a class="cardlink sim-cta" href="#/szobeli/huzas"><div class="card"><span class="lx-lbl">Gyakorolj vizsgaszerűen</span><h2 style="margin:.2em 0 .25em">Tételhúzás-szimulátor</h2><p class="small muted" style="margin:0">Véletlen tétel forrással, 30 perc felkészülés jegyzettel, 15 perces felelet, a végén önértékelés.</p></div></a>
   ${eg.length ? `<h2>Egyetemes történelem</h2><div class="grid-2">${eg.map(card).join('')}</div>` : ''}
   ${hu.length ? `<h2>Magyar történelem</h2><div class="grid-2">${hu.map(card).join('')}</div>` : ''}
@@ -2363,6 +2487,7 @@ function viewHaladas(main) {
   const scored = TASKS.filter(t => (S.official[t.id] || {}).score != null);
   main.innerHTML = `<h1>Haladás</h1>
   ${!storageOK ? '<div class="notice bad">A böngésző nem enged menteni: a haladás csak ennek a lapnak a bezárásáig él. Mentsd el kódként vagy fájlba!</div>' : '<p class="lead">A haladásod csak ebben a böngészőben, ezen az eszközön tárolódik. Más eszközre fájllal vagy kóddal viheted át.</p>'}
+  ${gyMapT(true)}
   ${masterySection()}
   <h2>Számokban</h2>
   <div class="grid">

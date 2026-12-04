@@ -391,6 +391,20 @@ def main():
         if fade[0] == fade[1]: fail('kiemelések: Átfutás módban a szöveg nem halványult el')
         page.evaluate("location.hash='#/szobeli/e2'"); page.wait_for_selector('main .hl-bar'); page.wait_for_timeout(60)
         if page.evaluate("document.documentElement.classList.contains('hl-skim')"): fail('kiemelések: az Átfutás új oldalon is bekapcsolva maradt')
+        # 11. gyengeségtérkép: 20 csempe, színek a jelekből, önértékelés mentése, összegzés a kezdőoldalnak
+        page.evaluate("""(() => { const now = Date.now(); ['oral', 'quiz', 'rate', 'szim'].forEach(k => localStorage.removeItem('tortkozep.v1.' + k)); localStorage.setItem('tortkozep.v1.rate', JSON.stringify({ e1: { v: 'ok', ts: now }, e2: { v: 'no', ts: now } }));
+          localStorage.setItem('tortkozep.v1.szim', JSON.stringify({ hist: [{ id: 'e4', ts: now, ans: 600, pont: 4, max: 8 }] })); location.hash = '#/szobeli'; })()""")
+        page.reload(); page.wait_for_selector('main .gy-map')
+        if page.locator('main .gy-map .gy-tile').count() != 20: fail('gyengeségtérkép: nem 20 csempe')
+        cl = page.evaluate("[...document.querySelectorAll('main .gy-map .gy-tile')].slice(0, 4).map(a => ['ok','mid','no','none'].find(k => a.classList.contains('gy-' + k)))")
+        if cl != ['ok', 'no', 'none', 'mid']: fail(f'gyengeségtérkép: hibás színek {cl}')
+        if page.locator('main .gy-top li').count() != 5: fail('gyengeségtérkép: nincs 5 teendő')
+        if 'E2' not in page.inner_text('main .gy-top li:first-child'): fail('gyengeségtérkép: a teendők nem a piros tétellel kezdődnek')
+        page.evaluate("location.hash='#/szobeli/e3'"); page.wait_for_selector('main .gy-rate'); page.click('main .gy-rate [data-gy-rate="mid"]')
+        if page.evaluate("(JSON.parse(localStorage.getItem('tortkozep.v1.rate') || '{}').e3 || {}).v") != 'mid': fail('gyengeségtérkép: az önértékelés nem mentődött')
+        sm = page.evaluate("JSON.parse(localStorage.getItem('erettsegi:gy:tori') || 'null')")
+        if not sm or sm.get('n') != 20 or sm.get('mid') != 2: fail(f'gyengeségtérkép: hibás összegzés {sm}')
+        page.evaluate("location.hash='#/haladas'"); page.wait_for_selector('main .gy-compact')
         if errs: fail(f'v3 regressziós tesztek hibái: {errs[:5]}')
         ctx.close()
         # mentés tiltva
