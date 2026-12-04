@@ -1293,7 +1293,7 @@ function viewErettsegi(main, parts, query) {
     <label class="field">Témakör<select name="temakor">${tkOptions(f.temakor, k => TASKS.filter(t => t.temakor === k.id).length)}</select></label>
     <label class="field">Lecke<select name="lecke">${lessonOptions(f.temakor, f.lecke, l => tasksForLesson(l.id).length)}</select></label>
     <label class="field">Feladatsor<select name="sor"><option value="">Mind</option>${SETS.map(s => `<option value="${s.sor}">${esc(s.idoszak)}</option>`).join('')}</select></label>
-    <label class="field">Rész<select name="resz"><option value="">Mind</option><option value="I">I. rövid választ igénylő</option><option value="II">II. kifejtendő</option></select></label>
+    <label class="field">Rész<select name="resz"><option value="">Mind</option><option value="I">I. rövid választ igénylő</option><optgroup label="II. kifejtendő (esszék)"><option value="II">Minden esszé</option><option value="II-rovid">Rövid esszé (17 pont)</option><option value="II-hosszu">Hosszú esszé (33 pont)</option></optgroup></select></label>
     <label class="field">Állapot<select name="allapot"><option value="">Mind</option><option value="uj">Még nem csináltam</option><option value="bad">Nem sikerült</option><option value="ok">Sikerült</option></select></label>
     <label class="field">Pontszám<select name="pont"><option value="">Mind</option>${pontok.map(p => `<option value="${p}">${p} pont</option>`).join('')}</select></label>
     <label class="field" style="grid-column:1/-1">Szöveges keresés<input type="search" name="q" placeholder="pl. Mohács, jobbágy, térkép…" autocomplete="off"></label>
@@ -1305,7 +1305,7 @@ function viewErettsegi(main, parts, query) {
   bindLessonFilter(form, l => tasksForLesson(l.id).length);
   const draw = () => {
     const v = Object.fromEntries(new FormData(form)); const nq = norm(v.q);
-    const res = TASKS.filter(t => (v.lecke ? t.lecke === v.lecke || (t.leckek || []).includes(v.lecke) : !v.temakor || t.temakor === v.temakor) && (!v.sor || t.sor === v.sor) && (!v.resz || t.resz === v.resz)
+    const res = TASKS.filter(t => (v.lecke ? t.lecke === v.lecke || (t.leckek || []).includes(v.lecke) : !v.temakor || t.temakor === v.temakor) && (!v.sor || t.sor === v.sor) && (!v.resz || (v.resz === 'II-rovid' ? t.resz === 'II' && t.pont !== 33 : v.resz === 'II-hosszu' ? t.resz === 'II' && t.pont === 33 : t.resz === v.resz))
       && (!v.allapot || officialStatus(t.id) === v.allapot) && (!v.pont || String(t.pont) === v.pont) && (!f.altema || t.altema === f.altema)
       && (!nq || norm([t.cim, t.kereso, L[t.lecke] && L[t.lecke].cim, t.idoszak].join(' ')).includes(nq)));
     $('#cnt').textContent = `${res.length} feladat` + (v.csop === 'tema' ? `, ${new Set(res.map(t => t.lecke || '-' + t.temakor)).size} témában` : `, ${new Set(res.map(t => t.sor)).size} feladatsorban`);
@@ -1614,7 +1614,11 @@ function viewMintaesszek(main, id) {
   setTitle('Mintaesszék');
   main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Mintaesszék</h1>
   <p class="lead">Kidolgozott rövid és hosszú esszék szószámmal. A színes kiemelés mutatja, melyik rész melyik pontozási szempontot teljesíti.</p>${essayLegend()}
-  ${['rovid', 'hosszu'].map(t => `<h2>${t === 'rovid' ? 'Rövid esszék' : 'Hosszú esszék'}</h2><div class="grid-2">${all.filter(e => e.tipus === t).map(e => `<a class="cardlink" href="#/gyakorlas/mintaesszek/${e.id}"><div class="card"><b>${esc(e.tema)}</b><br><span class="small muted">${e.magyar ? 'magyar' : 'egyetemes'} · ${e.utan1849 ? '1849 után' : '1849 előtt'} · ${wc(e.szegmensek.map(s => s.t).join(' '))} szó</span></div></a>`).join('') || '<p class="muted">Hamarosan.</p>'}</div>`).join('')}`;
+  <div class="row chips-f" role="group" aria-label="Esszé hossza" id="me-len">${[['', 'Mind'], ['rovid', 'Rövid esszék'], ['hosszu', 'Hosszú esszék']].map(([v, l]) => `<button type="button" class="btn small" data-h="${v}" aria-pressed="${v === ''}">${l} <span class="muted">(${v ? all.filter(e => e.tipus === v).length : all.length})</span></button>`).join('')}</div>
+  <div id="me-list"></div>`;
+  const drawMe = (h) => { $('#me-list').innerHTML = `${['rovid', 'hosszu'].filter(t => !h || t === h).map(t => `<h2>${t === 'rovid' ? 'Rövid esszék' : 'Hosszú esszék'}</h2><div class="grid-2">${all.filter(e => e.tipus === t).map(e => `<a class="cardlink" href="#/gyakorlas/mintaesszek/${e.id}"><div class="card"><b>${esc(e.tema)}</b><br><span class="small muted">${e.magyar ? 'magyar' : 'egyetemes'} · ${e.utan1849 ? '1849 után' : '1849 előtt'} · ${wc(e.szegmensek.map(s => s.t).join(' '))} szó</span></div></a>`).join('') || '<p class="muted">Hamarosan.</p>'}</div>`).join('')}`; };
+  $$('#me-len [data-h]', main).forEach(b => b.onclick = () => { $$('#me-len [data-h]', main).forEach(x => x.setAttribute('aria-pressed', String(x === b))); drawMe(b.dataset.h); });
+  drawMe('');
 }
 
 /* ---- esszéíró mód (hivatalos kifejtős feladatokkal) ---- */
@@ -1627,11 +1631,11 @@ function viewEsszeiro(main, id, query) {
     const essState = (t) => { const e = S.essays[t.id]; return e && e.total != null ? 'pont' : e && e.text ? 'piszkozat' : 'uj'; };
     main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Esszéíró mód</h1>
     <p class="lead">Válassz egy hivatalos kifejtős feladatot, írd meg az esszét szószámlálóval (és ha akarod, időre), aztán pontozd magad szempontonként, és vesd össze a vázlattal.</p>
-    <form class="filters" id="esf" role="search" aria-label="Esszéfeladatok szűrése">
+    <div class="row chips-f" role="group" aria-label="Esszé hossza" id="es-len">${[['', 'Minden esszé', ESSAY_TASKS.length], ['rovid', 'Rövid esszé · 17 p · 100–130 szó', ESSAY_TASKS.filter(t => t.pont !== 33).length], ['hosszu', 'Hosszú esszé · 33 p · 210–260 szó', ESSAY_TASKS.filter(t => t.pont === 33).length]].map(([v, l, n]) => `<button type="button" class="btn small" data-h="${v}" aria-pressed="${ef.hossz === v}">${l} <span class="muted">(${n})</span></button>`).join('')}</div>
+    <form class="filters" id="esf" role="search" aria-label="Esszéfeladatok szűrése"><input type="hidden" name="hossz">
       <label class="field">Csoportosítás<select name="csop"><option value="">Feladatsor szerint</option><option value="tema">Témakör szerint</option></select></label>
       <label class="field">Témakör<select name="temakor">${tkOptions(ef.temakor, k => ESSAY_TASKS.filter(t => t.temakor === k.id).length)}</select></label>
       <label class="field">Lecke<select name="lecke">${lessonOptions(ef.temakor, ef.lecke, essN)}</select></label>
-      <label class="field">Hossz<select name="hossz"><option value="">Mind</option><option value="rovid">Rövid (17 pont)</option><option value="hosszu">Hosszú (33 pont)</option></select></label>
       <label class="field">Állapot<select name="allapot"><option value="">Mind</option><option value="uj">Még nem írtam</option><option value="piszkozat">Piszkozat</option><option value="pont">Kész, pontozva</option></select></label>
     </form>
     <p id="es-cnt" class="muted" aria-live="polite"></p><div id="es-list"></div>`;
@@ -1643,7 +1647,7 @@ function viewEsszeiro(main, id, query) {
       const v = Object.fromEntries(new FormData(form));
       const res = ESSAY_TASKS.filter(t => (v.lecke ? t.lecke === v.lecke || (t.leckek || []).includes(v.lecke) : !v.temakor || t.temakor === v.temakor)
         && (!v.hossz || (v.hossz === 'hosszu') === (t.pont === 33)) && (!v.allapot || essState(t) === v.allapot));
-      $('#es-cnt').textContent = `${res.length} esszéfeladat` + (v.csop === 'tema' ? `, ${new Set(res.map(t => t.temakor)).size} témakörben` : `, ${new Set(res.map(t => t.sor)).size} feladatsorban`);
+      $('#es-cnt').textContent = `${res.length} ${v.hossz === 'rovid' ? 'rövid ' : v.hossz === 'hosszu' ? 'hosszú ' : ''}esszéfeladat` + (v.csop === 'tema' ? `, ${new Set(res.map(t => t.temakor)).size} témakörben` : `, ${new Set(res.map(t => t.sor)).size} feladatsorban`);
       const lsub = (t) => t.lecke && L[t.lecke] ? esc(L[t.lecke].cim) : esc(tkName(t.temakor));
       $('#es-list').innerHTML = !res.length ? '<p>Nincs a szűrőknek megfelelő esszéfeladat.</p>' : v.csop === 'tema'
         ? D.tematika.temakorok.filter(k => res.some(t => t.temakor === k.id)).map(k => { const inK = res.filter(t => t.temakor === k.id); return `<section><h2>${esc(k.sorszam + '. ' + k.cim)} <span class="chip">${inK.length} feladat</span></h2><div class="grid-2">${inK.map(t => card(t, esc(t.idoszak) + ' · ' + lsub(t))).join('')}</div></section>`; }).join('')
@@ -1651,6 +1655,7 @@ function viewEsszeiro(main, id, query) {
       const qs = new URLSearchParams(Object.entries(v).filter(([, x]) => x));
       history.replaceState(null, '', '#/gyakorlas/esszeiro' + (qs.toString() ? '?' + qs : ''));
     };
+    $$('#es-len [data-h]', main).forEach(b => b.onclick = () => { form.elements.hossz.value = b.dataset.h; $$('#es-len [data-h]', main).forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); });
     form.oninput = draw; form.onsubmit = (e) => e.preventDefault(); draw();
     return;
   }
