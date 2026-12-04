@@ -1260,19 +1260,38 @@ function viewKovetelmeny(main) {
 }
 
 /* ============ Hivatalos érettségi feladatok ============ */
+/* Témakör → lecke szűrőpár. Ha van kiválasztott témakör, a lecke-listában csak annak leckéi vannak;
+   „Mind” esetén a leckék témakörönként csoportosítva. cnt(l): opcionális darabszám a lecke neve mögé. */
+function tkOptions(cur, cnt) {
+  return '<option value="">Mind</option>' + D.tematika.temakorok.map(k => { const n = cnt ? cnt(k) : null; return `<option value="${k.id}"${k.id === cur ? ' selected' : ''}>${esc(k.sorszam + '. ' + k.cim)}${n != null ? ` (${n})` : ''}</option>`; }).join('');
+}
+function lessonOptions(tk, cur, cnt) {
+  const opt = (l) => { const n = cnt ? cnt(l) : null; return `<option value="${l.id}"${l.id === cur ? ' selected' : n === 0 ? ' disabled' : ''}>${esc(l.cim)}${n != null ? ` (${n})` : ''}</option>`; };
+  if (tk && TK[tk]) return `<option value="">Mind (a témakör összes leckéje)</option>` + LESSONS.filter(l => l.temakor === tk).map(opt).join('');
+  return '<option value="">Mind</option>' + D.tematika.temakorok.map(k => `<optgroup label="${esc(k.sorszam + '. ' + k.cim)}">${LESSONS.filter(l => l.temakor === k.id).map(opt).join('')}</optgroup>`).join('');
+}
+/* Az „input” figyelő a selecten fut, így a form saját oninput/onchange kezelője már a frissített leckeértéket látja. */
+function bindLessonFilter(form, cnt) {
+  const tkS = form.elements.temakor, lS = form.elements.lecke;
+  if (!tkS || !lS) return;
+  const fill = (keep) => { lS.innerHTML = lessonOptions(tkS.value, keep, cnt); lS.value = keep; };
+  tkS.addEventListener('input', () => fill(L[lS.value] && L[lS.value].temakor === tkS.value ? lS.value : ''));
+  lS.addEventListener('input', () => { const l = L[lS.value]; if (l && tkS.value !== l.temakor) { tkS.value = l.temakor; fill(l.id); } });
+}
 function statusChip(id) { const s = officialStatus(id); return s === 'ok' ? '<span class="chip ok">sikerült</span>' : s === 'bad' ? '<span class="chip bad">nem sikerült</span>' : '<span class="chip">még nem csináltad</span>'; }
 function viewErettsegi(main, parts, query) {
   if (parts[0]) return viewTask(main, parts[0]);
   setTitle('Hivatalos feladatok');
   const f = { csop: query.get('csop') || '', temakor: query.get('temakor') || '', lecke: query.get('lecke') || '', sor: query.get('sor') || '', resz: query.get('resz') || '', allapot: query.get('allapot') || '', pont: query.get('pont') || '', altema: query.get('altema') || '', q: query.get('q') || '' };
   const pontok = [...new Set(TASKS.map(t => t.pont).filter(Boolean))].sort((a, b) => a - b);
+  if (f.lecke && L[f.lecke]) f.temakor = L[f.lecke].temakor;   // a lecke mindig a saját témakörével együtt (a lecke-lista így szűkül)
   main.innerHTML = `<h1>Hivatalos érettségi feladatok</h1>
   <p class="lead">A 2020 és 2026 közötti ${SETS.length} középszintű írásbeli mind a ${TASKS.length} feladata, témakörökhöz és leckékhez rendelve. A feladatot az eredeti feladatlap képeként látod.</p>
   <p class="small muted">A 2024–2026-os feladatokhoz saját megfogalmazású megoldás tartozik. A 2020–2023-as sorok szerkezete ugyanilyen (12 rövid feladat és két esszé), de a korábbi követelményre készültek: ezeknél a gomb a hivatalos javítási útmutató megfelelő oldalára visz, és ha egy téma 2024-től nem középszintű követelmény, a feladaton ez is látszik.</p>
   <form class="filters" id="flt" role="search" aria-label="Feladatszűrők">
     <label class="field">Csoportosítás<select name="csop"><option value="">Feladatsor szerint</option><option value="tema">Téma (lecke) szerint</option></select></label>
-    <label class="field">Témakör<select name="temakor"><option value="">Mind</option>${D.tematika.temakorok.map(t => `<option value="${t.id}">${esc(t.sorszam + '. ' + t.cim)}</option>`).join('')}</select></label>
-    <label class="field">Lecke<select name="lecke"><option value="">Mind</option>${LESSONS.map(l => `<option value="${l.id}">${esc(l.cim)}</option>`).join('')}</select></label>
+    <label class="field">Témakör<select name="temakor">${tkOptions(f.temakor, k => TASKS.filter(t => t.temakor === k.id).length)}</select></label>
+    <label class="field">Lecke<select name="lecke">${lessonOptions(f.temakor, f.lecke, l => tasksForLesson(l.id).length)}</select></label>
     <label class="field">Feladatsor<select name="sor"><option value="">Mind</option>${SETS.map(s => `<option value="${s.sor}">${esc(s.idoszak)}</option>`).join('')}</select></label>
     <label class="field">Rész<select name="resz"><option value="">Mind</option><option value="I">I. rövid választ igénylő</option><option value="II">II. kifejtendő</option></select></label>
     <label class="field">Állapot<select name="allapot"><option value="">Mind</option><option value="uj">Még nem csináltam</option><option value="bad">Nem sikerült</option><option value="ok">Sikerült</option></select></label>
@@ -1283,9 +1302,10 @@ function viewErettsegi(main, parts, query) {
   <p id="cnt" class="muted" aria-live="polite"></p><div id="tlist" class="stack"></div>`;
   const form = $('#flt');
   Object.entries(f).forEach(([k, v]) => { if (form.elements[k]) form.elements[k].value = v; });
+  bindLessonFilter(form, l => tasksForLesson(l.id).length);
   const draw = () => {
     const v = Object.fromEntries(new FormData(form)); const nq = norm(v.q);
-    const res = TASKS.filter(t => (!v.temakor || t.temakor === v.temakor) && (!v.lecke || t.lecke === v.lecke || (t.leckek || []).includes(v.lecke)) && (!v.sor || t.sor === v.sor) && (!v.resz || t.resz === v.resz)
+    const res = TASKS.filter(t => (v.lecke ? t.lecke === v.lecke || (t.leckek || []).includes(v.lecke) : !v.temakor || t.temakor === v.temakor) && (!v.sor || t.sor === v.sor) && (!v.resz || t.resz === v.resz)
       && (!v.allapot || officialStatus(t.id) === v.allapot) && (!v.pont || String(t.pont) === v.pont) && (!f.altema || t.altema === f.altema)
       && (!nq || norm([t.cim, t.kereso, L[t.lecke] && L[t.lecke].cim, t.idoszak].join(' ')).includes(nq)));
     $('#cnt').textContent = `${res.length} feladat` + (v.csop === 'tema' ? `, ${new Set(res.map(t => t.lecke || '-' + t.temakor)).size} témában` : `, ${new Set(res.map(t => t.sor)).size} feladatsorban`);
@@ -1449,7 +1469,8 @@ function dueCards(filter) {
 function viewKartyak(main, query) {
   setTitle('Kártyaismétlés');
   const st = { tipus: query.get('tipus') || '', temakor: query.get('temakor') || '', lecke: query.get('lecke') || '' };
-  const flt = (c) => (!st.tipus || c.tipus === st.tipus) && (!st.temakor || c.temakor === st.temakor) && (!st.lecke || c.leckek.includes(st.lecke));
+  if (st.lecke && L[st.lecke]) st.temakor = L[st.lecke].temakor;
+  const flt = (c) => (!st.tipus || c.tipus === st.tipus) && (st.lecke ? c.leckek.includes(st.lecke) : !st.temakor || c.temakor === st.temakor);
   const cards = allCards().filter(flt);
   const boxes = [1, 2, 3, 4, 5].map(b => cards.filter(c => (S.leitner[c.id] || {}).box === b).length);
   const fresh = cards.filter(c => !S.leitner[c.id] && c.tipus !== 'kerdes');
@@ -1457,13 +1478,14 @@ function viewKartyak(main, query) {
   main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Kártyaismétlés</h1>
   <p class="lead">Ismétlés dobozokkal (Leitner-módszer): ha tudtad a választ, a kártya legközelebb 1, majd 3, 7 és 14 nap múlva jön elő újra; ha nem tudtad, holnap újra megkérdezzük.</p>
   <form class="filters" id="kf"><label class="field">Típus<select name="tipus"><option value="">Mind</option><option value="fogalom">Fogalmak</option><option value="szemely">Személyek</option><option value="evszam">Évszámok</option></select></label>
-  <label class="field">Témakör<select name="temakor"><option value="">Mind</option>${D.tematika.temakorok.map(t => `<option value="${t.id}">${esc(t.sorszam + '. ' + t.cim)}</option>`).join('')}</select></label>
-  <label class="field">Lecke<select name="lecke"><option value="">Mind</option>${LESSONS.map(l => `<option value="${l.id}">${esc(l.cim)}</option>`).join('')}</select></label></form>
+  <label class="field">Témakör<select name="temakor">${tkOptions(st.temakor)}</select></label>
+  <label class="field">Lecke<select name="lecke">${lessonOptions(st.temakor, st.lecke)}</select></label></form>
   <div class="leitner-boxes" aria-label="Dobozok">${boxes.map((n, i) => `<div><b>${n}</b>${i + 1}. doboz</div>`).join('')}</div>
   <p>${cards.length} kártya a szűrésben · <b>${due.length}</b> esedékes · ${fresh.length} új</p>
   <div class="row"><button class="btn primary" id="k-due" ${due.length ? '' : 'disabled'}>Esedékesek ismétlése (${Math.min(due.length, 20)})</button><button class="btn" id="k-new" ${fresh.length ? '' : 'disabled'}>Új kártyák (${Math.min(fresh.length, 10)})</button></div>
   <div id="kbox" style="margin-top:16px"></div>`;
   const form = $('#kf'); Object.entries(st).forEach(([k, v]) => form.elements[k].value = v);
+  bindLessonFilter(form);
   form.onchange = (e) => { refocus = '#kf [name="' + e.target.name + '"]'; const qs = new URLSearchParams(Object.entries(Object.fromEntries(new FormData(form))).filter(([, v]) => v)); location.hash = '#/gyakorlas/kartyak' + (qs.toString() ? '?' + qs : ''); };
   $('#k-due').onclick = () => session(shuffle(due).slice(0, 20));
   $('#k-new').onclick = () => session(shuffle(fresh).slice(0, 10));
@@ -1599,9 +1621,37 @@ function viewMintaesszek(main, id) {
 function viewEsszeiro(main, id, query) {
   if (!id) {
     setTitle('Esszéíró');
+    const ef = { temakor: query.get('temakor') || '', lecke: query.get('lecke') || '', hossz: query.get('hossz') || '', allapot: query.get('allapot') || '', csop: query.get('csop') || '' };
+    if (ef.lecke && L[ef.lecke]) ef.temakor = L[ef.lecke].temakor;
+    const essN = (l) => ESSAY_TASKS.filter(t => t.lecke === l.id || (t.leckek || []).includes(l.id)).length;
+    const essState = (t) => { const e = S.essays[t.id]; return e && e.total != null ? 'pont' : e && e.text ? 'piszkozat' : 'uj'; };
     main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Esszéíró mód</h1>
     <p class="lead">Válassz egy hivatalos kifejtős feladatot, írd meg az esszét szószámlálóval (és ha akarod, időre), aztán pontozd magad szempontonként, és vesd össze a vázlattal.</p>
-    ${SETS.map(s => `<h2>${esc(s.idoszak)}</h2><div class="grid-2">${ESSAY_TASKS.filter(t => t.sor === s.sor).map(t => { const e = S.essays[t.id]; return `<a class="cardlink" href="#/gyakorlas/esszeiro/${t.id}"><div class="card"><div class="row small"><b>${t.sorszam}.</b><span class="chip ${t.pont === 33 ? 'acc' : 'teal'}">${t.pont === 33 ? 'hosszú' : 'rövid'}</span>${e && e.total != null ? `<span class="chip ok">${e.total}/${t.pont} p</span>` : e && e.text ? '<span class="chip">piszkozat</span>' : ''}</div>${esc(t.cim || '')}</div></a>`; }).join('')}</div>`).join('')}`;
+    <form class="filters" id="esf" role="search" aria-label="Esszéfeladatok szűrése">
+      <label class="field">Csoportosítás<select name="csop"><option value="">Feladatsor szerint</option><option value="tema">Témakör szerint</option></select></label>
+      <label class="field">Témakör<select name="temakor">${tkOptions(ef.temakor, k => ESSAY_TASKS.filter(t => t.temakor === k.id).length)}</select></label>
+      <label class="field">Lecke<select name="lecke">${lessonOptions(ef.temakor, ef.lecke, essN)}</select></label>
+      <label class="field">Hossz<select name="hossz"><option value="">Mind</option><option value="rovid">Rövid (17 pont)</option><option value="hosszu">Hosszú (33 pont)</option></select></label>
+      <label class="field">Állapot<select name="allapot"><option value="">Mind</option><option value="uj">Még nem írtam</option><option value="piszkozat">Piszkozat</option><option value="pont">Kész, pontozva</option></select></label>
+    </form>
+    <p id="es-cnt" class="muted" aria-live="polite"></p><div id="es-list"></div>`;
+    const form = $('#esf');
+    Object.entries(ef).forEach(([k, v]) => { if (form.elements[k]) form.elements[k].value = v; });
+    bindLessonFilter(form, essN);
+    const card = (t, sub) => { const e = S.essays[t.id]; return `<a class="cardlink" href="#/gyakorlas/esszeiro/${t.id}"><div class="card"><div class="row small"><b>${t.sorszam}.</b><span class="chip ${t.pont === 33 ? 'acc' : 'teal'}">${t.pont === 33 ? 'hosszú' : 'rövid'}</span>${t.kivul ? '<span class="chip warn">2024-től nem kérik</span>' : ''}${e && e.total != null ? `<span class="chip ok">${e.total}/${t.pont} p</span>` : e && e.text ? '<span class="chip">piszkozat</span>' : ''}</div>${esc(t.cim || '')}<div class="small muted">${sub}</div></div></a>`; };
+    const draw = () => {
+      const v = Object.fromEntries(new FormData(form));
+      const res = ESSAY_TASKS.filter(t => (v.lecke ? t.lecke === v.lecke || (t.leckek || []).includes(v.lecke) : !v.temakor || t.temakor === v.temakor)
+        && (!v.hossz || (v.hossz === 'hosszu') === (t.pont === 33)) && (!v.allapot || essState(t) === v.allapot));
+      $('#es-cnt').textContent = `${res.length} esszéfeladat` + (v.csop === 'tema' ? `, ${new Set(res.map(t => t.temakor)).size} témakörben` : `, ${new Set(res.map(t => t.sor)).size} feladatsorban`);
+      const lsub = (t) => t.lecke && L[t.lecke] ? esc(L[t.lecke].cim) : esc(tkName(t.temakor));
+      $('#es-list').innerHTML = !res.length ? '<p>Nincs a szűrőknek megfelelő esszéfeladat.</p>' : v.csop === 'tema'
+        ? D.tematika.temakorok.filter(k => res.some(t => t.temakor === k.id)).map(k => { const inK = res.filter(t => t.temakor === k.id); return `<section><h2>${esc(k.sorszam + '. ' + k.cim)} <span class="chip">${inK.length} feladat</span></h2><div class="grid-2">${inK.map(t => card(t, esc(t.idoszak) + ' · ' + lsub(t))).join('')}</div></section>`; }).join('')
+        : SETS.filter(s => res.some(t => t.sor === s.sor)).map(s => `<section><h2>${esc(s.idoszak)}${OLD_SET(s) ? ' <span class="chip">2023-ig érvényes követelmény</span>' : ''}</h2><div class="grid-2">${res.filter(t => t.sor === s.sor).map(t => card(t, esc(tkName(t.temakor)) + (t.lecke && L[t.lecke] ? ' · ' + esc(L[t.lecke].cim) : ''))).join('')}</div></section>`).join('');
+      const qs = new URLSearchParams(Object.entries(v).filter(([, x]) => x));
+      history.replaceState(null, '', '#/gyakorlas/esszeiro' + (qs.toString() ? '?' + qs : ''));
+    };
+    form.oninput = draw; form.onsubmit = (e) => e.preventDefault(); draw();
     return;
   }
   const t = T[id]; if (!t || t.resz !== 'II') throw new NotFound();
