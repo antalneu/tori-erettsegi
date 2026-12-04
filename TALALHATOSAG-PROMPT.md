@@ -87,3 +87,17 @@
   - közös oldal (build-combined, check-pwa);
   - gh-pages és a közös link frissítése;
   - a végén rövid magyar összefoglaló a mért előtte/utána számokkal.
+
+## 6. Eredmény – utómérés (2026. december 4., Playwright, asztali 1280×900 és mobil 390×844)
+
+| Forgatókönyv | Előtte | Utána |
+|---|---|---|
+| 1. Töri: Kezdőlap → az ókor feladatai | Feladatok → 224 feladat egy listában (kb. 19 600 px), szűrővel | **2 koppintás** (Feladatok → „Ókor” kártya), görgetés nélkül, 7 témakör-kártya |
+| 2. Töri: a mohácsi lecke teteje → a lecke feladatai | a lap 95–98%-ánál (24 000 / 34 000 px) | **1 koppintás**: a „Gyakorold” sáv a 420. / 503. px-en, az ugrás kinyitja a feladatlistát |
+| 3. Töri: keresés „Mohács” | lapos, vegyes lista | elöl téma-kártya: „7 érettségi feladat”, „1 esszé”, „A témakör oldala” |
+| 4. Magyar: Kezdőlap → Arany János feladatai | Feladatok → 255 feladat (kb. 22 000 px) | **2 koppintás** (Feladatok → „Arany János” lecke-chip), görgetés nélkül, 6 találat |
+| 5. Magyar: lecke teteje → a lecke feladatai | 98–99%-nál (39 000 / 53 000 px) | **1 koppintás**: a sáv a 391. / 490. px-en, a cél nyitva és fókuszban |
+
+Közben a magyar oldalon a fogalmazás is könnyebben elérhető lett: a hivatalos II. feladat oldalán a „Hogyan írd meg?” link az első képernyőn van (263. / 342. px), a mű adatlapján a „Mintadolgozat” gomb a táblázat alatt (görgetés nélkül vagy egy rövid görgetéssel), a keresőben külön „Mintadolgozatok” és „Fogalmazás-útmutatók” csoport jelenik meg.
+
+Tesztek: build, validate (0 hiba), check_official (OK), smoke (minden rendben, 1017 adatoldal mindkét témában és három szélességen).
