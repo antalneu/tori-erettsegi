@@ -1,0 +1,236 @@
+[
+ {
+  "id": "K2011-01",
+  "cim": "Római építkezések az antikvitásban",
+  "temakor": "t1",
+  "lecke": "okor-gorog-romai-epiteszet",
+  "altema": "1.2",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Az antikvitás kultúrája",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-02",
+  "cim": "A középkori céhek működése",
+  "temakor": "t2",
+  "lecke": "kozepkor-uradalom-es-varos",
+  "altema": "2.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Céhek",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-03",
+  "cim": "Hunyadi Mátyás külpolitikája",
+  "temakor": "t2",
+  "lecke": "kozepkor-hunyadiak-torokellenes-harcok",
+  "altema": "2.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Hunyadi Mátyás külpolitikája",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-04",
+  "cim": "A nagy földrajzi felfedezések",
+  "temakor": "t3",
+  "lecke": "koraujkor-felfedezesek-korai-kapitalizmus",
+  "altema": "3.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Földrajzi felfedezések",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-05",
+  "cim": "A 18. századi Magyarország népessége",
+  "temakor": "t3",
+  "lecke": "koraujkor-rakoczi-ujranepesules",
+  "altema": "3.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "A 18. századi Magyarország népessége",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-06",
+  "cim": "Az első ipari forradalom",
+  "temakor": "t4",
+  "lecke": "ujkor-ipari-forradalom",
+  "altema": "4.2",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Az első ipari forradalom",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-07",
+  "cim": "A dualizmus kori nemzetiségi politika (komplex tesztfeladat)",
+  "temakor": "t4",
+  "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "altema": "4.9",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Nemzetiségek",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-08",
+  "cim": "A Szovjetunió a két világháború között",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Szovjetunió",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-09",
+  "cim": "A zsidóság helyzete a két világháború közötti Magyarországon",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "leckek": [
+   "vilaghaboruk-holokauszt"
+  ],
+  "altema": "5.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A zsidóság helyzete",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-10",
+  "cim": "A keleti és a nyugati blokk",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "altema": "6.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Keleti és nyugati blokk",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-11",
+  "cim": "Mindennapok a Kádár-korszakban",
+  "temakor": "t6",
+  "lecke": "hideghaboru-kadar-korszak",
+  "altema": "6.5",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Kádár-korszak",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-12",
+  "cim": "A magyarországi romák",
+  "temakor": "t7",
+  "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+  "altema": "7.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Romák",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-13",
+  "cim": "A kereszténység születése – rövid esszé",
+  "temakor": "t1",
+  "lecke": "okor-zsido-vallas-keresztenyseg",
+  "altema": "1.3",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "hivatalos_cim": "A kereszténység születése",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-14",
+  "cim": "A második világháború előzményei – rövid esszé",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-masodik-vilaghaboru",
+  "leckek": [
+   "vilaghaboruk-totalis-diktaturak"
+  ],
+  "altema": "5.7",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   11
+  ],
+  "hivatalos_cim": "A második világháború előzményei",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-15",
+  "cim": "I. Károly gazdasági reformjai – hosszú esszé",
+  "temakor": "t2",
+  "lecke": "kozepkor-anjou-karoly",
+  "altema": "2.6",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12
+  ],
+  "hivatalos_cim": "I. Károly gazdasági reformjai",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2011-16",
+  "cim": "Az 1956-os forradalom és szabadságharc – hosszú esszé",
+  "temakor": "t6",
+  "lecke": "hideghaboru-1956",
+  "altema": "6.4",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   13,
+   14
+  ],
+  "hivatalos_cim": "Az 1956-os forradalom",
+  "csak_besorolas": true
+ }
+]

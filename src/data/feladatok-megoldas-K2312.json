@@ -1,0 +1,230 @@
+[
+ {
+  "id": "K2312-01",
+  "cim": "A kereszténység",
+  "temakor": "t1",
+  "lecke": "okor-zsido-vallas-keresztenyseg",
+  "altema": "1.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Kereszténység",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-02",
+  "cim": "Középkori építészeti stílusok",
+  "temakor": "t2",
+  "lecke": "kozepkor-epiteszeti-stilusok",
+  "altema": "2.3",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Középkori építészet",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-03",
+  "cim": "Hunyadi Mátyás uralkodása",
+  "temakor": "t2",
+  "lecke": "kozepkor-hunyadiak-torokellenes-harcok",
+  "altema": "2.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Hunyadi Mátyás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-04",
+  "cim": "A felvilágosodás",
+  "temakor": "t3",
+  "lecke": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+  "altema": "3.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "A felvilágosodás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-05",
+  "cim": "A Rákóczi-szabadságharc",
+  "temakor": "t3",
+  "lecke": "koraujkor-rakoczi-ujranepesules",
+  "altema": "3.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Rákóczi-szabadságharc",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-06",
+  "cim": "Az első ipari forradalom",
+  "temakor": "t4",
+  "lecke": "ujkor-ipari-forradalom",
+  "altema": "4.2",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Első ipari forradalom",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-07",
+  "cim": "Az osztrák–magyar kiegyezés",
+  "temakor": "t4",
+  "lecke": "ujkor-kiegyezes-dualista-allam",
+  "altema": "4.8",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A kiegyezés",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-08",
+  "cim": "A sztálini Szovjetunió",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A sztálini Szovjetunió",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-09",
+  "cim": "A trianoni békediktátum (komplex tesztfeladat)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-trianon",
+  "altema": "5.3",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A trianoni békediktátum",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-10",
+  "cim": "Az Európai Unió intézményei",
+  "temakor": "t7",
+  "lecke": "jelenkor-alaptorveny-europai-unio",
+  "altema": "7.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Európai Unió",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-11",
+  "cim": "Az 1956-os forradalom és szabadságharc",
+  "temakor": "t6",
+  "lecke": "hideghaboru-1956",
+  "altema": "6.4",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "1956",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-12",
+  "cim": "A szociális ellátórendszer",
+  "temakor": "t7",
+  "lecke": null,
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Szociális ellátórendszer",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+ },
+ {
+  "id": "K2312-13",
+  "cim": "Julius Caesar egyeduralma – rövid esszé",
+  "temakor": "t1",
+  "lecke": null,
+  "altema": "1.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Julius Caesar egyeduralma",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik. Középszinten az ókori politikából az athéni demokrácia a követelmény."
+ },
+ {
+  "id": "K2312-14",
+  "cim": "Az auschwitzi koncentrációs tábor – rövid esszé",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-holokauszt",
+  "altema": "5.9",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "hivatalos_cim": "Az auschwitzi koncentrációs tábor",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-15",
+  "cim": "Széchenyi István gyakorlati tevékenysége – hosszú esszé",
+  "temakor": "t4",
+  "lecke": "ujkor-reformkor",
+  "altema": "4.3",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   11
+  ],
+  "hivatalos_cim": "Széchenyi István gyakorlati tevékenysége",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2312-16",
+  "cim": "A magyarországi rendszerváltozás – hosszú esszé",
+  "temakor": "t6",
+  "lecke": "hideghaboru-rendszervaltoztatas",
+  "altema": "6.6",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12,
+   13
+  ],
+  "hivatalos_cim": "A magyarországi rendszerváltozás",
+  "csak_besorolas": true
+ }
+]

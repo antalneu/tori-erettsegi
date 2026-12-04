@@ -1,0 +1,229 @@
+[
+ {
+  "id": "K2012-01",
+  "cim": "A görög hitvilág",
+  "temakor": "t1",
+  "lecke": null,
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Görög hitvilág",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt). A görög építészet (1.2) a közeli középszintű anyag."
+ },
+ {
+  "id": "K2012-02",
+  "cim": "A reneszánsz művészete",
+  "temakor": "t2",
+  "lecke": "kozepkor-epiteszeti-stilusok",
+  "altema": "2.3",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "A középkor művészete",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-03",
+  "cim": "I. Károly gazdaságpolitikája",
+  "temakor": "t2",
+  "lecke": "kozepkor-anjou-karoly",
+  "altema": "2.6",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "I. Károly gazdaságpolitikája",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-04",
+  "cim": "Az angol alkotmányos monarchia",
+  "temakor": "t3",
+  "lecke": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+  "altema": "3.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Angol alkotmányos monarchia",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-05",
+  "cim": "A reformáció kulturális hatásai Magyarországon",
+  "temakor": "t3",
+  "lecke": "koraujkor-reformacio-katolikus-megujulas",
+  "altema": "3.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "A reformáció kulturális hatásai",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-06",
+  "cim": "Szövetségi rendszerek az első világháború előtt (komplex tesztfeladat)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-elso-vilaghaboru",
+  "altema": "5.1",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Szövetségi rendszerek (komplex tesztfeladat)",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-07",
+  "cim": "Reformkori gazdaság",
+  "temakor": "t4",
+  "lecke": "ujkor-reformkor",
+  "altema": "4.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Reformkori gazdaság",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-08",
+  "cim": "A hitleri Németország",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A hitleri Németország",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-09",
+  "cim": "A két világháború közötti magyar társadalom",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "altema": "5.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A két világháború közötti magyar társadalom",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-10",
+  "cim": "Az Európai Unió intézményei",
+  "temakor": "t7",
+  "lecke": "jelenkor-alaptorveny-europai-unio",
+  "altema": "7.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Európai Unió",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-11",
+  "cim": "Rákosi-korszak",
+  "temakor": "t6",
+  "lecke": "hideghaboru-rakosi-diktatura",
+  "altema": "6.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Rákosi-korszak",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-12",
+  "cim": "A szociális ellátórendszer",
+  "temakor": "t7",
+  "lecke": null,
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Szociális ellátórendszer",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+ },
+ {
+  "id": "K2012-13",
+  "cim": "Az iszlám vallás – rövid esszé",
+  "temakor": "t2",
+  "lecke": "kozepkor-iszlam-arab-hoditas",
+  "altema": "2.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Az iszlám vallás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-14",
+  "cim": "A Szovjetunió felbomlása – rövid esszé",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
+  "altema": "6.2",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "hivatalos_cim": "A Szovjetunió felbomlása",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-15",
+  "cim": "II. József reformjai – hosszú esszé",
+  "temakor": "t3",
+  "lecke": "koraujkor-maria-terezia-ii-jozsef",
+  "altema": "3.6",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   11
+  ],
+  "hivatalos_cim": "II. József reformjai",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2012-16",
+  "cim": "A bethleni konszolidáció – hosszú esszé",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "altema": "5.5",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12,
+   13
+  ],
+  "hivatalos_cim": "A bethleni konszolidáció",
+  "csak_besorolas": true
+ }
+]

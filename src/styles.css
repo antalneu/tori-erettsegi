@@ -185,6 +185,9 @@ a.cardlink .card h3 .i{color:var(--ink-2)}
 .notice{background:var(--accent-2-soft);padding:14px 18px;border-radius:var(--radius-s);margin:16px 0;font-size:.9375rem;line-height:1.55;max-width:var(--measure)}
 .notice.warn{background:var(--warn-soft)}
 .notice.bad{background:var(--bad-soft)}
+/* hivatalos feladatok téma szerint csoportosítva */
+.tema-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:22px 0 10px;font-size:1.0625rem;line-height:1.35}
+.tema-h .chip{font-weight:500}
 .notice.ok{background:var(--ok-soft)}
 .notice.tip{background:var(--hl-soft)}
 .notice ul{margin:.4em 0}

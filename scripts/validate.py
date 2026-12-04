@@ -80,6 +80,7 @@ def main():
     lessons = tem['leckek']
     lids = [l['id'] for l in lessons]
     L = set(lids)
+    LTK = {l['id']: l['temakor'] for l in lessons}
     if len(L) != len(lids): err('ismétlődő lecke-azonosító')
     for l in lessons:
         if not SLUG.match(l['id']): err(f'rossz lecke-azonosító: {l["id"]}')
@@ -341,11 +342,23 @@ def main():
                 x = sol.get(t['id'])
                 if not x: err(f'{t["id"]}: nincs megoldás/besorolás'); continue
                 if x.get('temakor') not in tk_ids: err(f'{t["id"]}: ismeretlen témakör')
-                if x.get('lecke') not in L: err(f'{t["id"]}: ismeretlen lecke {x.get("lecke")}')
+                if x.get('kivul'):  # a 2024-től érvényes követelményben nincs (vagy csak emelt szintű): lecke nélkül, magyarázattal
+                    if x.get('lecke') is not None: err(f'{t["id"]}: „kivul” feladatnak nem lehet leckéje')
+                    if not x.get('megj'): err(f'{t["id"]}: „kivul” feladatnál kötelező a „megj” magyarázat')
+                elif x.get('lecke') not in L: err(f'{t["id"]}: ismeretlen lecke {x.get("lecke")}')
+                elif LTK[x['lecke']] != x.get('temakor'): err(f'{t["id"]}: a lecke témaköre ({LTK[x["lecke"]]}) ≠ {x.get("temakor")}')
+                for lid in x.get('leckek', []):
+                    if lid not in L: err(f'{t["id"]}: ismeretlen további lecke {lid}')
                 if x.get('altema') and x['altema'] not in pont_ids: err(f'{t["id"]}: ismeretlen altéma {x["altema"]}')
                 for p in x.get('ut_oldalak', []):
                     if not 1 <= p <= utpages[s['sor']]: err(f'{t["id"]}: útmutató-oldal {p} kívül esik')
                 if not x.get('ut_oldalak'): err(f'{t["id"]}: nincs útmutató-oldal')
+                if x.get('csak_besorolas'):  # 2023-ig: csak besorolás, a megoldás a hivatalos útmutatóban
+                    if x.get('megoldas') or x.get('kifejtos'): err(f'{t["id"]}: „csak_besorolas”, mégis van kidolgozott megoldás')
+                    if t['resz'] == 'I': ip += x.get('pont') or 0
+                    elif x.get('pont') != (17 if t['sorszam'] in (13, 14) else 33): err(f'{t["id"]}: kifejtős max pont {x.get("pont")}')
+                    text_scan(t['id'], {k: v for k, v in x.items() if k != 'kereso'})
+                    continue
                 if t['resz'] == 'I':
                     ip += x.get('pont') or 0
                     sm = sum(float(m.get('pont') or 0) for m in x.get('megoldas', []))
@@ -361,7 +374,8 @@ def main():
                         if x['kifejtos'].get('nyers_osszeg') and not x['kifejtos'].get('atvaltas'): err(f'{t["id"]}: nyerspont van, átváltás nincs')
                 text_scan(t['id'], {k: v for k, v in x.items() if k != 'kereso'})
             if ip != 50: err(f'{s["kod"]}: az I. rész pontösszege {ip} (50 kell)')
-        print(f'Hivatalos feladatok: {len(idx["feladatok"])}, megoldással: {len(sol)}')
+        nb = sum(1 for x in sol.values() if x.get('csak_besorolas'))
+        print(f'Hivatalos feladatok: {len(idx["feladatok"])} ({len(idx["feladatsorok"])} feladatsor), kidolgozott megoldással: {len(sol) - nb}, csak besorolással: {nb}')
 
     # --- szóbeli
     sz = j('szobeli.json')

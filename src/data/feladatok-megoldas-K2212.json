@@ -1,0 +1,228 @@
+[
+ {
+  "id": "K2212-01",
+  "cim": "A zsidó vallás",
+  "temakor": "t1",
+  "lecke": "okor-zsido-vallas-keresztenyseg",
+  "altema": "1.3",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Zsidó vallás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-02",
+  "cim": "A reneszánsz kultúra (festmények)",
+  "temakor": "t2",
+  "lecke": "kozepkor-epiteszeti-stilusok",
+  "altema": "2.3",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Reneszánsz kultúra",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-03",
+  "cim": "Hunyadi Mátyás",
+  "temakor": "t2",
+  "lecke": "kozepkor-hunyadiak-torokellenes-harcok",
+  "altema": "2.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Hunyadi Mátyás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-04",
+  "cim": "A reformáció",
+  "temakor": "t3",
+  "lecke": "koraujkor-reformacio-katolikus-megujulas",
+  "altema": "3.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Reformáció",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-05",
+  "cim": "Magyarország 16. századi történelme",
+  "temakor": "t3",
+  "lecke": "koraujkor-mohacs-harom-reszre-szakadas",
+  "altema": "3.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Magyarország 16. századi történelme",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-06",
+  "cim": "19. századi politikai eszmék",
+  "temakor": "t4",
+  "lecke": "ujkor-uj-eszmek",
+  "altema": "4.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "19. századi politikai eszmék",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-07",
+  "cim": "Kossuth programja a reformkorban",
+  "temakor": "t4",
+  "lecke": "ujkor-reformkor",
+  "altema": "4.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Kossuth programja",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-08",
+  "cim": "A kommunista ideológia a Szovjetunióban",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Kommunista ideológia",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-09",
+  "cim": "A Horthy-korszak társadalma",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "altema": "5.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A Horthy-korszak társadalma",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-10",
+  "cim": "A hidegháború",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "altema": "6.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A hidegháború",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-11",
+  "cim": "A Rákosi-korszak (komplex tesztfeladat)",
+  "temakor": "t6",
+  "lecke": "hideghaboru-rakosi-diktatura",
+  "altema": "6.3",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Rákosi-korszak",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-12",
+  "cim": "A magyarországi romák",
+  "temakor": "t7",
+  "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+  "altema": "7.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Magyarországi romák",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-13",
+  "cim": "Az athéni demokrácia – rövid esszé",
+  "temakor": "t1",
+  "lecke": "okor-athen-demokracia",
+  "altema": "1.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Athéni demokrácia",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-14",
+  "cim": "A második ipari forradalom – rövid esszé",
+  "temakor": "t4",
+  "lecke": "ujkor-ipari-forradalom",
+  "altema": "4.5",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "hivatalos_cim": "A második ipari forradalom",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-15",
+  "cim": "A tatárjárás – hosszú esszé",
+  "temakor": "t2",
+  "lecke": "kozepkor-aranybulla-tatarjaras",
+  "altema": "2.5",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   10,
+   11
+  ],
+  "hivatalos_cim": "Tatárjárás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2212-16",
+  "cim": "A Kádár-korszak gazdaságpolitikája – hosszú esszé",
+  "temakor": "t6",
+  "lecke": "hideghaboru-kadar-korszak",
+  "altema": "6.5",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12,
+   13
+  ],
+  "hivatalos_cim": "A Kádár-korszak gazdaságpolitikája",
+  "csak_besorolas": true
+ }
+]

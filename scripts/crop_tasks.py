@@ -15,10 +15,14 @@ DPI = 200
 TOP, BOTTOM = 66, 778          # fejléc (Név-sor) alatt, lábléc felett (pt)
 LEFT, RIGHT = 60, 537
 
-EXAMS = [  # (fájlnév-tő, időszak címke, rendezőkulcs)
-    ('24maj', '2024. május–június', 1), ('24okt', '2024. október–november', 2),
-    ('25maj', '2025. május–június', 3), ('25okt', '2025. október–november', 4),
-    ('26maj', '2026. május–június', 5), ('26okt', '2026. október–november', 6),
+EXAMS = [  # (fájlnév-tő, időszak címke, rendezőkulcs) – a 2020–2023-as sorok a 2024 előtti követelményre készültek, de szerkezetük azonos
+    ('20maj', '2020. május–június', 1), ('20okt', '2020. október–november', 2),
+    ('21maj', '2021. május–június', 3), ('21okt', '2021. október–november', 4),
+    ('22maj', '2022. május–június', 5), ('22okt', '2022. október–november', 6),
+    ('23maj', '2023. május–június', 7), ('23okt', '2023. október–november', 8),
+    ('24maj', '2024. május–június', 9), ('24okt', '2024. október–november', 10),
+    ('25maj', '2025. május–június', 11), ('25okt', '2025. október–november', 12),
+    ('26maj', '2026. május–június', 13), ('26okt', '2026. október–november', 14),
 ]
 
 HEAD = re.compile(r'^(\d{1,2})\.\s+A\s+feladat')
@@ -54,8 +58,8 @@ def process(stem, label, order):
     for pno, p in enumerate(d):
         for t, bb in lines_of(p):
             if code is None:
-                m = re.search(r'\bK2\d{3}\b', t)
-                if m: code = m.group(0)
+                m = re.search(r'\bK2\d{3}\b', t) or re.search(r'írásbeli vizsga (\d{4})\b', t)
+                if m: code = m.group(0) if m.group(0).startswith('K') else 'K' + m.group(1)  # 2023-ig a kód előtt nincs „K”
             m = HEAD.match(t)
             if m and bb[0] < 80:
                 marks.append(('task', int(m.group(1)), pno, bb[1]))

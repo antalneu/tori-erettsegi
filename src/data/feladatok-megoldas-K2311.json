@@ -1,0 +1,229 @@
+[
+ {
+  "id": "K2311-01",
+  "cim": "Julius Caesar",
+  "temakor": "t1",
+  "lecke": null,
+  "altema": "1.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Julius Caesar",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik. Középszinten az ókori politikából az athéni demokrácia a követelmény."
+ },
+ {
+  "id": "K2311-02",
+  "cim": "A középkori város (komplex tesztfeladat)",
+  "temakor": "t2",
+  "lecke": "kozepkor-uradalom-es-varos",
+  "altema": "2.2",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Középkori város",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-03",
+  "cim": "I. Károly gazdasági reformjai",
+  "temakor": "t2",
+  "lecke": "kozepkor-anjou-karoly",
+  "altema": "2.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "I. Károly gazdasági reformja",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-04",
+  "cim": "Az angol alkotmányos monarchia",
+  "temakor": "t3",
+  "lecke": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+  "altema": "3.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Angol alkotmányos monarchia",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-05",
+  "cim": "18. századi demográfiai változások",
+  "temakor": "t3",
+  "lecke": "koraujkor-rakoczi-ujranepesules",
+  "altema": "3.5",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "18. századi demográfia",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-06",
+  "cim": "A második ipari forradalom",
+  "temakor": "t4",
+  "lecke": "ujkor-ipari-forradalom",
+  "altema": "4.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Második ipari forradalom",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-07",
+  "cim": "Az 1848–49-es szabadságharc",
+  "temakor": "t4",
+  "lecke": "ujkor-szabadsagharc",
+  "altema": "4.4",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Az 1848–49-es szabadságharc",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-08",
+  "cim": "Az első világháborút lezáró békék",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-trianon",
+  "altema": "5.3",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Első világháborút lezáró békék",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-09",
+  "cim": "Társadalom és gazdaság a Horthy-korszakban (adatsorok)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "altema": "5.6",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A Horthy-korszak",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-10",
+  "cim": "Az ENSZ",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "altema": "6.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Az ENSZ",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-11",
+  "cim": "A határon túli magyarság (Kolozsvár)",
+  "temakor": "t7",
+  "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+  "altema": "7.3",
+  "tipus": "tablazat",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Határon túli magyarság",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-12",
+  "cim": "A magyarországi romák története",
+  "temakor": "t7",
+  "lecke": "jelenkor-hataron-tuli-magyarok-nemzetisegek",
+  "altema": "7.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "A magyarországi romák",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-13",
+  "cim": "Az iszlám vallás – rövid esszé",
+  "temakor": "t2",
+  "lecke": "kozepkor-iszlam-arab-hoditas",
+  "altema": "2.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "hivatalos_cim": "Az iszlám vallás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-14",
+  "cim": "A keleti blokk gazdasági jellemzői – rövid esszé",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "altema": "6.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   11
+  ],
+  "hivatalos_cim": "A keleti blokk gazdasági jellemzői",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-15",
+  "cim": "Széchenyi István programja – hosszú esszé",
+  "temakor": "t4",
+  "lecke": "ujkor-reformkor",
+  "altema": "4.3",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12
+  ],
+  "hivatalos_cim": "Széchenyi István programja",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2311-16",
+  "cim": "Az 1956-os forradalom és szabadságharc – hosszú esszé",
+  "temakor": "t6",
+  "lecke": "hideghaboru-1956",
+  "altema": "6.4",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   13,
+   14
+  ],
+  "hivatalos_cim": "Az 1956-os forradalom",
+  "csak_besorolas": true
+ }
+]

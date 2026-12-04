@@ -1,0 +1,228 @@
+[
+ {
+  "id": "K2213-01",
+  "cim": "A kereszténység születése",
+  "temakor": "t1",
+  "lecke": "okor-zsido-vallas-keresztenyseg",
+  "altema": "1.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "A kereszténység születése",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-02",
+  "cim": "Középkori templomépítészet",
+  "temakor": "t2",
+  "lecke": "kozepkor-epiteszeti-stilusok",
+  "altema": "2.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Templomépítészet",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-03",
+  "cim": "A honfoglalás",
+  "temakor": "t2",
+  "lecke": "kozepkor-honfoglalas-kalandozasok",
+  "altema": "2.4",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Honfoglalás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-04",
+  "cim": "A kapitalista gazdaság kialakulása",
+  "temakor": "t3",
+  "lecke": "koraujkor-felfedezesek-korai-kapitalizmus",
+  "altema": "3.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Kapitalista gazdaság",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-05",
+  "cim": "A Rákóczi-szabadságharc",
+  "temakor": "t3",
+  "lecke": "koraujkor-rakoczi-ujranepesules",
+  "altema": "3.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Rákóczi-szabadságharc",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-06",
+  "cim": "Szövetségi rendszerek az első világháború előtt",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-elso-vilaghaboru",
+  "altema": "5.1",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Szövetségi rendszerek",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-07",
+  "cim": "A dualizmus kori nemzetiségi kérdés (komplex tesztfeladat)",
+  "temakor": "t4",
+  "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+  "altema": "4.9",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Dualizmus kori nemzetiségi kérdés",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-08",
+  "cim": "A náci Németország",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A náci Németország",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-09",
+  "cim": "A Horthy-korszak politikai rendszere (választójog)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "altema": "5.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Horthy-korszak",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-10",
+  "cim": "A hidegháború kora",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "altema": "6.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "A hidegháború kora",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-11",
+  "cim": "A Kádár-korszak",
+  "temakor": "t6",
+  "lecke": "hideghaboru-kadar-korszak",
+  "altema": "6.5",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "A Kádár-korszak",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-12",
+  "cim": "A háztartások pénzügyei (bérjegyzék)",
+  "temakor": "t7",
+  "lecke": null,
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Háztartások pénzügyei",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+ },
+ {
+  "id": "K2213-13",
+  "cim": "A reformáció – rövid esszé",
+  "temakor": "t3",
+  "lecke": "koraujkor-reformacio-katolikus-megujulas",
+  "altema": "3.2",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "hivatalos_cim": "Reformáció",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-14",
+  "cim": "Hátország az első világháborúban – rövid esszé",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-elso-vilaghaboru",
+  "altema": "5.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   11
+  ],
+  "hivatalos_cim": "Hátország az első világháborúban",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-15",
+  "cim": "Mária Terézia reformjai – hosszú esszé",
+  "temakor": "t3",
+  "lecke": "koraujkor-maria-terezia-ii-jozsef",
+  "altema": "3.6",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12
+  ],
+  "hivatalos_cim": "Mária Terézia",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2213-16",
+  "cim": "Magyarország a második világháborúban – hosszú esszé",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-magyarorszag-haboruban",
+  "altema": "5.8",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   13,
+   14
+  ],
+  "hivatalos_cim": "Magyarország a második világháborúban",
+  "csak_besorolas": true
+ }
+]

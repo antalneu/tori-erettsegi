@@ -1,0 +1,231 @@
+[
+ {
+  "id": "K2111-01",
+  "cim": "Az athéni demokrácia",
+  "temakor": "t1",
+  "lecke": "okor-athen-demokracia",
+  "altema": "1.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Az athéni demokrácia",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-02",
+  "cim": "Középkori építészeti stílusok",
+  "temakor": "t2",
+  "lecke": "kozepkor-epiteszeti-stilusok",
+  "altema": "2.3",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Középkori építészet",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-03",
+  "cim": "Hunyadi Mátyás uralkodása",
+  "temakor": "t2",
+  "lecke": "kozepkor-hunyadiak-torokellenes-harcok",
+  "altema": "2.6",
+  "tipus": "forras",
+  "pont": 3,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Hunyadi Mátyás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-04",
+  "cim": "A kora újkori Európa gazdasága",
+  "temakor": "t3",
+  "lecke": "koraujkor-felfedezesek-korai-kapitalizmus",
+  "altema": "3.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Kora újkori gazdaság",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-05",
+  "cim": "A 18. századi Magyarország népessége (komplex tesztfeladat)",
+  "temakor": "t3",
+  "lecke": "koraujkor-rakoczi-ujranepesules",
+  "altema": "3.5",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "A 18. századi népesség",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-06",
+  "cim": "Szövetségi rendszerek kialakulása az első világháború előtt",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-elso-vilaghaboru",
+  "altema": "5.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Szövetségi rendszerek kialakulása",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-07",
+  "cim": "Kossuth Lajos 1848–49-ben (források)",
+  "temakor": "t4",
+  "lecke": "ujkor-1848-forradalom-aprilisi-torvenyek",
+  "leckek": [
+   "ujkor-szabadsagharc"
+  ],
+  "altema": "4.4",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Az 1848–49-es forradalom és szabadságharc",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-08",
+  "cim": "A második világháború kitörése",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-masodik-vilaghaboru",
+  "altema": "5.7",
+  "tipus": "forras",
+  "pont": 5,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A második világháború kitörése",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-09",
+  "cim": "A Horthy-korszak társadalma",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+  "altema": "5.6",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Horthy-korszak társadalma",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-10",
+  "cim": "Németország újraegyesülése",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
+  "altema": "6.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Németország újraegyesülése",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-11",
+  "cim": "Életmód a Kádár-korszakban",
+  "temakor": "t6",
+  "lecke": "hideghaboru-kadar-korszak",
+  "altema": "6.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Életmód a Kádár-korszakban",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-12",
+  "cim": "Magyarország politikai intézményei (Alaptörvény)",
+  "temakor": "t7",
+  "lecke": "jelenkor-alaptorveny-europai-unio",
+  "altema": "7.2",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Magyarország politikai intézményrendszere",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-13",
+  "cim": "A hűbériség – rövid esszé",
+  "temakor": "t2",
+  "lecke": "kozepkor-uradalom-es-varos",
+  "altema": "2.2",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "A hűbériség",
+  "csak_besorolas": true,
+  "megj": "A hűbériség 2024-től emelt szintű téma; középszinten az uradalom, a földesurak és a jobbágyok kapcsolata a közeli anyag."
+ },
+ {
+  "id": "K2111-14",
+  "cim": "A szovjet rendszer ideológiája – rövid esszé",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "hivatalos_cim": "A szovjet rendszer ideológiája",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-15",
+  "cim": "A török terjeszkedés Magyarországon – hosszú esszé",
+  "temakor": "t3",
+  "lecke": "koraujkor-mohacs-harom-reszre-szakadas",
+  "altema": "3.3",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   11
+  ],
+  "hivatalos_cim": "A török terjeszkedés",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2111-16",
+  "cim": "A dualizmus kori ipar – hosszú esszé",
+  "temakor": "t4",
+  "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+  "altema": "4.5",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   12,
+   13
+  ],
+  "hivatalos_cim": "A dualizmus kori ipar",
+  "csak_besorolas": true
+ }
+]

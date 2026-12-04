@@ -107,7 +107,18 @@ SVG: saját rajz (pl. Natural Earth közkincs partvonal + saját, közelítő t�
 Feliratok: az asztali (800 egység széles) rajzon egyetlen felirat sem fedhet másikat, és nem lóghat ki a rajzból. Keskeny kijelzőn a `fitMapLabels()` felnagyítja a feliratokat, kis eltolással szétválasztja őket (az elforgatott folyó- és tengerneveket valódi, elforgatott alakjukkal számolva), ami így sem fér el: a víz- és mellékfeliratok elmaradnak, a többi helyére számjelölő kerül, a név pedig a térkép alatti számozott listába. A rajzból kilógó felirat is ütközésnek számít. Pontjelet sem takarhat felirat. Ha a számjelölő nem fér a helye mellé, vékony mutatóvonal köti oda. Ha egy SVG-t kézzel javítasz, a `scripts/maps/specs.py` megfelelő hívását is igazítsd (`dx`, `dy`, `pos`, `key`), hogy újrarajzoláskor ne vesszen el.
 
 ## 5. `feladatok-megoldas-<kod>.json` – hivatalos-feladat ügynökök
-A feladatlista és képek a `src/data/feladatok-index.json`-ban (a fő szál készíti: id, kod, sorszam, resz, oldalak, kepek, kereso).
+A feladatlista és képek a `src/data/feladatok-index.json`-ban (a fő szál készíti a `scripts/crop_tasks.py`-jal: id, kod, sorszam, resz, oldalak, kepek, kereso).
+14 feladatsor: 2020 május – 2026 október. A 2023-ig tartó sorok kódja a PDF-ben „K” nélkül áll (pl. 2212), az azonosítóban „K2212”. A `rend` 1 (2020 tavasz) … 14 (2026 ősz); az app a legújabbat mutatja elöl.
+
+**2020–2023 (csak besorolás):** szerkezetük azonos a mostanival, de a 2023-ig érvényes követelményre készültek, ezért nincs hozzájuk saját kidolgozás.
+```json
+{"id":"K2212-15","cim":"A tatárjárás – hosszú esszé","temakor":"t2","lecke":"kozepkor-aranybulla-tatarjaras","leckek":["…"],"altema":"2.5",
+ "tipus":"kifejtos-hosszu","pont":33,"ut_oldalak":[10,11],"hivatalos_cim":"Tatárjárás","csak_besorolas":true,
+ "kivul":true,"megj":"…"}   // kivul: a 2024-től érvényes középszintű követelményben nincs (vagy csak emelt) → lecke: null, megj kötelező
+```
+A `leckek` további leckék (a lecke oldalán és a szűrőben is megjelenik). A feladat oldalán a „Megoldás” helyett a hivatalos útmutató `ut_oldalak` oldalára mutató link áll; az esszéíróban egyetlen összpontszám adható. A „Gyakran jön” jelölés: a lecke a feladatsorok legalább felében szerepelt (`setsForLesson`).
+
+**2024–2026 (kidolgozott megoldással):**
 Az ügynök kiegészítése:
 ```json
 [{"id":"K2612-07","cim":"A kiegyezés (komplex tesztfeladat)","temakor":"t4","lecke":"ujkor-kiegyezes","altema":"4.4",

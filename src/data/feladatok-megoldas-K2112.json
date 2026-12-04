@@ -1,0 +1,239 @@
+[
+ {
+  "id": "K2112-01",
+  "cim": "Julius Caesar",
+  "temakor": "t1",
+  "lecke": null,
+  "altema": "1.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Caesar",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik. Középszinten az ókori politikából az athéni demokrácia a követelmény."
+ },
+ {
+  "id": "K2112-02",
+  "cim": "A keleti és a nyugati kereszténység szétválása, a pápaság",
+  "temakor": "t2",
+  "lecke": "kozepkor-egyhaz-szerzetesseg",
+  "altema": "2.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Nyugati és keleti kereszténység",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-03",
+  "cim": "Tatárjárás",
+  "temakor": "t2",
+  "lecke": "kozepkor-aranybulla-tatarjaras",
+  "altema": "2.5",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Tatárjárás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-04",
+  "cim": "Reformáció és katolikus megújulás",
+  "temakor": "t3",
+  "lecke": "koraujkor-reformacio-katolikus-megujulas",
+  "altema": "3.2",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Reformáció és katolikus megújulás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-05",
+  "cim": "A török hódítás Magyarországon",
+  "temakor": "t3",
+  "lecke": "koraujkor-mohacs-harom-reszre-szakadas",
+  "altema": "3.3",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Török hódítás",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-06",
+  "cim": "Az első ipari forradalom",
+  "temakor": "t4",
+  "lecke": "ujkor-ipari-forradalom",
+  "altema": "4.2",
+  "tipus": "kep",
+  "pont": 4,
+  "ut_oldalak": [
+   7
+  ],
+  "hivatalos_cim": "Első ipari forradalom",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-07",
+  "cim": "Nemzetiségi kérdés a dualizmus korában",
+  "temakor": "t4",
+  "lecke": "ujkor-dualizmus-gazdasag-tarsadalom",
+  "leckek": [
+   "ujkor-kiegyezes-dualista-allam"
+  ],
+  "altema": "4.9",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Nemzetiségi kérdés a dualizmus korában",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-08",
+  "cim": "A hitleri gazdaságpolitika (komplex tesztfeladat)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-totalis-diktaturak",
+  "altema": "5.4",
+  "tipus": "komplex",
+  "pont": 6,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A hitleri gazdaságpolitika (komplex teszt)",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-09",
+  "cim": "A két világháború közötti magyar külpolitika (revízió)",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-trianon",
+  "leckek": [
+   "vilaghaboruk-magyarorszag-haboruban"
+  ],
+  "altema": "5.3",
+  "tipus": "terkep",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Két világháború közötti magyar külpolitika",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-10",
+  "cim": "A globális gazdaság (telephelyválasztás)",
+  "temakor": "t7",
+  "lecke": null,
+  "altema": "7.1",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Globális gazdaság",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik."
+ },
+ {
+  "id": "K2112-11",
+  "cim": "A Rákosi-korszak társadalma",
+  "temakor": "t6",
+  "lecke": "hideghaboru-rakosi-diktatura",
+  "altema": "6.3",
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "A Rákosi-korszak társadalma",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-12",
+  "cim": "A háztartások pénzügyei (hitelek)",
+  "temakor": "t7",
+  "lecke": null,
+  "tipus": "forras",
+  "pont": 4,
+  "ut_oldalak": [
+   8
+  ],
+  "hivatalos_cim": "Háztartások pénzügyei",
+  "csak_besorolas": true,
+  "kivul": true,
+  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+ },
+ {
+  "id": "K2112-13",
+  "cim": "Az angol alkotmányos monarchia – rövid esszé",
+  "temakor": "t3",
+  "lecke": "koraujkor-alkotmanyos-allamok-felvilagosodas",
+  "altema": "3.6",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   9
+  ],
+  "hivatalos_cim": "Az angol alkotmányos monarchia",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-14",
+  "cim": "A szocialista országok gazdasága – rövid esszé",
+  "temakor": "t6",
+  "lecke": "hideghaboru-ketpolusu-vilag",
+  "altema": "6.1",
+  "tipus": "kifejtos-rovid",
+  "pont": 17,
+  "ut_oldalak": [
+   10
+  ],
+  "hivatalos_cim": "A szocialista országok gazdasága",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-15",
+  "cim": "A Rákóczi-szabadságharc – hosszú esszé",
+  "temakor": "t3",
+  "lecke": "koraujkor-rakoczi-ujranepesules",
+  "altema": "3.5",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   11,
+   12
+  ],
+  "hivatalos_cim": "Rákóczi-szabadságharc",
+  "csak_besorolas": true
+ },
+ {
+  "id": "K2112-16",
+  "cim": "Magyarország a második világháborúban – hosszú esszé",
+  "temakor": "t5",
+  "lecke": "vilaghaboruk-magyarorszag-haboruban",
+  "altema": "5.8",
+  "tipus": "kifejtos-hosszu",
+  "pont": 33,
+  "ut_oldalak": [
+   13,
+   14
+  ],
+  "hivatalos_cim": "Magyarország a második világháborúban",
+  "csak_besorolas": true
+ }
+]
