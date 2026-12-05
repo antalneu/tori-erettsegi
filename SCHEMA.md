@@ -110,15 +110,15 @@ Feliratok: az asztali (800 egység széles) rajzon egyetlen felirat sem fedhet m
 A feladatlista és képek a `src/data/feladatok-index.json`-ban (a fő szál készíti a `scripts/crop_tasks.py`-jal: id, kod, sorszam, resz, oldalak, kepek, kereso).
 14 feladatsor: 2020 május – 2026 október. A 2023-ig tartó sorok kódja a PDF-ben „K” nélkül áll (pl. 2212), az azonosítóban „K2212”. A `rend` 1 (2020 tavasz) … 14 (2026 ősz); az app a legújabbat mutatja elöl.
 
-**2020–2023 (csak besorolás):** szerkezetük azonos a mostanival, de a 2023-ig érvényes követelményre készültek, ezért nincs hozzájuk saját kidolgozás.
+**2020–2023:** szerkezetük azonos a mostanival, de a 2023-ig érvényes követelményre készültek. 2026 decembere óta ezekhez is van saját kidolgozás (ugyanaz a forma, mint a 2024–2026-os soroknál, lásd lent); a `csak_besorolas` jelölés így már egyetlen feladatnál sem szerepel, de a validátor továbbra is kezeli. A régi besorolási forma:
 ```json
 {"id":"K2212-15","cim":"A tatárjárás – hosszú esszé","temakor":"t2","lecke":"kozepkor-aranybulla-tatarjaras","leckek":["…"],"altema":"2.5",
  "tipus":"kifejtos-hosszu","pont":33,"ut_oldalak":[10,11],"hivatalos_cim":"Tatárjárás","csak_besorolas":true,
  "kivul":true,"megj":"…"}   // kivul: a 2024-től érvényes középszintű követelményben nincs (vagy csak emelt) → lecke: null, megj kötelező
 ```
-A `leckek` további leckék (a lecke oldalán és a szűrőben is megjelenik). A feladat oldalán a „Megoldás” helyett a hivatalos útmutató `ut_oldalak` oldalára mutató link áll; az esszéíróban egyetlen összpontszám adható. A „Gyakran jön” jelölés: a lecke a feladatsorok legalább felében szerepelt (`setsForLesson`).
+A `leckek` további leckék (a lecke oldalán és a szűrőben is megjelenik). `csak_besorolas` esetén a feladat oldalán a „Megoldás” helyett a hivatalos útmutató `ut_oldalak` oldalára mutató link áll, és az esszéíróban egyetlen összpontszám adható. A „Gyakran jön” jelölés: a lecke a feladatsorok legalább felében szerepelt (`setsForLesson`).
 
-**2024–2026 (kidolgozott megoldással):**
+**Kidolgozott megoldás (mind a 14 feladatsor):**
 Az ügynök kiegészítése:
 ```json
 [{"id":"K2612-07","cim":"A kiegyezés (komplex tesztfeladat)","temakor":"t4","lecke":"ujkor-kiegyezes","altema":"4.4",
