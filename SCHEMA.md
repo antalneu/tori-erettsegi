@@ -114,8 +114,9 @@ A feladatlista és képek a `src/data/feladatok-index.json`-ban (a fő szál ké
 ```json
 {"id":"K2212-15","cim":"A tatárjárás – hosszú esszé","temakor":"t2","lecke":"kozepkor-aranybulla-tatarjaras","leckek":["…"],"altema":"2.5",
  "tipus":"kifejtos-hosszu","pont":33,"ut_oldalak":[10,11],"hivatalos_cim":"Tatárjárás","csak_besorolas":true,
- "kivul":true,"megj":"…"}   // kivul: a 2024-től érvényes középszintű követelményben nincs (vagy csak emelt) → lecke: null, megj kötelező
+ "megj":"…"}
 ```
+**Kihagyott feladatok:** ha egy régi feladat témája a 2024-től érvényes középszintű követelményben nincs (vagy csak emelt szintű), a feladat nem kerül az oldalra. A listájuk a `scripts/kihagyott-feladatok.json` (id → sor, rész, sorszám, pont, cím, ok); jelenleg 9 feladat 5 feladatsorból. A `crop_tasks.py` ezeket kihagyja az indexből, a `validate.py` a hiányukat elfogadja (a sorszámok a kihagyottakkal együtt 1–16, az I. rész pontösszege ennyivel kevesebb), és hibát jelez, ha egy feladat `"kivul":true` jelöléssel mégis az adatban maradna. Az app a hiányos feladatsorokat nem kínálja próbaérettséginek (`FULL_SET`, `PROBA_SETS`).
 A `leckek` további leckék (a lecke oldalán és a szűrőben is megjelenik). `csak_besorolas` esetén a feladat oldalán a „Megoldás” helyett a hivatalos útmutató `ut_oldalak` oldalára mutató link áll, és az esszéíróban egyetlen összpontszám adható. A „Gyakran jön” jelölés: a lecke a feladatsorok legalább felében szerepelt (`setsForLesson`).
 
 **Kidolgozott megoldás (mind a 14 feladatsor):**

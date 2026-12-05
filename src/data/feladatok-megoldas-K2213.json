@@ -408,43 +408,6 @@
   "tipp": "A kádári alku: a viszonylagos jólétért cserébe a lakosság nem politizált – a karikatúra ennek az árnyoldalát mutatja."
  },
  {
-  "id": "K2213-12",
-  "cim": "A háztartások pénzügyei (bérjegyzék)",
-  "temakor": "t7",
-  "lecke": null,
-  "tipus": "forras",
-  "pont": 4,
-  "ut_oldalak": [
-   9
-  ],
-  "hivatalos_cim": "Háztartások pénzügyei",
-  "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt).",
-  "megoldas": [
-   {
-    "jel": "a)",
-    "valasz": "2. – személyi jövedelemadó (szja) előlegét vonták le.",
-    "pont": 1
-   },
-   {
-    "jel": "b)",
-    "valasz": "1. – 18,5% (83 250 / 450 000).",
-    "pont": 1
-   },
-   {
-    "jel": "c)",
-    "valasz": "3. – 508 500 Ft: a bruttó bér (450 000) és a munkáltató szociális hozzájárulási adója (58 500) együtt.",
-    "pont": 1
-   },
-   {
-    "jel": "d)",
-    "valasz": "3. – a családi kedvezményt: 450 000 − 200 000 = 250 000 Ft lett az adóalap.",
-    "pont": 1
-   }
-  ],
-  "tipp": "Bruttó bér − járulékok − szja = nettó bér; a munkáltatónak a bruttó bér + szociális hozzájárulási adó kerül."
- },
- {
   "id": "K2213-13",
   "cim": "A reformáció – rövid esszé",
   "temakor": "t3",

@@ -1,38 +1,5 @@
 [
  {
-  "id": "K2012-01",
-  "cim": "A görög hitvilág",
-  "temakor": "t1",
-  "lecke": null,
-  "tipus": "terkep",
-  "pont": 4,
-  "ut_oldalak": [
-   7
-  ],
-  "hivatalos_cim": "Görög hitvilág",
-  "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt). A görög építészet (1.2) a közeli középszintű anyag.",
-  "megoldas": [
-   {
-    "jel": "a)",
-    "valasz": "1. – Olümpia: itt rendezték Zeusz tiszteletére az olümpiai játékokat (Kr. e. 776-tól).",
-    "pont": 1
-   },
-   {
-    "jel": "b)",
-    "valasz": "4. – Athén: védőistennője Pallasz Athéné, a bölcsesség és az igazságos háború istennője.",
-    "pont": 1
-   },
-   {
-    "jel": "c)",
-    "valasz": "3. és 4. – a közös hitvilág (és az olümpiai játékok) összekötötte a városállamokat; az istenek emberalakúak és emberi tulajdonságúak voltak. Helyes sorszámonként 1-1 pont.",
-    "pont": 2,
-    "miert_nem": "Az 1. hamis: írott forrásokból is ismerjük (pl. Homérosz, Hésziodosz). A 2. túlzó: nem minden isten természeti jelenség (pl. Athéné a bölcsességé). Az 5. hamis: nem mindegyikük lakott az Olümposzon (pl. Hádész az alvilágban, Poszeidón a tengerben)."
-   }
-  ],
-  "tipp": "A „minden”, „összes”, „csak” szavakat tartalmazó állítások gyakran túlzóak, ezért hamisak."
- },
- {
   "id": "K2012-02",
   "cim": "A reneszánsz művészete",
   "temakor": "t2",
@@ -389,43 +356,6 @@
    }
   ],
   "tipp": "Két-két helyes állítást kell bekarikázni – ha csak egyet találsz, olvasd újra a forrást a „szovjet minta” és a „propaganda” jeleit keresve."
- },
- {
-  "id": "K2012-12",
-  "cim": "A szociális ellátórendszer",
-  "temakor": "t7",
-  "lecke": null,
-  "tipus": "forras",
-  "pont": 4,
-  "ut_oldalak": [
-   8
-  ],
-  "hivatalos_cim": "Szociális ellátórendszer",
-  "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt).",
-  "megoldas": [
-   {
-    "jel": "a)",
-    "valasz": "Az Egészségbiztosítási Alap – a biztosított fogászati ellátását a kötelező egészségbiztosítás fedezi.",
-    "pont": 1
-   },
-   {
-    "jel": "b)",
-    "valasz": "A központi költségvetés – mentés és sürgős ellátás a jogviszony igazolása nélkül mindenkinek jár, költségvetési forrásból.",
-    "pont": 1
-   },
-   {
-    "jel": "c)",
-    "valasz": "A beteg – az esztétikai kezelést egyik alap sem fedezi, térítési díjat kell fizetni.",
-    "pont": 1
-   },
-   {
-    "jel": "d)",
-    "valasz": "(Egészségbiztosítási / társadalombiztosítási, TB-) járulék.",
-    "pont": 1
-   }
-  ],
-  "tipp": "A forrás (2)–(6) bekezdései pontosan megadják, ki fizet: központi költségvetés (sürgős ellátás), Egészségbiztosítási Alap (biztosítotti ellátás), beteg (minden más)."
  },
  {
   "id": "K2012-13",

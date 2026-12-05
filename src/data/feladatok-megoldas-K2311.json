@@ -1,44 +1,5 @@
 [
  {
-  "id": "K2311-01",
-  "cim": "Julius Caesar",
-  "temakor": "t1",
-  "lecke": null,
-  "altema": "1.1",
-  "tipus": "forras",
-  "pont": 4,
-  "ut_oldalak": [
-   7
-  ],
-  "hivatalos_cim": "Julius Caesar",
-  "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik. Középszinten az ókori politikából az athéni demokrácia a követelmény.",
-  "megoldas": [
-   {
-    "jel": "a)",
-    "valasz": "1. – consul: a „legmagasabb tisztség”, amelyet Caesar Bibulusszal együtt nyert el (Kr. e. 59).",
-    "pont": 1
-   },
-   {
-    "jel": "b)",
-    "valasz": "3. – dictator: az élethosszig tartó, felelősség nélküli hatalom.",
-    "pont": 1,
-    "miert_nem": "A senator és a néptribunus kimarad."
-   },
-   {
-    "jel": "c)",
-    "valasz": "A szavazatokat pénzzel vásárolták meg: a választást a korrupció döntötte el.",
-    "pont": 1
-   },
-   {
-    "jel": "d)",
-    "valasz": "A tisztségek időbeli korlátozását (évenkénti váltás, a dictatura legfeljebb fél évig tarthatott) – Caesar véglegesen kapta meg a hatalmat.",
-    "pont": 1
-   }
-  ],
-  "tipp": "A római köztársaság tisztségeinek alapelvei: választás, időbeli korlátozás (egy év) és testületiség (két consul)."
- },
- {
   "id": "K2311-02",
   "cim": "A középkori város (komplex tesztfeladat)",
   "temakor": "t2",

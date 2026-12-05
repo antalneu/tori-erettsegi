@@ -1,45 +1,5 @@
 [
  {
-  "id": "K2112-01",
-  "cim": "Julius Caesar",
-  "temakor": "t1",
-  "lecke": null,
-  "altema": "1.1",
-  "tipus": "forras",
-  "pont": 4,
-  "ut_oldalak": [
-   7
-  ],
-  "hivatalos_cim": "Caesar",
-  "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik. Középszinten az ókori politikából az athéni demokrácia a követelmény.",
-  "megoldas": [
-   {
-    "jel": "a)",
-    "valasz": "(Első) triumvirátus – Caesar, Pompeius és Crassus szövetsége (Kr. e. 60).",
-    "pont": 1
-   },
-   {
-    "jel": "b)",
-    "valasz": "3. – közösen vállalták a felelősséget a gyilkosságért, ezért mindegyikük megsebezte Caesart.",
-    "pont": 1,
-    "miert_nem": "Az 1. és a 2. nem következik a forrásból: nem az örökségért ölték meg, és senki sem lépett közbe."
-   },
-   {
-    "jel": "c)",
-    "valasz": "1. – a holdév és a napév eltérése miatt az ünnepek elcsúsztak az évszakokhoz képest.",
-    "pont": 1,
-    "miert_nem": "A 2. és a 3. nem szerepel a forrásban (a július nevét csak később kapta Caesarról)."
-   },
-   {
-    "jel": "d)",
-    "valasz": "A – C – B: triumvirátus (Kr. e. 60) → naptárreform (Kr. e. 46) → Caesar meggyilkolása (Kr. e. 44). Csak a teljes sorrend ér pontot.",
-    "pont": 1
-   }
-  ],
-  "tipp": "Caesar pályájának sorrendje: triumvirátus → galliai hódítás → polgárháború, diktatúra (naptárreform) → merénylet."
- },
- {
   "id": "K2112-02",
   "cim": "A keleti és a nyugati kereszténység szétválása, a pápaság",
   "temakor": "t2",
@@ -351,45 +311,6 @@
   "tipp": "A két világháború közötti magyar külpolitika fő célja a revízió volt; első támogatója Olaszország, fő ellenfele a kisantant."
  },
  {
-  "id": "K2112-10",
-  "cim": "A globális gazdaság (telephelyválasztás)",
-  "temakor": "t7",
-  "lecke": null,
-  "altema": "7.1",
-  "tipus": "forras",
-  "pont": 4,
-  "ut_oldalak": [
-   8
-  ],
-  "hivatalos_cim": "Globális gazdaság",
-  "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik.",
-  "megoldas": [
-   {
-    "jel": "a)",
-    "valasz": "5. – a nyersanyag lelőhelye határozta meg (a feltárandó szibériai olajmező).",
-    "pont": 1
-   },
-   {
-    "jel": "b)",
-    "valasz": "4. – az állami kedvezmények (a fogadó ország jobb ajánlata) döntöttek.",
-    "pont": 1
-   },
-   {
-    "jel": "c)",
-    "valasz": "3. – a vámhatárok kikerülése, a belső piacra jutás volt a cél.",
-    "pont": 1
-   },
-   {
-    "jel": "d)",
-    "valasz": "2. – a tőke egyre szűkebb réteg kezében halmozódik fel: ez a globalizáció hátránya.",
-    "pont": 1,
-    "miert_nem": "Az 1., 3. és 4. idézet a globalizáció előnyeiről szól."
-   }
-  ],
-  "tipp": "Telephelyválasztásnál keresd a döntő szót: „lelőhely” = nyersanyag, „kedvezőbb ajánlat” = állami támogatás, „vámvédelem megkerülése” = piacra jutás."
- },
- {
   "id": "K2112-11",
   "cim": "A Rákosi-korszak társadalma",
   "temakor": "t6",
@@ -425,44 +346,6 @@
    }
   ],
   "tipp": "A táblázat 1952 utáni visszaesése Nagy Imre 1953-as „új szakaszához” kötődik."
- },
- {
-  "id": "K2112-12",
-  "cim": "A háztartások pénzügyei (hitelek)",
-  "temakor": "t7",
-  "lecke": null,
-  "tipus": "forras",
-  "pont": 4,
-  "ut_oldalak": [
-   8
-  ],
-  "hivatalos_cim": "Háztartások pénzügyei",
-  "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt).",
-  "megoldas": [
-   {
-    "jel": "a)",
-    "valasz": "2. – a fix kamat a futamidő végéig nem változik, viszont általában magasabb.",
-    "pont": 1
-   },
-   {
-    "jel": "b)",
-    "valasz": "2. – a változó kamat a jegybanki alapkamattal együtt nő (vagy csökken).",
-    "pont": 1,
-    "miert_nem": "Az 1. túlzó („biztos”); a 3. hamis, a THM-et nem lehet utólag felszámolni."
-   },
-   {
-    "jel": "c)",
-    "valasz": "2. – 24,6% (0,6 + 24): szabad felhasználású hitelre az általános THM-plafon vonatkozik.",
-    "pont": 1
-   },
-   {
-    "jel": "d)",
-    "valasz": "3. – 39,6% (0,6 + 39): az áruházi áruhitelre a magasabb plafon érvényes.",
-    "pont": 1
-   }
-  ],
-  "tipp": "A számításnál mindig az alapkamathoz add hozzá a százalékpontot; az áruhitel (az eladónak folyósítva) a kivétel."
  },
  {
   "id": "K2112-13",

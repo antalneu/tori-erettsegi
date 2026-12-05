@@ -1,0 +1,77 @@
+{
+ "_info": "A 2020–2023-as hivatalos feladatsorokból kivett feladatok: a témájuk a 2024-től érvényes középszintű követelményben nem szerepel (vagy csak emelt szintű). A crop_tasks.py ezeket nem írja a feladatok-index.json-be, a validate.py ezek hiányát elfogadja, és a pontösszeget ennyivel kevesebbre várja. Az app a hiányos feladatsorokat nem kínálja próbaérettséginek.",
+ "feladatok": {
+  "K2012-01": {
+   "sor": "20okt",
+   "resz": "I",
+   "sorszam": 1,
+   "pont": 4,
+   "cim": "A görög hitvilág",
+   "ok": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+  },
+  "K2012-12": {
+   "sor": "20okt",
+   "resz": "I",
+   "sorszam": 12,
+   "pont": 4,
+   "cim": "A szociális ellátórendszer",
+   "ok": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+  },
+  "K2112-01": {
+   "sor": "21okt",
+   "resz": "I",
+   "sorszam": 1,
+   "pont": 4,
+   "cim": "Julius Caesar",
+   "ok": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik."
+  },
+  "K2112-10": {
+   "sor": "21okt",
+   "resz": "I",
+   "sorszam": 10,
+   "pont": 4,
+   "cim": "A globális gazdaság (telephelyválasztás)",
+   "ok": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik."
+  },
+  "K2112-12": {
+   "sor": "21okt",
+   "resz": "I",
+   "sorszam": 12,
+   "pont": 4,
+   "cim": "A háztartások pénzügyei (hitelek)",
+   "ok": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+  },
+  "K2213-12": {
+   "sor": "22okt",
+   "resz": "I",
+   "sorszam": 12,
+   "pont": 4,
+   "cim": "A háztartások pénzügyei (bérjegyzék)",
+   "ok": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+  },
+  "K2311-01": {
+   "sor": "23okt",
+   "resz": "I",
+   "sorszam": 1,
+   "pont": 4,
+   "cim": "Julius Caesar",
+   "ok": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik."
+  },
+  "K2312-12": {
+   "sor": "23maj",
+   "resz": "I",
+   "sorszam": 12,
+   "pont": 4,
+   "cim": "A szociális ellátórendszer",
+   "ok": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+  },
+  "K2312-13": {
+   "sor": "23maj",
+   "resz": "II",
+   "sorszam": 13,
+   "pont": 17,
+   "cim": "Julius Caesar egyeduralma – rövid esszé",
+   "ok": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik."
+  }
+ }
+}

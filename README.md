@@ -6,7 +6,7 @@ Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet n�
 
 - 44 lecke a követelmény minden pontjához (7 lépéses felépítés, mini-kvízek, ok–okozati láncok, 87 saját vázlatábra)
 - „Ma” oldal napi tervvel, sorozattal, heti céllal, Leitner-kártyákkal és tanulási tervvel
-- a 2020 és 2026 közötti 14 hivatalos írásbeli feladatsor mind a 224 feladata (eredeti feladatlapok és útmutatók), leckékhez és témakörökhöz rendelve; mindegyikhez saját szavas kidolgozott megoldással (a hivatalos útmutató alapján, oldalszámos hivatkozással; a 2020–2023-as soroknál a 2024 előtti pontozás szerint). A feladatlista téma (lecke) szerint is csoportosítható.
+- a 2020 és 2026 közötti 14 hivatalos írásbeli feladatsor 215 feladata (eredeti feladatlapok és útmutatók; a 2020–2023-as sorokból kivettük azt a 9 feladatot, amelynek témája 2024 óta nem középszintű követelmény), leckékhez és témakörökhöz rendelve; mindegyikhez saját szavas kidolgozott megoldással (a hivatalos útmutató alapján, oldalszámos hivatkozással; a 2020–2023-as soroknál a 2024 előtti pontozás szerint). A feladatlista téma (lecke) szerint is csoportosítható.
 - 180 perces próbaérettségi, esszéíró szószámlálóval, 14 mintaesszé, szóbeli tételvázlatok 15 perces gyakorlóval
 - 17 saját rajzolású térkép (alap: Natural Earth, közkincs), idővonal, fogalomtár, személyek, keresés
 

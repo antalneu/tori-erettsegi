@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Hivatalos feladatlapok feladatonkénti kivágása 200 dpi-n (fejléc és lábléc nélkül).
 Kimenet: src/img/feladat/<KOD>-<NN>-<i>.webp és src/data/feladatok-index.json
+A scripts/kihagyott-feladatok.json feladatai (témájuk 2024 óta nem középszintű követelmény) nem kerülnek az indexbe,
+és a képük sem marad meg.
 """
 import json, re, sys, io
 from pathlib import Path
@@ -14,6 +16,8 @@ OUT_IMG.mkdir(parents=True, exist_ok=True)
 DPI = 200
 TOP, BOTTOM = 66, 778          # fejléc (Név-sor) alatt, lábléc felett (pt)
 LEFT, RIGHT = 60, 537
+
+KIHAGYOTT = set(json.loads((ROOT / 'scripts' / 'kihagyott-feladatok.json').read_text(encoding='utf-8'))['feladatok'])
 
 EXAMS = [  # (fájlnév-tő, időszak címke, rendezőkulcs) – a 2020–2023-as sorok a 2024 előtti követelményre készültek, de szerkezetük azonos
     ('20maj', '2020. május–június', 1), ('20okt', '2020. október–november', 2),
@@ -125,6 +129,11 @@ def main():
         code, tasks = process(stem, label, order)
         sets.append({'sor': stem, 'kod': code, 'idoszak': label, 'rend': order,
                      'fl': f'pdf/k_tort_{stem}_fl.pdf', 'ut': f'pdf/k_tort_{stem}_ut.pdf'})
+        for t in tasks:
+            if t['id'] in KIHAGYOTT:
+                for k in t['kepek']:
+                    (ROOT / 'src' / k['src']).unlink(missing_ok=True)
+        tasks = [t for t in tasks if t['id'] not in KIHAGYOTT]
         allt += tasks
         print(stem, code, len(tasks), 'feladat', sum(len(t['kepek']) for t in tasks), 'kép')
     out = ROOT / 'src' / 'data' / 'feladatok-index.json'

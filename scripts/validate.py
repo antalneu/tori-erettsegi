@@ -344,12 +344,19 @@ def main():
         try:
             for t in json.loads(Path(f).read_text(encoding='utf-8')): sol[t['id']] = t
         except Exception as e: err(f'{Path(f).name}: {e}')
+    kihagyott = json.loads((ROOT / 'scripts' / 'kihagyott-feladatok.json').read_text(encoding='utf-8'))['feladatok']
     if idx:
         utpages = {}
         for s in idx['feladatsorok']:
             utpages[s['sor']] = pymupdf.open(ROOT / s['ut']).page_count
         for s in idx['feladatsorok']:
             tasks = [t for t in idx['feladatok'] if t['sor'] == s['sor']]
+            ki = {k: v for k, v in kihagyott.items() if v['sor'] == s['sor']}
+            nums = sorted([t['sorszam'] for t in tasks] + [v['sorszam'] for v in ki.values()])
+            if nums != list(range(1, 17)): err(f'{s["kod"]}: a feladatsorszámok (a kihagyottakkal együtt) nem 1–16: {nums}')
+            for k in ki:
+                if any(t['id'] == k for t in tasks): err(f'{k}: kihagyott feladat, mégis az indexben van')
+                if k in sol: err(f'{k}: kihagyott feladat, mégis van megoldás/besorolás')
             ip = 0
             for t in tasks:
                 for k in t['kepek']:
@@ -357,9 +364,8 @@ def main():
                 x = sol.get(t['id'])
                 if not x: err(f'{t["id"]}: nincs megoldás/besorolás'); continue
                 if x.get('temakor') not in tk_ids: err(f'{t["id"]}: ismeretlen témakör')
-                if x.get('kivul'):  # a 2024-től érvényes követelményben nincs (vagy csak emelt szintű): lecke nélkül, magyarázattal
-                    if x.get('lecke') is not None: err(f'{t["id"]}: „kivul” feladatnak nem lehet leckéje')
-                    if not x.get('megj'): err(f'{t["id"]}: „kivul” feladatnál kötelező a „megj” magyarázat')
+                if x.get('kivul'):  # a 2024-től érvényes követelményben nincs (vagy csak emelt szintű): nem maradhat az oldalon
+                    err(f'{t["id"]}: „kivul” feladat – a témája 2024 óta nem középszintű követelmény, a scripts/kihagyott-feladatok.json-be kell tenni')
                 elif x.get('lecke') not in L: err(f'{t["id"]}: ismeretlen lecke {x.get("lecke")}')
                 elif LTK[x['lecke']] != x.get('temakor'): err(f'{t["id"]}: a lecke témaköre ({LTK[x["lecke"]]}) ≠ {x.get("temakor")}')
                 for lid in x.get('leckek', []):
@@ -388,7 +394,8 @@ def main():
                         if abs(sp - target) > 0.01: err(f'{t["id"]}: a kifejtős szempontok pontösszege {sp} ≠ {target}')
                         if x['kifejtos'].get('nyers_osszeg') and not x['kifejtos'].get('atvaltas'): err(f'{t["id"]}: nyerspont van, átváltás nincs')
                 text_scan(t['id'], {k: v for k, v in x.items() if k != 'kereso'})
-            if ip != 50: err(f'{s["kod"]}: az I. rész pontösszege {ip} (50 kell)')
+            ip_ki = sum(v['pont'] for v in ki.values() if v['resz'] == 'I')
+            if ip != 50 - ip_ki: err(f'{s["kod"]}: az I. rész pontösszege {ip} ({50 - ip_ki} kell' + (f', mert {ip_ki} pontnyi feladat kimaradt' if ip_ki else '') + ')')
         nb = sum(1 for x in sol.values() if x.get('csak_besorolas'))
         print(f'Hivatalos feladatok: {len(idx["feladatok"])} ({len(idx["feladatsorok"])} feladatsor), kidolgozott megoldással: {len(sol) - nb}, csak besorolással: {nb}')
 

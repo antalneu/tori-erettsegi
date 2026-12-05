@@ -19,7 +19,12 @@ const TK = dict(D.tematika.temakorok.map(t => [t.id, t]));
 const TASKS = D.feladatok.slice().sort((a, b) => b.rend - a.rend || a.sorszam - b.sorszam);   // hivatalos feladatok (index + megoldás), a legújabb feladatsor elöl
 const T = dict(TASKS.map(t => [t.id, t]));
 const SETS = D.feladatsorok.slice().sort((a, b) => b.rend - a.rend);   // 2026 ősz → 2020 tavasz
-const OLD_SET = (s) => parseInt(s.sor, 10) < 24;   // 2023-ig: a korábbi követelményre készült, saját kidolgozás nélkül
+const OLD_SET = (s) => parseInt(s.sor, 10) < 24;   // 2023-ig: a korábbi követelményre készült (kidolgozott megoldás itt is van)
+// A 2020–2023-as sorokból kivettük azokat a feladatokat, amelyek témája 2024 óta nem középszintű követelmény (scripts/kihagyott-feladatok.json).
+// Próbaérettséginek csak a teljes (16 feladatos) sor jó, különben nem jön ki a 100 pont és sérülhet az esszéválasztás szabálya.
+const FULL_SET = (s) => TASKS.filter(t => t.sor === s.sor).length === 16;
+const PROBA_SETS = SETS.filter(FULL_SET);
+const KIHAGYOTT_N = SETS.length * 16 - TASKS.length;
 const MAPS = dict((D.terkepek || []).map(m => [m.id, m]));
 const STEP_NAMES = ['Áttekintés', 'Fogalmak', 'Módszer', 'Kidolgozott példák', 'Gyakori hibák', 'Összefoglalás', 'Önellenőrzés'];
 const STEP_SLUGS = ['attekintes', 'fogalmak', 'modszer', 'peldak', 'hibak', 'osszefoglalas', 'onellenorzes'];
@@ -420,7 +425,7 @@ function viewHome(main) {
     <details class="box"><summary>Hogyan működik a Mai terv?</summary><div class="inner">Minden nap kapsz egy kb. ${S.settings.dailyMin || 30} perces tervet: egy leckerészt, ismétlőkártyákat és egy hivatalos feladatot. A „Kezdés” gomb végigvezet; minden oldal tetején ott a következő lépés. A napi időkeretet a <a href="#/terv">Tanulási terv</a> oldalon módosíthatod.</div></details>
     <details class="box"><summary>Hogyan épül fel egy lecke?</summary><div class="inner">Egy lecke egy oldal, három szakaszban: megértés (idővonal, okok és következmények, ábrák, térkép, szereplők, fogalmak), alkalmazás (módszer, kidolgozott példák, gyakori hibák) és ismétlés (összefoglalás, felidézés, önellenőrzés). A fejezetek végén 1–2 visszakérdezés van, a fejezettérképen pipa jelzi, mit olvastál végig. Amit nem tudtál, azt később újra megkérdezzük.</div></details>
     <details class="box"><summary>Hol tárolódik a haladásom?</summary><div class="inner">Csak ebben a böngészőben. A <a href="#/haladas">Haladás</a> oldalon kóddal mentheted és visszatöltheted.</div></details>
-    <details class="box"><summary>Honnan valók a hivatalos feladatok?</summary><div class="inner">Az Oktatási Hivatal 2020 és 2026 közötti ${SETS.length} középszintű írásbeli feladatsora, eredeti feladatlapokkal és javítási útmutatókkal, leckékhez rendelve. A 2024–2026-os feladatokhoz saját megfogalmazású megoldás is tartozik; a 2020–2023-asoknál a hivatalos útmutató megfelelő oldalára visz a gomb.</div></details></div></section>`;
+    <details class="box"><summary>Honnan valók a hivatalos feladatok?</summary><div class="inner">Az Oktatási Hivatal 2020 és 2026 közötti ${SETS.length} középszintű írásbeli feladatsora, eredeti feladatlapokkal és javítási útmutatókkal, leckékhez rendelve. Minden feladathoz saját megfogalmazású, a hivatalos útmutatón alapuló megoldás tartozik.${KIHAGYOTT_N ? ` A 2020–2023-as sorokból ${KIHAGYOTT_N} feladatot kivettünk, mert a témája 2024 óta nem középszintű követelmény.` : ''}</div></details></div></section>`;
   $('#ma-start').onclick = () => { if (t && !t.done && t.idx > 0) location.hash = t.items[t.idx].href; else startToday(items); };
 }
 
@@ -454,7 +459,7 @@ function viewTema(main, tkId) {
   const byL = e.ls.map(l => [l, ts.filter(t => t.lecke === l.id)]).filter(x => x[1].length);
   const rest = ts.filter(t => !t.lecke || !L[t.lecke] || L[t.lecke].temakor !== tk.id);
   const kind = (t) => t.resz === 'II' ? (t.pont === 33 ? 'hosszú esszé' : 'rövid esszé') : 'feladat';
-  const trow = (t) => row(`#/erettsegi/${t.id}`, esc(shortIdo(t)), `${t.sorszam}. ${kind(t)}: ${esc(t.cim || '')}`, t.kivul ? '2024-től nem kérik' : OLD_SET(t) ? '2023-ig érvényes követelmény' : '', statusChip(t.id));
+  const trow = (t) => row(`#/erettsegi/${t.id}`, esc(shortIdo(t)), `${t.sorszam}. ${kind(t)}: ${esc(t.cim || '')}`, OLD_SET(t) ? '2023-ig érvényes követelmény' : '', statusChip(t.id));
   main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/">Kezdőlap</a> › <a href="#/tananyag#tk-${tk.id}">Tananyag</a></nav>
   <header class="masthead"><p class="kicker"><span>${tk.sorszam}. korszak</span>${tkYears(tk.id) ? `<span>${esc(tkYears(tk.id))}</span>` : ''}<span>${e.ls.length} lecke</span><span>${ts.length} érettségi feladat</span></p><h1>${esc(tk.cim)}</h1>
   <p class="lead">Minden egy helyen ebből a témakörből: a leckék, a 2020–2026 közötti ${ts.length} hivatalos érettségi feladat leckénként, az esszék és az ismétlőkártyák.</p></header>
@@ -1342,7 +1347,7 @@ function viewErettsegi(main, parts, query) {
     // Szűrés nélkül: témaválasztó – a teljes lista egy gombnyira
     const lt = lastTk(), badN = TASKS.filter(t => officialStatus(t.id) === 'bad').length;
     main.innerHTML = `<h1>Hivatalos érettségi feladatok</h1>
-    <p class="lead">A 2020 és 2026 közötti ${SETS.length} középszintű írásbeli mind a ${TASKS.length} feladata, témakörökhöz és leckékhez rendelve. Válassz témát, vagy nyisd meg az összeset.</p>
+    <p class="lead">A 2020 és 2026 közötti ${SETS.length} középszintű írásbeli ${TASKS.length} feladata, témakörökhöz és leckékhez rendelve. Válassz témát, vagy nyisd meg az összeset.</p>
     ${lt ? `<p><a class="btn" href="#/erettsegi?temakor=${lt}&csop=tema">Folytatás: ${esc(TK[lt].sorszam + '. ' + TK[lt].cim)}</a></p>` : ''}
     <h2>Melyik témát gyakorolnád?</h2>
     <div class="grid tk-grid">${D.tematika.temakorok.map(k => { const ts = tasksForTk(k.id), st = taskStats(ts), en = ts.filter(t => t.resz === 'II').length; return `<a class="cardlink" href="#/erettsegi?temakor=${k.id}&csop=tema"><div class="card"><div class="small muted">${k.sorszam}. korszak${tkYears(k.id) ? ' · ' + esc(tkYears(k.id)) : ''}</div><h3>${esc(k.cim)}</h3><div class="small">${ts.length} feladat · ebből ${en} esszé</div><span class="progress" aria-hidden="true"><span style="width:${pct(st.ok, ts.length)}%"></span></span><div class="small muted">${st.ok || st.bad ? `${st.ok} sikerült${st.bad ? ` · ${st.bad} nem sikerült` : ''}` : 'Még nem kezdted'}</div></div></a>`; }).join('')}</div>
@@ -1352,8 +1357,8 @@ function viewErettsegi(main, parts, query) {
     return;
   }
   main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/erettsegi">Témaválasztó</a></nav><h1>Hivatalos érettségi feladatok</h1>
-  <p class="lead">A 2020 és 2026 közötti ${SETS.length} középszintű írásbeli mind a ${TASKS.length} feladata, témakörökhöz és leckékhez rendelve. A feladatot az eredeti feladatlap képeként látod.</p>
-  <p class="small muted">A 2024–2026-os feladatokhoz saját megfogalmazású megoldás tartozik. A 2020–2023-as sorok szerkezete ugyanilyen (12 rövid feladat és két esszé), de a korábbi követelményre készültek: ezeknél a gomb a hivatalos javítási útmutató megfelelő oldalára visz, és ha egy téma 2024-től nem középszintű követelmény, a feladaton ez is látszik.</p>
+  <p class="lead">A 2020 és 2026 közötti ${SETS.length} középszintű írásbeli ${TASKS.length} feladata, témakörökhöz és leckékhez rendelve. A feladatot az eredeti feladatlap képeként látod.</p>
+  <p class="small muted">Minden feladathoz saját megfogalmazású megoldás tartozik, a hivatalos javítási útmutató alapján. A 2020–2023-as sorok szerkezete ugyanilyen (12 rövid feladat és két esszé), de a korábbi követelményre készültek, ezért ezeknél a 2024 előtti pontozást írjuk le.${KIHAGYOTT_N ? ` Ezekből a sorokból ${KIHAGYOTT_N} feladatot kivettünk, mert a témája 2024 óta nem középszintű követelmény (kikerült belőle, vagy csak emelt szinten kérik).` : ''}</p>
   <form class="filters" id="flt" role="search" aria-label="Feladatszűrők">
     <label class="field">Csoportosítás<select name="csop"><option value="">Feladatsor szerint</option><option value="tema">Téma (lecke) szerint</option></select></label>
     <label class="field">Témakör<select name="temakor">${tkOptions(f.temakor, k => TASKS.filter(t => t.temakor === k.id).length)}</select></label>
@@ -1375,7 +1380,7 @@ function viewErettsegi(main, parts, query) {
       && (!v.allapot || officialStatus(t.id) === v.allapot) && (!v.pont || String(t.pont) === v.pont) && (!f.altema || t.altema === f.altema)
       && (!nq || norm([t.cim, t.kereso, L[t.lecke] && L[t.lecke].cim, t.idoszak].join(' ')).includes(nq)));
     $('#cnt').textContent = `${res.length} feladat` + (v.csop === 'tema' ? `, ${new Set(res.map(t => t.lecke || '-' + t.temakor)).size} témában` : `, ${new Set(res.map(t => t.sor)).size} feladatsorban`);
-    const card = (t, sub) => `<a class="cardlink" href="#/erettsegi/${t.id}"><div class="card"><div class="row small"><b>${t.sorszam}. feladat</b><span class="chip">${t.resz}. rész</span>${t.pont ? `<span class="chip">${t.pont} p</span>` : ''}${t.kivul ? '<span class="chip warn">2024-től nem kérik</span>' : ''}${statusChip(t.id)}</div>
+    const card = (t, sub) => `<a class="cardlink" href="#/erettsegi/${t.id}"><div class="card"><div class="row small"><b>${t.sorszam}. feladat</b><span class="chip">${t.resz}. rész</span>${t.pont ? `<span class="chip">${t.pont} p</span>` : ''}${statusChip(t.id)}</div>
       <div style="margin-top:4px">${esc(t.cim || '')}</div><div class="small muted">${sub}</div></div></a>`;
     const bySet = () => SETS.filter(s => res.some(t => t.sor === s.sor)).map(s => `<section><h2>${esc(s.idoszak)} <span class="chip">${s.kod}</span>${OLD_SET(s) ? ' <span class="chip">2023-ig érvényes követelmény</span>' : ''}</h2><div class="grid-2">${res.filter(t => t.sor === s.sor).map(t => card(t, esc(tkName(t.temakor)) + (t.lecke && L[t.lecke] ? ' · ' + esc(L[t.lecke].cim) : ''))).join('')}</div></section>`).join('');
     const sub2 = (t) => esc(t.idoszak) + (t.csak_besorolas ? ' · megoldás a hivatalos útmutatóban' : '');
@@ -1409,7 +1414,7 @@ function viewTask(main, id) {
   <h1>${t.sorszam}. feladat – ${esc(t.cim || '')}</h1>
   <div class="row small"><span class="chip">${esc(t.kod)}</span><span class="chip">${t.resz}. rész</span>${t.pont ? `<span class="chip">${t.pont} pont</span>` : ''}${t.tipus ? `<span class="chip teal">${esc(TIPUS_NEV[t.tipus] || t.tipus)}</span>` : ''}${statusChip(id)}</div>
   <p class="small">${esc(tkName(t.temakor))}${t.lecke && L[t.lecke] ? ` · Lecke: ${lessonLink(t.lecke)}` : ''}${(t.leckek || []).filter(x => L[x]).map(x => ` · ${lessonLink(x)}`).join('')}${t.altema ? ` · követelménypont ${esc(t.altema)}` : ''}</p>
-  ${t.megj ? `<div class="notice${t.kivul ? ' warn' : ''}">${t.kivul ? '<b>Középszinten már nem követelmény.</b> ' : ''}${esc(t.megj)}</div>` : ''}
+  ${t.megj ? `<div class="notice">${esc(t.megj)}</div>` : ''}
   <div class="row"><a class="btn" href="${esc(t.fl)}${firstFl ? '#page=' + firstFl : ''}" target="_blank" rel="noopener">${SV('file')}Feladatlap PDF${firstFl ? ` (${(t.fl_oldalak || []).join(', ')}. o.)` : ''}</a>
   <a class="btn" href="${esc(t.ut)}${firstUt ? '#page=' + firstUt : ''}" target="_blank" rel="noopener">${SV('check')}Javítási útmutató PDF${firstUt ? ` (${(t.ut_oldalak || []).join(', ')}. o.)` : ''}</a></div>
   <p class="small muted">Forrás: Oktatási Hivatal, középszintű történelem írásbeli érettségi feladatlap és javítási-értékelési útmutató (${esc(t.kod)}), eredeti formában. Koppints a képre a teljes mérethez.</p>
@@ -1816,7 +1821,7 @@ function viewEsszeiro(main, id, query) {
     const form = $('#esf');
     Object.entries(ef).forEach(([k, v]) => { if (form.elements[k]) form.elements[k].value = v; });
     bindLessonFilter(form, essN);
-    const card = (t, sub) => { const e = S.essays[t.id]; return `<a class="cardlink" href="#/gyakorlas/esszeiro/${t.id}"><div class="card"><div class="row small"><b>${t.sorszam}.</b><span class="chip ${t.pont === 33 ? 'acc' : 'teal'}">${t.pont === 33 ? 'hosszú' : 'rövid'}</span>${t.kivul ? '<span class="chip warn">2024-től nem kérik</span>' : ''}${e && e.total != null ? `<span class="chip ok">${e.total}/${t.pont} p</span>` : e && e.text ? '<span class="chip">piszkozat</span>' : ''}</div>${esc(t.cim || '')}<div class="small muted">${sub}</div></div></a>`; };
+    const card = (t, sub) => { const e = S.essays[t.id]; return `<a class="cardlink" href="#/gyakorlas/esszeiro/${t.id}"><div class="card"><div class="row small"><b>${t.sorszam}.</b><span class="chip ${t.pont === 33 ? 'acc' : 'teal'}">${t.pont === 33 ? 'hosszú' : 'rövid'}</span>${e && e.total != null ? `<span class="chip ok">${e.total}/${t.pont} p</span>` : e && e.text ? '<span class="chip">piszkozat</span>' : ''}</div>${esc(t.cim || '')}<div class="small muted">${sub}</div></div></a>`; };
     const draw = () => {
       const v = Object.fromEntries(new FormData(form));
       const res = ESSAY_TASKS.filter(t => (v.lecke ? t.lecke === v.lecke || (t.leckek || []).includes(v.lecke) : !v.temakor || t.temakor === v.temakor)
@@ -1873,10 +1878,19 @@ function viewProba(main, parts) {
     setTitle('Próbaérettségi');
     main.innerHTML = `<h1>Próbaérettségi</h1><p class="lead">Egy teljes hivatalos feladatsor 180 perc alatt, a valódi szabályokkal: az I. rész 12 feladata, a II. részből egy rövid és egy hosszú esszé. A végén a hivatalos megoldásokkal pontozod magad, és témakörönként látod az eredményt.</p>
     <div class="notice small">Szabály: a kifejtendő feladatok közül <b>egy rövidet (mindig egyetemes) és egy hosszút (mindig magyar témájú)</b> kell választani úgy, hogy az egyik 1849 előtti, a másik 1849 utáni témájú legyen (13+16 vagy 14+15). Atlasz használható.</div>
-    <div class="grid-2">${SETS.slice().sort((a, b) => b.rend - a.rend).map(s => { const p = S.proba[s.sor] || {}; return `<a class="cardlink" href="#/proba/${s.sor}"><div class="card"><b>${esc(s.idoszak)}</b> <span class="chip">${s.kod}</span><br><span class="small muted">${p.result != null ? `Eredmény: ${p.result}/100 pont` : p.start ? 'Folyamatban' : 'Még nem írtad meg'}</span></div></a>`; }).join('')}</div>`;
+    ${PROBA_SETS.length < SETS.length ? `<p class="small muted">Nem szerepel itt: ${SETS.filter(s => !FULL_SET(s)).map(s => esc(s.idoszak)).join(', ')}. Ezekből a feladatsorokból kivettünk egy-egy feladatot, mert a témája 2024 óta nem középszintű követelmény, így teljes vizsgaként már nem írhatók meg. A megmaradt feladataik a <a href="#/erettsegi">Hivatalos feladatok</a> között vannak.</p>` : ''}
+    <div class="grid-2">${PROBA_SETS.slice().sort((a, b) => b.rend - a.rend).map(s => { const p = S.proba[s.sor] || {}; return `<a class="cardlink" href="#/proba/${s.sor}"><div class="card"><b>${esc(s.idoszak)}</b> <span class="chip">${s.kod}</span><br><span class="small muted">${p.result != null ? `Eredmény: ${p.result}/100 pont` : p.start ? 'Folyamatban' : 'Még nem írtad meg'}</span></div></a>`; }).join('')}</div>`;
     return;
   }
   const set = SETS.find(s => s.sor === sor); if (!set) throw new NotFound();
+  if (!FULL_SET(set)) {
+    setTitle('Próbaérettségi – ' + set.idoszak);
+    const old = (S.proba[sor] || {}).result;
+    main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/proba">Próbaérettségi</a></nav><h1>${esc(set.idoszak)}</h1>
+    <div class="notice">Ez a feladatsor teljes vizsgaként már nem írható meg: kivettünk belőle feladatot, mert a témája 2024 óta nem középszintű követelmény.${old != null ? ` A korábbi eredményed: ${old}/100 pont.` : ''}</div>
+    <p><a class="btn primary" href="#/proba">Másik feladatsort választok</a> <a class="btn" href="#/erettsegi?sor=${esc(sor)}">A megmaradt feladatai</a></p>`;
+    return;
+  }
   const tasks = TASKS.filter(t => t.sor === sor);
   const p = S.proba[sor] || {};
   const upd = (patch) => save('proba', Object.assign({}, S.proba, { [sor]: Object.assign({}, S.proba[sor], patch) }));
@@ -2824,7 +2838,7 @@ function viewTerv(main) {
     weeks.push({ w, ws, we: we > exam ? exam : we, ls, review: w >= learnWeeks });
   }
   const left = order.length - i;
-  const sets = SETS.slice().sort((a, b) => b.rend - a.rend);
+  const sets = PROBA_SETS.slice().sort((a, b) => b.rend - a.rend);
   main.innerHTML = `<h1>Tanulási terv</h1>
   <p class="lead">${daysLeft} nap az írásbeliig (<b>${esc(D.vizsga.irasbeli.cimke)}</b>). Heti ${studyDaysPerWeek} tanulónappal, napi <b>${min} perccel</b> számolunk; ennek kb. 60%-a jut új leckére, a többi ismétlésre és feladatokra.</p>
   <div class="row" role="group" aria-label="Napi időkeret">${[15, 30, 60].map(m => `<button class="btn ${m === min ? 'primary' : ''}" data-min="${m}" aria-pressed="${m === min}">${m} perc/nap</button>`).join('')}</div>
