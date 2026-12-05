@@ -11,7 +11,30 @@
    7
   ],
   "hivatalos_cim": "Az antikvitás kultúrája",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "3. – az amfiteátrum (a gladiátor- és állatviadalok épülete) a 3. forrásban szerepel.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "2. – a föld alatti csatornahálózat, a Cloaca Maxima a 2. forrásban szerepel.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "4. – az oszlopcsarnokokkal díszített fórum (épületegyüttes) a 4. forrásban szerepel.",
+    "pont": 1,
+    "miert_nem": "Az 1. forrás (vízvezeték, ostiai kikötő, diadalív) kimarad: ehhez nincs kép."
+   },
+   {
+    "jel": "d)",
+    "valasz": "Róma – mindegyik forrás a birodalom fővárosának építkezéseiről szól.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Kulcsszavakat keress: amfiteátrum, csatorna, oszlopcsarnok. Egy forrás kimarad, ezért ne erőltesd mind a négyet."
  },
  {
   "id": "K2011-02",
@@ -25,7 +48,31 @@
    7
   ],
   "hivatalos_cim": "Céhek",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "3. – a forrás szerint a tanuló legalább négy év szolgálat után, a mester beleegyezésével megválthatja magát; az öt év ennek megfelel.",
+    "pont": 1,
+    "miert_nem": "Az 1. (szaktudás) nincs a szabályban; a 2.-nál három év kevesebb a kötelező négynél."
+   },
+   {
+    "jel": "b)",
+    "valasz": "2. – a tanulót díj fejében (vagy hosszabb ingyenes szolgálatért) fogadta be a mester.",
+    "pont": 1,
+    "miert_nem": "A király részesedése nem szerepel; a ruhát és lábbelit éppen a mesternek kell adnia a tanulónak, nem fordítva."
+   },
+   {
+    "jel": "c)",
+    "valasz": "Korlátozta a versenyt: kevés tanuló → kevés jövendőbeli mester, így a meglévők megélhetése biztosabb volt. Más megfogalmazás is jó.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Jó minőségű árut kaptak, mert a mesterek alapos, ellenőrzött képzésen mentek át. Más megfogalmazás is jó.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A céhszabályzatok kettős célja: a tagok megélhetésének védelme (versenykorlátozás) és a minőség biztosítása. A c) és d) kérdés pont ezt a kettőt kérdezi."
  },
  {
   "id": "K2011-03",
@@ -39,7 +86,31 @@
    7
   ],
   "hivatalos_cim": "Hunyadi Mátyás külpolitikája",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Az Oszmán (Török) Birodalom – „az egész kereszténység közös ellensége”.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "2. – ha Ulászló törvényes örökös nélkül hal meg, és a cseh rendek Mátyást választják királlyá.",
+    "pont": 1,
+    "miert_nem": "Az 1. és 3. a pénzfizetésről szól, az viszont Ulászló teendője Morvaország és Szilézia visszaszerzéséhez."
+   },
+   {
+    "jel": "c)",
+    "valasz": "3. – Mátyás halála után 400 000 aranyért visszaválthatja Morvaországot és Sziléziát a magyar királytól.",
+    "pont": 1,
+    "miert_nem": "Az 1. rossz, mert a fizetés csak Mátyás halála után jöhet szóba; a 2. (elfoglalás) nem szerepel a békében."
+   },
+   {
+    "jel": "d)",
+    "valasz": "A Habsburgok (Habsburg-dinasztia), III. Frigyes császár családja.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Az olmützi béke (1479) után Mátyás a cseh királyi címet és Morvaországot, Sziléziát, Lausitzot tartotta meg; Ulászló a tényleges Csehországot. A Habsburgok Mátyás ellenfelei voltak."
  },
  {
   "id": "K2011-04",
@@ -53,7 +124,31 @@
    7
   ],
   "hivatalos_cim": "Földrajzi felfedezések",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Kolumbusz Kristóf – nyugat felé hajózva akarta elérni Indiát (1492).",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Vasco da Gama – Afrikát megkerülve elsőként érte el Indiát (1498).",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "1 – B), 2 – C). Elemenként 0,5 pont; az A) útvonal kimarad.",
+    "pont": 1,
+    "miert_nem": "Az 1. a nyugati, Atlanti-óceánon átvezető út, a 2. az afrikai partok mentén délre, majd keletre forduló út."
+   },
+   {
+    "jel": "d)",
+    "valasz": "3. – az a térkép, amelyen Európától nyugatra az óceánon túl rögtön Ázsia partjai következnek, Amerika még nincs rajta (Toscanelli, 1474).",
+    "pont": 1,
+    "miert_nem": "A másik két térkép vagy csak az óvilágot mutatja, vagy már Amerikát is ábrázolja – Toscanelli 1474-ben még nem ismerhette."
+   }
+  ],
+  "tipp": "A forrás 1474-es: olyan térképet kell választanod, amely még nem ismeri Amerikát, és amelyen a nyugati út rövidnek látszik."
  },
  {
   "id": "K2011-05",
@@ -67,7 +162,25 @@
    7
   ],
   "hivatalos_cim": "A 18. századi Magyarország népessége",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "2. és 5. – a törvény adómentességgel külföldi szabad embereket és kézműveseket hív be, a kihirdetés a Német-római Birodalomban történik: szervezett betelepítés, főleg németeké. Helyes sorszámonként 1-1 pont.",
+    "pont": 2,
+    "miert_nem": "Az 1. rossz (a belső vándorlás helyett a szökevények visszaadását írja elő); a 3. rossz (a kézművesek 15, a többiek 6 év mentességet kapnak); a 4. rossz (a kézműveseknek nem lehetett telkük)."
+   },
+   {
+    "jel": "b)",
+    "valasz": "(Német-római) császár – III. Károly egyben a Német-római Birodalom császára volt.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "3. – a 18. század végére a jobbágyságon belül a magyarok aránya a fele alá esett, a nem magyar népek együtt többséget alkottak.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A betelepítés (szervezett, állami) és a bevándorlás (önkéntes) nem ugyanaz. A forrás a betelepítést szabályozza."
  },
  {
   "id": "K2011-06",
@@ -81,7 +194,24 @@
    7
   ],
   "hivatalos_cim": "Az első ipari forradalom",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "(James) Watt – a gőzgép feltalálója / tökéletesítője.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Szén (kőszén) és vasérc – a gépek vasból készültek, a gőzgépeket szénnel fűtötték. Ásványonként 1 pont, bármilyen sorrendben.",
+    "pont": 2
+   },
+   {
+    "jel": "c)",
+    "valasz": "D – a gőzhajó, amely gyorsabbá és kiszámíthatóbbá tette a tengerentúli szállítást.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Az első ipari forradalom kulcsszavai: gőzgép, szén, vas, textilipar, vasút, gőzhajó."
  },
  {
   "id": "K2011-07",
@@ -98,7 +228,39 @@
    8
   ],
   "hivatalos_cim": "Nemzetiségek",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Mindhárom helyen – magyarul az országgyűlésen, a törvényhatóságokban és a községekben is lehetett szólni.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "A törvényhatóságokban és a községekben – az országgyűlés nyelve kizárólag a magyar volt.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Az országgyűlésen és a törvényhatóságokban – a községek maguk választhatták meg jegyzőkönyvük nyelvét.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Csak a községekben – a törvényhatóságokban a magyar nyelvű jegyzőkönyv kötelező volt, csak mellette lehetett más nyelvet használni.",
+    "pont": 1
+   },
+   {
+    "jel": "e)",
+    "valasz": "1868",
+    "pont": 1
+   },
+   {
+    "jel": "f)",
+    "valasz": "(Báró) Eötvös József",
+    "pont": 1
+   }
+  ],
+  "tipp": "Táblázatnál soronként gondold végig mindhárom szintet (országgyűlés – törvényhatóság – község), és csak utána tedd ki az X-et."
  },
  {
   "id": "K2011-08",
@@ -112,7 +274,30 @@
    8
   ],
   "hivatalos_cim": "Szovjetunió",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Tervgazdaság (tervgazdálkodás, tervutasításos gazdaság).",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Az államosítás: a magántulajdon felszámolása, az üzemek állami, a földek kolhoz-tulajdonba vétele (kollektivizálás). Más megfogalmazás is jó.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Csak a felsorolt, állami-párti irányítású tömegszervezetek működhettek, és csak egy párt, a kommunista párt létezhetett. Más megfogalmazás is jó.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "2. – a tömegszervezetek a lakosság mozgósítását és ellenőrzését szolgálták.",
+    "pont": 1,
+    "miert_nem": "Az 1. a propaganda szóhasználatát fogadná el; a 3. rossz, mert a gazdaságot a tervhivatal és a párt irányította."
+   }
+  ],
+  "tipp": "Diktatúrák alkotmányainál mindig nézd meg, mi a különbség a leírt jogok és a valóság között."
  },
  {
   "id": "K2011-09",
@@ -129,7 +314,31 @@
    8
   ],
   "hivatalos_cim": "A zsidóság helyzete",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Numerus clausus (törvény).",
+    "pont": 1
+   },
+   {
+    "jel": "b) 1.",
+    "valasz": "B) – Prohászka Ottokár a „magyar kultúra védelmére” hivatkozva támogatta a javaslatot.",
+    "pont": 1
+   },
+   {
+    "jel": "b) 2.",
+    "valasz": "A) – Vasadi Balogh György szerint a „zsidózás” helyett az ország valódi gondjaival kellene foglalkozni.",
+    "pont": 1,
+    "miert_nem": "Ugron Gábor (C) a végrehajthatóságot és a faji alapú megkülönböztetés képtelenségét bírálta, nem a bűnbakképzést."
+   },
+   {
+    "jel": "c)",
+    "valasz": "3. – a törvény származás alapján különböztette meg az állampolgárokat, ezzel sértette a jogegyenlőséget.",
+    "pont": 1,
+    "miert_nem": "Az 1. hamis (a trianoni békét nem ez befolyásolta), a 2. hamis (a törvény „népfajként”, nem vallási közösségként kezelte a zsidóságot)."
+   }
+  ],
+  "tipp": "A numerus clausus (1920) az első zsidóellenes törvénynek tekinthető a 20. századi Európában."
  },
  {
   "id": "K2011-10",
@@ -143,7 +352,30 @@
    9
   ],
   "hivatalos_cim": "Keleti és nyugati blokk",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "Nyugati – gazdasági",
+    "valasz": "3. – Marshall-terv (európai újjáépítési program).",
+    "pont": 1
+   },
+   {
+    "jel": "Keleti – gazdasági",
+    "valasz": "4. – KGST (Kölcsönös Gazdasági Segítség Tanácsa).",
+    "pont": 1
+   },
+   {
+    "jel": "Nyugati – katonai",
+    "valasz": "2. – „Egyesülve a szabadságért”: a NATO-t ünneplő amerikai bélyeg.",
+    "pont": 1
+   },
+   {
+    "jel": "Keleti – katonai",
+    "valasz": "1. – Varsói Szerződés (1955–1975).",
+    "pont": 1,
+    "miert_nem": "Az 5. (ENSZ) egyik blokkhoz sem tartozik, a 6. (csehszlovák ötéves terv) nem nemzetközi együttműködés – ezek maradnak ki."
+   }
+  ],
+  "tipp": "Párok: Marshall-terv – KGST (gazdaság), NATO – Varsói Szerződés (katonai szövetség)."
  },
  {
   "id": "K2011-11",
@@ -157,7 +389,31 @@
    9
   ],
   "hivatalos_cim": "Kádár-korszak",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "2. – a karikatúra a tervgazdálkodás abszurditását gúnyolja: a termelés a tervhez, nem a kereslethez igazodott.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "1. – Kádár engedményeket tett a kisiparosoknak, kiskereskedőknek, hogy a rendszert elfogadják.",
+    "pont": 1,
+    "miert_nem": "A 3. azért rossz, mert 1961-ben nem válságról, hanem tudatos konszolidációs politikáról van szó."
+   },
+   {
+    "jel": "c)",
+    "valasz": "2. – a népesedéspolitikai intézkedések (pl. gyed, 1967) átmenetileg növelték a születésszámot (a „Ratkó-unokák” hulláma a hetvenes évek közepén).",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "3. – az életszínvonal emelkedésével megjelentek a fogyasztói társadalom jegyei (reklám, márkatermékek).",
+    "pont": 1,
+    "miert_nem": "Az 1. rossz: szociális piacgazdaság Nyugat-Németországban volt, nem a Kádár-korszakban."
+   }
+  ],
+  "tipp": "A Kádár-korszak kulcsszavai: konszolidáció, „gulyáskommunizmus”, második gazdaság, hitelek és eladósodás."
  },
  {
   "id": "K2011-12",
@@ -171,7 +427,31 @@
    9
   ],
   "hivatalos_cim": "Romák",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "3. – a táblázat csak arányokat ad meg csoportokon belül, abból nem derül ki, mekkora a romák aránya az összes foglalkoztatotton belül.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "1. – 33,4%-ról 45,0%-ra nőtt, ez kb. egyharmados növekedés.",
+    "pont": 1,
+    "miert_nem": "Kétszeres növekedéshez kb. 67%-ra kellett volna emelkednie."
+   },
+   {
+    "jel": "c)",
+    "valasz": "2. – a férfiak aránya mindkét csoportban magasabb a teljes (férfi + nő) arányánál, tehát a nőkénél is.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "1. – az elöregedő társadalomban kevesebb a munkaképes korú, ezért könnyebb munkát találni.",
+    "pont": 1,
+    "miert_nem": "A 2. és 3. éppen csökkentené a foglalkoztatási arányt."
+   }
+  ],
+  "tipp": "Adattáblánál figyeld, mihez viszonyít az arány: „csoporton belüli arány” mást jelent, mint „az összesen belüli arány”."
  },
  {
   "id": "K2011-13",
@@ -185,7 +465,78 @@
    10
   ],
   "hivatalos_cim": "A kereszténység születése",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: Jézus a Kr. u. 1. században (kb. 27–30 között) Palesztinában (Júdeában, Galileában) tanított, Jeruzsálemben feszítették keresztre.",
+    "Forrás (hitvallás): Isten Jézusban emberré lett, keresztre feszítették, feltámadt → a keresztények Isten Fiának, Megváltónak (Messiásnak) tartják; a feltámadás a hit alapja; várják második eljövetelét, az utolsó ítéletet.",
+    "A szeretet parancsa: Isten és a felebarát szeretete → bűnbocsánat, az ellenség szeretete, a szegények, elesettek segítése; az üdvözüléshez a szeretet gyakorlása kell.",
+    "Egyistenhit: a zsidó vallásból nőtt ki → egy Isten három személyben (Atya, Fiú, Szentlélek), a Szentháromság; a hívők közössége az egyház."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: a keresztény vallás fő tanításai, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időbeli elem: Jézus a Kr. u. 1. században (kb. 27–30 között) tevékenykedett.",
+      "Térbeli elem, pl.: Palesztina / Júdea; Jeruzsálem (itt feszítették keresztre).",
+      "Rövid esszénél az időbeli és a térbeli elem együtt ér 2 pontot (1 + 1)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. monoteizmus (egyistenhit), Biblia / Újszövetség, Szentháromság, Megváltó / Messiás.",
+      "Legalább három fogalom szakszerű használata kell a 2 ponthoz (egy-kettő: 1 pont)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: egy hittétel Jézusról a forrásból (pl. feltámadt; Isten emberré lett benne; keresztre feszítették).",
+      "Megállapítás pl.: Jézust a hívők Isten Fiának, Megváltónak tartják; a feltámadás a hit alapja; várják második eljövetelét, az utolsó ítéletet.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a kereszténység fő tanítása a szeretet (Isten és az ember iránt).",
+      "Megállapítás pl.: bűnbocsánat, az ellenség szeretete; az üdvözüléshez a szeretet gyakorlása kell; a szegények, elesettek gyámolítása kötelesség; személyes kapcsolat Isten és ember között."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a kereszténység egyistenhitű vallás.",
+      "Megállapítás pl.: egy Isten három személyben (Atya, Fiú, Szentlélek) – Szentháromság; a három személy egylényegű; a zsidó vallásból alakult ki."
+     ]
+    }
+   ]
+  },
+  "tipp": "Ne Jézus életét meséld el: a feladat a tanításokat kéri. A forrásból vett hittétel és a saját ismereted ne ugyanaz legyen – egy gondolat csak egyszer ér pontot."
  },
  {
   "id": "K2011-14",
@@ -202,7 +553,79 @@
    11
   ],
   "hivatalos_cim": "A második világháború előzményei",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: Hitler 1933-tól építette ki diktatúráját; célja a versailles-i rendszer felszámolása és „élettér” szerzése.",
+    "Anschluss (1938. március): Ausztria bekebelezése → a békeszerződések megszegése, Mussolini hozzájárulásával; népszavazással „legitimálták”; a nyugati hatalmak nem léptek fel.",
+    "Szudéta-vidék (1938. szeptember, müncheni konferencia): a németlakta terület átadása → megbékítési politika (Chamberlain, Daladier); közben magyar (első bécsi döntés) és lengyel igények.",
+    "Forrás: Csehország megszállása (1939. március) → Hácha elnököt kényszerítették beleegyezésre; Szlovákia névleges függetlensége után; először nem németlakta terület – Cseh–Morva Protektorátus; a megbékítés csődje.",
+    "Kitekintés: Molotov–Ribbentrop-paktum, majd Lengyelország megtámadása (1939. szeptember 1.)."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: a második világháborút megelőző német terjeszkedés, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időbeli elem: a téma egy évszáma a forráson kívül (pl. Anschluss 1938; müncheni konferencia 1938).",
+      "Térbeli elem, pl.: Ausztria, Szudéta-vidék, Csehszlovákia, Prága.",
+      "Rövid esszénél az időbeli és a térbeli elem együtt ér 2 pontot (1 + 1)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. Anschluss, nemzetiszocialista / náci, nemzet, birodalom.",
+      "Legalább három fogalom szakszerű használata kell a 2 ponthoz (egy-kettő: 1 pont)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrás lényege: Németország és Csehország vezetői megállapodtak Csehország német megszállásában.",
+      "Megállapítás pl.: Hitler kikényszerítette Hácha elnök beleegyezését; Szlovákia névleges függetlenné válása után történt; először terjeszkedtek nem németlakta területre; létrehozták a Cseh–Morva Protektorátust.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: Ausztriát Németországhoz csatolták (Anschluss).",
+      "Megállapítás pl.: megszegték a Párizs környéki békéket; Mussolini beleegyezésével történt; a németlakta területek egyesítésével indokolták; az osztrákok jelentős része üdvözölte, népszavazás „legitimálta”; a nyugati hatalmak nem léptek fel; ideológiai háttér: élettér-elmélet."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: Németország megszerezte a Szudéta-vidéket.",
+      "Megállapítás pl.: a müncheni konferencia tette lehetővé; a terület németajkú volt; magyar és lengyel területi igények is felmerültek; Nagy-Britannia és Franciaország a megbékítés politikáját követte."
+     ]
+    }
+   ]
+  },
+  "tipp": "Gyakori hiba, hogy a dolgozat a háború eseményeiről szól. A feladat a háború előtti terjeszkedést kéri (1938–1939. március)."
  },
  {
   "id": "K2011-15",
@@ -216,7 +639,125 @@
    12
   ],
   "hivatalos_cim": "I. Károly gazdasági reformjai",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: I. Károly 1301-től trónkövetelő, 1308/1310-től 1342-ig uralkodott; a tartományurak legyőzése után a királyi jövedelmeket újjá kellett szervezni, mert a királyi birtokok jórészt elfogytak.",
+    "Bányászat (forrás): megszüntette a kötelező birtokcserét, a bányabér (urbura) egy részét a földesúrnak adta → érdekeltté tette őket a bányanyitásban; új arany- és ezüstbányák, bányavárosok (Körmöcbánya); Magyarország Európa vezető nemesfém-kitermelője lett.",
+    "Kamarai beváltás (forrás): a nemesfémet kötelező volt a kamarán beváltani, kivitele tilos → a nemesfém kb. fele a királyé lett; ez erősítette a királyi hatalmat.",
+    "Pénzreform (forrás): firenzei mintára értékálló aranyforint → elesett a kamara hasznától, ezért vezette be a kapuadót; a forint Európa-szerte elfogadott lett, segítette a kereskedelmet.",
+    "Adók és vámok: kapuadó (a jobbágytelek után, az első állami jobbágyadó), harmincadvám a határokon (déli határon huszad); Bécset elkerülő kereskedelmi utak (visegrádi királytalálkozó, 1335).",
+    "Összegzés: a regálék (királyi felségjogon szedett pénzjövedelmek) lettek a fő bevétel → stabil, központosított királyi hatalom."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: I. Károly gazdasági reformjai és a királyi jövedelmek, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – idő (T1)",
+     "pont": 2,
+     "elemek": [
+      "Uralkodásának ideje: 1301 / 1308 / 1310–1342."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – tér (T2)",
+     "pont": 2,
+     "elemek": [
+      "Két térbeli elem, pl.: Visegrád királyi székhely; Körmöcbánya, az aranybányászat központja; Bécset elkerülő kereskedelmi útvonal; az erdélyi és felvidéki bányák."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. király, regálé, nemes, jobbágy.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. (arany)forint, harmincad, kapuadó / kamara haszna, bányaváros, kamara, tárnokmester.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: megszüntette a kötelező birtokcserét; megosztotta a bányabért (urburát) a birtokosokkal.",
+      "Megállapítás pl.: érdekeltté tette a földesurakat a bányanyitásban; új arany- és ezüstbányák, bányavárosok; Magyarország Európa vezető nemesfém-kitermelője lett.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: kötelező lett a nemesfém kamarai beváltása (felvásárlási monopólium); tilos volt a nemesfém kivitele.",
+      "Megállapítás pl.: a beváltással a nemesfém kb. fele a királyé lett; ez megszilárdította a királyi hatalmat."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: a forint az egész országban egységes, értékálló pénz volt.",
+      "Megállapítás pl.: firenzei mintára verették; az értékálló pénz miatt elesett a kamara hasznától; a magyar aranyforint Európa-szerte keresett lett; fellendítette a kereskedelmet."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a reformok célja és eredménye a regálék, az uralkodói jövedelmek növelése volt.",
+      "Megállapítás pl.: a regálék királyi felségjogon, pénzben szedett jövedelmek; a királyi birtokokból származó jövedelem ekkorra visszaszorult."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: I. Károly bevezette a kapuadót.",
+      "Megállapítás pl.: ezzel váltotta ki a kötelező pénzcserét (kamara haszna); a jobbágyok fizették telkük után; ez volt az első állami jobbágyadó."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a határokon harmincadvámot szedtek.",
+      "Megállapítás pl.: jelentősége a kereskedelem bővülésével nőtt; a déli határon huszadvámot szedtek."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli ismereteiddel egészítsd ki és támaszd alá az elemzést (újabb tény + hozzá kapcsolódó megállapítás).",
+      "Olyan elemet hozz, amelyért máshol még nem kaptál pontot – ugyanaz a gondolat csak egy szempontnál számít."
+     ]
+    }
+   ]
+  },
+  "tipp": "Ne keverd össze Károly és Mátyás jövedelmeit: Károlynál kapuadó, kamarai beváltás, aranyforint; Mátyásnál füstpénz, rendkívüli hadiadó. A források lényegét mindig egy saját megállapítással kösd össze."
  },
  {
   "id": "K2011-16",
@@ -231,6 +772,123 @@
    14
   ],
   "hivatalos_cim": "Az 1956-os forradalom",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Előzmények: Sztálin halála (1953), Nagy Imre első kormánya, majd leváltása; a lengyel események (1956. október) adták a közvetlen lökést.",
+    "Október 23.: a lengyelekkel szolidáris diáktüntetés (Műszaki Egyetem, Bem-szobor, Parlament) → a munkások csatlakozásával tömegtüntetés; Nagy Imre beszéde nem nyugtatta meg a tömeget; ledöntötték a Sztálin-szobrot; a Rádiónál az ÁVH tüzet nyitott → fegyveres felkelés. A lyukas zászló jelkép.",
+    "Követelések (forrás): szolidaritás Lengyelországgal, kormányváltás (Nagy Imre), a szovjet csapatok kivonása, a sztálini diktatúra felszámolása → nemzeti függetlenség; nem feltétlenül a szocializmus felszámolása.",
+    "Harcok: szovjet beavatkozás (okt. 24.), felkelőcsoportok (Corvin-köz) – főként fiatal munkások, „pesti srácok”; Kossuth téri sortűz (okt. 25.), Mosonmagyaróvár → országos sztrájk, munkástanácsok, forradalmi bizottságok; a szovjet beszámoló (forrás) a tüntetőket hibáztatta és kevesebb áldozatot közölt.",
+    "Győzelem: október 28. – Nagy Imre fegyverszünetet hirdetett, a forradalmat nemzeti, demokratikus mozgalomnak nevezte (forrás) → tárgyalás a csapatkivonásról, az ÁVH feloszlatása, a diktatúra leépítése; Rákosi és Gerő végleg megbukott."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: az 1956-os forradalom kitörése és győzelme, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – idő (T1)",
+     "pont": 2,
+     "elemek": [
+      "Két időpont: a forradalom kitörése (1956. október 23.) és a fegyverszünet, a győzelem kihirdetése (október 28.)."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – tér (T2)",
+     "pont": 2,
+     "elemek": [
+      "Két térbeli elem, pl.: Műszaki Egyetem, Bem-szobor, Parlament, Magyar Rádió, Sztálin-szobor, Corvin-köz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. forradalom, kommunista, miniszterelnök, párt.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. MDP, ÁVH, felkelők / ellenforradalom, munkástanács, forradalmi bizottság, MEFESZ.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a követelések egy elemét (pl. szolidaritás Lengyelországgal; kormányváltás; a szovjet csapatok kivonása; a sztálinista diktatúra felszámolása).",
+      "Megállapítás pl.: Nagy Imrét korábbi (1953-as) politikája miatt becsülték; a cél a nemzeti függetlenség volt; nem feltétlenül a szocialista rendszer lebontása.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a szovjet beszámoló egy állítását (pl. szerintük a tüntetők kezdték a lövöldözést; 60 halott).",
+      "Megállapítás pl.: valójában valószínűleg az ÁVH, illetve a szovjet katonák lőttek először; az áldozatok száma jóval nagyobb volt; a Kossuth téri sortűz hírére vált országossá a forradalom."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: Nagy Imre elutasítja az ellenforradalom kifejezést, nemzeti, demokratikus mozgalomnak nevezi a forradalmat.",
+      "Megállapítás pl.: Nagy Imre véglegesen a forradalom mellé állt (ezt tekintik a győzelemnek); tárgyalás kezdődött a csapatkivonásról; megszüntették az ÁVH-t, megindult a demokrácia helyreállítása."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: október 23-án lengyelbarát, rendszerellenes diáktüntetés volt.",
+      "Megállapítás pl.: ekkor született a lyukas zászló; a munkások csatlakozásával kiszélesedett; Nagy Imre beszéde sikertelen volt; ostromolták a Rádiót; ledöntötték a Sztálin-szobrot."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: fegyveres harcok bontakoztak ki.",
+      "Megállapítás pl.: szovjet csapatok támadtak; felkelőközpontok alakultak (Corvin-köz); a harcosok főként fiatal munkások voltak; a szovjetek átmenetileg kivonultak Budapestről; vidékre is átterjedt a forradalom."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: még egy jelentős októberi eseményt (pl. Nagy Imre miniszterelnök lett; mosonmagyaróvári sortűz; országos sztrájk; munkástanácsok, forradalmi bizottságok).",
+      "Megállapítás pl.: Rákosi és Gerő végleg megbukott; Nagy Imre eleinte ellenforradalomnak tartotta a felkelést; a fegyveres erők bomlottak; a munkástanácsok az üzemeket, a forradalmi bizottságok a településeket irányították."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli ismereteiddel egészítsd ki és támaszd alá az elemzést (újabb tény + hozzá kapcsolódó megállapítás).",
+      "Olyan elemet hozz, amelyért máshol még nem kaptál pontot – ugyanaz a gondolat csak egy szempontnál számít."
+     ]
+    }
+   ]
+  },
+  "tipp": "A feladat csak a kitörést és a győzelmet kéri (október 23–28.), a november 4-i szovjet támadás és a megtorlás legfeljebb kitekintés lehet. Az évszámokat és a helyszíneket írd le pontosan."
  }
 ]

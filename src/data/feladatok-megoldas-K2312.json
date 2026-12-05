@@ -11,7 +11,30 @@
    7
   ],
   "hivatalos_cim": "Kereszténység",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Karácsony – Jézus megtestesülése, születése Szűz Máriától.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Húsvét – Jézus feltámadása legyőzte a halált.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Utolsó vacsora – Jézus megtöri a kenyeret, és a tanítványainak adja (az eucharisztia alapja).",
+    "pont": 1,
+    "miert_nem": "A teremtés kimarad: az Isten világteremtéséről szól, nem Jézus történetéről."
+   },
+   {
+    "jel": "d)",
+    "valasz": "a – c – b: születés → utolsó vacsora → feltámadás. Csak a teljes sorrend ér pontot.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Jézus történetének sorrendje: születés (karácsony) → tanítás → utolsó vacsora (nagycsütörtök) → kereszthalál (nagypéntek) → feltámadás (húsvét)."
  },
  {
   "id": "K2312-02",
@@ -25,7 +48,30 @@
    7
   ],
   "hivatalos_cim": "Középkori építészet",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "2.",
+    "valasz": "Támpillérekkel tartották meg az épület tömegét.",
+    "pont": 1
+   },
+   {
+    "jel": "5.",
+    "valasz": "Kő- és ólomkeretes, színes üvegmozaik ablakokat (üvegfestményeket) készítettek.",
+    "pont": 1
+   },
+   {
+    "jel": "6.",
+    "valasz": "A felfelé törő tér a kor világképét, az Isten felé irányuló életcélt fejezte ki.",
+    "pont": 1
+   },
+   {
+    "jel": "8.",
+    "valasz": "A nagy templomok (katedrálisok) messze kimagaslottak a városból.",
+    "pont": 1,
+    "miert_nem": "Az 1. és a 9. a román stílusra jellemző; a 3. a református templomokra; a 4. a bizánci és reneszánsz építészetre; a 7. a reneszánszra."
+   }
+  ],
+  "tipp": "Gótika = magasság, fény és támrendszer: támpillér, támív, csúcsív, színes üvegablak, rózsaablak."
  },
  {
   "id": "K2312-03",
@@ -39,7 +85,25 @@
    7
   ],
   "hivatalos_cim": "Hunyadi Mátyás",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "1. rendkívüli hadiadó (a nagy, szokatlan szolgáltatás); 2. füstpénz (füstadó), amelyet háztartásonként szedtek. Helyes adónként 1-1 pont.",
+    "pont": 2
+   },
+   {
+    "jel": "b)",
+    "valasz": "Mert Mátyás a (muszlim) törökök – illetve az eretnek husziták – ellen harcolt, ezt a pápa a kereszténység védelmének tekintette.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "1. – visszavett korábban eladományozott királyi (regále-) jövedelmeket, pl. az esztergomi érsektől a bányatizedet (urburát).",
+    "pont": 1,
+    "miert_nem": "A 2. és a 3. túlzás: a forrás nem szól a tized állami adóvá alakításáról vagy egyházi bíróságról."
+   }
+  ],
+  "tipp": "Mátyás jövedelemnövelése: rendkívüli hadiadó (szinte évente), a kapuadó helyett füstpénz, a királyi jövedelmek (regálék) visszaszerzése."
  },
  {
   "id": "K2312-04",
@@ -53,7 +117,26 @@
    7
   ],
   "hivatalos_cim": "A felvilágosodás",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "2. – a természet törvénye itt a természetes, születéssel kapott emberi jogokat jelenti.",
+    "pont": 1,
+    "miert_nem": "A természetes kiválasztódás Darwin elmélete (19. század); a fizikai törvényeknek nincs köze az emberalkotta törvényekhez."
+   },
+   {
+    "jel": "b)",
+    "valasz": "1. és 5. – az 1793-as francia törvény felmentett embereket is fogva tarthatott (sérti az ártatlanság vélelmét); a türelmi rendelet a gyermekek vallását a katolikusok javára szabályozta (sérti a vallásszabadságot). Helyes sorszámonként 1-1 pont.",
+    "pont": 2,
+    "miert_nem": "A 2., 3. és 4. összhangban van a nyilatkozattal (törvényes eljárás, a lelkiismeret tisztelete)."
+   },
+   {
+    "jel": "c)",
+    "valasz": "1. – észelvűség (racionalizmus).",
+    "pont": 1
+   }
+  ],
+  "tipp": "A felvilágosodás alapelvei: észelvűség, természetes jogok, ártatlanság vélelme, vallási türelem, hatalommegosztás."
  },
  {
   "id": "K2312-05",
@@ -67,7 +150,30 @@
    7
   ],
   "hivatalos_cim": "Rákóczi-szabadságharc",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Kurucok – a szabadságharc résztvevői amnesztiát kaptak.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Protestánsok (evangélikusok és reformátusok) – a vallásgyakorlat a törvények szerint biztosított maradt.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Abszolutizmus – a rendi országgyűlés és a sérelmek törvényes előadása megmaradt.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "2. – a bécsi udvar katonai fölénye ellenére kompromisszumot kötött a magyar rendekkel.",
+    "pont": 1,
+    "miert_nem": "Az 1. hamis: 1711-re a kuruc sereg vesztésre állt; a 3. hamis: a béke éppen enyhítette a feszültséget."
+   }
+  ],
+  "tipp": "A szatmári béke (1711) kompromisszum: amnesztia, rendi alkotmány, vallásszabadság – cserébe a Habsburg-uralom elfogadása."
  },
  {
   "id": "K2312-06",
@@ -81,7 +187,30 @@
    7
   ],
   "hivatalos_cim": "Első ipari forradalom",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "B) – a többorsós fonógép (Jenny) gyorsította fel a fonalgyártást.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "C) – a gőzgép, a korszak univerzális erőgépe.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "A) – a gépi szövőszék tette tönkre a kézi szövést Európában és Indiában.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "F) – a gőzmozdony (vasút), amely addig elzárt területeket kapcsolt a világpiacba.",
+    "pont": 1,
+    "miert_nem": "Két kép kimarad."
+   }
+  ],
+  "tipp": "Az első ipari forradalom láncolata: fonógép → szövőgép → gőzgép → vasút és gőzhajó."
  },
  {
   "id": "K2312-07",
@@ -95,7 +224,25 @@
    8
   ],
   "hivatalos_cim": "A kiegyezés",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "(I.) Ferenc József.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Pl.: a fegyveres harc újabb áldozatokat követelt volna; nemzetközi támogatás nélkül Magyarország nem lett volna elég erős; 1849 tapasztalata a vereség volt.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "1. és 4. – Magyarország saját felelős kormányt kapott; a birodalomtól elszakadva kiszolgáltatottá vált volna az orosz és a német hatalommal szemben. Helyes sorszámonként 1-1 pont.",
+    "pont": 2,
+    "miert_nem": "A 2. hamis (a hadsereg közös maradt); a 3. hamis (a közös ügyek költségéről a delegációk döntöttek); az 5. nem szerepel a forrásban."
+   }
+  ],
+  "tipp": "Deák érvelése: a közös ügyek (hadügy, külügy és pénzügyük) árán Magyarország visszakapta alkotmányát és felelős kormányát."
  },
  {
   "id": "K2312-08",
@@ -109,7 +256,24 @@
    8
   ],
   "hivatalos_cim": "A sztálini Szovjetunió",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Munkásság és parasztság (a munkás-paraszt szövetség). A sorrend mindegy.",
+    "pont": 2
+   },
+   {
+    "jel": "b)",
+    "valasz": "2. – a magántulajdon felszámolása (iparosítás és kollektivizálás).",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "1. – lendületet, a fejlődésbe vetett reményt sugároz („Előre!”).",
+    "pont": 1
+   }
+  ],
+  "tipp": "A sztálini fordulat (1928/29) két jelszava: erőltetett iparosítás és kollektivizálás – a propaganda optimizmust sugallt."
  },
  {
   "id": "K2312-09",
@@ -123,7 +287,39 @@
    8
   ],
   "hivatalos_cim": "A trianoni békediktátum",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Románia – 1 664 ezer magyar került hozzá, a legtöbb.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Németek – 555 ezer fővel a legnagyobb kisebbség lett a trianoni Magyarországon.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Szerb–Horvát–Szlovén Királyság – a csatolt területen 459 ezer magyar élt, több mint bármely más népcsoport (a szerbek 378 ezren).",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Ruszinok (rutének) – 442 ezer fő Csehszlovákiához került, de ott nem lettek államalkotó nemzet.",
+    "pont": 1
+   },
+   {
+    "jel": "e)",
+    "valasz": "Mert Ausztria is vesztes állam volt, mégis kapott területet (Burgenland).",
+    "pont": 1
+   },
+   {
+    "jel": "f)",
+    "valasz": "Az új államok is soknemzetiségűek lettek, a határokat nem etnikai alapon húzták meg: pl. Romániához több mint 1,6 millió, Csehszlovákiához több mint 1 millió magyar került.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Táblázatnál soronként és oszloponként is olvass: a sor egy terület összes népcsoportja, az oszlop egy népcsoport megoszlása."
  },
  {
   "id": "K2312-10",
@@ -137,7 +333,29 @@
    8
   ],
   "hivatalos_cim": "Európai Unió",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Európai Parlament – tagjait közvetlenül választják.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Európai Unió Tanácsa (Miniszterek Tanácsa) – a tagállamok minisztereiből áll.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Európai Bizottság – javaslatot tesz és ellenőriz, de nem szavaz a jogszabályokról.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Európai Tanács – az állam- és kormányfők testülete javasolja a Bizottság elnökét.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Ne keverd: Európai Tanács = állam- és kormányfők; az EU Tanácsa = szakminiszterek; az Európa Tanács nem is EU-intézmény."
  },
  {
   "id": "K2312-11",
@@ -151,7 +369,25 @@
    8
   ],
   "hivatalos_cim": "1956",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "2. és 3. – a szovjet csapatok távozását és a szovjet mintájú egyenruha levételét követelték. Helyes sorszámonként 1-1 pont, sorrendjük mindegy.",
+    "pont": 2
+   },
+   {
+    "jel": "b)",
+    "valasz": "5. – „Bem apó és Kossuth népe”: a lengyelekkel (Bem József lengyel tábornok volt) való szolidaritás.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "1. – a magyar urán szovjet kitermelése ellen tiltakoztak.",
+    "pont": 1,
+    "miert_nem": "A 4. (Nagy Imrét a kormányba!) kimarad: belpolitikai követelés."
+   }
+  ],
+  "tipp": "1956. október 23. a lengyel események melletti szolidaritási tüntetésként indult a Bem-szobornál."
  },
  {
   "id": "K2312-12",
@@ -164,9 +400,32 @@
    8
   ],
   "hivatalos_cim": "Szociális ellátórendszer",
-  "csak_besorolas": true,
   "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt)."
+  "megj": "A 2024-től érvényes követelményben ez a téma már nem szerepel (a 2023-ig érvényes követelmény része volt).",
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Társadalombiztosítás.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Járulék – a jogosultságot a járulékfizetés alapozza meg.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Egészségbiztosítás – a nyugdíjbiztosítás mellett a társadalombiztosítás másik ága.",
+    "pont": 1,
+    "miert_nem": "Az adó és a költségvetés kimarad."
+   },
+   {
+    "jel": "d)",
+    "valasz": "A népesség öregszik: nő a 65 év felettiek aránya, így egyre kevesebb aktív kereső befizetéséből kell egyre több nyugdíjat fizetni.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Felosztó-kirovó nyugdíjrendszer: a ma dolgozók fizetik a mai nyugdíjasok ellátását – az elöregedés ezért veszélyezteti."
  },
  {
   "id": "K2312-13",
@@ -180,9 +439,80 @@
    9
   ],
   "hivatalos_cim": "Julius Caesar egyeduralma",
-  "csak_besorolas": true,
   "kivul": true,
-  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik. Középszinten az ókori politikából az athéni demokrácia a követelmény."
+  "megj": "A 2024-től érvényes követelményben ez csak emelt szintű téma, középszinten nem kérik. Középszinten az ókori politikából az athéni demokrácia a követelmény.",
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: Caesar a Kr. e. 1. században élt; polgárháború Kr. e. 49-től, pharszaloszi győzelem Kr. e. 48, meggyilkolása Kr. e. 44; Galliát meghódította, a Római Birodalmat irányította.",
+    "Forrás: megnövelte a senatus létszámát, közembereket és provinciabelieket emelt be, a tisztségviselők felét ő jelölte → a senatus jelentősége csökkent, új, hozzá hű elit jött létre; a senatorok ezért összeesküdtek ellene.",
+    "Egyeduralom: legyőzte ellenfeleit (Pompeius), örökös dictator lett → megsértette a köztársaság törvényeit, véget vetett a polgárháborúnak, hadseregére támaszkodott, monarchiát tervezett(nek tartották) → a köztársaság hívei megölték.",
+    "Intézkedések: naptárreform, értékálló aranypénz, földosztás a veteránoknak, rabszolgák felszabadítása → hívei számának növelése, a gazdaság és a kereskedelem fellendítése, a birodalom pénzének egységesítése."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: Caesar egyeduralma, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időbeli elem: Caesar a Kr. e. 1. században élt (pl. polgárháború: Kr. e. 49; Pharszalosz: Kr. e. 48; meggyilkolása: Kr. e. 44).",
+      "Térbeli elem, pl.: a Római Birodalmat irányította / meghódította Galliát.",
+      "Rövid esszénél az időbeli és a térbeli elem együtt ér 2 pontot (1 + 1)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. dictator, consul, senatus, köztársaság.",
+      "Legalább három fogalom szakszerű használata kell a 2 ponthoz (egy-kettő: 1 pont)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: megemelte a senatus létszámát, közembereket emelt előkelővé, a tisztségviselők felét ő jelölte.",
+      "Megállapítás pl.: csökkent a senatus jelentősége; hozzá hű új elit jött létre; provinciabeliek is senatorok lettek; a senatorok összeesküdtek és megölték.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: Caesar (örökös) dictatorként, ellenfeleit legyőzve egyeduralmat valósított meg.",
+      "Megállapítás pl.: megsértette a köztársaság törvényeit; időlegesen véget vetett a polgárháborúnak; hadseregére támaszkodott; monarchia létrehozásával gyanúsították; a köztársaság hívei meggyilkolták."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: Caesar egy további intézkedését (naptárreform; aranypénz; földosztás, veteránok letelepítése; rabszolgák felszabadítása).",
+      "Megállapítás pl.: növelni akarta hívei számát; pótolni akarta a polgárháború veszteségeit; a gazdaság és a kereskedelem fellendítése volt a cél; egységesítette a birodalom pénzét."
+     ]
+    }
+   ]
+  },
+  "tipp": "A téma az egyeduralom, ne Caesar teljes életrajzát írd le: a galliai háborút csak a hatalma (hadsereg, vagyon) forrásaként említsd."
  },
  {
   "id": "K2312-14",
@@ -196,7 +526,78 @@
    10
   ],
   "hivatalos_cim": "Az auschwitzi koncentrációs tábor",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: Hitler 1933-ban jutott hatalomra; a második világháború 1939–1945; a wannsee-i értekezlet 1942; a magyar zsidók deportálása 1944; Auschwitz a megszállt Lengyelország területén volt.",
+    "Forrás (kép): a táborban ipari üzemek működtek, a foglyok rabszolgamunkát végeztek → a koncentrációs tábor eredetileg munkatábor volt; a háborús munkaerőhiányt pótolták; a rossz körülmények miatt sokan meghaltak.",
+    "Haláltábor: Auschwitz-Birkenau megsemmisítő táborként működött → gázkamrák, a holttesteket elégették; az áldozatok elsöprő többsége zsidó volt, itt ölték meg a magyar zsidók többségét; a munkaképtelennek ítélteket azonnal megölték.",
+    "Működés: az SS irányította; érkezéskor szelekció; éhezés, fűtetlen barakkok, orvosi kísérletek; romákat, politikai foglyokat, hadifoglyokat is idehurcoltak → marhavagonokban szállították őket; a szökés szinte lehetetlen volt; szökött foglyok adtak hírt a világnak; a tábor a náci fajelméletre épült."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: az auschwitzi koncentrációs tábor működése, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időbeli elem: pl. Hitler hatalomra jutása (1933), második világháború (1939–1945), wannsee-i értekezlet (1942), a magyar zsidók deportálása (1944).",
+      "Térbeli elem, pl.: Auschwitz a (megszállt) lengyel területen volt.",
+      "Rövid esszénél az időbeli és a térbeli elem együtt ér 2 pontot (1 + 1)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. holokauszt, koncentrációs tábor, megsemmisítő tábor / haláltábor, zsidó.",
+      "Legalább három fogalom szakszerű használata kell a 2 ponthoz (egy-kettő: 1 pont)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a képről: Auschwitzban ipari üzemek működtek, a foglyokkal ingyen (rabszolga)munkát végeztettek.",
+      "Megállapítás pl.: a koncentrációs táborok eredetileg munkatáborok voltak; a foglyok munkaerejét a háború szolgálatába állították; így pótolták a munkaerőhiányt; a rossz körülmények miatt sokan meghaltak.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: Auschwitz megsemmisítő táborként (haláltáborként) is működött.",
+      "Megállapítás pl.: a foglyokat gázkamrákban gyilkolták meg, a holttesteket elégették; az áldozatok elsöprő többsége zsidó volt; itt ölték meg a magyar zsidók többségét; a munkaképtelennek nyilvánítottakat azonnal megölték."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: még egy tényt a tábor működéséről (az SS irányította; szelekció érkezéskor; éhezés, orvosi kísérletek; romákat, politikai foglyokat, hadifoglyokat is idehurcoltak).",
+      "Megállapítás pl.: a szökés szinte lehetetlen volt; a foglyokat a tábor működtetésére is felhasználták; szökött foglyok adtak hírt a történtekről; vagonokban deportálták őket; a tábor a náci fajelméletre épült; a foglyokat jelzésekkel különböztették meg."
+     ]
+    }
+   ]
+  },
+  "tipp": "Különítsd el a koncentrációs (munka)tábor és a megsemmisítő tábor fogalmát – Auschwitz mindkettő volt."
  },
  {
   "id": "K2312-15",
@@ -210,7 +611,125 @@
    11
   ],
   "hivatalos_cim": "Széchenyi István gyakorlati tevékenysége",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: a reformkor 1825-ben (vagy 1830-ban, a Hitel megjelenésével) kezdődött; Magyarország a Habsburg Birodalom része volt, fő partnere Ausztria; Pest-Buda lett a gazdasági központ; a Vaskapun át vezetett az út a Fekete-tengerre.",
+    "Indíttatás: angliai útjain látta az ipari forradalmat, birtokai fejlesztéséhez nem kapott hitelt (ősiség) → felismerte az ország elmaradottságát, a Hitelben az ősiség eltörlését sürgette, a gazdasági reformokat tartotta elsődlegesnek.",
+    "Lehetőségei: gazdag főnemes volt, jó kapcsolatban az udvarral, más arisztokratákat és tőkéseket is bevont, később a Helytartótanács közlekedési osztályát vezette → saját vagyonát is befektette, részvénytársaságokat alapított.",
+    "Malomipar (képek): a Pesti Hengermalom (gőzmalom) → kibontakozott a gyáripar, a liszt fő kiviteli cikk lett; az ipar a mezőgazdaságra épült.",
+    "Hajózás (forrás): az Óbudai-sziget kikötője és hajógyára → a dunai gőzhajózás fellendült, megindult a gépgyártás.",
+    "Vasút (forrás): Pest-központú hálózatot tervezett, külföldi összeköttetéssel → a vasút a gazdaság és a kereskedelem kulcsa; Kossuthtal vitázott. Egyéb: Lánchíd (hídvámot a nemesek is fizettek), a Vaskapu és a Tisza szabályozása, lóversenyek."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: Széchenyi István gazdaságfejlesztő gyakorlati tevékenysége és háttere, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – idő (T1)",
+     "pont": 2,
+     "elemek": [
+      "A reformkor kezdete (1825 / 1830 / 1832) vagy a Hitel megjelenése (1830)."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – tér (T2)",
+     "pont": 2,
+     "elemek": [
+      "Egy térbeli elem, pl. Magyarország a Habsburg Birodalom része; fő külkereskedelmi partnere Ausztria; gazdasági központja Pest-Buda; a Vaskapun át vezetett az út a Fekete-tengerhez."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. ipar, közlekedés, vasút, gőzhajó.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. ipari forradalom / gyáripar, hitel, tőke / tőkés fejlődés, főnemes / nagybirtokos.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a képekből: Széchenyi gőzmalmot alapított, fejlesztette a malomipart; a vízimalmok mellett megjelentek a gőzmalmok.",
+      "Megállapítás pl.: kezdett kialakulni a gyáripar; a liszt fontos kiviteli cikk lett; az ipar részben a mezőgazdaságra épült.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: állandó kikötőt akart az Óbudai-szigeten, kezdeményezte az Óbudai Hajógyárat.",
+      "Megállapítás pl.: fontos szerepe volt a dunai gőzhajózás megindításában; kezdett kialakulni a gépgyártás."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: Pest-központú vasúthálózatot javasolt, fontosnak tartotta a külföldi összeköttetést.",
+      "Megállapítás pl.: felismerte, hogy a vasút nélkülözhetetlen a gazdaság fellendítéséhez; a külkereskedelmet is fejleszteni akarta; a reformkorban két vasútvonal épült; terveiről Kossuthtal is vitázott."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: mi ösztönözte (angliai utazások; nem tudott hitelt felvenni).",
+      "Megállapítás pl.: Angliában az ipari forradalmat látta; észlelte az ország elmaradottságát; hitel kellett volna birtokai modernizálásához; a Hitelben az ősiség eltörlését sürgette; a gazdasági reformokat tartotta elsődlegesnek."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: mi tette lehetővé számára (gazdag főnemes; jó kapcsolat az udvarral; arisztokratákat, tőkéseket vont be; a Helytartótanács közlekedési osztályát vezette).",
+      "Megállapítás pl.: saját vagyonát is befektette; bízott az udvar támogatásában; részvénytársaságokat alapított; a közlekedés fejlesztése a kereskedelmet szolgálta."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: egy, a forrásokban nem szereplő kezdeményezését (Lánchíd, a Vaskapu vagy a Tisza szabályozása, lóversenyek).",
+      "Megállapítás pl.: a Pest és Buda közti közlekedést akarta megkönnyíteni, a nemesekkel is hídvámot fizettetett; a Lánchíd a szabadságharc idején készült el; a Vaskapu szabályozása a gőzhajózást segítette; a lóversenyek a lótenyésztést ösztönözték."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli ismereteiddel egészítsd ki és támaszd alá az elemzést (újabb tény + hozzá kapcsolódó megállapítás).",
+      "Olyan elemet hozz, amelyért máshol még nem kaptál pontot – ugyanaz a gondolat csak egy szempontnál számít."
+     ]
+    }
+   ]
+  },
+  "tipp": "A téma Széchenyi gyakorlati tevékenysége: a Hitel tartalmát csak indítékként idézd, a hangsúly az alapításokon (malom, hajózás, vasút, híd) legyen."
  },
  {
   "id": "K2312-16",
@@ -225,6 +744,124 @@
    13
   ],
   "hivatalos_cim": "A magyarországi rendszerváltozás",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: Nagy Imre újratemetése 1989. június 16. (Hősök tere); a köztársaság kikiáltása 1989. október 23. (Kossuth tér); Magyarország a szovjet blokk része volt.",
+    "Pozsgay (forrás): 1956-ot népfelkelésnek nevezte, Nagy Imrét pozitívan értékelte → a Kádár-rendszer „ellenforradalomnak” hívta, ezzel megrendült a rendszer legitimitása; 1956 követelései a rendszerváltók követelései lettek.",
+    "Ellenzéki követelések (forrás): demokrácia, emberi jogok, a szovjet csapatok kivonása, függetlenség → hasonlítottak 1956-hoz; sokan féltek a szovjet beavatkozástól, de a diktatúra már nem tudott hatékonyan fellépni.",
+    "Tárgyalásos forradalom (forrás): az Ellenzéki Kerekasztal, majd a Nemzeti Kerekasztal tárgyalásai az MSZMP-vel → vértelen átmenet, többpártrendszer és új alkotmány; a szovjet gyengülés és a nyugati támogatás is segítette; felelősségre vonás nem történt.",
+    "Újratemetés: több százezer ember → a Kádár-rendszer szimbolikus bukása; a Nagy Imre-per áldozatait rehabilitálták; Orbán Viktor beszéde.",
+    "Köztársaság és egyéb események: a népköztársaságból köztársaság lett, módosították az 1949-es alkotmányt, többpárti választási törvény született; a nyugati határ megnyitása az NDK-menekülteknek; az MSZMP feloszlása; a négyigenes népszavazás (az elnököt az Országgyűlés választja)."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: az 1989. évi politikai események a rendszerváltozás folyamatában, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – idő (T1)",
+     "pont": 2,
+     "elemek": [
+      "Egy fontos dátum, pl. Nagy Imre újratemetése: 1989. június 16.; a köztársaság kikiáltása: 1989. október 23."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – tér (T2)",
+     "pont": 2,
+     "elemek": [
+      "Egy térbeli elem, pl. Magyarország a szovjet blokk része volt; az újratemetés a Hősök terén, a köztársaság kikiáltása a Kossuth téren történt."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. diktatúra / demokrácia, forradalom, választások, emberi jogok.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. egypártrendszer / többpártrendszer, gyülekezési jog, köztársaság, népszavazás / jogállam.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: Pozsgay Imre 1956-ot népfelkelésnek nevezte, és pozitívan értékelte Nagy Imrét.",
+      "Megállapítás pl.: a Kádár-rendszer ellenforradalomnak nevezte 1956-ot; megkérdőjeleződött a rendszer legitimitása; 1956 követelései a rendszerváltók követelései lettek; ez volt az első lépés Nagy Imre rehabilitálásához.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: az ellenzék demokráciát, emberi és polgári jogokat, a szovjet csapatok kivonását, függetlenséget követelt.",
+      "Megállapítás pl.: a követelések hasonlítottak 1956-hoz; sokan tartottak a szovjet beavatkozástól; a diktatúra már nem tudott hatékonyan fellépni; a követelések nagy társadalmi támogatást kaptak."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a rendszerváltás tárgyalásos úton (az MSZMP és az ellenzék tárgyalásaival) valósult meg.",
+      "Megállapítás pl.: sikerült elkerülni a vérontást; a Nemzeti Kerekasztal dolgozta ki a menetrendet, az Ellenzéki Kerekasztal egyeztette az ellenzéki álláspontot; az MSZMP elfogadta a többpártrendszert és az új alkotmány szükségességét; a szovjet gyengülés és a nyugati támogatás is segítette; felelősségre vonás nem történt."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: Nagy Imrét és mártírtársait újratemették.",
+      "Megállapítás pl.: ezzel szimbolikusan is megbukott a Kádár-rendszer; a bíróság rehabilitálta a per áldozatait; több százezer ember vett részt; Orbán Viktor itt vált ismert politikussá."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: kikiáltották a (harmadik) Magyar Köztársaságot.",
+      "Megállapítás pl.: korábban népköztársaság volt az ország; a diktatúra jogilag is megszűnt; módosították az 1949-es alkotmányt; többpárti választásokat lehetővé tévő választási törvény született."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: egy, a forrásokban nem szereplő eseményt (az NDK-menekültek átengedése; az MSZMP feloszlása; a négyigenes népszavazás).",
+      "Megállapítás pl.: megnyílt a nyugati határ; az állampárt kettészakadt, és elfogadta a demokratikus átmenetet; vita volt az elnökválasztás módjáról, a népszavazás után az Országgyűlés választja az elnököt; ez volt 40 év után az első valóban demokratikus szavazás."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli ismereteiddel egészítsd ki és támaszd alá az elemzést (újabb tény + hozzá kapcsolódó megállapítás).",
+      "Olyan elemet hozz, amelyért máshol még nem kaptál pontot – ugyanaz a gondolat csak egy szempontnál számít."
+     ]
+    }
+   ]
+  },
+  "tipp": "Az 1989-es év eseményeire kérdeznek: az 1990-es választásokat és az Antall-kormányt csak a folyamat lezárásaként, egy mondatban említsd."
  }
 ]

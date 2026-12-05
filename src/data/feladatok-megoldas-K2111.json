@@ -11,7 +11,30 @@
    7
   ],
   "hivatalos_cim": "Az athéni demokrácia",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Sztratégosz (hadvezér) – Plutarkhosz szerint Periklész először katonai pályán, hadvezérként tűnt ki.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Népgyűlés (ekklészia) – a szegény néptömegekre, vagyis a polgárok gyűlésére támaszkodott.",
+    "pont": 1,
+    "miert_nem": "A tanács (bulé) és a bíróságok a népgyűlés döntéseit készítették elő vagy hajtották végre; a forrás „a nép pártjára állásról” beszél."
+   },
+   {
+    "jel": "c)",
+    "valasz": "A zsarnokság (türannisz) visszatérésének megakadályozása: aki egyeduralomra törhetett, azt tíz évre száműzhették.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Politikai vetélytársaik eltávolítására – ahogy Periklész Kimónt száműzette.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A cserépszavazás eredeti célja és tényleges használata közötti különbségre kérdez a feladat: előbb a zsarnokság elleni védelem, később a riválisok félreállítása."
  },
  {
   "id": "K2111-02",
@@ -25,7 +48,32 @@
    7
   ],
   "hivatalos_cim": "Középkori építészet",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "B) – gótika: a támívek és támpillérek kívülről tartják a magas falakat.",
+    "pont": 1,
+    "miert_nem": "A román stílus (A) vastag falai maguk hordják a terhet, ezért nincs szükség külső támasztásra."
+   },
+   {
+    "jel": "b)",
+    "valasz": "Mindkettő – a román és a gótikus stílus is a nyugati (latin) kereszténység területén terjedt el.",
+    "pont": 1,
+    "miert_nem": "A keleti kereszténység (Bizánc) építészete más utat járt (kupolás, centrális templomok)."
+   },
+   {
+    "jel": "c)",
+    "valasz": "Mindkettő – mindkét stílus elsősorban templomokon, kolostorokon jelent meg.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "A) – román stílus: a vastag falakon csak szűk, kis ablakokat nyitottak.",
+    "pont": 1,
+    "miert_nem": "A gótikában a támrendszer tehermentesítette a falat, ezért nagy, színes üvegablakokat építhettek."
+   }
+  ],
+  "tipp": "Ismerd fel a metszetekről: alacsony, vastag fal és félköríves boltozat = román; magas főhajó, kívül támívek, csúcsív = gótika."
  },
  {
   "id": "K2111-03",
@@ -39,7 +87,25 @@
    7
   ],
   "hivatalos_cim": "Hunyadi Mátyás",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Habsburg-dinasztia (III. Frigyes császár családja).",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "3. – a császár, a fia vagy az általa hátrahagyott utód.",
+    "pont": 1,
+    "miert_nem": "Az 1. túl tág (nem bárki, akit kijelöl); a 2. választásról szól, a szerződés viszont öröklést rögzít."
+   },
+   {
+    "jel": "c)",
+    "valasz": "Így kapta vissza a Szent Koronát Frigyestől – csak ezzel koronázhatták meg törvényesen (1464).",
+    "pont": 1
+   }
+  ],
+  "tipp": "Mátyás koronázása 1464-ben, a bécsújhelyi szerződés után történt: a koronához kötött legitimitás miatt fizetett 80 ezer aranyat."
  },
  {
   "id": "K2111-04",
@@ -53,7 +119,32 @@
    7
   ],
   "hivatalos_cim": "Kora újkori gazdaság",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Kapitalista (tőkés) gazdaság – a bekerítés és a manufaktúra egyaránt a tőkés termelés kialakulásához kötődik.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "3. – a földbirtokosok bekerítették a földeket, és nagy, összefüggő legelőket alakítottak ki (juhtenyésztés a gyapjúért).",
+    "pont": 1,
+    "miert_nem": "Az 1. a kelet-európai majorságra utal, a 2. pedig fordított: nem felosztották, hanem a közös legelőt is bekerítették."
+   },
+   {
+    "jel": "c)",
+    "valasz": "Munkamegosztás: a munkafolyamatot részekre bontották, mindenki egy-egy műveletet végzett.",
+    "pont": 1,
+    "miert_nem": "A céhekben egy mester az egész terméket maga készítette el."
+   },
+   {
+    "jel": "d)",
+    "valasz": "1. – hatékony termeléssel minél nagyobb hasznot (profitot) akartak elérni.",
+    "pont": 1,
+    "miert_nem": "A 2. a céhes szabályozás célja volt; a 3. nem jellemző a korai tőkés vállalkozókra."
+   }
+  ],
+  "tipp": "Bekerítés + manufaktúra = a tőkés gazdaság két kora újkori kulcsjelensége Angliában."
  },
  {
   "id": "K2111-05",
@@ -67,7 +158,39 @@
    7
   ],
   "hivatalos_cim": "A 18. századi népesség",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Szerbek (rácok) – E. A határvédelemért egyházi (ortodox) autonómiát kaptak. Név és betűjel 0,5 + 0,5 pont.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Ruszinok (rutének) – C. (A zsidóság is elfogadható.) A jobb megélhetésért települtek Kárpátaljára. 0,5 + 0,5 pont.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Románok (oláhok) – D. Részben a török elől menekültek, a hegyekben pásztorkodtak. 0,5 + 0,5 pont.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Németek (svábok) – A. Az udvar telepítette őket a volt hódoltságba, katolikusként a katolikus egyházat erősítették. 0,5 + 0,5 pont.",
+    "pont": 1
+   },
+   {
+    "jel": "e)",
+    "valasz": "Belső vándorlás (belső migráció) – a sűrűbben lakott északi vidékekről a magyarok és szlovákok a ritkán lakott Alföldre költöztek. A puszta „vándorlás” nem elég.",
+    "pont": 1
+   },
+   {
+    "jel": "f)",
+    "valasz": "Jobbágyság (parasztság) – a betelepülők többsége jobbágyként kapott földet.",
+    "pont": 1
+   }
+  ],
+  "tipp": "A népesedés három formája: szervezett betelepítés (németek), önkéntes betelepülés (románok, szerbek, ruszinok) és belső vándorlás."
  },
  {
   "id": "K2111-06",
@@ -81,7 +204,25 @@
    8
   ],
   "hivatalos_cim": "Szövetségi rendszerek kialakulása",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "2. és 3. – Ausztria–Magyarország és Oroszország (a három császár szövetsége). Helyes sorszámonként 1-1 pont, sorrendjük mindegy.",
+    "pont": 2
+   },
+   {
+    "jel": "b)",
+    "valasz": "Franciaország – Bismarck el akarta szigetelni az 1871-ben legyőzött, revánsra készülő franciákat.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "2. – a történelmi uralkodóházak (monarchiák) hatalmának megőrzése a forradalommal szemben.",
+    "pont": 1,
+    "miert_nem": "Az 1. hamis: a nemzetállami érdekek inkább szembeállították őket (Balkán); a 3. nem jellemző a konzervatív monarchiák szövetségére."
+   }
+  ],
+  "tipp": "Bismarck külpolitikájának kulcsa: Franciaország elszigetelése és a kétfrontos háború elkerülése."
  },
  {
   "id": "K2111-07",
@@ -98,7 +239,30 @@
    8
   ],
   "hivatalos_cim": "Az 1848–49-es forradalom és szabadságharc",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "A – C – B. Az A) az utolsó rendi országgyűlés után (1848 április), a C) a horvát támadáskor (1848 szeptember, toborzóút), a B) a debreceni trónfosztáskor (1849 április) hangzott el. Csak a teljes sorrend ér pontot.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "2. – az áprilisi törvények alapot teremtettek a polgári átalakulás továbbviteléhez („alapja jövő kifejlődésünknek”).",
+    "pont": 1,
+    "miert_nem": "Az 1. ellentmond a forrásnak („nem minden ez”); a 3. értelmetlen, hiszen éppen a polgári átalakulást akarták."
+   },
+   {
+    "jel": "c)",
+    "valasz": "Debrecen – a református nagytemplomban mondták ki a Habsburg-ház trónfosztását (1849. április 14.).",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Katonák toborzása a haza védelmére a horvát (Jelačić-féle) támadás ellen.",
+    "pont": 1
+   }
+  ],
+  "tipp": "Időrendhez a kulcsszavak: „törvénycikkelyek” = 1848 április; „áruló horvát csorda” = 1848 ősz; „elszakítás az ausztriai háztól” = 1849 április."
  },
  {
   "id": "K2111-08",
@@ -112,7 +276,37 @@
    8
   ],
   "hivatalos_cim": "A második világháború kitörése",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "3. – Danzig (Gdańsk), német többségű „szabad város” nemzetközi ellenőrzés alatt.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "3. – Kelet-Poroszország, amelyet a lengyel korridor elválasztott Németország többi részétől.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "2. – Versailles (1919): ez hozta létre a lengyel korridort és Danzig szabad városi helyzetét.",
+    "pont": 1,
+    "miert_nem": "Trianon a magyar békeszerződés helye."
+   },
+   {
+    "jel": "d)",
+    "valasz": "1. – a Szovjetunió szeptember 17-én keletről megtámadta Lengyelországot (Molotov–Ribbentrop-paktum titkos záradéka).",
+    "pont": 1,
+    "miert_nem": "A brit–francia hadüzenet éppen Hitler ellen szólt; Magyarország nem támadta meg Lengyelországot."
+   },
+   {
+    "jel": "e)",
+    "valasz": "3. – Németország jóval nagyobb területet szállt meg, mint amit Danzig és a korridor indokolt volna.",
+    "pont": 1,
+    "miert_nem": "Az 1. hamis, mert a keleti részt a Szovjetunió kapta; a 2. hamis, mert nem a szövetségeseit jutalmazta."
+   }
+  ],
+  "tipp": "Danzig és a lengyel korridor volt Hitler ürügye; a valódi cél Lengyelország felosztása volt a Szovjetunióval."
  },
  {
   "id": "K2111-09",
@@ -126,7 +320,20 @@
    8
   ],
   "hivatalos_cim": "Horthy-korszak társadalma",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "A) kép",
+    "valasz": "1. és 5. – a parasztságot segítette a földreform (Nagyatádi-féle) és a vidéki népfőiskolák. Helyes sorszámonként 1-1 pont.",
+    "pont": 2
+   },
+   {
+    "jel": "B) kép",
+    "valasz": "2. és 4. – a munkásságot segítette a fizetett szabadság, a 8 órás munkanap, a minimálbér és a kötelező betegség- és nyugdíjbiztosítás. Helyes sorszámonként 1-1 pont.",
+    "pont": 2,
+    "miert_nem": "A 3. (Magyar Nemzeti Bank) nem egy réteg életét javította közvetlenül, ezért marad ki."
+   }
+  ],
+  "tipp": "Előbb azonosítsd a képen lévő réteget (falusi parasztok, gyári munkások), utána keresd hozzá a rájuk szabott intézkedést."
  },
  {
   "id": "K2111-10",
@@ -140,7 +347,31 @@
    8
   ],
   "hivatalos_cim": "Németország újraegyesülése",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "2. – 1990: a német újraegyesülés éve, amikor a Szovjetunió még létezett és Kelet-Európa újjáépítése napirenden volt.",
+    "pont": 1,
+    "miert_nem": "1985-ben még szó sem volt egyesülésről; 1995-ben a Szovjetunió már nem létezett."
+   },
+   {
+    "jel": "b)",
+    "valasz": "2. – a német befolyás erősödésétől tartott Kelet-Európában.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Németország szerepe a világháborúk kirobbantásában (a német militarizmus két világháborúhoz vezetett).",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "3. – bizonyos feltételekkel (ha a demokratizálódás folytatódik) fenn akarta tartani a szovjet befolyást ellensúlyként.",
+    "pont": 1,
+    "miert_nem": "Az 1. ellentmond a forrásnak; a 2. túlzás, a szerző csak feltételesen számolt a demokratikus fejlődéssel."
+   }
+  ],
+  "tipp": "A brit vezetés 1990-ben tartott az erős, egyesült Németországtól – a kétszeri világháborús tapasztalat miatt."
  },
  {
   "id": "K2111-11",
@@ -154,7 +385,33 @@
    8
   ],
   "hivatalos_cim": "Életmód a Kádár-korszakban",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "2. – a munkához való jogot még 1988-ban is 80% érezte jobbnak a Nyugatnál, tehát a munkanélküliség még nem fenyegette a többséget.",
+    "pont": 1,
+    "miert_nem": "Az 1. és a 3. a rendszerváltás utáni időszakra igaz."
+   },
+   {
+    "jel": "b)",
+    "valasz": "3. – a lakáshoz jutás megítélése 63%-ról 16%-ra esett, mert visszaesett az állami lakásépítés.",
+    "pont": 1,
+    "miert_nem": "A panelprogram a 60–70-es évekre jellemző; a népesség ekkor már csökkent."
+   },
+   {
+    "jel": "c)",
+    "valasz": "1. – az anyagi jólétben a többség lemaradást látott, az egyenlő esélyekben viszont előnyt (78%).",
+    "pont": 1,
+    "miert_nem": "A szabadságjogokat 1981-ben még 74% ítélte jobbnak, ezért a 2. nem igaz; a 3. túlzó („minden szempontból”)."
+   },
+   {
+    "jel": "d)",
+    "valasz": "2. – a pénz értékének állandóságába vetett bizalom zuhant a legnagyobbat (66% → 6%), az infláció miatt.",
+    "pont": 1,
+    "miert_nem": "Az 1. hamis, az egészségügy megítélése is erősen romlott; a 3.-ról a táblázat nem szól."
+   }
+  ],
+  "tipp": "Táblázatos feladatnál számold ki a változás mértékét: a legnagyobb esés mutatja, mibe vetett bizalom rendült meg leginkább."
  },
  {
   "id": "K2111-12",
@@ -168,7 +425,30 @@
    8
   ],
   "hivatalos_cim": "Magyarország politikai intézményrendszere",
-  "csak_besorolas": true
+  "megoldas": [
+   {
+    "jel": "a)",
+    "valasz": "Alapvető jogok biztosa (ombudsman) – bárki fordulhat hozzá visszásság miatt.",
+    "pont": 1
+   },
+   {
+    "jel": "b)",
+    "valasz": "Köztársasági elnök – a Honvédség főparancsnoka, kitűzi a választásokat.",
+    "pont": 1
+   },
+   {
+    "jel": "c)",
+    "valasz": "Állami Számvevőszék – az Országgyűlés pénzügyi-gazdasági ellenőrző szerve, elnöke 12 évre választott.",
+    "pont": 1
+   },
+   {
+    "jel": "d)",
+    "valasz": "Magyar Nemzeti Bank – a monetáris politikáért felel, elnökét a köztársasági elnök nevezi ki.",
+    "pont": 1,
+    "miert_nem": "Kimarad az Alkotmánybíróság és a miniszterelnök."
+   }
+  ],
+  "tipp": "Figyeld a kulcsszavakat: „visszásság” = ombudsman, „főparancsnok” = államfő, „pénzügyi ellenőrzés” = ÁSZ, „monetáris politika” = MNB."
  },
  {
   "id": "K2111-13",
@@ -182,8 +462,79 @@
    9
   ],
   "hivatalos_cim": "A hűbériség",
-  "csak_besorolas": true,
-  "megj": "A hűbériség 2024-től emelt szintű téma; középszinten az uradalom, a földesurak és a jobbágyok kapcsolata a közeli anyag."
+  "megj": "A hűbériség 2024-től emelt szintű téma; középszinten az uradalom, a földesurak és a jobbágyok kapcsolata a közeli anyag.",
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: a hűbériség a kora középkori Nyugat-Európában, a Frank Birodalomban alakult ki.",
+    "Forrás (kép): a lovagi felszerelés (páncél, ló, fegyverek) drága volt, a nehézlovasság lett a hadsereg magja → a lovag eltartásához birtok kellett, ezért összefüggött a nehézlovas harcmodor és a hűbériség kialakulása.",
+    "A hűbéri viszony: a hűbérúr katonai szolgálatért birtokot adományozott, cserébe védelmet nyújtott; a kapcsolatot hűbéri eskü pecsételte meg; a birtok örökölhetővé vált, tovább is adományozhatták → hűbéri lánc (piramis).",
+    "A királyi hatalom: a pénzhiányos, önellátó gazdaságban a király nem tudott zsoldost, hivatalnokot fizetni, ezért hűbéresein keresztül kormányzott → a nagyhűbéresek királyi jogokat (bíráskodás, pénzverés) gyakoroltak, a központi hatalom meggyengült, az ország széttagolódott."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: a hűbériség fogalma és kialakulásának okai, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időbeli elem: kora középkor (8–9. század, a Karoling-kor).",
+      "Térbeli elem, pl.: Nyugat-Európa, a Frank Birodalom.",
+      "Rövid esszénél az időbeli és a térbeli elem együtt ér 2 pontot (1 + 1)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. hűbériség / feudalizmus, nemes, lovag, hűbérbirtok.",
+      "Legalább három fogalom szakszerű használata kell a 2 ponthoz (egy-kettő: 1 pont)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a képről: a lovas katona felszerelése drága volt; elterjedt a nehézlovas harcmodor.",
+      "Megállapítás pl.: a felszereléshez birtok kellett; kevesen engedhették meg maguknak; a nehézlovasság lett a hadsereg magja, és ez összefüggött a hűbériség kialakulásával.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a hűbériség lényege a (katonai) szolgálatért adott birtok.",
+      "Megállapítás pl.: a hűbérbirtok örökölhetővé vált (elsőszülöttségi jog); tovább is adományozhatták → hűbéri lánc; a viszonyt eskü szentesítette; a hűbérúr védelmet nyújtott; csak nemesek vehettek részt benne."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a hűbériség szerepét a királyi hatalomban (a hűbéresek alkották a király seregét, rajtuk keresztül igazgatta az országot).",
+      "Megállapítás pl.: kevés volt a pénz, ezért a király nem tudott zsoldost és hivatalnokot fizetni; a hűbéresek királyi jogokat gyakoroltak; a központi hatalom gyenge lett, az ország széttagolódott."
+     ]
+    }
+   ]
+  },
+  "tipp": "Ugyanazt a gondolatot ne használd fel a képelemzésnél és a hűbéri viszony bemutatásánál is – csak egyszer kapsz érte pontot."
  },
  {
   "id": "K2111-14",
@@ -197,7 +548,78 @@
    10
   ],
   "hivatalos_cim": "A szovjet rendszer ideológiája",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: bolsevik hatalomátvétel 1917; a Szovjetunió megalakulása 1922; Sztálin főtitkár 1922-től, Lenin halála 1924; tisztogatások az 1930-as években.",
+    "Forrás: a bolsevikok a burzsoáziát mint osztályt akarták megsemmisíteni; nem a tett, hanem a származás döntött → az osztályharc az ideológia alapja; koncepciós perek, GULAG, a titkosrendőrség (Cseka/GPU/NKVD) terrorja; a forrás a polgárháború idején keletkezett.",
+    "Alapideológia: marxizmus–leninizmus, kommunizmus → cél az osztály nélküli, egyenlő társadalom; a bajok okának a magántulajdont tartották; az ideológia elsőbbsége igazolta a visszaéléseket.",
+    "További elemek: hatalomszerzés proletárforradalommal, proletárdiktatúra, vallás- és egyházellenesség, internacionalizmus → erőszakos hatalomgyakorlás, ateista állam, a nemzetek megszűnésének hite."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: a szovjet rendszer ideológiájának legfontosabb jellemzői, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben (T)",
+     "pont": 2,
+     "elemek": [
+      "Időbeli elem: pl. a bolsevik hatalomátvétel (1917), a Szovjetunió létrejötte (1922), Lenin halála (1924), tisztogatások (1930-as évek).",
+      "Térbeli elem, pl.: Oroszország / Szovjetunió, Moszkva.",
+      "Rövid esszénél az időbeli és a térbeli elem együtt ér 2 pontot (1 + 1)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – fogalomhasználat (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. bolsevik / kommunista, proletár, forradalom, szovjet.",
+      "Legalább három fogalom szakszerű használata kell a 2 ponthoz (egy-kettő: 1 pont)."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K2)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: a bolsevikok a burzsoáziát akarták megsemmisíteni; nem a tettek, hanem a származás (osztályhelyzet) döntött.",
+      "Megállapítás pl.: az osztályharc az ideológia alapja; koncepciós pereket rendeztek; az „ellenséget” munkatáborokba (GULAG) hurcolták; a titkosrendőrség erőszakkal lépett fel; a propaganda ellenségképet épített.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a szovjet rendszer ideológiája a marxizmus / kommunizmus volt.",
+      "Megállapítás pl.: a teljes egyenlőséget megvalósító kommunista társadalom volt a cél; a magántulajdont tartották a bajok okának; meg akarták szüntetni a társadalmi osztályokat; az ideológia elsőbbsége teremtette meg a visszaélések alapját."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a szovjet ideológia egy további vonását (pl. proletárforradalom, proletárdiktatúra, vallásellenesség, internacionalizmus).",
+      "Megállapítás pl.: a forradalom valójában erőszakos hatalomátvétel volt; a diktatúra erőszakra épült; az állam ateista volt, az egyházat ellenségnek tekintette; azt hitték, a kommunizmussal megszűnnek a nemzetek."
+     ]
+    }
+   ]
+  },
+  "tipp": "Az ideológiát kérdezik, nem a gazdaságpolitikát: a tervgazdaság vagy a kollektivizálás csak akkor számít, ha az eszmékhez kötöd."
  },
  {
   "id": "K2111-15",
@@ -211,7 +633,125 @@
    11
   ],
   "hivatalos_cim": "A török terjeszkedés",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: Buda eleste 1541 → Eger sikeres védelme 1552 → Szigetvár eleste 1566 → drinápolyi béke 1568; a török a Duna és a Tisza mentén nyomult előre.",
+    "Buda 1541: a szultán csellel foglalta el, az ország három részre szakadt (királyi Magyarország, hódoltság, Erdély) → Buda lett a hódoltság központja, János Zsigmond megkapta a keleti részeket.",
+    "Fráter György (forrás): Erdély török hűbéres volt, de a Habsburgokkal szövetkezett, titokban átadta volna Erdélyt → ez váltotta ki az 1552-es hadjáratot; kétes politikája miatt a császáriak megölték.",
+    "1552: két török sereg támadt, elesett Temesvár, Drégely, Szolnok, de Eger kitartott (Dobó István) → meghiúsult a cél, Erdély és a Habsburg-területek kettévágása.",
+    "Távolság (táblázat): Isztambulból Bécsig a hadjáratokra csak kevés idő maradt, és a végvárak ostroma is lekötötte → a birodalom elérte terjeszkedése határát.",
+    "1566 és 1568: Szigetvár elesett (Zrínyi Miklós kitörése), közben meghalt Szulejmán → drinápolyi béke: a fennálló helyzetet rögzítették, a Habsburgok évi adót fizettek → erőegyensúly, tartóssá vált a három részre szakadás."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: a török terjeszkedés menete és céljai Buda elestétől 1568-ig, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – idő (T1)",
+     "pont": 2,
+     "elemek": [
+      "Legalább két időpont, pl. Buda eleste: 1541; Eger sikeres védelme: 1552; Szigetvár eleste: 1566; drinápolyi béke: 1568."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – tér (T2)",
+     "pont": 2,
+     "elemek": [
+      "Egy térbeli elem, pl. a három országrész megnevezése; Eger a Felvidék kapuja; Szigetvár a Dél-Dunántúlon; a török a Duna és a Tisza mentén támadt."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. király, hadjárat, hadsereg, béke.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. szultán, janicsár, végvár, hódoltság.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: Erdély török vazallus volt; Fráter György a Habsburgokkal szövetkezett a török ellen.",
+      "Megállapítás pl.: Buda eleste után a Habsburgoktól várt segítséget; titokban átadta volna Erdélyt; a szövetség Budát sem tudta visszafoglalni, viszont kiváltotta az 1552-es hadjáratot; kiszámíthatatlan politikája miatt a császáriak megölték.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a táblázatból: a török seregnek Bécsig volt a legnagyobb távolság; Magyarországon egy-két hónapig, Bécsnél csak kb. fél hónapig harcolhatott.",
+      "Megállapítás pl.: a harci időt a végvárak ostroma emésztette fel; az Oszmán Birodalom elérte terjeszkedése határát; a távolság gátat szabott a hódításnak."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a békéből: a Habsburgok adót fizettek a szultánnak; a béke a fennálló helyzetet rögzítette.",
+      "Megállapítás pl.: a drinápolyi béke lezárta a hódító háborúk korszakát; erőegyensúly jött létre; tartóssá vált az ország három részre szakadása."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: az ország három részre szakadt (1541).",
+      "Megállapítás pl.: a török csellel foglalta el Budát; a Habsburgok hiába próbálták visszafoglalni; Buda lett a hódoltság központja; János Zsigmond a szultántól kapta Erdélyt."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: Eger várát 1552-ben nem tudta bevenni a török.",
+      "Megállapítás pl.: két török sereg támadt, elesett Temesvár, Szolnok és Drégely; a cél Erdély és a Habsburg-területek kettévágása volt, ezt Eger védelme meghiúsította."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: Szigetvárat 1566-ban elfoglalta a török.",
+      "Megállapítás pl.: a hadjárat a Habsburg–erdélyi egyezményt akarta megtorolni; Zrínyi Miklós az utolsó emberig védte a várat; az ostrom alatt Szulejmán meghalt, utána békekötés következett."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli ismereteiddel egészítsd ki és támaszd alá az elemzést (újabb tény + hozzá kapcsolódó megállapítás).",
+      "Olyan elemet hozz, amelyért máshol még nem kaptál pontot – ugyanaz a gondolat csak egy szempontnál számít."
+     ]
+    }
+   ]
+  },
+  "tipp": "A téma időhatára Buda elestétől (1541) 1568-ig tart: Mohácsot és a tizenöt éves háborút csak előzményként vagy kitekintésként említsd."
  },
  {
   "id": "K2111-16",
@@ -226,6 +766,124 @@
    13
   ],
   "hivatalos_cim": "A dualizmus kori ipar",
-  "csak_besorolas": true
+  "megoldas": [],
+  "kifejtos": {
+   "vazlat": [
+    "Keretek: a dualizmus 1867-től 1918-ig tartott; a gazdasági kiegyezést tízévente újratárgyalták; Magyarország az Osztrák–Magyar Monarchia része volt.",
+    "Közös piac (forrás): vámszövetség és közös pénz → stabil háttér, élénk kereskedelem a Monarchián belül; fő partner Ausztria; munkamegosztás (Magyarország agrár- és élelmiszeripari termékeket adott).",
+    "Tőke (forrás): nőtt a hitelintézetek száma → kibontakozott a tőkés fejlődés, a bankok hitelt adtak a vállalkozásoknak; eleinte sok külföldi tőke jött, a századfordulótól megerősödött a hazai tőke.",
+    "Állami ipartámogatás (forrás): adó- és illetékmentesség a modern üzemeknek → védelem az osztrák versennyel szemben, a második ipari forradalom iparágai is megjelentek.",
+    "Vasút: Budapest-központú, sugaras hálózat, MÁV, Baross Gábor zónatarifája → gyors, olcsó szállítás, a bányászat, a nehézipar és a gépgyártás fellendült.",
+    "Élelmiszeripar: a legjelentősebb ágazat, kiemelten a malomipar (Budapest) → exportra termelt, de megmaradt a mezőgazdaság túlsúlya; az ország agrár-ipari jellegű lett, gyors fejlődés, de nem érte el a nyugati szintet."
+   ],
+   "szempontok": [
+    {
+     "szempont": "Feladatmegértés",
+     "pont": 2,
+     "elemek": [
+      "Valóban a kérdezett témáról írj: a dualizmus kori magyar ipar fejlődése és az azt segítő tényezők, és a forrás(oka)t érdemben használd fel.",
+      "A 2 pont automatikusan jár, ha a forráshasználat (F) és a történelmi ismeretek (E) pontjainak legalább felét megszerzed; ha ennél kevesebbet, de legalább 1 pontot, akkor 1 pont jár.",
+      "Ha F-re és E-re egyetlen pontot sem kapsz, a feladatmegértés 0, és vele az egész esszé is 0 pont."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – idő (T1)",
+     "pont": 2,
+     "elemek": [
+      "A korszak kezdete (1867) és még egy időpont, pl. a dualizmus vége: 1918; a gazdasági kiegyezést tízévente újratárgyalták."
+     ]
+    },
+    {
+     "szempont": "Tájékozódás térben és időben – tér (T2)",
+     "pont": 2,
+     "elemek": [
+      "Egy térbeli elem, pl. Magyarország az Osztrák–Magyar Monarchia része; a feldolgozóipar központja Budapest; iparvidékek a Felvidéken és a Déli-Kárpátokban."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – általános fogalmak (K1)",
+     "pont": 2,
+     "elemek": [
+      "Pl. nyersanyag, vasút, nehézipar, élelmiszeripar.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – konkrét történelmi fogalmak (K2)",
+     "pont": 2,
+     "elemek": [
+      "Pl. ipari forradalom, tőke / piacgazdaság, feldolgozóipar / iparvidék, ipartámogatás.",
+      "Legalább három fogalmat használj szakszerűen a 2 ponthoz."
+     ]
+    },
+    {
+     "szempont": "Kommunikáció, a szaknyelv alkalmazása – szövegalkotás, nyelvhelyesség (K3)",
+     "pont": 2,
+     "elemek": [
+      "Összefüggő, értelmes mondatokban írj (a puszta címszavas vázlat 0 pontot ér).",
+      "A gondolatmenet legyen logikus és arányos (bevezetés – kifejtés – lezárás).",
+      "Legfeljebb egy súlyos nyelvhelyességi vagy helyesírási hiba fér bele a 2 pontba."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a forrásból: a Monarchián belül vámszövetség és közös pénz volt.",
+      "Megállapítás pl.: a kiegyezés stabil hátteret adott a fejlődéshez; fellendült a belső kereskedelem; a fő partner Ausztria lett; munkamegosztás alakult ki a két országrész között.",
+      "Minden F és E elemnél: tény rögzítése = 1 pont, hozzá kapcsolódó érdemi megállapítás (ok, következmény, összefüggés) = 2 pont."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a hitelintézetek számának gyors növekedését.",
+      "Megállapítás pl.: kibontakozott a tőkés gazdaság; a bankok tőkét adtak a vállalkozásoknak; ez összefüggött a vállalkozások számának növekedésével; eleinte a külföldi, később a hazai tőke dominált."
+     ]
+    },
+    {
+     "szempont": "Ismeretszerzés, források használata (F3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: az állami kedvezményeket (adó- és illetékmentesség a modern üzemeknek).",
+      "Megállapítás pl.: az állami ipartámogatás hozzájárult az ipar fellendüléséhez; védte a magyar vállalkozókat az osztrák versennyel szemben; a második ipari forradalom ágazatai is megjelentek."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E1)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a dualizmus korában jelentős gazdasági fellendülés ment végbe.",
+      "Megállapítás pl.: egyszerre zajlott az első és a második ipari forradalom; kiépült a gyáripar; nőtt az ipar aránya, az ország agrár-ipari lett; hazai találmányok is segítették; gyors volt az ütem, de a nyugati szintet nem érte el."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E2)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: kiépült a vasúthálózat.",
+      "Megállapítás pl.: fellendítette a bányászatot, a nehézipart és a gépgyártást; gyorsan, nagy tömegben lehetett szállítani; Budapest-központú, sugaras hálózat jött létre; a MÁV felvásárolta a magánvonalakat; Baross Gábor tarifareformja segítette a kereskedelmet."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E3)",
+     "pont": 3,
+     "elemek": [
+      "Rögzítsd: a legjelentősebb iparág az élelmiszeripar volt.",
+      "Megállapítás pl.: továbbra is a mezőgazdaság volt túlsúlyban; gyorsan fejlődött a malomipar; főként a Monarchián belüli exportra termelt; javította az életszínvonalat."
+     ]
+    },
+    {
+     "szempont": "Történelmi gondolkodás és történelmi ismeretek (E4)",
+     "pont": 3,
+     "elemek": [
+      "Saját, a forrásokon túli ismereteiddel egészítsd ki és támaszd alá az elemzést (újabb tény + hozzá kapcsolódó megállapítás).",
+      "Olyan elemet hozz, amelyért máshol még nem kaptál pontot – ugyanaz a gondolat csak egy szempontnál számít."
+     ]
+    }
+   ]
+  },
+  "tipp": "Ne csak felsorold az iparágakat: mindig kösd össze a fejlődést a segítő tényezővel (tőke, vasút, állami támogatás, közös piac)."
  }
 ]
