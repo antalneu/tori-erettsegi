@@ -858,6 +858,9 @@ main.enter>*{animation:enter .6s var(--ease) both}
 .switch a:hover{color:var(--ink)}
 .switch .sd{width:6px;height:6px;border-radius:50%;background:var(--mark)}
 .switch .sd.alt{background:#fc4c02}
+.switch .sd.e{background:#6a55b5}
+:root[data-theme="dark"] .switch .sd.e{background:#a898e6}
+.switch{flex-wrap:wrap}
 
 /* színpad */
 .stage{position:relative;margin:56px auto 0;max-width:1180px!important;border-radius:var(--radius);overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,var(--tint2) 0%,var(--tint) 60%,color-mix(in srgb,var(--tint) 75%,var(--bg-2)) 100%);padding:clamp(40px,7vw,96px) var(--margin);display:grid;place-items:center}
@@ -1022,6 +1025,7 @@ body.lesson-mode #step-body{max-width:none}
 body.lesson-mode .standfirst{max-width:none}
 a[hidden],.dr-x[hidden]{display:none!important}
 .dr-home{background:var(--bg-2);margin-bottom:-28px}
+.dr-x:not(.dr-home)+.dr-x{margin-top:12px}
 /* egységes ikonok a magyar oldallal */
 .tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border:0;background:none;border-radius:var(--radius-s);color:var(--muted);font:400 .6875rem/1.1 var(--f-sans);letter-spacing:.01em;cursor:pointer;padding:6px 2px 4px;transition:background .25s var(--ease),color .2s}
 .tabbar button .i{width:20px;height:20px}

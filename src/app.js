@@ -374,18 +374,30 @@ function todayBar(main) {
 /* ============ Ma (kezdőlap) ============ */
 function greet() { const hr = new Date().getHours(); return hr >= 5 && hr < 10 ? 'Jó reggelt' : hr >= 10 && hr < 18 ? 'Szép napot' : hr >= 18 && hr < 23 ? 'Jó estét' : 'Szia'; }
 const tkYears = (tkId) => { const yrs = (D.idovonal || []).filter(e => e.temakor === tkId && e.kulcs).map(e => e.ev); return yrs.length ? fmtY(Math.min(...yrs)) + '–' + fmtY(Math.max(...yrs)) : ''; };
-/* Közös oldal (mindkét tantárgy egy címen): a build window.__SITE__-ot ad át; önállóan a másik tantárgy külön linken van */
+/* Közös oldal (a tantárgyak egy címen): a build window.__SITE__-ot ad át (home, subjects); önállóan a másik tantárgy külön linken van */
 const SITE = (window.__SITE__ && typeof window.__SITE__ === 'object') ? window.__SITE__ : null;
 const SIBLING = { url: SITE && SITE.sibling ? SITE.sibling : 'https://claude.ai/artifact/S4AbdkHpxUq9HyJiTwNy1j', title: 'Irodalom', attrs: SITE ? '' : ' target="_blank" rel="noopener"' };
+// a tantárgyváltó elemei: a közös oldalon mindhárom tantárgy (window.__SITE__.subjects), önállóan csak az irodalom és a történelem
+const SUBJ_ALL = SITE && Array.isArray(SITE.subjects) && SITE.subjects.length ? SITE.subjects.filter(x => x && x.k && (x.k === 't' || x.href)) : [{ k: 'm', short: 'Irodalom', title: 'Magyar nyelv és irodalom', href: SIBLING.url }, { k: 't', short: 'Történelem' }];
 if (SITE) {
   $$('a[data-sib]').forEach(a => { a.setAttribute('href', SIBLING.url); a.removeAttribute('target'); a.removeAttribute('rel'); a.innerHTML = a.innerHTML.replace(' ↗', ''); });
+  // a magyaron kívüli további tantárgyak (matek) a „Másik tantárgy” sor és a lábléc linkje után
+  $$('a[data-sib]').forEach(a => {
+    let prev = a;
+    SUBJ_ALL.filter(x => x.k !== 'm' && x.k !== 't').forEach(x => {
+      const c = a.cloneNode(true); c.removeAttribute('data-sib'); c.setAttribute('data-subj', x.k); c.setAttribute('href', x.href);
+      const t = c.querySelector('.dr-xt'); if (t) t.textContent = x.title; else c.textContent = x.title;
+      prev.after(c); prev = c;
+    });
+  });
   if (SITE.home) {
     const b = $('.topbar .brand'); if (b) { b.setAttribute('href', SITE.home); b.setAttribute('aria-label', 'érettségi – minden tantárgy'); }
     $$('[data-home]').forEach(el => { el.hidden = false; el.setAttribute('href', SITE.home); });
   }
 }
 function eraStats(tk) { const ls = LESSONS.filter(l => l.temakor === tk.id); const d = ls.filter(l => lessonDone(l.id)).length; const m = tkMastery(tk.id); const started = ls.some(l => lessonStarted(l.id)); return { ls, d, m, started, lab: masteryLabel(m, started) }; }
-const subjectSwitch = () => `<nav class="switch" aria-label="Tantárgy"><a href="${SIBLING.url}"${SIBLING.attrs}><i class="sd alt" aria-hidden="true"></i>Irodalom</a><span aria-current="page"><i class="sd" aria-hidden="true"></i>Történelem</span></nav>`;
+const SD_CLASS = { m: 'sd alt', t: 'sd', e: 'sd e' };
+const subjectSwitch = () => `<nav class="switch" aria-label="Tantárgy">${SUBJ_ALL.map(x => x.k === 't' ? `<span aria-current="page"><i class="sd" aria-hidden="true"></i>Történelem</span>` : `<a href="${esc(x.href)}"${SIBLING.attrs}><i class="${SD_CLASS[x.k] || 'sd'}" aria-hidden="true"></i>${esc(x.short || x.title)}</a>`).join('')}</nav>`;
 /* hol tart a diák egy leckében: az első még végig nem olvasott fejezet (régi mentésnél a lépés) */
 function lxNextT(l) { const C = lxChaptersT(l), ch = lessonState(l.id).ch || [], n = C.filter(c => ch.includes(c.id)).length; return { C, ch, n, next: C.find(c => !ch.includes(c.id)) || null }; }
 function lessonHrefT(l) { const x = lxNextT(l), st = lessonState(l.id).steps; return `#/tananyag/${l.id}` + (x.n && x.next ? '/' + x.next.id : (!x.n && st.length && !lessonDone(l.id) ? '/' + STEP_SLUGS[[0, 1, 2, 3, 4, 5, 6].find(i => !st.includes(i)) ?? 0] : '')); }

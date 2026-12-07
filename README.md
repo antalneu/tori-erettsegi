@@ -2,7 +2,7 @@
 
 Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet nélkül is működő HTML-oldal.
 
-Élő változat (közös oldal a magyarral): https://antalneu.github.io/magyar-erettsegi-kozepszint/tori/
+Élő változat (közös oldal a magyarral és az emelt matekkal): https://antalneu.github.io/magyar-erettsegi-kozepszint/tori/
 
 - 44 lecke a követelmény minden pontjához (7 lépéses felépítés, mini-kvízek, ok–okozati láncok, 87 saját vázlatábra)
 - „Ma” oldal napi tervvel, sorozattal, heti céllal, Leitner-kártyákkal és tanulási tervvel
@@ -40,7 +40,7 @@ valamint a Natural Earth GeoJSON-fájljai kellenek a `/home/claude/ne` mappában
 
 ## Közös oldal
 
-A magyar tanulóoldallal közös, egy címen elérhető változatot a magyar tároló `scripts/build-combined.mjs` szkriptje állítja össze ennek a tárolónak a `dist/site` mappájából (ilyenkor a tantárgyváltó ugyanazon a címen a magyar oldalra visz). A közös változat telepíthető app is (ikon a kezdőképernyőn, internet nélkül is működik); ennek fájljait (manifest, service worker) szintén a magyar tároló építi.
+A magyar és az emelt matek tanulóoldallal közös, egy címen elérhető változatot a magyar tároló `scripts/build-combined.mjs` szkriptje állítja össze ennek a tárolónak a `dist/site` mappájából. Ilyenkor a tantárgyváltó, a menü „Másik tantárgy” sorai és a lábléc ugyanazon a címen a magyar és a matek oldalra visznek; a listát a build a `window.__SITE__.subjects` objektumban adja át. A közös változat telepíthető app is (ikon a kezdőképernyőn, internet nélkül is működik); ennek fájljait (manifest, service worker) szintén a magyar tároló építi.
 
 A Szóbeli oldal tetején a **gyengeségtérkép** színes rácsban mutatja a 20 tételt. A szín az önértékelésből, a felelet-gyakorlóból, a tételhúzás-szimulátorból és a kapcsolódó leckék visszakérdezéseiből számolódik; részletek a `SCHEMA.md` 6. pontjában.
 
