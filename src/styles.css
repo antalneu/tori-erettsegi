@@ -2091,3 +2091,5 @@ h1 .sz-num{font-size:.45em;vertical-align:.4em;margin-right:.15em}
 .lx-det{display:grid;gap:20px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
 .lx-det-g h3{margin:0 0 2px;font-size:1.02rem}
 .lx-det-g .lx-long{margin-top:8px}
+.lx-det-tipp{background:var(--warn-soft);border-left:3px solid var(--warn);border-radius:10px;padding:14px 16px 6px}
+.lx-det-tipp h3{color:var(--warn)}

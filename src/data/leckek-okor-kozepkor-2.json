@@ -226,28 +226,28 @@
     "esemeny": "a lébényi apátsági templom (román stílus) ismert keltezése"
    },
    {
-    "ev": "1256",
-    "esemeny": "a jáki templom elkészülte (felszentelése)"
+    "ev": "1232 után",
+    "esemeny": "a bélapátfalvi ciszterci apátsági templom építése (román stílus, később gótikusan átalakítva)"
    },
    {
     "ev": "1248–1880",
     "esemeny": "a kölni dóm (gótika) építése"
    },
    {
-    "ev": "1508",
-    "esemeny": "a kassai Szent Erzsébet-dóm (gótika) szentélyének elkészülte, az építkezés lezárulta"
+    "ev": "1256",
+    "esemeny": "a jáki templom elkészülte (felszentelése)"
+   },
+   {
+    "ev": "1344",
+    "esemeny": "megkezdik a prágai Szent Vitus-székesegyház (gótika) építését"
    },
    {
     "ev": "1476",
     "esemeny": "Mátyás és Beatrix házassága; itáliai reneszánsz mesterek érkeznek Budára"
    },
    {
-    "ev": "1232 után",
-    "esemeny": "a bélapátfalvi ciszterci apátsági templom építése (román stílus, később gótikusan átalakítva)"
-   },
-   {
-    "ev": "1344",
-    "esemeny": "megkezdik a prágai Szent Vitus-székesegyház (gótika) építését"
+    "ev": "1508",
+    "esemeny": "a kassai Szent Erzsébet-dóm (gótika) szentélyének elkészülte, az építkezés lezárulta"
    }
   ],
   "modszer": {
@@ -446,6 +446,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -478,6 +482,19 @@
      "A **skolasztika** az ókori filozófiát (főleg Arisztotelészt) a keresztény tanításhoz igazította; legnagyobb alakja **Aquinói Szent Tamás**, aki a világi tudományokat is fontosnak tartotta, de a teológia elsőbbségét hirdette.",
      "A **román stílusú** templomok és várak védelmi célokat is szolgáltak: innen a vastag falak és a kicsi, lőrésszerű ablakok.",
      "A reneszánsz művészeket gazdag pártfogók, **mecénások** támogatták – Firenzében például a Medici család."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "Európai példák. Román stílus: a Maria Laach-i bencés kolostortemplom, a hildesheimi Szent Mihály-templom; Magyarországon pl. Ják és az **ócsai premontrei** templom. Gótikus stílus: a londoni **Westminster** apátsági templom, a **sienai** dóm."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint erősen ajánlott tudni a **3 stílusirányzatot** (román, gótikus, reneszánsz): képekről kell felismerni őket a jellemzőikkel együtt."
     ]
    }
   ]
@@ -917,6 +934,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -959,6 +980,20 @@
     "pontok": [
      "A társadalom élén a fejedelem állt; alatta a **törzs- és nemzetségfők** (az előkelők, „urak”) irányítottak, akiknek a gazdagságát a sírokban talált díszes fegyverek, lószerszámok mutatják.",
      "A **szabad közrendűek** zöme állattartó-földművelő harcos volt. A legalsó réteget a **szolgák** alkották – köztük a kalandozások során elhurcolt foglyok."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "A magyar őstörténet kutatásának forrásai: régészet, **nyelvészet**, **néprajz**, **embertan** és az írott források (korabeli és későbbi).",
+     "A kalandozások céljai: zsákmányszerzés, a támadások megelőzése, **felderítés**, és harc külföldi uralkodók szövetségeseként."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "Esszénél a tanár szerint a honfoglalásnál a tér a **Vereckei-hágó** és a Kárpát-medence, az idő **895–896**."
     ]
    }
   ]
@@ -1185,6 +1220,11 @@
     "nev": "Vazul",
     "evek": "11. sz.",
     "szerep": "István unokatestvére, az Árpád-ház idősebb ágából. A nyugati források szerint István utasítására megvakították, három fia (András, Béla, Levente) elhagyta az országot. István Orseolo Pétert, a nővére fiát jelölte örökösének."
+   },
+   {
+    "nev": "Asztrik",
+    "evek": "10–11. század",
+    "szerep": "Bencés szerzetes, pannonhalmi apát, majd kalocsai érsek; a hagyomány szerint ő hozta el Rómából II. Szilveszter pápa koronáját Istvánnak."
    }
   ],
   "evszamok": [
@@ -1201,12 +1241,12 @@
     "esemeny": "Géza halála, István trónra lépése; győzelem Koppány felett"
    },
    {
-    "ev": "1000/1001",
-    "esemeny": "István királlyá koronázása (1000. december 25. vagy 1001. január 1.)"
-   },
-   {
     "ev": "997/1000–1038",
     "esemeny": "I. (Szent) István uralkodása"
+   },
+   {
+    "ev": "1000/1001",
+    "esemeny": "István királlyá koronázása (1000. december 25. vagy 1001. január 1.)"
    },
    {
     "ev": "1030–1031",
@@ -1217,12 +1257,12 @@
     "esemeny": "Imre herceg halála"
    },
    {
-    "ev": "1083",
-    "esemeny": "István, Imre és Gellért szentté avatása"
-   },
-   {
     "ev": "1038–1077",
     "esemeny": "a trónviszályok kora: trónharcok, német támadások és pogánylázadás (Vata-féle felkelés, 1046) a király halála után"
+   },
+   {
+    "ev": "1083",
+    "esemeny": "István, Imre és Gellért szentté avatása"
    }
   ],
   "modszer": {
@@ -1411,6 +1451,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -1456,6 +1500,20 @@
     "pontok": [
      "A szabadok között a **vitézek (katonáskodó réteg)** kiemelkedtek: földjükért katonai szolgálattal tartoztak a királynak, adót nem fizettek.",
      "István külpolitikája a **béke megőrzésére** törekedett; ha kellett, fegyverrel védekezett: **1030-ban** visszaverte II. Konrád császár támadását, a magyar sereg Bécsig nyomult."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "A hagyomány szerint Vajkot **Adalbert** prágai püspök keresztelte meg István névre.",
+     "A koronát II. Szilveszter pápától **Asztrik** apát (később érsek) hozta. Istvánt 1000 karácsonyán (vagy 1001. január 1-jén) **Esztergomban** koronázták meg, a későbbi koronázó- és temetkezési hely azonban **Székesfehérvár** lett."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "Esszénél a tanár szerint I. Istvánnál a tér lehet **Esztergom**, mint koronázási helyszín és egyházi központ, valamint **két másik egyházmegye** megnevezése (pl. Kalocsa, Veszprém)."
     ]
    }
   ]
@@ -1620,6 +1678,14 @@
    {
     "nev": "Andreanum",
     "def": "II. András 1224-es kiváltságlevele az erdélyi szászoknak (a Nagyszeben környéki telepeseknek): ideiglenes önkormányzati jogot kaptak. A hospesek kiváltságainak korai példája."
+   },
+   {
+    "nev": "kancellária",
+    "def": "Az okleveleket kiállító és az írásbeli ügyintézést végző királyi hivatal; Magyarországon III. Béla szervezte meg."
+   },
+   {
+    "nev": "várjobbágy",
+    "def": "A királyi vármegyék katonáskodó rétege: a várföldek után katonai szolgálattal tartoztak. Az Aranybulla idején helyzetük romlott."
    }
   ],
   "szemelyek": [
@@ -1666,8 +1732,16 @@
   ],
   "evszamok": [
    {
+    "ev": "1213",
+    "esemeny": "Gertrúd királyné meggyilkolása"
+   },
+   {
     "ev": "1222",
     "esemeny": "az Aranybulla kiadása (Székesfehérvár)"
+   },
+   {
+    "ev": "1224",
+    "esemeny": "az Andreanum, a szászok kiváltságlevele"
    },
    {
     "ev": "1235",
@@ -1694,20 +1768,12 @@
     "esemeny": "a komári hospesek kiváltságlevele (példa a betelepítésre)"
    },
    {
-    "ev": "1270",
-    "esemeny": "IV. Béla halála"
-   },
-   {
-    "ev": "1213",
-    "esemeny": "Gertrúd királyné meggyilkolása"
-   },
-   {
-    "ev": "1224",
-    "esemeny": "az Andreanum, a szászok kiváltságlevele"
-   },
-   {
     "ev": "1267",
     "esemeny": "a szerviensek kérésére IV. Béla és fia, István megerősítik az Aranybulla kiváltságait; a szerviensek helyzete a nemesség felé közeledik"
+   },
+   {
+    "ev": "1270",
+    "esemeny": "IV. Béla halála"
    }
   ],
   "modszer": {
@@ -1905,6 +1971,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -1957,6 +2027,21 @@
      "IV. Béla vissza akarta venni az elajándékozott birtokokat, ez **ellenségessé tette a bárókat** – ezért sokan nem segítették a tatárok ellen.",
      "A tatárok **1242 tavaszán** váratlanul kivonultak; a lakosság jelentős része elpusztult vagy éhen halt.",
      "Az Árpád-ház férfiága **1301-ben III. Andrással** kihalt."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "III. Béla (1172–1196) megalapította a **királyi kancelláriát**: ez a hivatal adta ki az okleveleket és intézte az írásbeli ügyeket.",
+     "II. András nagy birtokadományai és költséges halicsi hadjáratai miatt a **várjobbágyok** és a **szerviensek** (királyi szolgák) helyzete romlott. A királynét, Gertrúdot 1213-ban meggyilkolták (erről szól Katona József *Bánk bán* című drámája).",
+     "IV. Béla a tatárok elől a dalmát tengerparti **Trau** (Trogir) várába menekült."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "Esszénél a tanár szerint IV. Bélánál a tér **Muhi**, valamint más helyszínek (pl. a Vereckei-hágó, **Trau**)."
     ]
    }
   ]
@@ -2127,6 +2212,10 @@
    {
     "nev": "interregnum",
     "def": "Király nélküli állapot. Itt: az 1301-es Árpád-házi kihalás és Károly 1308-as megválasztása közötti évek, amikor több trónkövetelő és a tartományurak harcoltak."
+   },
+   {
+    "nev": "mezőváros",
+    "def": "Kiváltságokkal (vásártartás, egyösszegű adózás) rendelkező, de városfal nélküli, földesúri függésben maradt település; lakói főleg mezőgazdasági árutermelésből éltek."
    }
   ],
   "szemelyek": [
@@ -2177,6 +2266,10 @@
     "esemeny": "az Árpád-ház kihalása (III. András halála); trónharcok kezdete"
    },
    {
+    "ev": "1301–1308",
+    "esemeny": "interregnum, trónkövetelők (Vencel, Ottó) és a tartományurak harca"
+   },
+   {
     "ev": "1308",
     "esemeny": "Károly Róbert királlyá választása Pesten – I. Károly uralkodásának kezdete"
    },
@@ -2197,6 +2290,10 @@
     "esemeny": "bányareform: a bányabér harmada a földesúré"
    },
    {
+    "ev": "1333",
+    "esemeny": "András herceg eljegyzése Johannával, a nápolyi király unokájával"
+   },
+   {
     "ev": "1335",
     "esemeny": "a visegrádi királytalálkozó"
    },
@@ -2211,14 +2308,6 @@
    {
     "ev": "1351",
     "esemeny": "I. (Nagy) Lajos törvényei"
-   },
-   {
-    "ev": "1301–1308",
-    "esemeny": "interregnum, trónkövetelők (Vencel, Ottó) és a tartományurak harca"
-   },
-   {
-    "ev": "1333",
-    "esemeny": "András herceg eljegyzése Johannával, a nápolyi király unokájával"
    }
   ],
   "modszer": {
@@ -2421,6 +2510,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -2463,6 +2556,20 @@
      "Öccse, András meggyilkolása után Lajos **hadjáratokat vezetett Nápolyba**, de a pestisjárvány és a távolság miatt nem tudta megtartani.",
      "**Velencétől visszaszerezte Dalmáciát** (1358), és **1370-től lengyel király** is lett (perszonálunió).",
      "Az **1351-es törvények**: megerősítették az Aranybullát, kimondták az **„egy és ugyanazon nemesi szabadságot”** (a köznemesek jogilag egyenlők a bárókkal), bevezették az **ősiséget** (az 1848-as áprilisi törvényekig érvényben volt) és a földesúrnak fizetendő **kilencedet**."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "A 14. századtól erősödtek a **mezővárosok**: kiváltságokkal (pl. vásártartás, egyösszegű adózás) rendelkező, de fallal nem védett, földesúri függésben maradt települések, lakóik többnyire mezőgazdaságból éltek."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "Esszénél a tanár szerint I. Károlynál és Mátyásnál a térnél **2 helyszínt** kérnek (a „Magyar Királyság” nem számít).",
+     "Erősen ajánlott az **atlasz**: nagy segítség a rövid feladatokban és az esszékben is."
     ]
    }
   ]
@@ -2638,6 +2745,10 @@
    {
     "nev": "központosított rendi monarchia",
     "def": "Mátyás kormányzási formája: erős királyi hatalom, a király által függő hivatalnokréteg, a rendek (országgyűlés) befolyásának háttérbe szorításával. Ez tette lehetővé a rendszeres adóztatást és a zsoldos sereg fenntartását."
+   },
+   {
+    "nev": "telekkatonaság",
+    "def": "Az 1397-es temesvári országgyűlés rendelkezése: a birtokosoknak jobbágytelkeik száma után (20 telek után 1 lovas) katonát kellett kiállítaniuk a török ellen."
    }
   ],
   "szemelyek": [
@@ -2714,44 +2825,24 @@
   ],
   "evszamok": [
    {
+    "ev": "1395",
+    "esemeny": "Zsigmond egyetemet alapít Óbudán"
+   },
+   {
     "ev": "1396",
     "esemeny": "a nikápolyi csata (szeptember 25.): Zsigmond keresztes seregének veresége"
    },
    {
+    "ev": "1397",
+    "esemeny": "A temesvári országgyűlés: a telekkatonaság bevezetése"
+   },
+   {
+    "ev": "1408",
+    "esemeny": "A Sárkányos Lovagrend megalapítása"
+   },
+   {
     "ev": "1427",
     "esemeny": "Nándorfehérvár magyar kézbe kerül (tatai szerződés)"
-   },
-   {
-    "ev": "1443–1444",
-    "esemeny": "a hosszú hadjárat"
-   },
-   {
-    "ev": "1444",
-    "esemeny": "a várnai csata (november 10.): I. Ulászló halála"
-   },
-   {
-    "ev": "1453",
-    "esemeny": "Konstantinápoly eleste (II. Mehmed)"
-   },
-   {
-    "ev": "1456",
-    "esemeny": "a nándorfehérvári diadal (július 4–22.)"
-   },
-   {
-    "ev": "1458–1490",
-    "esemeny": "Mátyás uralkodása"
-   },
-   {
-    "ev": "1467",
-    "esemeny": "Mátyás adóreformja; erdélyi felkelés"
-   },
-   {
-    "ev": "1479",
-    "esemeny": "a kenyérmezei csata (Kinizsi Pál, Báthory István győzelme)"
-   },
-   {
-    "ev": "1485",
-    "esemeny": "Mátyás bevonul Bécsbe (június 1.)"
    },
    {
     "ev": "1440",
@@ -2762,20 +2853,52 @@
     "esemeny": "Marosszentimrénél vereség, majd győzelem Hunyadi Jánosnak"
    },
    {
+    "ev": "1443–1444",
+    "esemeny": "a hosszú hadjárat"
+   },
+   {
+    "ev": "1444",
+    "esemeny": "a várnai csata (november 10.): I. Ulászló halála"
+   },
+   {
     "ev": "1448",
     "esemeny": "a rigómezei csata: oszmán győzelem, Hunyadi fogságba esik"
+   },
+   {
+    "ev": "1453",
+    "esemeny": "Konstantinápoly eleste (II. Mehmed)"
+   },
+   {
+    "ev": "1456",
+    "esemeny": "a nándorfehérvári diadal (július 4–22.)"
    },
    {
     "ev": "1457",
     "esemeny": "Hunyadi László kivégzése"
    },
    {
+    "ev": "1458–1490",
+    "esemeny": "Mátyás uralkodása"
+   },
+   {
     "ev": "1463",
     "esemeny": "bécsújhelyi szerződés III. Frigyessel: Mátyás visszaváltja a Szent Koronát (80 000 forint)"
    },
    {
+    "ev": "1467",
+    "esemeny": "Mátyás adóreformja; erdélyi felkelés"
+   },
+   {
     "ev": "1471",
     "esemeny": "Vitéz János és Janus Pannonius összeesküvése Mátyás ellen"
+   },
+   {
+    "ev": "1479",
+    "esemeny": "a kenyérmezei csata (Kinizsi Pál, Báthory István győzelme)"
+   },
+   {
+    "ev": "1485",
+    "esemeny": "Mátyás bevonul Bécsbe (június 1.)"
    },
    {
     "ev": "1487",
@@ -3016,6 +3139,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -3065,6 +3192,25 @@
      "Hunyadi János a kor egyik legnagyobb birtokosa lett (becslések szerint kb. **28 vár** és óriási földterület), ami a főurak ellenszenvét váltotta ki.",
      "Nándorfehérvár után **Hunyadi László** megölette **Cillei Ulrikot**, a király nagybátyját; V. László ezért **1457-ben** lefejeztette Lászlót, Mátyást pedig fogságba vitte.",
      "Mátyás uralkodása két szakaszra bontható: először **megszilárdította hatalmát** (lecserélte a nádort és a főbb tisztségviselőket), utána következett a **központosítás** – hivatalnokai ellenőrizték a vármegyéket, az országgyűlés (a rendek) szerepe pedig csökkent."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "Luxemburgi Zsigmond 1405-ben a **Garai–Cillei** bárói ligával szövetkezett, majd 1408-ban ennek megerősítésére megalapította a **Sárkányos Lovagrendet**.",
+     "Zsigmond támogatta a szabad királyi városokat és a bányavárosokat: **városi kiváltságokat** adományozott (árumegállító jog, vásártartás, városfal), **egységes mértékegységeket** vezetett be, és 1395-ben **Óbudán** egyetemet alapított.",
+     "Az Oszmán Birodalom központja **Kis-Ázsia** volt. A muszlim szultán korlátlan hatalommal uralkodott, és az államszervezet a folytonos hódításra épült.",
+     "Zsigmond törökellenes védelme: déli végvárrendszer (központja Nándorfehérvár), ütközőállamok (Szerbia), és az 1397-es **temesvári országgyűlés** döntése a **telekkatonaságról**: a nemeseknek minden 20 jobbágytelek után egy könnyűlovast kellett kiállítaniuk. Ez nem bizonyult elég hatékonynak.",
+     "Hunyadi János **hosszú hadjáratának** (1443–44) célja **Drinápoly** (a török főváros) elérése volt. Nem jutott el odáig, de több győzelmet aratott.",
+     "Mátyás **központosított** monarchiája a tőle függő hivatalnokokra, a **köznemességre** és a városokra támaszkodott. Udvarának humanista történetírói **Antonio Bonfini** és **Galeotto Marzio** voltak."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint **Mátyásról legalább 9 sima feladat** volt már (belpolitika, gazdaságpolitika, külpolitika), és szinte mindig ugyanazokat az adatokat kérik vissza. Semmiképp ne hagyd ki!",
+     "Esszénél Mátyásnál a térnél **2 helyszínt** kérnek (a „Magyar Királyság” nem számít). Használd az atlaszt."
     ]
    }
   ]

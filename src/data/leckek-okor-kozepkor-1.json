@@ -167,6 +167,10 @@
       {
         "nev": "Areioszpagosz",
         "def": "A volt arkhónokból álló, arisztokratikus tanács; Ephialtész reformja után hatásköre jórészt a gyilkossági és vallási ügyekre szűkült."
+      },
+      {
+        "nev": "timokrácia",
+        "def": "Vagyon szerinti uralom: a polgárok politikai jogai és kötelességei vagyoni osztályuktól függenek. Athénban Szolón reformjai vezették be (Kr. e. 594)."
       }
     ],
     "szemelyek": [
@@ -237,16 +241,16 @@
         "esemeny": "Ephialtész reformja: az Areioszpagosz hatalmának megtörése"
       },
       {
-        "ev": "Kr. e. 5. sz. közepe",
-        "esemeny": "az athéni demokrácia fénykora (Periklész kora)"
-      },
-      {
         "ev": "Kr. e. 447",
         "esemeny": "megkezdik a Parthenón építését az Akropoliszon"
       },
       {
         "ev": "Kr. e. 429",
         "esemeny": "Periklész halála"
+      },
+      {
+        "ev": "Kr. e. 5. sz. közepe",
+        "esemeny": "az athéni demokrácia fénykora (Periklész kora)"
       }
     ],
     "modszer": {
@@ -428,6 +432,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [],
@@ -474,6 +482,13 @@
           "A **peloponnészoszi háborúban** (Kr. e. 431–404) Spárta legyőzte Athént. A háború mindkét felet kimerítette, a poliszrendszer válságba került.",
           "A meggyengült görög poliszokat **II. Philipposz** makedón király vonta uralma alá (Kr. e. 338, Khairóneia), fia pedig Nagy Sándor volt.",
           "Periklész korában a rabszolgák már a termelésben is meghatározók lettek (**klasszikus rabszolgaság**), szemben a korábbi, csak háztartási (patriarchális) rabszolgasággal."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "**Szolón** (Kr. e. 594) eltörölte az adósrabszolgaságot, és a polgárokat vagyonuk szerint négy osztályba sorolta. A jogok és kötelességek a vagyontól függtek: ez a **timokrácia**.",
+          "A demokrácia virágkora a **Kr. e. 5. század**, Periklész kora. Bírálói szerint Periklész befolyása olyan nagy volt, hogy szinte egyedül irányította Athént."
         ]
       }
     ]
@@ -643,6 +658,10 @@
       {
         "nev": "villa és bérház",
         "def": "A római város két lakástípusa: a gazdagok saját háza (villa) és a köznép többszintes, tűzveszélyes bérháza."
+      },
+      {
+        "nev": "hellenizmus",
+        "def": "Nagy Sándor hódításai (Kr. e. 4. sz.) után kialakult kultúra, a görög és a keleti hagyományok keveredése; központja Alexandria."
       }
     ],
     "szemelyek": [
@@ -684,34 +703,6 @@
     ],
     "evszamok": [
       {
-        "ev": "Kr. e. 5. sz. közepe",
-        "esemeny": "a görög építészet virágkora, az Akropolisz újjáépítése"
-      },
-      {
-        "ev": "Kr. e. 447",
-        "esemeny": "megkezdődik a Parthenón építése (Kr. e. 432-ig díszítik)"
-      },
-      {
-        "ev": "Kr. u. 80",
-        "esemeny": "a Colosseum felavatása Titus császár alatt"
-      },
-      {
-        "ev": "Kr. u. 103",
-        "esemeny": "Aquincum Alsó-Pannónia provincia székhelye lesz"
-      },
-      {
-        "ev": "Kr. u. 2. sz.",
-        "esemeny": "a Pantheon felépül mai formájában Hadrianus alatt"
-      },
-      {
-        "ev": "Kr. u. 313",
-        "esemeny": "a milánói rendelet után megindul a keresztény bazilikák építése"
-      },
-      {
-        "ev": "Kr. e. 9",
-        "esemeny": "a Dunántúl (Pannónia) római meghódítása Augustus alatt (Tiberius hadjárataival) lényegében befejeződik"
-      },
-      {
         "ev": "Kr. e. 776",
         "esemeny": "az első feljegyzett olümpiai játékok (Olümpia, Zeusz szentélye)"
       },
@@ -724,8 +715,36 @@
         "esemeny": "a király elűzése, a római köztársaság kezdete"
       },
       {
+        "ev": "Kr. e. 447",
+        "esemeny": "megkezdődik a Parthenón építése (Kr. e. 432-ig díszítik)"
+      },
+      {
         "ev": "Kr. e. 44",
         "esemeny": "Julius Caesar meggyilkolása; utána Augustus alatt jön létre a császárság"
+      },
+      {
+        "ev": "Kr. e. 9",
+        "esemeny": "a Dunántúl (Pannónia) római meghódítása Augustus alatt (Tiberius hadjárataival) lényegében befejeződik"
+      },
+      {
+        "ev": "Kr. e. 5. sz. közepe",
+        "esemeny": "a görög építészet virágkora, az Akropolisz újjáépítése"
+      },
+      {
+        "ev": "Kr. u. 2. sz.",
+        "esemeny": "a Pantheon felépül mai formájában Hadrianus alatt"
+      },
+      {
+        "ev": "Kr. u. 80",
+        "esemeny": "a Colosseum felavatása Titus császár alatt"
+      },
+      {
+        "ev": "Kr. u. 103",
+        "esemeny": "Aquincum Alsó-Pannónia provincia székhelye lesz"
+      },
+      {
+        "ev": "Kr. u. 313",
+        "esemeny": "a milánói rendelet után megindul a keresztény bazilikák építése"
       },
       {
         "ev": "Kr. u. 395",
@@ -927,6 +946,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [],
@@ -965,6 +988,21 @@
           "A római jog alapja a **XII táblás törvény** (Kr. e. 5. sz. közepe): védte a magántulajdont, szabályozta az öröklést és a családi viszonyokat; a római gyerekek ezen tanultak olvasni.",
           "A nagyvárosok miatt az államnak **közműveket** kellett építenie: vízvezetéket, csatornát, utakat – ezek a római mérnöki tudás legismertebb emlékei.",
           "A hunok (Attila, **451**: catalaunumi csata) és a germánok támadásai gyengítették a birodalmat; **476**-ban megszűnt a Nyugatrómai Birodalom, ehhez kötjük az ókor végét."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A **hellenizmus** Nagy Sándor hódításai után a görög, makedón és keleti kultúra keveredése volt. Központja **Alexandria**, híres világítótornya (Pharosz) a világ hét csodájának egyike; hellenisztikus alkotás a **Laokoón-szoborcsoport** is.",
+          "A római szórakozás helyszínei: a **Colosseum** (amfiteátrum, gladiátorjátékok) és a **Circus Maximus**, Róma legnagyobb kocsiversenypályája.",
+          "**Pannónia** határát a Duna menti **limes** védte. Városai: Aquincum (Óbuda), Savaria (Szombathely), **Scarbantia** (Sopron), **Arrabona** (Győr), **Sopianae** (Pécs). A **romanizáció** során a meghódított népek átvették a latin nyelvet, a római szokásokat és kultúrát."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint a görög „kultúrát” (építészetet) önmagában vagy a rómaival összevonva szeretik kérdezni, **képek alapján**. Gyakorold az épületek, oszloprendek felismerését."
         ]
       }
     ]
@@ -1153,6 +1191,18 @@
       {
         "nev": "egyházi hierarchia",
         "def": "A keresztény egyház szervezete: a gyülekezeteket püspökök vezették, segítőik a presbiterek (papok); a nagyobb területek vezetői a pátriárkák."
+      },
+      {
+        "nev": "judaizmus",
+        "def": "A zsidó vallás: az első egyistenhívő (monoteista) vallás, amely az egy Isten (Jahve) és a választott nép szövetségén alapul; szent könyve a Tóra."
+      },
+      {
+        "nev": "Tóra",
+        "def": "A zsidó vallás legszentebb irata, Mózes öt könyve (a keresztény Ószövetség első öt könyve); a törvényeket és a nép eredettörténetét tartalmazza."
+      },
+      {
+        "nev": "pálfordulás",
+        "def": "Saul (Pál apostol) megtérése a damaszkuszi úton; átvitt értelemben hirtelen, gyökeres szemléletváltás."
       }
     ],
     "szemelyek": [
@@ -1214,16 +1264,16 @@
     ],
     "evszamok": [
       {
-        "ev": "Kr. e. 11–10. sz.",
-        "esemeny": "Saul, majd Dávid és Salamon királysága; Salamon után a birodalom Izraelre és Júdeára szakad"
-      },
-      {
         "ev": "Kr. e. 587",
         "esemeny": "Nabukodonozor babiloni király lerombolja Jeruzsálemet és a templomot – babiloni fogság"
       },
       {
         "ev": "Kr. e. 538",
         "esemeny": "a perzsa Kürosz engedélyezi a zsidók hazatérését"
+      },
+      {
+        "ev": "Kr. e. 11–10. sz.",
+        "esemeny": "Saul, majd Dávid és Salamon királysága; Salamon után a birodalom Izraelre és Júdeára szakad"
       },
       {
         "ev": "Kr. u. 1. sz. eleje",
@@ -1456,6 +1506,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [],
@@ -1500,6 +1554,25 @@
           "A Római Birodalom válsága idején (romló életkörülmények, magas adók) sokan a keleti misztériumvallásokban, majd a **kereszténységben** kerestek vigaszt.",
           "Az üldözések idején a keresztények a föld alatti temetkezési helyeken, a **katakombákban** is tartottak szertartásokat.",
           "A nagyvárosok gyülekezeteinek élén álló püspököket **metropolitáknak** nevezték; belőlük alakult ki az egyházi hierarchia felső szintje."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A zsidó vallás (**judaizmus**) szent iratai: a **Tóra** (Mózes öt könyve), a próféták könyvei és a **zsoltárok**. A próféták szerint az idegen istenek tisztelete bűnhődést hoz; a Jahvéhoz való visszatérés megszilárdította a szigorú egyistenhitet.",
+          "Jézus tanításai, amelyek a feladatokban folyton visszatérnek: a bosszúállás és az erőszak tilalma; a megbocsátás és a szenvedés vállalása; Isten és az ember (még az ellenség) szeretete; az üdvözülés és a bűnbocsánat; a végítélet.",
+          "Jézus életének eseményeit szövegből vagy festményekről is fel kell ismerni: születés (**Szűz Mária**), utolsó vacsora, keresztre feszítés, feltámadás, mennybemenetel.",
+          "A „**pálfordulás**”: a keresztényüldöző Saul a damaszkuszi úton megtért, és Pál apostolként a pogányok térítője lett.",
+          "Az Újszövetség utolsó könyve a **Jelenések könyve** (Apokalipszis), a végítélet látomása.",
+          "A legnagyobb **keresztényüldözést** Diocletianus császár indította (303-tól); Constantinus 313-ban a milánói rendelettel engedélyezte a keresztény vallás szabad gyakorlását."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint a kereszténységnél a **pálfordulás** és **Jézus tanításai** folyamatosan visszatérő elemek.",
+          "Jézus életének eseményeit szöveg vagy festmény alapján kell felismerni."
         ]
       }
     ]
@@ -1951,6 +2024,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [],
@@ -1978,6 +2055,19 @@
           "Fia, **Kis Pippin** 751-ben a pápa támogatásával király lett, cserébe 756-ban földet adományozott az egyháznak – így jött létre a **Pápai Állam**.",
           "**Nagy Károlyt** 800-ban a pápa császárrá koronázta. Birodalmát **grófságokra** és a határvidékeken **őrgrófságokra** osztotta; a grófok kormányoztak, bíráskodtak, vezették a hadat és beszedték az adót.",
           "A **verduni szerződés** (843) három részre osztotta a birodalmat; a keleti, német részből jött létre később a **Német-római Császárság** (I. Ottó császárrá koronázása, 962)."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Az iszlám keresztény, zsidó és beduin hagyományokat ötvöz: a **Bibliát** is szent könyvnek tekinti, de elveti a Szentháromságot, Jézust pedig prófétának tartja. A hagyomány szerint a Korán kinyilatkoztatásait Gábriel arkangyal adta át Mohamednek."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint erősen ajánlott tudni az iszlám **öt parancsolatát** (fejből és forrás alapján is), és Mohamed **életállomásait** képekről felismerni."
         ]
       }
     ]
@@ -2133,6 +2223,14 @@
       {
         "nev": "kontár",
         "def": "A céhen kívüli kézműves, akit a céh a verseny kiszorítása miatt üldözött."
+      },
+      {
+        "nev": "vazallus",
+        "def": "Hűbéres: az a nemes, aki hűbérurától földet (hűbérbirtokot) kapott, és cserébe hűséggel, katonai szolgálattal tartozott neki."
+      },
+      {
+        "nev": "hűbéreskü",
+        "def": "A hűbérúr és a vazallus kölcsönös fogadalma: a hűbéres hűséget és szolgálatot ígért, a hűbérúr védelmet és birtokot."
       }
     ],
     "szemelyek": [
@@ -2154,10 +2252,6 @@
     ],
     "evszamok": [
       {
-        "ev": "476–1492",
-        "esemeny": "a középkor"
-      },
-      {
         "ev": "9–11. sz.",
         "esemeny": "a háromnyomásos gazdálkodás elterjedése Európában"
       },
@@ -2166,16 +2260,20 @@
         "esemeny": "a városok újjáéledése és a céhek kialakulása"
       },
       {
+        "ev": "14. sz.",
+        "esemeny": "mezőgazdasági és demográfiai válság (éhínség, „kis jégkorszak”, pestis)"
+      },
+      {
+        "ev": "476–1492",
+        "esemeny": "a középkor"
+      },
+      {
         "ev": "1347",
         "esemeny": "a nagy pestisjárvány kitörése Európában"
       },
       {
         "ev": "1351",
         "esemeny": "I. (Nagy) Lajos törvényei: kilenced, szabad költözés"
-      },
-      {
-        "ev": "14. sz.",
-        "esemeny": "mezőgazdasági és demográfiai válság (éhínség, „kis jégkorszak”, pestis)"
       }
     ],
     "modszer": {
@@ -2390,6 +2488,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
@@ -2435,6 +2537,21 @@
           "A **Hanza** az északi-tengeri és balti városok (pl. Hamburg, Lübeck) szövetsége volt: Londontól Novgorodig készterméket (posztót, fegyvert) vittek, és nyersanyagot (fát, prémet) hoztak.",
           "A **levantei kereskedelem** a Földközi-tenger keleti partjáról hozott luxuscikkeket (fűszer, selyem); fő haszonélvezői az itáliai városok, **Velence** és Genova voltak.",
           "A harmadik fő útvonal a Rajna menti városokat kötötte össze szárazföldön."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Hűbériség: a király vagy egy nagyúr földet és kiváltságot adományozott, cserébe katonai szolgálatot és hivatalviselést várt. A kezdetben csak élethosszig vagy a szolgálat idejére szóló birtok (**benefícium**) később örökölhetővé vált (**feudum**). A **hűbéreskü** során a hűbérúr (senior) és a **vazallus** kölcsönös hűséget fogadott. A nagyhűbéresek maguk is adományoztak: így jött létre a **hűbéri lánc**.",
+          "A középkori város hét kiváltsága: **egyösszegű adózás**, **árumegállító jog**, **önigazgatás**, **vásártartás**, **szabad plébánosválasztás**, **szabad bíróválasztás** és **városfal** emelése.",
+          "Gazdálkodás: a kora középkorban (5–11. sz.) az uradalmak **önellátók** voltak. A késő középkorban (12–15. sz.) a felesleget piacra vitték, így erősödött az árutermelés. A **nehézeke** a kemény talajt is mélyen feltörte."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint erősen ajánlott tudni: az **uradalom részeit** és jellemzőit ábra alapján; a **középkori város felépítését és 7 kiváltságát**; a **céhek** működését (a tanárnál piros betűs!); a **hűbérúr és a vazallus** kapcsolatát."
         ]
       }
     ]
@@ -2943,6 +3060,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [],
@@ -2978,6 +3099,19 @@
           "A szerzetesek térítettek, kódexeket másoltak, és új mezőgazdasági módszereket adtak át a környező falvak népének.",
           "A 14. században a fejlődés megtorpant: a **pestisjárvány** (1347) és a romló életkörülmények parasztfelkelésekhez vezettek Nyugat-Európában és Magyarországon is.",
           "A **Dózsa György** vezette **1514-es** parasztháborút leverték; büntetésül a parasztokat **röghöz kötötték** (megtiltották a szabad költözést)."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Az Árpád-kori Magyarországon megtelepedett szerzetesrendek között a bencések, ciszterciek és pálosok mellett ott voltak a **premontreiek** is (pl. Ócsa), később a ferencesek és a domonkosok."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint erősen ajánlott tudni a **keresztény egyház hierarchiáját** (pápa – érsek – püspök – plébános, mellettük a káptalan)."
         ]
       }
     ]

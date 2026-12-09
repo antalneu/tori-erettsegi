@@ -181,6 +181,10 @@
       {
         "nev": "gentry és yeoman",
         "def": "Angliában a **gentry** a nem főnemesi, gazdálkodó földbirtokos réteg, a **yeoman** a tehetősebb szabad paraszt. Mindketten piacra termeltek és bérmunkásokat alkalmaztak, így vállalkozóvá, polgárosodóvá váltak."
+      },
+      {
+        "nev": "piacgazdaság",
+        "def": "Olyan gazdaság, amelyben a termelést és az árakat a piac, vagyis a kereslet és a kínálat szabályozza; a kapitalizmus alapja."
       }
     ],
     "szemelyek": [
@@ -448,6 +452,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
@@ -492,6 +500,21 @@
           "**Eredeti tőkefelhalmozás**: az a folyamat, amelyben a termelő (pl. a paraszt) elveszíti a termelőeszközét (a földet), ezért bérmunkára kényszerül, a tőke pedig kevesek kezében gyűlik össze.",
           "A **kiadási (Verlag-) rendszerben** a kereskedő kiadta a nyersanyagot (pl. gyapjút) a falusi háziiparosoknak, majd átvette és eladta a kész terméket – így megkerülte a céhek korlátait. Ennek továbbfejlődése lett a **manufaktúra**.",
           "A tőkés gazdálkodás célja a **haszon növelése** volt; a vállalkozók egyre gyakrabban vettek fel hitelt. Ekkor emelkedtek fel a nagy bankárcsaládok, mint az augsburgi **Fuggerek** (ők pénzelték V. Károly császárrá választását, és a felvidéki rézbányászatban is érdekeltek voltak)."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A kapitalizmus = **piacgazdaság**: a piac (kereslet és kínálat) a gazdaság fő mozgatója, a hangsúly a termelésbe fektetett tőkén van.",
+          "A felfedezések után a kereskedelem súlypontja a Földközi-tengerről az Atlanti-óceán partjára került. Nyugat-Európa iparcikkeket adott Közép-Európának, onnan mezőgazdasági termékeket kapott: ez a nemzetközi munkamegosztás."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint alaposan tudd a **manufaktúrák jellemzőit**, és ismerd fel őket akkor is, ha a feladat összekeveri őket a céhekkel.",
+          "Tudd a középkori **kereskedelmi útvonalak** helyét, és hogy hogyan változtak a földrajzi felfedezések után (atlasz)."
         ]
       }
     ]
@@ -681,6 +704,14 @@
       {
         "nev": "hugenották",
         "def": "A franciaországi reformátusok (kálvinisták) neve; üldözésük és a velük vívott harcok vallásháborúkhoz vezettek."
+      },
+      {
+        "nev": "presbitérium",
+        "def": "A református gyülekezet választott világi vezetőiből (presbiterekből) és a lelkészből álló testület, amely az egyházközséget irányítja."
+      },
+      {
+        "nev": "anabaptizmus",
+        "def": "„Újrakeresztelők”: radikális reformációs irányzat, csak a felnőttkori, tudatos keresztséget fogadta el; mind a katolikusok, mind a többi protestáns üldözte."
       }
     ],
     "szemelyek": [
@@ -733,6 +764,16 @@
         "nev": "Sylvester János",
         "evek": "1541: Újszövetség",
         "szerep": "Humanista tudós, aki 1541-ben elkészítette az Újszövetség első magyar nyelvű fordítását – az anyanyelvű írásbeliség úttörője."
+      },
+      {
+        "nev": "I. Erzsébet",
+        "evek": "1533–1603; angol királynő 1558–1603",
+        "szerep": "VIII. Henrik lánya; megszilárdította az anglikán egyházat, alatta győzte le Anglia a spanyol Armadát (1588)."
+      },
+      {
+        "nev": "Dévai Bíró Mátyás",
+        "evek": "kb. 1500–1545",
+        "szerep": "Wittenbergben tanult prédikátor, a lutheri tanok egyik első hirdetője Magyarországon („magyar Luther”)."
       }
     ],
     "evszamok": [
@@ -753,24 +794,20 @@
         "esemeny": "A pápa jóváhagyja a jezsuita rendet."
       },
       {
-        "ev": "1545",
-        "esemeny": "A tridenti zsinat megnyitása (1545–1563)."
-      },
-      {
-        "ev": "1555",
-        "esemeny": "Augsburgi vallásbéke: a fejedelmek dönthetnek alattvalóik vallásáról."
-      },
-      {
         "ev": "1541",
         "esemeny": "Sylvester János elkészíti az Újszövetség első magyar fordítását."
+      },
+      {
+        "ev": "1545",
+        "esemeny": "A tridenti zsinat megnyitása (1545–1563)."
       },
       {
         "ev": "1553",
         "esemeny": "Szervét Mihályt Genfben megégetik antitrinitárius tanai miatt."
       },
       {
-        "ev": "1590",
-        "esemeny": "Megjelenik a vizsolyi Biblia (Károli Gáspár fordítása)."
+        "ev": "1555",
+        "esemeny": "Augsburgi vallásbéke: a fejedelmek dönthetnek alattvalóik vallásáról."
       },
       {
         "ev": "1568",
@@ -781,12 +818,16 @@
         "esemeny": "Szent Bertalan-éj: Párizsban és Franciaországban a katolikusok hugenották tömegeit gyilkolják meg (augusztus 24-től)."
       },
       {
-        "ev": "1635",
-        "esemeny": "Pázmány Péter megalapítja a nagyszombati egyetemet."
+        "ev": "1590",
+        "esemeny": "Megjelenik a vizsolyi Biblia (Károli Gáspár fordítása)."
       },
       {
         "ev": "1598",
         "esemeny": "IV. Henrik nantesi ediktuma: a hugenották korlátozott vallásszabadságot kapnak."
+      },
+      {
+        "ev": "1635",
+        "esemeny": "Pázmány Péter megalapítja a nagyszombati egyetemet."
       },
       {
         "ev": "1648",
@@ -1005,6 +1046,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
@@ -1050,6 +1095,24 @@
           "A **tiltott könyvek jegyzékét (Index)** IV. Pál pápa adta ki először (1559).",
           "XIV. Lajos **1685-ben visszavonta** a nantes-i ediktumot, sok hugenotta elhagyta Franciaországot.",
           "A **harmincéves háború** (1618–1648) négy szakaszban zajlott (cseh–pfalzi, dán, svéd, francia–svéd); a császári hadvezérek közül **Wallenstein** és **Tilly** a legismertebb. A vesztfáliai béke elismerte a német fejedelemségek – kb. **300 állam** – önállóságát, ez meggyengítette a császári hatalmat."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Az **evangélikus** (lutheránus) tanítás: hit általi üdvözülés, a Biblia az egyetlen tekintély, anyanyelvű istentisztelet. Elveti a búcsúcédulákat, az egyház gazdagságát és a pápa hatalmát, az egyházi birtokok világi kézbe kerülnek (szekularizáció).",
+          "A **református** (kálvinista) tanítás: **predesztináció** (eleve elrendelés), dísztelen templomok, egyházi hierarchia nélkül; a gyülekezetet a választott **presbitérium** irányítja. Fontos az iskoláztatás és a dolgos, takarékos élet, és elismeri a zsarnokkal szembeni ellenállás jogát.",
+          "Az **anabaptisták** (újrakeresztelők) csak a felnőttkori keresztséget fogadták el. Az antitrinitáriusokat (unitáriusokat) szinte mindenütt üldözték, kivéve Lengyelországot és Erdélyt.",
+          "Angliában **I. Erzsébet** (1558–1603) uralkodása alatt szilárdult meg az anglikán egyház.",
+          "Magyarországon **Dévai Bíró Mátyást** „magyar Lutherként” emlegették. **Sylvester János** 1541-ben Sárvár-Újszigeten kiadta az **Újtestamentum** első teljes magyar fordítását. Nyomdák alakultak (Sárvár, Sárospatak, Debrecen). A reformáció főleg Erdélyben, a hódoltságban, a Királyság keleti részén, valamint a szász és a felvidéki városokban terjedt el."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint alaposan tudd a **katolikus megújulás** és a **protestáns vallások** (lutheránus, református, antitrinitárius/unitárius, anglikán) jellemzőit és elterjedésük helyszíneit.",
+          "Tudd a **barokk stílus** jellemzőit is (képről felismerés)."
         ]
       }
     ]
@@ -1243,6 +1306,14 @@
       {
         "nev": "végvári vitézek",
         "def": "A végvárak katonái: nemes és jobbágy között álló önálló társadalmi réteg. Zsoldjuk gyakran késett („se pénz, se posztó”); harcoltak, portyáztak, földet műveltek, költők (Balassi Bálint, Tinódi Lantos Sebestyén) énekelték meg hőstetteiket."
+      },
+      {
+        "nev": "ráják",
+        "def": "A török birodalom nem muszlim (keresztény, zsidó) alattvalói; vallásukat megtarthatták, de külön adót (haradzs) fizettek."
+      },
+      {
+        "nev": "palánkvár",
+        "def": "Fából, cölöpökből és földből épített egyszerű erődítmény; a 16–17. századi magyar végvárrendszer sok kisebb vára ilyen volt."
       }
     ],
     "szemelyek": [
@@ -1314,10 +1385,6 @@
     ],
     "evszamok": [
       {
-        "ev": "1521",
-        "esemeny": "Nándorfehérvár eleste – összeomlik a déli végvárrendszer."
-      },
-      {
         "ev": "1505",
         "esemeny": "Rákosi végzés: utód híján csak magyar embert választanak királlyá."
       },
@@ -1328,6 +1395,10 @@
       {
         "ev": "1515",
         "esemeny": "Habsburg–Jagelló házassági szerződés."
+      },
+      {
+        "ev": "1521",
+        "esemeny": "Nándorfehérvár eleste – összeomlik a déli végvárrendszer."
       },
       {
         "ev": "1526",
@@ -1563,6 +1634,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
@@ -1609,6 +1684,21 @@
           "A végvárakat a kor új haditechnikájához igazították: **olasz rendszerű, előreugró bástyákkal** erősítették meg őket, hogy az ágyútűz ellen is védhetők legyenek.",
           "A végvárak építését és a katonák zsoldját nagyrészt a **bécsi udvar és a birodalom** fizette, mert a magyar adóbevétel (amelyet csak a jobbágyok fizettek) erre nem volt elég.",
           "**1552-ben** elesett **Temesvár** is: védője, **Losonczy István** szabad elvonulás ígéretére feladta, de a törökök megszegték a megállapodást, és őt is megölték."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A végvárak jó része egyszerű **palánkvár** volt: földdel töltött, fából és cölöpökből épített fal.",
+          "A hódoltság közigazgatása: **vilajet** (élén a beglerbég vagy pasa), azon belül **szandzsák** (élén a bég). A nem muszlim alattvalók, a **ráják** fizették a **haradzsot** (állami fejadót). A török katonaság: **szpáhik** (lovasok, szolgálati birtokkal) és **janicsárok** (gyalogság).",
+          "Az **iszlám** öt alappillére: a hitvallás (egy Isten, Allah, és prófétája, Mohamed), a napi ötszöri ima Mekka felé fordulva, az alamizsna, a böjt a ramadán hónapjában és a zarándoklat Mekkába."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint tudd az **1521–1566 közötti háborús időszakot**: a csatákat és várostromokat térképről és forrásból is fel kell ismerni (pl. a várvédő, a résztvevők neve vagy a csata menete alapján)."
         ]
       }
     ]
@@ -1819,9 +1909,18 @@
         "nev": "II. Rákóczi György",
         "evek": "fejedelem 1648–1660",
         "szerep": "Erdély fejedelme; az ő idejében ért véget a fejedelemség fénykora."
+      },
+      {
+        "nev": "Pázmány Péter",
+        "evek": "1570–1637; esztergomi érsek 1616-tól",
+        "szerep": "Jezsuita szerzetes, a magyarországi katolikus megújulás vezetője; magyar nyelvű vitairatai a magyar próza mesterművei. 1635-ben Nagyszombatban egyetemet alapított."
       }
     ],
     "evszamok": [
+      {
+        "ev": "1437",
+        "esemeny": "Kápolnai unió: a három rendi nemzet szövetsége"
+      },
       {
         "ev": "1541",
         "esemeny": "Buda eleste; a keleti országrész János Zsigmondé lesz – az Erdélyi Fejedelemség kialakulásának kezdete."
@@ -1857,6 +1956,10 @@
       {
         "ev": "1630–1648",
         "esemeny": "I. Rákóczi György fejedelemsége."
+      },
+      {
+        "ev": "1635",
+        "esemeny": "Pázmány Péter egyetemet alapít Nagyszombatban"
       },
       {
         "ev": "1691",
@@ -2050,6 +2153,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
@@ -2090,6 +2197,23 @@
           "Bethlen **merkantilista** szellemben irányította a gazdaságot: a **só, a méz, a viasz és a nemesfém** kereskedelme a fejedelem kizárólagos joga (monopóliuma) volt.",
           "Védővámokkal óvta az erdélyi termékeket, és **külföldi mesterembereket** telepített le.",
           "Külpolitikai célja az volt, hogy a Habsburgok ellen fellépve **egyesítse a Magyar Királyságot és Erdélyt**; ezért kapcsolódott be protestáns oldalon a harmincéves háborúba."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Erdély rendjei, a „**három nemzet**”: a magyar nemesség, a székely előkelők (**lófők**) és a szász polgárság. Szövetségük a **kápolnai unióval** (1437) kezdődött a Budai Nagy Antal-féle parasztfelkelés idején. Csak nekik volt politikai joguk.",
+          "A **románok** nem alkottak rendet: nem volt saját területük (magyar vármegyékben és a szászok földjén éltek), sokan pásztorkodtak (juh, kecske), ortodox vallásúak voltak, és nem volt politikai képviseletük.",
+          "**Debrecen**, a „kálvinista Róma” a magyar reformátusság központja lett.",
+          "Az ellenreformáció vezéralakja, **Pázmány Péter** esztergomi érsek 1635-ben **Nagyszombatban** egyetemet alapított."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint tudd az **Erdélyi Fejedelemséget etnikailag**: a lakosok helyét, vallását, foglalkozását (volt már esszétéma!).",
+          "Tudd a reformáció és az ellenreformáció megjelenését a három részre szakadt ország területein."
         ]
       }
     ]
@@ -2272,6 +2396,22 @@
       {
         "nev": "Újszerzeményi Bizottság",
         "def": "A visszafoglalt (újonnan szerzett) területek ügyeit intéző bécsi bizottság (Kollonich bíboros irányította); a szabadságharc egyik oka a működése miatti elégedetlenség."
+      },
+      {
+        "nev": "fegyverváltság",
+        "def": "A töröktől visszafoglalt birtokokért fizetendő összeg (a birtok értékének kb. 10%-a), mert a bécsi udvar szerint a területet a császári fegyverek szerezték vissza."
+      },
+      {
+        "nev": "ellenállási záradék",
+        "def": "Az Aranybulla (1222) pontja, amely a nemeseknek jogot adott ellenállni a törvénysértő királynak; 1687-ben a rendek lemondtak róla."
+      },
+      {
+        "nev": "Diploma Leopoldinum",
+        "def": "I. Lipót 1691-es oklevele, amely Erdélyt a Habsburgok uralma alá helyezte; elismerte a rendi jogokat és a négy bevett vallást."
+      },
+      {
+        "nev": "etnikailag heterogén",
+        "def": "Több nemzetiség (etnikum) által lakott, vegyes összetételű (ellentéte: homogén). Magyarország a 18. század végére ilyen lett."
       }
     ],
     "szemelyek": [
@@ -2336,6 +2476,10 @@
       {
         "ev": "1687",
         "esemeny": "Második mohácsi csata (keresztény győzelem); pozsonyi országgyűlés: a Habsburg örökösödés elismerése, az ellenállási jog feladása."
+      },
+      {
+        "ev": "1691",
+        "esemeny": "Diploma Leopoldinum: Erdély a Habsburgok uralma alá kerül"
       },
       {
         "ev": "1697",
@@ -2557,6 +2701,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
@@ -2615,6 +2763,24 @@
           "A betelepülőket **földdel és több évi adókedvezménnyel** csábították; a szervezett telepítéssel érkező németek (**svábok**) gyakran előre felépített falvakba költözhettek, eszközöket és igásállatot is kaptak.",
           "Benépesült a **Bácska**, a **Bánság (Bánát)** és a határőrvidék is.",
           "A mezőgazdaságban megjelentek az amerikai eredetű **kapásnövények (kukorica, burgonya)**, és a szabad téri, rideg állattartást fokozatosan felváltotta az **istállózó állattartás**, amelyhez takarmánynövényeket kellett termeszteni."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A visszafoglalt területek a bécsi **Udvari Kamara** irányítása alá kerültek. Az **Újszerzeményi Bizottság** (az 1680-as évek végétől) vizsgálta a birtokjogot. Aki nem tudta okirattal igazolni, vagy nem fizette meg a **fegyverváltságot** (a birtok értékének 10%-át), elveszíthette birtokát, és sok föld idegen kézbe került.",
+          "Az 1687-es pozsonyi országgyűlésen a rendek elismerték a Habsburg-ház fiágának örökös királyságát, és lemondtak az Aranybulla **ellenállási záradékáról**.",
+          "Erdély a **Diploma Leopoldinummal** (1691) került Habsburg-uralom alá. A rendi jogokat és a négy bevett vallást elismerték, de az országot Bécsből irányították.",
+          "Rákóczi 1703-ban Lengyelországból, **Kárpátalja** felől tért vissza. A család egyik központja **Sárospatak** volt, ahol az 1708-as országgyűlés felszabadította a katonáskodó jobbágyokat. A **Délvidéken** a szerbek a Habsburgok oldalán harcoltak a kurucok ellen.",
+          "A 18. századi betelepítés és bevándorlás után Magyarország **etnikailag heterogén** (soknemzetiségű) ország lett, a magyarság a lakosság felénél kisebb arányra esett vissza."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint Magyarország benépesítésénél alaposan tudd a **népeket, jellemzőiket(!) és helyüket**, magadtól és atlasz vagy forrás segítségével is.",
+          "Az egész **Rákóczi-szabadságharcot** tudd az előzményektől a szatmári békéig."
         ]
       }
     ]
@@ -2815,6 +2981,10 @@
       {
         "nev": "enciklopédisták",
         "def": "A francia Enciklopédia (1751–1772) szerkesztői és szerzői (Diderot, d'Alembert és mások), akik a kor tudását összegezték és terjesztették."
+      },
+      {
+        "nev": "Direktórium",
+        "def": "Az öttagú végrehajtó testület, amely a jakobinusok bukása után, 1795 és 1799 között kormányozta Franciaországot; Napóleon államcsínye döntötte meg."
       }
     ],
     "szemelyek": [
@@ -2893,6 +3063,10 @@
         "esemeny": "Az angol Jognyilatkozat – az alkotmányos monarchia alapja."
       },
       {
+        "ev": "1707",
+        "esemeny": "Anglia és Skócia egyesülése (Nagy-Britannia)"
+      },
+      {
         "ev": "1748",
         "esemeny": "Montesquieu: A törvények szelleméről (hatalmi ágak megosztása)."
       },
@@ -2923,6 +3097,10 @@
       {
         "ev": "1793–1794",
         "esemeny": "Jakobinus diktatúra Franciaországban."
+      },
+      {
+        "ev": "1795–1799",
+        "esemeny": "A Direktórium kormányzása Franciaországban"
       },
       {
         "ev": "1799",
@@ -3156,6 +3334,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
@@ -3213,6 +3395,23 @@
           "Az 1791-es alkotmány **vagyoni cenzushoz** kötötte a választójogot – ez a radikális **jakobinusokat** elégedetlenné tette. A háborút kezdetben a mérsékelt **girondiak** sürgették. **1792 szeptemberében Valmynál** a francia sereg megállította a poroszokat, és kikiáltották a köztársaságot.",
           "A jakobinus diktatúra alatt **Robespierre** a mérsékeltebb **Dantont** is kivégeztette. A paraszti termények elkobzása (rekvirálás) és a terror elvette a diktatúra támogatottságát.",
           "Napóleon **1804-ben** császárrá koronázta magát; ugyanebben az évben jelent meg a **polgári törvénykönyv** (Code civil). Oroszországban **Borogyinónál** még győzött, de Kutuzov a „felperzselt föld” taktikájával visszavonulásra kényszerítette; **1813-ban Lipcsénél** („népek csatája”) vereséget szenvedett."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A jakobinus diktatúra (Robespierre) bukása után a **Direktórium** (1795–1799) kormányzott. Napóleon 1799-ben államcsínnyel vette át a hatalmat, 1804-ben császár lett, 1814-ben megbukott.",
+          "Anglia és Skócia 1707-ben egyesült Nagy-Britanniává, 1801-ben pedig Írországgal is (Nagy-Britannia és Írország Egyesült Királysága).",
+          "Az amerikai alkotmány (1787) szerint a kongresszus két háza a **képviselőház** (a lakosság arányában választják) és a **szenátus** (minden tagállam 2 szenátort küld). A szabadságjogokat (vallás-, szólás-, sajtószabadság) az alkotmány első kiegészítései (Bill of Rights, 1791) garantálják."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint az **Emberi és polgári jogok nyilatkozatát** gyakran kérdezik a felvilágosodással összefüggésben, ezért olvasd át a pontjait.",
+          "A **felvilágosodás gondolkodóit**, műveiket és gondolataikat mindig forrás keretében kérdezik, önmagukban vagy más leckével (pl. az angol alkotmányos monarchiával) összekötve.",
+          "Tudd az angol alkotmányos monarchia működését is."
         ]
       }
     ]
@@ -3374,6 +3573,14 @@
       {
         "nev": "„kalapos király”",
         "def": "II. József gúnyneve, mert nem koronáztatta meg magát magyar királlyá, így nem kellett esküt tennie a rendi alkotmányra."
+      },
+      {
+        "nev": "Urbárium",
+        "def": "Mária Terézia úrbéri rendelete (1767): egységesen szabályozta és maximálta a jobbágytelek nagyságát és a jobbágyterheket (robot, kilenced)."
+      },
+      {
+        "nev": "holt nyelv",
+        "def": "Olyan nyelv, amelyet senki sem beszél anyanyelveként, csak írásban és tanult nyelvként él (pl. a latin)."
       }
     ],
     "szemelyek": [
@@ -3440,12 +3647,12 @@
         "esemeny": "Nyelvrendelet (német hivatalos nyelv)."
       },
       {
-        "ev": "1785",
-        "esemeny": "Jobbágyrendelet: az örökös jobbágyság eltörlése Magyarországon."
-      },
-      {
         "ev": "1784",
         "esemeny": "A Horea-felkelés Erdélyben; ugyanebben az évben a nyelvrendelet."
+      },
+      {
+        "ev": "1785",
+        "esemeny": "Jobbágyrendelet: az örökös jobbágyság eltörlése Magyarországon."
       }
     ],
     "modszer": {
@@ -3652,13 +3859,18 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
       "A vámrendelet évszáma (1754) webes forrással nem igazolt (közismert tankönyvi adat); a többi rendelet évszáma és a visszavonás három kivétele ellenőrizve (lásd forrasok).",
       "A kerületi beosztás és a nemesség összeírása miatti tiltakozás részleteit külön nem ellenőriztem.",
       "Nem vettük fel, mert webes forrással nem igazoltuk (tanári anyag): a Carolina Resolutio (1731), a Szent Korona Budára vitele (1790), a „jobbágy” elnevezés eltörlése és a szabad házasodás a jobbágyrendeletben, a Ratio Educationis részletei (tanári képesítés, új tantárgyak, jobbágygyerekek iskoláztatása), az úrbéri rendelet földtípusai (úrbéres és majorsági), a koporsós temetés eltörlése.",
-      "Eltérés: az en.wikipedia II. József-szócikke a jobbágyság eltörlését 1781-re teszi, a magyar tankönyvi (és a lecke) évszám 1785 – a magyar kerettantervi adatot tartjuk."
+      "Eltérés: az en.wikipedia II. József-szócikke a jobbágyság eltörlését 1781-re teszi, a magyar tankönyvi (és a lecke) évszám 1785 – a magyar kerettantervi adatot tartjuk.",
+      "A tanári lista „vetési pátens” fogalmát egyik általam ismert forrásban sem tudtam azonosítani, ezért nem vettem fel."
     ],
     "atlasz": [
       {
@@ -3695,6 +3907,24 @@
           "A pápai rendelkezések kihirdetését királyi engedélyhez kötötte. **VI. Pius pápa** 1782-ben személyesen Bécsbe utazott, hogy jobb belátásra bírja – eredménytelenül.",
           "**Jobbágyrendelete** (1785) a szabad költözés mellett azt is lehetővé tette, hogy a jobbágyok szabadon **mesterséget tanuljanak**.",
           "A vármegyék helyett az országot **tíz kerületre** osztotta, élükön királyi biztosokkal."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A **Pragmatica Sanctio** (1722–23, III. Károly) szerint Ausztria és Magyarország „**oszthatatlanul és elválaszthatatlanul**” együtt öröklődik, a leányágon is.",
+          "Az úrbéri rendelet (**Urbárium**, 1767) előzménye a jobbágyfelkelés veszélye volt. Maximálta a jobbágyterheket (robot, kilenced), és elkülönítette a majorsági és az úrbéres földet. Következménye a feudális viszonyok rögzítése lett.",
+          "A **Ratio Educationis** (1777) egységes tanügyi rendelet volt a népiskolától az egyetemig, állami tantervekkel és új tantárgyakkal (pl. történelem). A jobbágyokat is utasította, hogy iskolába járassák gyermekeiket, de tényleges tankötelezettség nem valósult meg.",
+          "II. József **nyelvrendelete** (1784) a közigazgatás nyelvévé a latin helyett a németet tette. Érve az volt, hogy a latin **holt nyelv**: senki sem beszéli anyanyelveként.",
+          "Halálos ágyán (1790) II. József a türelmi, a jobbágy- és a lelkészi rendelet kivételével visszavonta rendeleteit."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint Mária Terézia és II. József **összes rendeletét** fel kell ismerni forrás alapján.",
+          "Minden rendeletnél tudj az **előzmény – tartalom – cél – következmény** szempontokból legalább 1-1 elemet: az esszében a tény és a megállapítás miatt ez kell."
         ]
       }
     ]

@@ -222,20 +222,20 @@
     "esemeny": "A bécsi kongresszus és a Szent Szövetség – a konzervatív rend helyreállítása"
    },
    {
-    "ev": "1830–1848",
-    "esemeny": "A magyar reformkor – a liberális és nemzeti eszmék magyarországi programja"
-   },
-   {
-    "ev": "1848",
-    "esemeny": "Európai forradalmak („népek tavasza”): liberális és nemzeti követelések; Metternich bukása"
-   },
-   {
     "ev": "1820-as évek",
     "esemeny": "Az első forradalmi hullám: Görögország, Spanyolország, Itália"
    },
    {
+    "ev": "1830–1848",
+    "esemeny": "A magyar reformkor – a liberális és nemzeti eszmék magyarországi programja"
+   },
+   {
     "ev": "1830-as évek",
     "esemeny": "A második forradalmi hullám: Párizs, Belgium, Lengyelország"
+   },
+   {
+    "ev": "1848",
+    "esemeny": "Európai forradalmak („népek tavasza”): liberális és nemzeti követelések; Metternich bukása"
    },
    {
     "ev": "1848. február 22. – március 15.",
@@ -423,11 +423,14 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
-   "A nemzetek gazdagsága 1776-os megjelenése: közismert adat, ebben a futásban külön webes ellenőrzés nélkül.",
-   "Az 1820-as évek forradalmi hullámának országai (Görögország, Spanyolország, Itália) és az 1830-as hullám (Párizs, Belgium, Lengyelország): csak a tanári diából, webes forrás ezt nem erősítette meg (az en.wikipedia 1830-ból a belga és a francia forradalmat említi)."
+   "A nemzetek gazdagsága 1776-os megjelenése: közismert adat, ebben a futásban külön webes ellenőrzés nélkül."
   ],
   "atlasz": [
    {
@@ -444,6 +447,23 @@
      "Államformaként a liberálisok az **alkotmányos monarchiát** vagy a **köztársaságot** fogadták el – mindkettőben érvényesül a hatalommegosztás.",
      "A nacionalizmus szerint a nemzetet a **közös terület, nyelv, kultúra, hagyományok és történelem** fűzi össze. Kirekesztővé (negatívvá) válik, ha a többség a saját nyelvét, kultúráját akarja ráerőltetni a kisebbségekre.",
      "A konzervativizmus a francia forradalom **terrorja és egyházellenessége** láttán erősödött meg; a változást csak fokozatos reformokkal, forradalom nélkül tartotta elfogadhatónak."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "A **felvilágosodás** a 18. században Angliából indult, és Franciaországban érte el csúcspontját. Az ész erejébe vetett hittel készítette elő a 19. század eszméit.",
+     "A nacionalizmus két szinten jelent meg. **Kulturálisan**: a nemzeti nyelvért folyó küzdelem, a történelmi múlt kutatása, a hagyományok, népzene, néptánc, irodalom ápolása. **Politikailag**: az egységes, független nemzetállam megteremtése, ez közös cél volt a liberalizmussal.",
+     "A konzervativizmus jelszava lehetne: „régiből, ami jó, megtartani, s egyszerre javítani”. Nem gyökeres változást, hanem lassú, fokozatos reformokat akart.",
+     "A forradalmi hullámok: az **1820-as években** Spanyolország, Itália (Nápoly, Piemont) és Görögország (szabadságharc a török ellen); **1830-ban** a párizsi júliusi forradalom, Belgium függetlenné válása és a lengyel felkelés; **1848-ban** a „népek tavasza”.",
+     "A munkásság érdekeit képviselő **szocializmust** és **marxizmust** (Marx és Engels: *Kommunista kiáltvány*, 1848) a Polgári nemzetállam és marxizmus lecke tárgyalja."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint az **eszméket** (liberalizmus, nacionalizmus, konzervativizmus, szocializmus) és jellemzőiket gyakran kérdezik forrás alapján, és esszé is lehet belőlük. Forrásból kell felismerned és megkülönböztetned őket."
     ]
    }
   ]
@@ -635,6 +655,10 @@
    {
     "nev": "vetésforgó",
     "def": "A földet évente más-más növénnyel vetik be, így pihentetés nélkül is megújul a talaj; a mezőgazdasági termelés ettől nőtt."
+   },
+   {
+    "nev": "monopolkapitalizmus",
+    "def": "A 19. század végétől kialakuló kapitalizmus, amelyben néhány óriásvállalat (kartell, tröszt, konszern) uralja a piacot, és korlátozza a szabad versenyt; a banktőke összefonódik az iparral."
    }
   ],
   "szemelyek": [
@@ -706,6 +730,10 @@
   ],
   "evszamok": [
    {
+    "ev": "1689",
+    "esemeny": "Angol jognyilatkozat: alkotmányos monarchia, politikai feltétel az angliai iparosodáshoz"
+   },
+   {
     "ev": "1764",
     "esemeny": "Hargreaves fonógépe (spinning jenny)"
    },
@@ -738,24 +766,20 @@
     "esemeny": "Edison izzólámpája"
    },
    {
-    "ev": "1908",
-    "esemeny": "A Ford T-modell gyártásának kezdete"
-   },
-   {
-    "ev": "1913",
-    "esemeny": "Ford bevezeti a mozgó futószalagot"
-   },
-   {
-    "ev": "1689",
-    "esemeny": "Angol jognyilatkozat: alkotmányos monarchia, politikai feltétel az angliai iparosodáshoz"
-   },
-   {
     "ev": "1881",
     "esemeny": "Az első budapesti telefonközpont (Puskás Tivadar)"
    },
    {
     "ev": "1893",
     "esemeny": "Csonka János és Bánki Donát karburátora"
+   },
+   {
+    "ev": "1908",
+    "esemeny": "A Ford T-modell gyártásának kezdete"
+   },
+   {
+    "ev": "1913",
+    "esemeny": "Ford bevezeti a mozgó futószalagot"
    }
   ],
   "modszer": {
@@ -947,6 +971,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -979,6 +1007,21 @@
      "A világgazdaságban kialakult a fejlett **centrum** és az elmaradottabb **periféria**. Nagy-Britannia vezető szerepét gyarmatbirodalma is biztosította – jelképe **Viktória királynő** (ur. 1837–1901) lett.",
      "A **monopóliumok** formái: a **kartell** (árban, piacfelosztásban egyeznek meg a cégek), a **szindikátus** (közös értékesítés), a **tröszt** (teljes összeolvadás) és a **konszern** (különböző ágazatok vállalatai egy irányítás alatt).",
      "A tőkések egyre gyakrabban fektettek be gyarmatokon és elmaradott országokban, mert ott nagyobb volt a haszon – ez a **tőkekivitel**. A legismertebb bankárcsalád a **Rothschild** család volt."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "Időrend: az **első ipari forradalom** a 18. század második felében Angliában indult (textilipar, gőzgép, vasút, gőzhajó), a **második** a 19. század második felében, főleg Németországban és az USA-ban (elektromosság, vegyipar, robbanómotor, acél, autó).",
+     "Az autógyártás húzóágazat lett: a robbanómotorhoz benzin kellett, ez felpörgette a kőolaj-finomítást. A **Ford T-modell** (tervezésében **Galamb József** is részt vett) futószalagon készült, de igazi tömegtermék csak a két világháború között lett.",
+     "A második ipari forradalom végére a szabadversenyes kapitalizmust a **monopolkapitalizmus** váltotta fel: néhány óriásvállalat határozta meg a piacot és az árakat."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint az első és a második ipari forradalom **vívmányait és szakszavait** (futószalag, tömegtermelés, gőzhajó, gyár mint új üzemforma) kérdezik a rövid feladatokban."
     ]
    }
   ]
@@ -1181,6 +1224,18 @@
    {
     "nev": "Fiatal Magyarország",
     "def": "Radikális fiatal értelmiségiek és nemesek csoportja (Petőfi Sándor, Jókai Mór), akik a legszélesebb körű változásokat követelték."
+   },
+   {
+    "nev": "kolerafelkelés",
+    "def": "Az 1831-es kolerajárvány idején a felvidéki parasztok felkelése: a fertőtlenítést mérgezésnek hitték. A nemességet a jobbágykérdés rendezésére (érdekegyesítés) ösztönözte."
+   },
+   {
+    "nev": "jus proprietatis",
+    "def": "Birtokbírhatási jog: az a reformkori követelés, hogy nem nemesek is szerezhessenek földtulajdont. Az ősiség megszüntetésével együtt a tőkés gazdaság feltétele volt."
+   },
+   {
+    "nev": "tőkés gazdaság",
+    "def": "Magántulajdonon, bérmunkán és piaci versenyen alapuló gazdaság. A reformerek a feudális kötöttségek (ősiség, robot, céhek, nemesi adómentesség) lebontásával akartak utat nyitni neki."
    }
   ],
   "szemelyek": [
@@ -1247,8 +1302,20 @@
   ],
   "evszamok": [
    {
+    "ev": "1790/91",
+    "esemeny": "A rendek és a Habsburgok kiegyezése: Magyarország saját törvényei szerint kormányozandó"
+   },
+   {
+    "ev": "1794–1795",
+    "esemeny": "A jakobinus mozgalom (Martinovics) és leleplezése"
+   },
+   {
     "ev": "1825",
     "esemeny": "Az uralkodó újra összehívja az országgyűlést; Széchenyi felajánlása a Magyar Tudományos Akadémia létrehozására"
+   },
+   {
+    "ev": "1827",
+    "esemeny": "Széchenyi megalapítja a pesti kaszinót"
    },
    {
     "ev": "1830",
@@ -1259,28 +1326,12 @@
     "esemeny": "A reformkor"
    },
    {
+    "ev": "1831",
+    "esemeny": "Kolerajárvány és felvidéki kolerafelkelés"
+   },
+   {
     "ev": "1832–1836",
     "esemeny": "Az első reformországgyűlés Pozsonyban"
-   },
-   {
-    "ev": "1842",
-    "esemeny": "Az első magyar iparműkiállítás"
-   },
-   {
-    "ev": "1844",
-    "esemeny": "Törvény a magyar államnyelvről; megalakul a Védegylet"
-   },
-   {
-    "ev": "1847",
-    "esemeny": "Megalakul az Ellenzéki Párt, Ellenzéki nyilatkozat"
-   },
-   {
-    "ev": "1790/91",
-    "esemeny": "A rendek és a Habsburgok kiegyezése: Magyarország saját törvényei szerint kormányozandó"
-   },
-   {
-    "ev": "1794–1795",
-    "esemeny": "A jakobinus mozgalom (Martinovics) és leleplezése"
    },
    {
     "ev": "1834–1839",
@@ -1295,8 +1346,24 @@
     "esemeny": "Kossuth a Pesti Hírlap szerkesztője; Széchenyi–Kossuth vita (Kelet népe)"
    },
    {
+    "ev": "1841–1844",
+    "esemeny": "Kossuth a Pesti Hírlap szerkesztője"
+   },
+   {
+    "ev": "1842",
+    "esemeny": "Az első magyar iparműkiállítás"
+   },
+   {
+    "ev": "1844",
+    "esemeny": "Törvény a magyar államnyelvről; megalakul a Védegylet"
+   },
+   {
     "ev": "1846",
     "esemeny": "Pest–Vác vasút; a Konzervatív Párt megalakulása (november)"
+   },
+   {
+    "ev": "1847",
+    "esemeny": "Megalakul az Ellenzéki Párt, Ellenzéki nyilatkozat"
    }
   ],
   "modszer": {
@@ -1478,6 +1545,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -1528,6 +1599,25 @@
      "Szabadulása után Kossuth a **Pesti Hírlap** szerkesztője lett (1841) – az udvar egyes vélekedések szerint azért engedte, hogy így cenzúrázni tudja.",
      "Kossuth elképzelése szerint a jobbágy földjét **állami kárpótlással** váltják meg, amit a jobbágy később részletekben visszafizet; a földesúr a kapott pénzből korszerűsítheti birtokát.",
      "A konzervatívok közül a **fontolva haladók** (pl. Dessewffy Aurél) elfogadták a lassú reformokat, de a Habsburg-kapcsolatot a Pragmatica Sanctio keretei között akarták megőrizni."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "1831-ben a **kolerajárvány** idején a parasztok mérgezésnek hitték a fertőtlenítést, és a Felvidéken **kolerafelkelés** tört ki. A nemesség ebből látta, hogy a jobbágykérdést rendezni kell (érdekegyesítés).",
+     "**Széchenyi** tevékenysége: a pesti **kaszinó** (1827), lóversenyek, gőzhajózás, folyószabályozás, a Vaskapu hajózhatóvá tétele, a Lánchíd, az **Óbudai Hajógyár** kezdeményezése. Főnemesként saját vagyonát is befektette. Programja a gazdaság felől érvelt, és a Habsburgokkal jó viszonyra törekedett, mert félt a forradalomtól és Oroszországtól.",
+     "A *Hitel* (1830) szerint a fejlődés fő akadálya az ősiség és a hitelhiány. Széchenyi azt javasolta, hogy nem nemes is birtokolhasson földet (**jus proprietatis**, birtokbírhatás joga), mert a nemesi vámmentesség és kiváltságok gátolják a jövedelmező gazdálkodást.",
+     "**Kossuth** az 1832–36-os országgyűlésen a távollévő főrendek követeként vett részt, és **Országgyűlési Tudósításaival** lett ismert. **1841–1844** között a **Pesti Hírlapot** szerkesztette. A **Védegylet** (1844) tagjai vállalták, hogy 6 évig csak hazai iparcikket vesznek, ha az kapható. Céljuk a hazai ipar védelme és az örökös tartományoktól való függés csökkentése volt.",
+     "Kossuth célja azonos volt Széchenyiével (polgárosodó, erős Magyarország), de a politikai átalakítást, a szabadságjogokat (törvény előtti egyenlőség, sajtószabadság) és a parasztság bevonását (érdekegyesítés) is sürgette.",
+     "Az **önkéntes örökváltság** alapján a jobbágy a földesúrral kötött szabad megállapodással megválthatta szolgáltatásait és telkét. 1840-ben törvény lett, de pénz híján csak nagyon kevesen éltek vele, és a jobbágyság nagy része addigra már zsellér volt.",
+     "**Wesselényi Miklós** *Balítéletekről* (1833) című műve a nemesi előjogok feladását és a jobbágyság helyzetének javítását sürgette."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint **Széchenyi és Kossuth** reformkori programját, tevékenységét és nézeteit alaposan tudd: mit és miért akartak megvalósítani, mit tettek meg. Ezek **külön-külön esszétémák** is, nem csak feladatok."
     ]
    }
   ]
@@ -1698,6 +1788,10 @@
    {
     "nev": "cenzusos választójog",
     "def": "A választójog vagyoni, műveltségi vagy jövedelmi feltételhez kötött. 1848-ban nem származás, hanem birtok vagy jövedelem alapján kaptak szavazati jogot."
+   },
+   {
+    "nev": "alkotmányos monarchia",
+    "def": "Olyan királyság, ahol az uralkodó hatalmát alkotmány és törvények korlátozzák, a törvényeket a választott országgyűlés hozza, és a kormány az országgyűlésnek felelős. Magyarország 1848 áprilisától ilyen lett."
    }
   ],
   "szemelyek": [
@@ -1932,6 +2026,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -1953,6 +2051,22 @@
      "Önálló **külügyminisztérium nem** jött létre, mert a Pragmatica Sanctio alapján a külügy közös volt; helyette a **„király személye körüli” minisztérium** tartotta a kapcsolatot az udvarral.",
      "A választójog **vagyoni** (földbirtok, városi ház vagy műhely, jövedelem) vagy **műveltségi** cenzushoz kötődött; aki korábban szavazhatott (pl. a nemesek), megtarthatta jogát.",
      "Megszűnt az úrbéri viszony: a **robot, a kilenced és az úriszék**, eltörölték az ősiséget, és a nemesek is adófizetők lettek (**közteherviselés**)."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "A forradalom és szabadságharc időkerete: **1848. március 15. – 1849. augusztus 13.** A szabadságharc Jellasics támadásával kezdődött (1848. szeptember 11.).",
+     "Az **április 11-én** V. Ferdinánd által szentesített törvényekkel Magyarország **alkotmányos monarchia** lett, felelős kormánnyal.",
+     "Az áprilisi törvények hiányosságai: nem rendezték pontosan Ausztria és Magyarország viszonyát (közös hadsereg, külügy, pénzügy); a nemzetiségi kérdéssel nem foglalkoztak; a jobbágyfelszabadítás nem terjedt ki a majorsági földeken élő zsellérekre."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint az **áprilisi törvények tartalmát**, fogalmait és céljait alaposan tudd: mely pontok szolgálták a **polgári átalakulást**, és melyek **Magyarország önállóságát a Habsburg Birodalmon belül**.",
+     "Forrásból kell felismerned és időrendbe tenned a szabadságharc fontos eseményeit (áprilisi törvények, Jellasics támadása, trónfosztás stb.)."
     ]
    }
   ]
@@ -2178,9 +2292,18 @@
     "nev": "Alfred Windisch-Grätz",
     "evek": "19. század",
     "szerep": "Osztrák tábornagy, 1848 októberében Schwechatnál legyőzte a magyarokat, 1849 januárjában bevonult Pestre."
+   },
+   {
+    "nev": "Ivan Paszkevics",
+    "evek": "1782–1856",
+    "szerep": "Orosz tábornagy, az 1849-es cári beavatkozó sereg főparancsnoka; Görgei Világosnál (1849. augusztus 13.) az orosz csapatok előtt tette le a fegyvert."
    }
   ],
   "evszamok": [
+   {
+    "ev": "1848. július 11.",
+    "esemeny": "Az országgyűlés megszavazza a 200 ezer újoncot"
+   },
    {
     "ev": "1848. szeptember 11.",
     "esemeny": "Jelačić horvát bán átlépi a határt"
@@ -2190,12 +2313,24 @@
     "esemeny": "A pákozdi csata"
    },
    {
+    "ev": "1848. október 30.",
+    "esemeny": "Schwechat: Windisch-Grätz legyőzi a Bécs felé induló magyar sereget"
+   },
+   {
     "ev": "1848. december 2.",
     "esemeny": "Ferenc József trónra lépése"
    },
    {
     "ev": "1849. január 5.",
     "esemeny": "Windisch-Grätz bevonul Pestre; a kormány és az országgyűlés Debrecenbe költözik"
+   },
+   {
+    "ev": "1849. január 5.",
+    "esemeny": "Görgei Váci kiáltványa (az osztrák hadsereg bevonulása Pestre január 4–5.)"
+   },
+   {
+    "ev": "1849. február 26–27.",
+    "esemeny": "A kápolnai csata, magyar vereség"
    },
    {
     "ev": "1849. március 4.",
@@ -2210,32 +2345,12 @@
     "esemeny": "A Függetlenségi nyilatkozat Debrecenben"
    },
    {
-    "ev": "1849. május 21.",
-    "esemeny": "Buda visszafoglalása"
-   },
-   {
-    "ev": "1849. augusztus 13.",
-    "esemeny": "A világosi fegyverletétel"
-   },
-   {
-    "ev": "1849. október 6.",
-    "esemeny": "Az aradi vértanúk és Batthyány Lajos kivégzése"
-   },
-   {
-    "ev": "1848. október 30.",
-    "esemeny": "Schwechat: Windisch-Grätz legyőzi a Bécs felé induló magyar sereget"
-   },
-   {
-    "ev": "1849. január 5.",
-    "esemeny": "Görgei Váci kiáltványa (az osztrák hadsereg bevonulása Pestre január 4–5.)"
-   },
-   {
-    "ev": "1849. február 26–27.",
-    "esemeny": "A kápolnai csata, magyar vereség"
-   },
-   {
     "ev": "1849. május 1.",
     "esemeny": "Ferenc József orosz katonai segítséget kér I. Miklós cártól"
+   },
+   {
+    "ev": "1849. május 21.",
+    "esemeny": "Buda visszafoglalása"
    },
    {
     "ev": "1849. július 28.",
@@ -2248,6 +2363,14 @@
    {
     "ev": "1849. augusztus 9.",
     "esemeny": "Temesvár: az utolsó nagy csata"
+   },
+   {
+    "ev": "1849. augusztus 13.",
+    "esemeny": "A világosi fegyverletétel"
+   },
+   {
+    "ev": "1849. október 6.",
+    "esemeny": "Az aradi vértanúk és Batthyány Lajos kivégzése"
    }
   ],
   "modszer": {
@@ -2428,6 +2551,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -2471,6 +2598,22 @@
      "A Függetlenségi Nyilatkozat után **Szemere Bertalan** vezetésével új kormány alakult. A köztársaságot nem mondták ki, mert attól tartottak, hogy az európai monarchiák közösen lépnének fel ellenük.",
      "A szabadságharc végén Kossuth **Szegednél** akarta összevonni a seregeket. A **nemzetiségi törvény** (1849. július 28.) – amely széles nyelvhasználati jogokat adott – már nem tudta megfordítani a helyzetet.",
      "A megtorlás („**Haynau rémuralma**”) során mintegy 120 embert végeztek ki, és sokakat várfogságra ítéltek vagy besoroztak a császári hadseregbe."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "1848 júliusában Pesten összeült az első népképviseleti országgyűlés, és Kossuth javaslatára megszavazta 200 ezer újonc kiállítását (július 11.).",
+     "Ferenc Józsefet (1848. december 2.) nem koronázták meg magyar királlyá, ezért a magyar országgyűlés nem ismerte el törvényes uralkodónak.",
+     "A Debrecenben ülésező országgyűlés 1849. április 14-én kimondta a Habsburg-ház **trónfosztását** (**detronizáció**), és kiadta a Függetlenségi nyilatkozatot.",
+     "Az orosz beavatkozó sereget **Paszkevics** herceg, tábornagy vezette."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint forrásból kell felismerned és **időrendbe tenned** a szabadságharc jelentős eseményeit (Jellasics támadása, Ferenc József trónra lépése, tavaszi hadjárat, trónfosztás, orosz beavatkozás, Világos)."
     ]
    }
   ]
@@ -2747,34 +2890,6 @@
     "esemeny": "Marx és Engels: *Kommunista kiáltvány* (London, február)"
    },
    {
-    "ev": "1861–1865",
-    "esemeny": "Az amerikai polgárháború"
-   },
-   {
-    "ev": "1863",
-    "esemeny": "Lincoln rabszolga-felszabadító kiáltványa (január 1.)"
-   },
-   {
-    "ev": "1867",
-    "esemeny": "A kiegyezés – Magyarország alkotmányos monarchia a dualista államban"
-   },
-   {
-    "ev": "1868",
-    "esemeny": "A Meidzsi-restauráció Japánban"
-   },
-   {
-    "ev": "1871",
-    "esemeny": "Németország egyesítése (január 18., Versailles)"
-   },
-   {
-    "ev": "1878",
-    "esemeny": "Szocialistaellenes törvény Németországban"
-   },
-   {
-    "ev": "1883–1889",
-    "esemeny": "Bismarck társadalombiztosítási törvényei (betegség, baleset, öregség-rokkantság)"
-   },
-   {
     "ev": "1852–1870",
     "esemeny": "III. Napóleon császársága Franciaországban"
    },
@@ -2787,16 +2902,44 @@
     "esemeny": "Solferino: francia–piemonti győzelem a Habsburgok felett, Lombardia megszerzése"
    },
    {
+    "ev": "1861–1865",
+    "esemeny": "Az amerikai polgárháború"
+   },
+   {
     "ev": "1861",
     "esemeny": "Az Olasz Királyság kikiáltása (Torinóban); 1865-től Firenze, 1871-től Róma a főváros"
+   },
+   {
+    "ev": "1863",
+    "esemeny": "Lincoln rabszolga-felszabadító kiáltványa (január 1.)"
    },
    {
     "ev": "1866",
     "esemeny": "Königgrätz: porosz győzelem az osztrákok felett, Velence Olaszországé; a kisnémet egység útja nyitva"
    },
    {
+    "ev": "1867",
+    "esemeny": "A kiegyezés – Magyarország alkotmányos monarchia a dualista államban"
+   },
+   {
+    "ev": "1868",
+    "esemeny": "A Meidzsi-restauráció Japánban"
+   },
+   {
     "ev": "1870",
     "esemeny": "Sedan: porosz győzelem a franciák felett; Róma csatlakozik Olaszországhoz"
+   },
+   {
+    "ev": "1871",
+    "esemeny": "Németország egyesítése (január 18., Versailles)"
+   },
+   {
+    "ev": "1878",
+    "esemeny": "Szocialistaellenes törvény Németországban"
+   },
+   {
+    "ev": "1883–1889",
+    "esemeny": "Bismarck társadalombiztosítási törvényei (betegség, baleset, öregség-rokkantság)"
    },
    {
     "ev": "1889",
@@ -3011,12 +3154,16 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
    "Az USA déli államaiban kialakult faji szegregáció részletei (az angol szócikk-kivonat nem tárgyalta).",
    "Az olasz egység Piemont vezetésével, a 19. század közepén – évszám nélkül, külön ellenőrzés nélkül.",
-   "Ellenőrizetlen (webes megerősítés nélkül, tanári diából): III. Napóleon és I. Vilmos életévei, Solferino–Lombardia összefüggés, Königgrätz–Velence, Sedan, 1898 (OSZDMP), Mazzini/Garibaldi szerepe, a krími háború kimenete."
+   "III. Napóleon és I. Vilmos életévei, 1898 (OSZDMP): a tanári anyagban szerepelnek, külön nem ellenőriztem őket."
   ],
   "atlasz": [
    {
@@ -3054,6 +3201,23 @@
      "A munkásság rétegzett volt: képzett **szakmunkások** (köztük a jól kereső „munkásarisztokrácia”), betanított és segédmunkások.",
      "Az **utópikus** szocialisták nevüket **Morus Tamás** *Utópia* című művéről kapták. **Robert Owen** mintatelepeket hozott létre (az amerikai **New Harmony** kísérlet csődbe ment), **Fourier** kis közösségekben, ún. **falanszterekben** gondolkodott.",
      "A **pozitivizmus** szerint a tudomány és a technika fejlődése magától megoldja a társadalmi problémákat. A szélsőséges, kisebbségeket lenéző nacionalizmus neve **sovinizmus**."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "A **krími háborúban** (1853–1856) Oroszország a török tengerszorosokon (**Boszporusz**, **Dardanellák**) át a Földközi-tengerre akart kijutni. Nagy-Britannia és Franciaország az európai egyensúly védelmében Törökország mellé állt, és Oroszország vereséget szenvedett. Ausztria nem segítette Oroszországot, ezért elszigetelődött.",
+     "Itália egyesítése: az „alulról jövő”, forradalmi út (Mazzini, Garibaldi) 1848–49-ben kudarcot vallott. A sikeres, „felülről jövő”, dinasztikus út a **Szárd–Piemonti Királyságé** volt (II. Viktor Emánuel király, Cavour miniszterelnök), francia segítséggel (Solferino, 1859), amit Garibaldi déli hadjárata (1860) egészített ki.",
+     "A porosz győzelmek okai: gyorsabb mozgósítás (vasút), nagyobb létszám (**általános hadkötelezettség**), modern **hátultöltős** puskák és jobb hadvezetés.",
+     "A polgári nemzetállamban nőtt az állam szerepe: bővült az **államapparátus**, és az állam ellenőrzése alá vonta az oktatást (tantervek, tanárképzés)."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint a **krími háborút** (elég a léte és a következménye), valamint a **solferinói** és a **königgrätzi** csatát azért is érdemes tudni, mert fordulópontok a magyar történelemben is: lépések a kiegyezés felé.",
+     "Az **1871-es versailles-i császárkiáltás** és Elzász-Lotaringia elcsatolása az első lépés az első világháború felé: meghatározta a következő 40 év francia–német viszonyát."
     ]
    }
   ]
@@ -3249,6 +3413,14 @@
    {
     "nev": "Cassandra-levél",
     "def": "Kossuth 1867. május 22-i levele Deák Ferenchez: szerinte a kiegyezés a nemzet halálához vezet. Jóslatnak szánta, amelyet senki sem hisz el."
+   },
+   {
+    "nev": "Bach-huszárok",
+    "def": "Gúnynév: a Bach-korszakban (1851–1859) Magyarországra vezényelt, egyenruhás, gyakran magyarul nem tudó császári hivatalnokok."
+   },
+   {
+    "nev": "véderővita",
+    "def": "Az 1889-es parlamenti vita a közös hadseregről szóló törvényről (a tisztek magyar nyelvtudása, az újoncjutalék); a nemzeti ellenzék obstrukcióval küzdött ellene."
    }
   ],
   "szemelyek": [
@@ -3286,12 +3458,29 @@
     "nev": "Eötvös József",
     "evek": "1813–1871",
     "szerep": "1867–1871 vallás- és közoktatásügyi miniszter: zsidó emancipáció (1867), népiskolai törvény (1868)."
+   },
+   {
+    "nev": "Apponyi Albert",
+    "evek": "1846–1933",
+    "szerep": "Ellenzéki politikus, majd vallás- és közoktatásügyi miniszter (Lex Apponyi, 1907); 1920-ban a trianoni béketárgyalásokon a magyar küldöttség vezetője."
    }
   ],
   "evszamok": [
    {
     "ev": "1851–1859",
     "esemeny": "A Bach-korszak (neoabszolutizmus)"
+   },
+   {
+    "ev": "1853–1856",
+    "esemeny": "A krími háború: Ausztria elveszíti orosz szövetségesét"
+   },
+   {
+    "ev": "1860. október 20.",
+    "esemeny": "Októberi diploma"
+   },
+   {
+    "ev": "1861. február",
+    "esemeny": "Februári pátens (Schmerling)"
    },
    {
     "ev": "1865",
@@ -3306,6 +3495,10 @@
     "esemeny": "A kiegyezés; Ferenc József koronázása (június 8.); Andrássy-kormány; Kossuth Kasszandra-levele"
    },
    {
+    "ev": "1867. május 22.",
+    "esemeny": "Kossuth Cassandra-levele"
+   },
+   {
     "ev": "1868",
     "esemeny": "A horvát–magyar kiegyezés; nemzetiségi törvény; népiskolai törvény"
    },
@@ -3318,16 +3511,8 @@
     "esemeny": "Tisza Kálmán miniszterelnöksége"
    },
    {
-    "ev": "1860. október 20.",
-    "esemeny": "Októberi diploma"
-   },
-   {
-    "ev": "1861. február",
-    "esemeny": "Februári pátens (Schmerling)"
-   },
-   {
-    "ev": "1867. május 22.",
-    "esemeny": "Kossuth Cassandra-levele"
+    "ev": "1889",
+    "esemeny": "A véderővita"
    }
   ],
   "modszer": {
@@ -3505,6 +3690,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -3543,6 +3732,26 @@
      "A megyerendszert átalakították, de a hivatalokat továbbra is főleg a nemesség töltötte be. **Tisza Kálmán** idején vidéken a **csendőrség**, a városokban a rendőrség épült ki.",
      "Tisza Kálmán 1890-ben a **honosítási törvény** vitája után mondott le: a törvény szerint aki tíz évnél tovább külföldön élt, elvesztette állampolgárságát, ha nem kérte annak megtartását – ez **Kossuthot** is érintette.",
      "A századfordulón az ellenzék a parlamentben **obstrukcióval** (szándékos húzással, „túlbeszéléssel”) akasztotta meg a törvényalkotást. **Tisza István** a Szabadelvű Pártot **Nemzeti Munkapárt** néven szervezte újjá, és **1912-ben** keresztülvitte a hadsereg fejlesztését szolgáló véderőtörvényt."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "A szabadságharc után Haynau irányította a **megtorlást** (1849–50). A Bach-korszakban (1851–1859) a központosított önkényuralmat a katonaság, a titkosrendőrség és a vidéki csendőrség (zsandárság) tartotta fenn. A hivatalokban gyakran magyarul sem tudó idegen tisztviselők, a „**Bach-huszárok**” dolgoztak.",
+     "A **krími háborúban** (1853–1856) Ausztria nem támogatta Oroszországot, így elvesztette fontos szövetségesét. Ezután jöttek a vereségek: **Solferino** (1859) és **Königgrätz** (1866). A **Schmerling-provizórium** (1861–1865) idején ismét önkényuralom volt.",
+     "A Monarchia közös uralkodója Ferenc József (1867–1916), majd IV. Károly (1916–1918) volt. 1892-től a közös pénz a **korona** lett (Magyarországon 1927-ig volt használatban).",
+     "A kiegyezés után folytatódott a polgári átalakulás: a hatalmi ágak szétválasztása, független bíróságok (sajtóperekben esküdtszék), szabadabb sajtó. Az 1868-as népiskolai törvény (Eötvös József) a 6–12 évesek számára **tankötelezettséget** írt elő.",
+     "A Függetlenségi Párt jelszava: „**Nem engedünk 48-ból!**”, vagyis az 1848-as önállóság helyreállítását követelték. Az ellenzék fő parlamenti eszköze az **obstrukció** volt (a döntés elodázása végtelen beszédekkel).",
+     "A **véderővita** (1889) a közös hadsereg ügyében tört ki. A nemzeti sérelmek miatt Tisza Kálmán 1890-ben lemondott.",
+     "**Apponyi Albert** az ellenzék egyik vezetője volt, kultuszminiszterként pedig kötelezővé tette a magyar nyelv oktatását a nemzetiségi és egyházi népiskolákban (**Lex Apponyi**, 1907)."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint a dualizmus feladatai és esszéi **nem annyira az adatokra, hanem a folyamatokra** kérdeznek rá: mi változott és miért (pl. a gazdaság átalakulása, kivándorlás, a társadalmi csoportok jellemzői).",
+     "Nagyon gyakori a **szöveges forrásos feladat**, ezért erősen ajánlott a tankönyvi forrásokat átolvasni."
     ]
    }
   ]
@@ -3790,12 +3999,28 @@
     "esemeny": "A népiskolai törvény; a nemzetiségi törvény; a horvát–magyar kiegyezés"
    },
    {
+    "ev": "1868",
+    "esemeny": "Nemzetiségi törvény (Eötvös), népiskolai törvény, horvát–magyar kiegyezés"
+   },
+   {
     "ev": "1873",
     "esemeny": "Budapest egyesítése (Pest, Buda, Óbuda)"
    },
    {
+    "ev": "1873",
+    "esemeny": "Buda, Pest és Óbuda egyesítése: Budapest"
+   },
+   {
+    "ev": "1883",
+    "esemeny": "A tiszaeszlári per"
+   },
+   {
     "ev": "1892",
     "esemeny": "Aranyalapú valutareform (Wekerle Sándor)"
+   },
+   {
+    "ev": "1892–1894",
+    "esemeny": "A memorandumper (Román Nemzeti Párt)"
    },
    {
     "ev": "1894",
@@ -3810,28 +4035,12 @@
     "esemeny": "A Millennium – a honfoglalás ezeréves évfordulója"
    },
    {
-    "ev": "1910",
-    "esemeny": "Népszámlálás: a magyar anyanyelvűek aránya 54,5% (Horvátország nélkül)"
-   },
-   {
-    "ev": "1868",
-    "esemeny": "Nemzetiségi törvény (Eötvös), népiskolai törvény, horvát–magyar kiegyezés"
-   },
-   {
-    "ev": "1873",
-    "esemeny": "Buda, Pest és Óbuda egyesítése: Budapest"
-   },
-   {
-    "ev": "1883",
-    "esemeny": "A tiszaeszlári per"
-   },
-   {
-    "ev": "1892–1894",
-    "esemeny": "A memorandumper (Román Nemzeti Párt)"
-   },
-   {
     "ev": "1907",
     "esemeny": "Lex Apponyi: a magyar nyelv oktatása a nemzetiségi iskolákban"
+   },
+   {
+    "ev": "1910",
+    "esemeny": "Népszámlálás: a magyar anyanyelvűek aránya 54,5% (Horvátország nélkül)"
    }
   ],
   "modszer": {
@@ -4017,6 +4226,10 @@
    {
     "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
     "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+   },
+   {
+    "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+    "hol": "tanari-ppt"
    }
   ],
   "ellenorizetlen": [
@@ -4058,6 +4271,25 @@
      "A nagypolgárság (terménykereskedők, gyárosok, bankárok) jelentős része zsidó vallású volt; a zsidóság beilleszkedésének egyik ismert alakja **Löw Immánuel** szegedi rabbi.",
      "A zenei életet a **Zeneakadémia** (Liszt Ferenc), az operett és a **népzenegyűjtés** gazdagította. Az építészetben előbb a régi stílusokat felelevenítő **historizmus**, majd a keleti és népi motívumokat használó magyaros **szecesszió** (Lechner Ödön) hódított.",
      "A nemzetiségek **Eötvös József** nemzetiségi törvénye alapján az alsó- és középfokú közigazgatásban használhatták anyanyelvüket, de a magyar politika az egységes **politikai nemzet** elvét hangsúlyozta, ezért a nemzetiségi követelések újra és újra fellángoltak."
+    ]
+   },
+   {
+    "cim": "A tanári vázlat kiegészítései",
+    "pontok": [
+     "A fejlődés feltételei: a gazdasági kiegyezés (közös vámterület, biztos felvevőpiac a Monarchiában), az állami támogatás, az olcsó munkaerő, a külföldi tőke beáramlása és a valutareform (1892: aranyalapú **korona**).",
+     "Mezőgazdaság: a mocsarak **lecsapolása** és a folyószabályozás növelte a szántóterületet. Terjedt a **kukorica**, a burgonya és a cukorrépa, a termelés főleg a Monarchián belüli exportra irányult.",
+     "Ipar: az **élelmiszeripar** vezetett (malomipar, ebben Budapest a világ egyik legnagyobb központja volt; cukor-, szesz-, húsipar). A vasútépítés fellendítette a **szénbányászatot**, a vaskohászatot és a gépgyártást (Budapest, **Borsod**). Megjelentek a nagybankok és a budapesti **tőzsde**. A magyar ipar erősen Budapestre koncentrálódott.",
+     "A horvát–magyar kiegyezés (1868): Horvátország megtartotta területi autonómiáját és saját országgyűlését (**szábor**), amely képviselőket küldött a magyar országgyűlésbe is. A **bánt** a magyar miniszterelnök javaslatára az uralkodó nevezte ki. 1881-ben a **Határőrvidéket** is Horvát–Szlavónországhoz csatolták.",
+     "Nemzetiségpolitika: a kormányok célja a magyar nemzetállam volt, a nemzetiségek lassú asszimilációjával, főleg az oktatáson keresztül. Az 1868-as nemzetiségi törvény többszöri megsértése rontotta a viszonyt.",
+     "A millenniumi Budapest: sugaras vasúthálózat (Keleti, Nyugati pályaudvar), új hidak (**Margit híd**, Ferenc József híd, **Erzsébet híd**), Vajdahunyad vára, **Halászbástya**, **Országház**, **Vígszínház**, **Szépművészeti Múzeum**, földalatti (1896), kávéházak, kiadók."
+    ]
+   },
+   {
+    "cim": "Tanári tipp: erre figyelj az érettségin",
+    "tipus": "tipp",
+    "pontok": [
+     "A tanár szerint itt **a folyamatokat** kérdezik: hogyan alakult át a gazdaság, miért vándoroltak ki sokan, melyek a társadalmi csoportok (torlódó társadalom) jellemzői. Gyakori a szöveges forrás.",
+     "A tér megadásához jó tudni: Magyarország az Osztrák–Magyar Monarchia része volt (1867–1918), a magyar ipar Budapestre koncentrálódott."
     ]
    }
   ]

@@ -72,6 +72,7 @@ Minden tartalom MAGYARUL. Minden fájl UTF-8 JSON, a `src/data/` alatt. Minden �
 }]
 ```
 - `reszletek` (nem kötelező): alcímes részletek, amelyek a „A korszak részletesen” fejezetben, a `jellemzes` szövege után jelennek meg (külön fejezet nincs; a régi `#/tananyag/<lecke>/reszletek` mélylink a korszak-fejezetre visz). A Sárgakönyv alapján kiegészített, saját szavakkal megírt, tankönyvi alapismerettel egyeztetett részletek; a Sárgakönyv hibáit a pontban dőlt zárójeles megjegyzés jelzi. Forrását a `forrasok` „Részletesebben fejezet …” eleme rögzíti.
+- A tanár órai vázlataiból (a PPT-k pirossal kiemelt részeiből) két csoport kerülhet a `reszletek` végére: „A tanári vázlat kiegészítései” (a leckéből hiányzó, ellenőrzött tények saját szavakkal) és „Tanári tipp: erre figyelj az érettségin” (`"tipus":"tipp"`, kiemelt dobozként jelenik meg). Forrásuk a `forrasok` `"hol":"tanari-ppt"` eleme; ahol a tanári vázlat téved, a helyes adat kerül a leckébe, az eltérés az `ellenorizetlen` listába.
 - `jellemzes`: 1–2 **kulcsmondat** `==…==` jelöléssel – a lecke kiemelősávjának „Kulcsgondolatok” kategóriája (sárga aláhúzás). A jelölés nem vághat ketté `**…**` részt. Az évszámokat, a `szemelyek` neveit és a `fogalmak` kifejezéseit a felület magától emeli ki, ezeket nem kell jelölni.
 - Lépések a 7 lépéses lecke-szerkezetre: Áttekintés → Fogalmak → Módszer → Kidolgozott példák → Gyakori hibák → Összefoglalás → Önellenőrzés.
 - Mennyiség leckénként: 5–10 fogalom, 3–8 személy, 4–10 évszám, 3–6 ok-okozat, 2 kidolgozott példa, 3–5 hiba, 5–8 összefoglaló pont,

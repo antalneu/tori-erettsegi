@@ -206,6 +206,10 @@
       {
         "nev": "harmadik világ",
         "def": "A gyarmati sorból felszabadult, elmaradott gazdaságú országok csoportja, amelyek sem a fejlett Nyugathoz, sem a szocialista tömbhöz nem tartoztak. Jellemzőjük a szegénység, a tőkehiány és a gyors népszaporulat."
+      },
+      {
+        "nev": "kapitalizmus",
+        "def": "A magántulajdonon és a piaci versenyen alapuló gazdasági rend; a termelést és az árakat a kereslet és a kínálat szabályozza. A hidegháborúban a nyugati tömb gazdasági rendszere, a szovjet tervgazdálkodás ellentéte."
       }
     ],
     "szemelyek": [
@@ -253,6 +257,16 @@
         "nev": "Josip Broz Tito",
         "evek": "jugoszláv kommunista vezető",
         "szerep": "Nem fogadta el a szovjet irányítást, ezért 1948-ban Sztálin szakított vele. Jugoszlávia kommunista maradt, de nem tartozott a szovjet tömbhöz."
+      },
+      {
+        "nev": "Leonyid Brezsnyev",
+        "evek": "1906–1982; az SZKP vezetője 1964–1982",
+        "szerep": "Hruscsov utóda. Korszaka a reformok elutasítása és a „pangás” ideje; 1968-ban az ő döntésére verték le a prágai tavaszt."
+      },
+      {
+        "nev": "Martin Luther King",
+        "evek": "1929–1968",
+        "szerep": "Amerikai baptista lelkész, az erőszakmentes polgárjogi mozgalom vezetője, a faji megkülönböztetés ellen küzdött; 1968-ban meggyilkolták."
       }
     ],
     "evszamok": [
@@ -265,8 +279,16 @@
         "esemeny": "A hidegháború kezdete (Truman-doktrína, Marshall-terv); India függetlenné válása"
       },
       {
+        "ev": "1947. február 10.",
+        "esemeny": "A párizsi békeszerződések aláírása (Olaszország, Magyarország, Románia, Bulgária, Finnország)"
+      },
+      {
         "ev": "1948",
         "esemeny": "Izrael Állam megalapítása; a berlini blokád kezdete (1948–1949)"
+      },
+      {
+        "ev": "1948",
+        "esemeny": "A szovjet–jugoszláv szakítás"
       },
       {
         "ev": "1949",
@@ -277,28 +299,12 @@
         "esemeny": "A koreai háború"
       },
       {
-        "ev": "1955",
-        "esemeny": "A Varsói Szerződés létrehozása"
-      },
-      {
-        "ev": "1961",
-        "esemeny": "A berlini fal felépítése (augusztus 13.)"
-      },
-      {
-        "ev": "1962",
-        "esemeny": "A kubai rakétaválság"
-      },
-      {
-        "ev": "1947. február 10.",
-        "esemeny": "A párizsi békeszerződések aláírása (Olaszország, Magyarország, Románia, Bulgária, Finnország)"
-      },
-      {
-        "ev": "1948",
-        "esemeny": "A szovjet–jugoszláv szakítás"
-      },
-      {
         "ev": "1953",
         "esemeny": "Sztálin halála"
+      },
+      {
+        "ev": "1955",
+        "esemeny": "A Varsói Szerződés létrehozása"
       },
       {
         "ev": "1955",
@@ -311,6 +317,14 @@
       {
         "ev": "1957",
         "esemeny": "Az első műhold (Szputnyik)"
+      },
+      {
+        "ev": "1961",
+        "esemeny": "A berlini fal felépítése (augusztus 13.)"
+      },
+      {
+        "ev": "1962",
+        "esemeny": "A kubai rakétaválság"
       },
       {
         "ev": "1973 / 1975",
@@ -574,13 +588,18 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
       "Hruscsov szerepe a berlini fal jóváhagyásában és Kennedy tengeri zárlata Kuba ellen: általánosan ismert, de külön forrással nem ellenőriztük.",
       "Ausztria semlegessége (1955-ös államszerződés) – a példafeladatban; külön nem ellenőrizve.",
       "Az űrhajós neve (Armstrong) az Apollo–11-nél: a forrás csak az évet és az eseményt igazolta, ezért nem szerepel név.",
-      "A Hruscsov jóváhagyta a berlini falat állítás továbbra is külön nem ellenőrzött."
+      "A Hruscsov jóváhagyta a berlini falat állítás továbbra is külön nem ellenőrzött.",
+      "A tanári vázlat szerint Görögországban az USA flottája szorította vissza a szovjet haderőt. Ez pontatlan: Görögországban nem állt szovjet haderő, a polgárháborúban az USA a Truman-elv alapján pénzzel és fegyverrel segítette a kormányt. Ezért nem vettem át."
     ],
     "atlasz": [
       {
@@ -615,6 +634,25 @@
           "A zsidó állam megteremtését célzó **cionizmus** megalapozója a pesti születésű **Herzl Tivadar** volt; Izrael állam 1948-ban jött létre, és arab szomszédaival sorozatos háborúkat vívott. Az **1967-es hatnapos háborúban** Izrael győzött, és jelentős területeket foglalt el.",
           "Az USA **1964-től** egyre nagyobb erővel avatkozott be a **vietnámi háborúba**; a dzsungelben technikai fölényét nem tudta kihasználni. A veszteségek és a hazai háborúellenes mozgalom (pl. hippik) miatt 1973-ban kivonult, a háború 1975-ben északi győzelemmel ért véget.",
           "A volt gyarmatok politikailag függetlenné váltak, de gazdaságilag sokszor függő helyzetben maradtak – ezt **neokolonializmusnak (újgyarmatosításnak)** nevezik."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A **nyugati tömb** a vasfüggönytől nyugatra fekvő demokratikus államok és az USA szövetsége volt (1947–1991). Közös vonásaik: köztársaság vagy alkotmányos monarchia, a **hatalmi ágak szétválasztása**, érvényesülő szabadságjogok, **piacgazdaság** bő árukínálattal, és széles **középosztály**.",
+          "A **keleti (szovjet) tömb** országaiban 1945 után előbb koalíciós „látszatdemokrácia” működött. A kommunisták **földosztással** nyerték meg a parasztságot, aztán lépésről lépésre felszámolták a többi pártot.",
+          "**Jugoszlávia** kivétel volt. **Tito** nem tűrte a szovjet irányítást, ezért **1948-ban** Sztálin szakított vele, és a keleti propaganda árulóként, az „imperialisták láncos kutyájaként” támadta. Jugoszlávia kommunista diktatúra maradt, de Moszkvától függetlenül.",
+          "A hidegháború első válságai közül kettő: **Irán** (1946), ahol a szovjet csapatok a megállapodás ellenére sem vonultak ki, és csak az USA és az ENSZ nyomására távoztak; és **Görögország**, ahol a kommunisták és a kormány polgárháborújában (1946–1949) az USA a **Truman-elv** alapján a kormányt segítette.",
+          "Az USA-ban a feketék egyenjogúságáért harcoló **polgárjogi mozgalmat** **Martin Luther King** vezette, erőszakmentes eszközökkel (1968-ban meggyilkolták)."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint ebben a leckében három külön téma van: **a két tömb kialakulása**, **a két tömb jellemzői** és **a hidegháború válságai**. Mindhárom lehet önálló feladat, sőt esszé is.",
+          "Esszében gyakori a **gazdaság**: a keleti tömb tervgazdálkodása, vagy a két tömb gazdaságának összehasonlítása.",
+          "Használd a **térképet** (atlasz): a tömbök, a vasfüggöny és a válsággócok helye sok feladatban segít."
         ]
       }
     ]
@@ -841,6 +879,30 @@
       {
         "nev": "új szakasz",
         "def": "Nagy Imre 1953-as kormányprogramja: lassította a nehézipar fejlesztését, enyhítette a beszolgáltatást és a kollektivizálást, felszámolta az internálótáborokat, felülvizsgálta a koncepciós pereket."
+      },
+      {
+        "nev": "állampárt",
+        "def": "Az egypártrendszer egyetlen legális pártja, amely összefonódik az állammal, és minden fontos döntést maga hoz. Magyarországon 1948/49-től az MDP, 1956-tól az MSZMP."
+      },
+      {
+        "nev": "személykultusz",
+        "def": "A diktátor emberfeletti, tévedhetetlen vezérként való dicsőítése a propagandában: képek, szobrok, ünnepségek, róla elnevezett intézmények. Sztálin, Magyarországon Rákosi Mátyás esetében jellemző."
+      },
+      {
+        "nev": "kommunizmus",
+        "def": "Marx tanításán alapuló eszme és mozgalom, amely magántulajdon és osztályok nélküli társadalmat ígért. A gyakorlatban a kommunista pártok egypárti diktatúrát építettek ki."
+      },
+      {
+        "nev": "Baloldali Blokk",
+        "def": "Az MKP, az SZDP, a Nemzeti Parasztpárt és a szakszervezetek szövetsége (1946. március), amely a kisgazdapárt ellen lépett fel, és a szalámitaktika fontos eszköze volt."
+      },
+      {
+        "nev": "kirakatper",
+        "def": "Előre megírt forgatókönyv szerint lefolytatott, koholt vádakon alapuló politikai per, amelyben a vádlottakat kínzással vallomásra kényszerítik. Példa: a Rajk-per (1949) és a Mindszenty-per (1949)."
+      },
+      {
+        "nev": "teljes foglalkoztatottság",
+        "def": "A szocialista gazdaság elve: mindenkinek munkahelye van, sőt a munka kötelező (aki nem dolgozott, „közveszélyes munkakerülőnek” számított). A bérek alacsonyak voltak, sok volt a rejtett munkanélküliség."
       }
     ],
     "szemelyek": [
@@ -913,6 +975,10 @@
         "esemeny": "Kovács Béla letartóztatása (február 25.); kékcédulás választás"
       },
       {
+        "ev": "1947. augusztus 31.",
+        "esemeny": "A kékcédulás választás"
+      },
+      {
         "ev": "1948",
         "esemeny": "Az MDP megalakulása; a fordulat éve; Mindszenty letartóztatása (december 26.)"
       },
@@ -921,20 +987,12 @@
         "esemeny": "A Rákosi-diktatúra"
       },
       {
+        "ev": "1948. június",
+        "esemeny": "Az MKP és az SZDP egyesülése: létrejön a Magyar Dolgozók Pártja (MDP)"
+      },
+      {
         "ev": "1949",
         "esemeny": "Kommunista alkotmány (augusztus 20.); Rajk-per (szeptember)"
-      },
-      {
-        "ev": "1953",
-        "esemeny": "Sztálin halála (március 5.); Nagy Imre első kormánya (július 4.)"
-      },
-      {
-        "ev": "1956. július 18.",
-        "esemeny": "Rákosi leváltása"
-      },
-      {
-        "ev": "1947. augusztus 31.",
-        "esemeny": "A kékcédulás választás"
       },
       {
         "ev": "1949. május 15.",
@@ -945,8 +1003,16 @@
         "esemeny": "Az ÁVH önállóvá válik (addig a Belügyminisztérium alá tartozott)"
       },
       {
+        "ev": "1953",
+        "esemeny": "Sztálin halála (március 5.); Nagy Imre első kormánya (július 4.)"
+      },
+      {
         "ev": "1955",
         "esemeny": "Nagy Imre leváltása"
+      },
+      {
+        "ev": "1956. július 18.",
+        "esemeny": "Rákosi leváltása"
       }
     ],
     "modszer": {
@@ -1172,13 +1238,19 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
       "Vorosilov a magyarországi SZEB elnöke volt – a név a kerettantervi lexikában szerepel, a tisztséget külön forrással nem ellenőriztük.",
       "A szerzetesrendek feloszlatásának évét (1950 vagy 1948) a források eltérően adják meg, ezért évszám nélkül szerepel.",
       "Sulyok Dezső (lexika) szerepét nem sikerült ellenőrizni, ezért kimaradt a személyek közül.",
-      "B-listázás részletei (A/B/C kategóriák), Baloldali Blokk, a földreform dátuma (tanár: március 17.), államosítási hullámok pontos dátumai, Ratkó-korszak, DISZ, Hegedűs András, Farkas Mihály, Nagy Ferenc lemondása/Dinnyés: tanári anyagból, külön forrással nem ellenőriztem, nem vettem át."
+      "A B-listázás A/B/C kategóriái, az államosítási hullámok pontos dátumai, a Ratkó-korszak részletei, Hegedűs András, Nagy Ferenc lemondásának körülményei: a tanári anyagban szerepelnek, külön nem dolgoztam fel őket.",
+      "A tanári lista a „fekete Volgát” az ÁVH autójaként említi. A Volga típust azonban csak 1956-tól gyártották, a „fekete Volga” későbbi városi legenda, ezért a leckébe nem vettem át.",
+      "A tanári vázlat a forint bevezetését 1946 februárjára teszi. A helyes dátum 1946. augusztus 1. (februárban a köztársaságot kiáltották ki), ezért a lecke dátuma maradt."
     ],
     "atlasz": [
       {
@@ -1208,6 +1280,27 @@
           "Az önellátás jegyében az éghajlatnak nem megfelelő növényeket (pl. **gyapotot**, citrusféléket) is próbáltak termeszteni.",
           "Általánossá vált a **kétkeresős családmodell**. Kialakult egy kiváltságos **pártelit** (lakás, autó, utazás), miközben a régi középosztály tönkrement.",
           "A „**Ratkó-korszakban**” (az 1950-es évek első fele) az abortusz tilalmával és a gyermektelenségi adóval akarták növelni a születésszámot."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Az **1945. novemberi** választást a **Független Kisgazdapárt** nyerte (57%), de a **Szövetséges Ellenőrző Bizottság (SZEB)** szovjet elnöke, **Vorosilov** marsall nyomására koalíciós kormány alakult, és a kommunisták megkapták a belügyminisztériumot (a rendőrséget).",
+          "A kommunista vezetők két csoportja: a **moszkoviták** (Rákosi, Gerő, Révai, Farkas Mihály) a Szovjetunióban töltötték a Horthy-korszakot, és élvezték Moszkva bizalmát; a **hazai kommunisták** (pl. Rajk László, Kádár János) illegalitásban szervezkedtek.",
+          "A **szalámitaktika** eszközei a vezetők elleni lejárató kampány, a beépített emberek és a koholt vádak voltak. Az 1946 márciusában alakult **Baloldali Blokk** (MKP, SZDP, Nemzeti Parasztpárt és a szakszervezetek) kikényszerítette a jobboldali kisgazda képviselők kizárását. 1947 elején „köztársaság-ellenes összeesküvés” vádjával kisgazda politikusokat tartóztattak le.",
+          "Az **MKP** a kékcédulás csalással is csak kb. 22%-ot ért el 1947-ben, a demokratikus pártok együtt többségben maradtak: a kommunista hatalomátvétel tehát nem a választók döntése volt.",
+          "**1948 júniusában** a kommunista és a szociáldemokrata párt egyesüléséből létrejött a **Magyar Dolgozók Pártja (MDP)** Rákosi vezetésével. Ez lett az **állampárt**: az egyetlen ténylegesen működő párt, amely minden hatalmat a kezében tartott.",
+          "A diktatúra eszközei: Rákosi **személykultusza**, állandó **ellenségkeresés** („kulák”, „klerikális reakció”, „imperialista ügynök”), az **ifjúság ideológiai átnevelése** (úttörőmozgalom, DISZ), a **teljes foglalkoztatottság** (mindenkinek kötelező volt dolgozni, de alacsony bérért).",
+          "Gazdaság: a hároméves terv (1947–1949) után az első **ötéves terv** (1950–1954) az erőltetett nehézipart fejlesztette. Szocialista iparvárosok épültek: **Sztálinváros** (ma Dunaújváros), és ide sorolják **Leninvárost** (ma Tiszaújváros) is, bár ez a nevet csak 1970-ben kapta."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "Esszében a tanár szerint gyakori: **Rákosi terrorja**, **Rákosi gazdaságpolitikája** (ezt külön kiemelte!), valamint az **1956-os forradalom előzményei és első napja**. Gyakran **két helyszínt** is kérnek.",
+          "A fogalmakat (állampárt, személykultusz, tervgazdálkodás, kollektivizálás, kirakatper…) forrásban fel kell ismerned, és az esszében használnod is kell őket.",
+          "Aki alaposan megtanulja a sztálini Szovjetuniót, az a Rákosi-diktatúra nagy részét is tudja, mert a módszerek ugyanazok."
         ]
       }
     ]
@@ -1386,6 +1479,10 @@
       {
         "nev": "Nagy Imre-kormány (koalíció)",
         "def": "Nagy Imre 1956. október 24-én lett miniszterelnök; október végére a kormányt többpárti, koalíciós kormánnyá alakították át."
+      },
+      {
+        "nev": "lyukas zászló",
+        "def": "A közepéből kivágott Rákosi-címerű nemzeti zászló, az 1956-os forradalom jelképe: a diktatúra elutasítását és a nemzeti függetlenség igényét fejezte ki."
       }
     ],
     "szemelyek": [
@@ -1428,16 +1525,41 @@
         "nev": "Münnich Ferenc",
         "evek": "kommunista politikus",
         "szerep": "A szovjetek mellett Kádár Jánossal együtt részt vett az új, szovjetbarát kormány előkészítésében; a szovjet vezetésben végül Kádárt választották a kormány élére."
+      },
+      {
+        "nev": "Nyikita Hruscsov",
+        "evek": "1894–1971; az SZKP első titkára 1953–1964",
+        "szerep": "1956 februárjában a XX. kongresszuson leleplezte Sztálin bűneit (desztalinizáció). Ő döntött a magyar forradalom november 4-i leveréséről."
       }
     ],
     "evszamok": [
+      {
+        "ev": "1956. február",
+        "esemeny": "Az SZKP XX. kongresszusa: Hruscsov leleplezi Sztálin bűneit"
+      },
+      {
+        "ev": "1956. június",
+        "esemeny": "A poznani munkásfelkelés (Lengyelország), amelyet a lengyel hadsereg vert le"
+      },
+      {
+        "ev": "1956. október 6.",
+        "esemeny": "Rajk László újratemetése – néma tömegtüntetés"
+      },
       {
         "ev": "1956. október 16.",
         "esemeny": "A MEFESZ újjáalakulása Szegeden"
       },
       {
+        "ev": "1956. október 22.",
+        "esemeny": "A budapesti műszaki egyetemen a diákok megfogalmazzák a 16 pontot"
+      },
+      {
         "ev": "1956. október 23.",
         "esemeny": "A forradalom kitörése (tüntetés, Sztálin-szobor ledöntése, harc a Rádiónál)"
+      },
+      {
+        "ev": "1956. október 24.",
+        "esemeny": "Nagy Imre miniszterelnök lesz; szovjet csapatok vonulnak be Budapestre"
       },
       {
         "ev": "1956. október 25.",
@@ -1448,16 +1570,32 @@
         "esemeny": "Tűzszünet, Nagy Imre rádióbeszéde – a forradalom győzelme"
       },
       {
+        "ev": "1956. október 29.",
+        "esemeny": "A szuezi válság kezdete (Izrael megtámadja Egyiptomot)"
+      },
+      {
         "ev": "1956. október 30.",
         "esemeny": "A többpártrendszer bejelentése"
+      },
+      {
+        "ev": "1956. október 30.",
+        "esemeny": "A Köztársaság téri ostrom"
       },
       {
         "ev": "1956. november 1.",
         "esemeny": "Kilépés a Varsói Szerződésből, a semlegesség kimondása"
       },
       {
+        "ev": "1956. november 3.",
+        "esemeny": "Maléter Pál és a magyar tárgyalódelegáció letartóztatása Tökölön"
+      },
+      {
         "ev": "1956. november 4.",
         "esemeny": "A szovjet támadás; Kádár-kormány"
+      },
+      {
+        "ev": "1956. november 22.",
+        "esemeny": "Nagy Imrét és társait letartóztatják, amikor elhagyják a jugoszláv nagykövetséget"
       },
       {
         "ev": "1958. június 16.",
@@ -1466,30 +1604,6 @@
       {
         "ev": "1989. június 16.",
         "esemeny": "Nagy Imre és mártírtársai ünnepélyes újratemetése"
-      },
-      {
-        "ev": "1956. június",
-        "esemeny": "A poznani munkásfelkelés (Lengyelország), amelyet a lengyel hadsereg vert le"
-      },
-      {
-        "ev": "1956. október 22.",
-        "esemeny": "A budapesti műszaki egyetemen a diákok megfogalmazzák a 16 pontot"
-      },
-      {
-        "ev": "1956. október 24.",
-        "esemeny": "Nagy Imre miniszterelnök lesz; szovjet csapatok vonulnak be Budapestre"
-      },
-      {
-        "ev": "1956. október 30.",
-        "esemeny": "A Köztársaság téri ostrom"
-      },
-      {
-        "ev": "1956. november 3.",
-        "esemeny": "Maléter Pál és a magyar tárgyalódelegáció letartóztatása Tökölön"
-      },
-      {
-        "ev": "1956. november 22.",
-        "esemeny": "Nagy Imrét és társait letartóztatják, amikor elhagyják a jugoszláv nagykövetséget"
       }
     ],
     "modszer": {
@@ -1659,13 +1773,15 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
       "Iván Kovács László és Pongrátz Gergely szerepe (Corvin közi parancsnokok) – a nevek a kerettantervi lexikából; külön forrással nem ellenőriztük, ezért csak a legáltalánosabb szerep szerepel.",
-      "A salgótarjáni sortűz pontos napja (december 8.) nem ellenőrzött, ezért csak „december” szerepel.",
-      "A szuezi válság egyidejűsége csak említés szintjén szerepel, dátum nélkül.",
-      "Lyukas zászló mint a forradalom jelképe, Rajk újratemetése (1956. október 6.), Széna tér, Tűzoltó utca, a szuezi válság és a nagyhatalmi „szabad kéz” összefüggése (tanári állítás): nem ellenőriztem, nem vettem át."
+      "A salgótarjáni sortűz pontos napja (december 8.) nem ellenőrzött, ezért csak „december” szerepel."
     ],
     "atlasz": [
       {
@@ -1692,6 +1808,25 @@
           "Nagy Imre első miniszterelnöksége idején (1953–1955) felszámolták az internálótáborokat, köztük a **recski** kényszermunkatábort. Leváltása után **Hegedűs András** lett a kormányfő.",
           "A **Varsói Szerződés** (1955) jogalapot adott arra, hogy szovjet csapatok állomásozzanak a tagállamokban.",
           "Az ENSZ közgyűlése napirendre tűzte és elítélte a szovjet beavatkozást, de tényleges lépést nem tett. *(A Sárgakönyv szerint az ENSZ „belügynek” minősítette – ez pontatlan.)*"
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Nemzetközi háttér: 1955-ben az **NSZK** a **NATO** tagja lett, erre válaszul alakult meg a **Varsói Szerződés**. 1956 februárjában az SZKP **XX. kongresszusán** **Hruscsov** titkos beszédben leleplezte Sztálin bűneit.",
+          "1956 tavaszán hivatalosan is elismerték, hogy a **Rajk-per** koholt vádakon alapuló **kirakatper** volt. Júliusban Rákosit leváltották, utóda **Gerő Ernő** lett. **Rajk László újratemetése** (1956. október 6.) százezres néma tüntetéssé vált.",
+          "Október 23-án a tüntetők a **Petőfi-szobortól** a **Bem-szoborhoz** vonultak. A kivágott közepű **lyukas zászló** a forradalom jelképe lett. A tömeg egy része a Parlamenthez ment, más része a **Városligetben** ledöntötte a Sztálin-szobrot.",
+          "A fegyveres felkelők fő központjai: Pesten a **Corvin köz** és a **Tűzoltó utca**, Budán a **Széna tér**.",
+          "Október 25-én, a Kossuth téri sortűz napján Gerőt leváltották, és **Kádár János** lett a párt első titkára.",
+          "A **szuezi válság** (október 29-től) lekötötte a nyugati nagyhatalmak figyelmét, és az USA jelezte, hogy nem avatkozik be Magyarországon. Ez szabad kezet adott a Szovjetuniónak a november 4-i támadáshoz."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "Esszében gyakori: **az 1956-os forradalom előzményei és első napja**, vagy **a legfontosabb események és fordulópontok**. Gyakran **két helyszínt** kérnek (pl. Műegyetem, Bem-szobor, Rádió, Kossuth tér, Corvin köz).",
+          "A **16 pont** három csoportjából (nemzeti függetlenség, politikai demokrácia, gazdasági-szociális követelések) legalább 1–1 konkrét pontot tudj felsorolni."
         ]
       }
     ]
@@ -1880,6 +2015,14 @@
       {
         "nev": "lakiteleki találkozó",
         "def": "1987. szeptember 27-én Lakiteleken tartott értelmiségi összejövetel; a népi-nemzeti ellenzék itt hozta létre a Magyar Demokrata Fórumot (MDF), amely akkor még inkább mozgalom volt, mint párt."
+      },
+      {
+        "nev": "GYES (gyermekgondozási segély)",
+        "def": "1967-től bevezetett juttatás: az anya a szülés után otthon maradhatott gyermekével, és állami segélyt kapott. Célja a születésszám növelése volt."
+      },
+      {
+        "nev": "tervgazdálkodás",
+        "def": "Az állam központi tervekben (ötéves tervek) határozza meg, mit, mennyit és milyen áron termeljenek; a piac szerepe minimális. Következménye a hiánygazdaság és a pazarlás."
       }
     ],
     "szemelyek": [
@@ -1917,6 +2060,21 @@
         "nev": "Nyers Rezső",
         "evek": "kommunista politikus",
         "szerep": "Az 1960-as évek gazdasági reformjának egyik vezetője; 1989-ben az MSZMP kollektív elnökségét vezette."
+      },
+      {
+        "nev": "Fock Jenő",
+        "evek": "1916–2001; miniszterelnök 1967–1975",
+        "szerep": "Az új gazdasági mechanizmus bevezetésekor a kormány feje, a reform támogatója."
+      },
+      {
+        "nev": "Leonyid Brezsnyev",
+        "evek": "1906–1982; az SZKP vezetője 1964–1982",
+        "szerep": "A szovjet vezetés nem nézte jó szemmel a magyar gazdasági reformot; nyomására 1972–73-tól visszafogták az új gazdasági mechanizmust."
+      },
+      {
+        "nev": "Orbán Viktor",
+        "evek": "szül. 1963",
+        "szerep": "1989. június 16-án, Nagy Imre újratemetésén a Fidesz szónokaként a szovjet csapatok kivonását és szabad választásokat követelt; később miniszterelnök."
       }
     ],
     "evszamok": [
@@ -1941,8 +2099,24 @@
         "esemeny": "Általános amnesztia (a politikai elítéltek többsége szabadul)"
       },
       {
+        "ev": "1966",
+        "esemeny": "Az új gazdasági mechanizmus bejelentése (hatályba lépése 1968. január 1.)"
+      },
+      {
+        "ev": "1967",
+        "esemeny": "A GYES bevezetése"
+      },
+      {
         "ev": "1968",
         "esemeny": "Az új gazdasági mechanizmus bevezetése; a prágai tavasz leverése magyar részvétellel"
+      },
+      {
+        "ev": "1972–1978",
+        "esemeny": "Az új gazdasági mechanizmus fokozatos visszafogása"
+      },
+      {
+        "ev": "1973",
+        "esemeny": "Az első olajválság; a reform visszafogása"
       },
       {
         "ev": "1975",
@@ -1953,28 +2127,28 @@
         "esemeny": "Magyarország belép a Nemzetközi Valutaalapba (IMF)"
       },
       {
-        "ev": "1988",
-        "esemeny": "Kádár János leváltása a párt éléről"
-      },
-      {
-        "ev": "1966",
-        "esemeny": "Az új gazdasági mechanizmus bejelentése (hatályba lépése 1968. január 1.)"
-      },
-      {
-        "ev": "1972–1978",
-        "esemeny": "Az új gazdasági mechanizmus fokozatos visszafogása"
-      },
-      {
         "ev": "1987. szeptember 27.",
         "esemeny": "A lakiteleki találkozó"
+      },
+      {
+        "ev": "1988",
+        "esemeny": "Kádár János leváltása a párt éléről"
       },
       {
         "ev": "1988. május 22.",
         "esemeny": "Kádár lemond a főtitkári posztról (pártelnök lesz), utóda Grósz Károly"
       },
       {
+        "ev": "1989. június 16.",
+        "esemeny": "Nagy Imre és társai újratemetése a Hősök terén"
+      },
+      {
         "ev": "1989. július 6.",
         "esemeny": "Kádár János halála"
+      },
+      {
+        "ev": "1989. október 23.",
+        "esemeny": "A Magyar Köztársaság kikiáltása a Kossuth téren"
       }
     ],
     "modszer": {
@@ -2183,12 +2357,17 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
       "A téeszesítés lezárulásának éve (1961) külön forrással nem ellenőrizve, ezért csak a kezdő év (1959) szerepel.",
       "A KISZ alapításának éve nem ellenőrzött, ezért évszám nélkül szerepel.",
-      "Olajválságok (1973, 1979), eocénprogram, pufajkások, KISZ 1957, az ENSZ-főtitkár 1963-as látogatása, Brezsnyev szerepe az NGM leállításában, Monor 1985, Pozsgay 1989. januári interjújának napja, 'legvidámabb barakk': tanári állítások, külön forrással nem ellenőriztem, nem vettem át."
+      "Eocénprogram, pufajkások, az ENSZ-főtitkár 1963-as látogatása, Monor (1985), „legvidámabb barakk”: a tanári anyagban szerepelnek, külön nem dolgoztam fel őket.",
+      "A tanári vázlat szerint Kádár az IMF-től vett fel hiteleket az 1970-es években. Magyarország azonban csak 1982-ben lett az IMF tagja, a korábbi hitelek nyugati bankoktól származtak, ezért a leckében így szerepel."
     ],
     "atlasz": [
       {
@@ -2216,6 +2395,24 @@
           "Sokan munkaidő után háztájiban termeltek, **fusiztak** vagy maszekoltak (néha a gyár gépeit is használva) – ezt a hatalom gyakran eltűrte.",
           "Az iparosítás urbanizációval járt: **lakótelepek** épültek házgyári panelekből, sokan faluról jártak be dolgozni (**ingázók**), falun pedig rokoni segítséggel (kalákában) épültek a „**Kádár-kockák**”.",
           "Az **osztályidegennek** tekintett családok gyermekei hátrányba kerültek a továbbtanulásban."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Az **új gazdasági mechanizmus** (1968) fő kidolgozója **Nyers Rezső** volt, a bevezetéskor **Fock Jenő** volt a miniszterelnök. A merev tervutasítás helyett a vállalatok és a téeszek nagyobb önállóságot kaptak, és reálisabb terveket készítettek. Az ellátás javult, de **Brezsnyev** és a hazai keményvonalasok nyomására a reformot 1972–73-tól visszafogták.",
+          "Az **olajválságok** (1973, 1979) után a nyugati országok korszerűsítették gazdaságukat, a szocialista tömb azonban nem. Magyarország nyugati hitelekből tartotta fenn az életszínvonalat, ahelyett hogy fejlesztett volna. Az adósság gyorsan nőtt, a kamatokra is új hitel kellett (**adósságspirál**). 1982-ben az ország belépett az **IMF**-be (Nemzetközi Valutaalap).",
+          "Társadalom: a **GYES** (gyermekgondozási segély, 1967) a gyermekvállalást ösztönözte, és bővült a bölcsőde- és óvodahálózat. Közben nőtt a válások, az **alkoholizmus** és az **öngyilkosságok** száma, 1981-től pedig csökkent az ország népessége.",
+          "Életmód: **panellakások** a lakótelepeken, háztartási gépek (hűtő, mosógép, tévé), nyári üdülés, úttörőtáborok. Ekkor épültek az első **autópálya**-szakaszok is.",
+          "A rendszer bukása (részletesen a Rendszerváltoztatás leckében): Kádárt 1988 májusában leváltották. 1989 januárjában **Pozsgay Imre** népfelkelésnek nevezte 1956-ot. **Június 16-án** a **Hősök terén** újratemették Nagy Imrét és társait, itt mondott beszédet **Orbán Viktor**. Júliusban a Legfelsőbb Bíróság hatályon kívül helyezte az ítéleteket, ugyanazon a napon halt meg Kádár János. **1989. október 23-án** a **Kossuth téren** kikiáltották a Magyar Köztársaságot."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "Esszében a tanár tapasztalata szerint általában **két témakört vonnak össze**, a feladatleírás megnevezi őket. Egyetlen kivétel volt eddig: **a Kádár-rendszer bukása (1988–89)**, ezt alaposan tudd.",
+          "A **kádári gazdaságpolitika és hatása a mindennapokra** a leggyakoribb feladattéma (karikatúrák és szöveges források alapján)."
         ]
       }
     ]
@@ -2418,6 +2615,14 @@
       {
         "nev": "Független Államok Közössége (FÁK)",
         "def": "A volt szovjet köztársaságok 1991. december 8-án létrehozott laza szövetsége (a balti államok nem csatlakoztak)."
+      },
+      {
+        "nev": "olajválság",
+        "def": "Az arab olajtermelő országok 1973-as és 1979-es drasztikus olajár-emelése, amely világgazdasági válságot okozott. A keleti tömb eladósodását és hanyatlását gyorsította."
+      },
+      {
+        "nev": "pangás",
+        "def": "A Brezsnyev-korszak (1964–1982) elnevezése: a szovjet gazdaság és társadalom megmerevedett, a vezetés elutasította a reformokat."
       }
     ],
     "szemelyek": [
@@ -2470,16 +2675,51 @@
         "nev": "Slobodan Milošević",
         "evek": "szerb vezető",
         "szerep": "A szerb nacionalizmusra építve támogatta a szerbeket a horvátországi és boszniai háborúkban; később a hágai törvényszék vádat emelt ellene."
+      },
+      {
+        "nev": "Margaret Thatcher",
+        "evek": "1925–2013; brit miniszterelnök 1979–1990",
+        "szerep": "A „vasladyként” ismert konzervatív politikus visszaszorította az állami szerepvállalást, privatizált, és Reagan mellett keményen fellépett a Szovjetunióval szemben."
+      },
+      {
+        "nev": "George Bush (id.)",
+        "evek": "1924–2018; amerikai elnök 1989–1993",
+        "szerep": "Elnöksége alatt omlott le a berlini fal, egyesült Németország és bomlott fel a Szovjetunió; Gorbacsovval a máltai csúcson (1989) a hidegháború végét jelezték."
+      },
+      {
+        "nev": "Mao Ce-tung",
+        "evek": "1893–1976",
+        "szerep": "A kínai kommunisták vezetője, a Kínai Népköztársaság megalapítója (1949); az 1960-as évektől szembefordult a Szovjetunióval."
       }
     ],
     "evszamok": [
+      {
+        "ev": "1968. augusztus 20–21.",
+        "esemeny": "A prágai tavasz leverése"
+      },
+      {
+        "ev": "1973",
+        "esemeny": "Az első olajválság"
+      },
+      {
+        "ev": "1975. augusztus 1.",
+        "esemeny": "A helsinki záróokmány aláírása"
+      },
       {
         "ev": "1978",
         "esemeny": "Karol Wojtyła lengyel bíborost pápává választják (II. János Pál)"
       },
       {
+        "ev": "1979. december",
+        "esemeny": "A szovjet csapatok bevonulnak Afganisztánba (a kivonulás 1989. február 15-én fejeződött be)"
+      },
+      {
         "ev": "1980",
         "esemeny": "A Szolidaritás megalakulása Lengyelországban"
+      },
+      {
+        "ev": "1983. március",
+        "esemeny": "Reagan bejelenti a csillagháborús tervet"
       },
       {
         "ev": "1985",
@@ -2488,6 +2728,14 @@
       {
         "ev": "1989",
         "esemeny": "Rendszerváltoztatás Közép-Európában"
+      },
+      {
+        "ev": "1989. június 27.",
+        "esemeny": "Horn Gyula és Alois Mock átvágja a határzárat"
+      },
+      {
+        "ev": "1989. augusztus 19.",
+        "esemeny": "Páneurópai piknik Sopron mellett"
       },
       {
         "ev": "1989. november 9.",
@@ -2502,36 +2750,16 @@
         "esemeny": "A KGST és a Varsói Szerződés (július 1.) megszűnése; a szovjet csapatok kivonulása Magyarországról"
       },
       {
-        "ev": "1991. december",
-        "esemeny": "A Szovjetunió felbomlása (december 26.)"
-      },
-      {
         "ev": "1991–1995",
         "esemeny": "A délszláv háború"
       },
       {
-        "ev": "1968. augusztus 20–21.",
-        "esemeny": "A prágai tavasz leverése"
+        "ev": "1991. december",
+        "esemeny": "A Szovjetunió felbomlása (december 26.)"
       },
       {
-        "ev": "1975. augusztus 1.",
-        "esemeny": "A helsinki záróokmány aláírása"
-      },
-      {
-        "ev": "1979. december",
-        "esemeny": "A szovjet csapatok bevonulnak Afganisztánba (a kivonulás 1989. február 15-én fejeződött be)"
-      },
-      {
-        "ev": "1983. március",
-        "esemeny": "Reagan bejelenti a csillagháborús tervet"
-      },
-      {
-        "ev": "1989. június 27.",
-        "esemeny": "Horn Gyula és Alois Mock átvágja a határzárat"
-      },
-      {
-        "ev": "1989. augusztus 19.",
-        "esemeny": "Páneurópai piknik Sopron mellett"
+        "ev": "1993. január 1.",
+        "esemeny": "Csehszlovákia kettéválása (Csehország és Szlovákia)"
       },
       {
         "ev": "1995. december 14.",
@@ -2758,13 +2986,18 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
       "A KGST megszűnésének pontos napja (1991. június 28.) nem ellenőrzött; csak az év szerepel.",
       "Reagan fegyverkezési politikájának („csillagháborús terv”) részletei nem ellenőrzöttek, ezért csak általánosan szerepel.",
       "A Szovjetunió helyén létrejött 15 utódállam száma általánosan ismert, külön nem ellenőrizve.",
-      "Olajválságok 1973/1979, Carter-doktrína, COCOM-lista, kulturális forradalom adatai, Csernobil, Martin Luther King, hippimozgalom, SALT I, atomcsend-egyezmény 1963, Gdansk 1970, Gorbacsov-találkozók (Genf, Reykjavík): tanári állítások, külön forrással nem ellenőriztem, nem vettem át."
+      "Carter-doktrína, COCOM-lista, a kulturális forradalom adatai, SALT I, atomcsend-egyezmény (1963), a Gorbacsov–Reagan csúcstalálkozók helyszínei: a tanári anyagban szerepelnek, külön nem dolgoztam fel őket.",
+      "A tanári vázlat szerint a NATO 1991-ben avatkozott be a délszláv háborúba. A NATO légicsapásai Boszniában 1994–1995-ben, Koszovóban 1999-ben voltak, ezért ezt az évszámot nem vettem át."
     ],
     "atlasz": [
       {
@@ -2801,6 +3034,27 @@
           "Az USA-ban **Martin Luther King** baptista lelkész erőszakmentes harcot vezetett a feketék jogaiért; merénylet áldozata lett (1968).",
           "**1968-ban** Franciaországban diáklázadás tört ki: a fiatalok a fogyasztói társadalmat, a konzervatív normákat bírálták, és a vietnámi háború végét követelték. A szabadabb szellemet a könnyűzene (pl. a **Beatles**) is kifejezte.",
           "Az **1973-as és 1979-es olajárrobbanás** világgazdasági válságot okozott. **1979-ben** Iránban **Khomeini ajatollah** vezetésével iszlám forradalom győzött."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Az **olajválságok** (1973, 1979) idején az arab olajtermelő országok drasztikusan emelték az árakat. A nyugati országok takarékossággal és korszerűsítéssel alkalmazkodtak, a keleti tömbben elmaradtak a reformok, és az országok eladósodtak.",
+          "**Brezsnyev** korszaka (1964–1982) a „**pangás**” időszaka volt: a vezetés elutasította a reformokat, és részben visszatértek a sztálini vonások.",
+          "Lengyelországban **Gdańskban** 1970-ben véresen leverték a munkások sztrájkját. 1980-ban itt alakult meg a **Szolidaritás** független szakszervezet, vezetője **Lech Wałęsa** volt.",
+          "**Kína** 1949-től **Mao Ce-tung** vezetésével kommunista állam lett, de az 1960-as évektől szembefordult a Szovjetunióval, így a keleti tábor sem volt egységes.",
+          "A nyugati politikát az 1980-as években **Ronald Reagan** és **Margaret Thatcher** brit miniszterelnök kemény szovjetellenes, piacpárti irányvonala jellemezte. A hidegháború **George Bush** (id.) amerikai elnök idején ért véget (máltai csúcstalálkozó, 1989).",
+          "**Csehszlovákia** 1993. január 1-jén békésen kettévált **Csehországra** és **Szlovákiára**.",
+          "Jugoszlávia sokszínű ország volt etnikailag, vallásilag (ortodox, katolikus, muszlim) és kulturálisan (cirill és latin betű). 1991-ben kivált **Szlovénia** és **Horvátország**, majd **Macedónia** és **Bosznia-Hercegovina**, Szerbia és **Montenegró** együtt maradt. A **délszláv háború** (1991–1995) volt a felbomlás legvéresebb része.",
+          "A **hippimozgalom** (1960-as évek) fiataljai elutasították a fogyasztói társadalom értékeit, békét és szabadságot hirdettek, és tiltakoztak a vietnami háború ellen."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint **a Szovjetunió felbomlása** és **Jugoszlávia felbomlása** külön-külön is lehet feladat és esszé. Fontos még **Németország újraegyesítése** és a rendszerváltások felismerése országonként.",
+          "Ennél a témakörnél különösen ajánlott a **térkép** használata."
         ]
       }
     ]
@@ -2995,6 +3249,10 @@
       {
         "nev": "Bokros-csomag",
         "def": "A Horn-kormány 1995. március 12-én bejelentett megszorító csomagja: fokozatos forintleértékelés, a szociális kiadások és a bérek visszafogása, tandíj bevezetése, gyorsabb privatizáció. Hosszabb távon gazdasági növekedést hozott, de a reáljövedelmek jelentősen estek."
+      },
+      {
+        "nev": "népszavazás",
+        "def": "A közvetlen demokrácia eszköze: a választópolgárok maguk döntenek egy kérdésről. Példa: az 1989-es „négyigenes” népszavazás, a 2003-as EU-csatlakozási népszavazás."
       }
     ],
     "szemelyek": [
@@ -3064,6 +3322,10 @@
         "esemeny": "A Fidesz (március 30.) és az SZDSZ (november 13.) megalakulása; Kádár leváltása"
       },
       {
+        "ev": "1989–1990",
+        "esemeny": "A rendszerváltoztatás"
+      },
+      {
         "ev": "1989. június 13. – szeptember 18.",
         "esemeny": "A Nemzeti Kerekasztal tárgyalásai"
       },
@@ -3080,16 +3342,12 @@
         "esemeny": "A Magyar Köztársaság kikiáltása"
       },
       {
-        "ev": "1989–1990",
-        "esemeny": "A rendszerváltoztatás"
+        "ev": "1989. november 26.",
+        "esemeny": "A „négyigenes” népszavazás"
       },
       {
         "ev": "1990",
         "esemeny": "Az első szabad választások (március 25., április 8.); Antall-kormány (május 23.)"
-      },
-      {
-        "ev": "1991",
-        "esemeny": "A szovjet csapatok kivonulása Magyarországról; a visegrádi együttműködés (február 15.)"
       },
       {
         "ev": "1990. május 23.",
@@ -3098,6 +3356,10 @@
       {
         "ev": "1990. október",
         "esemeny": "A taxisblokád"
+      },
+      {
+        "ev": "1991",
+        "esemeny": "A szovjet csapatok kivonulása Magyarországról; a visegrádi együttműködés (február 15.)"
       },
       {
         "ev": "1991. február 15.",
@@ -3338,12 +3600,17 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
       "A szovjet csapatok kivonulásának pontos napja (1991. június 19.) nem ellenőrzött, ezért csak az év szerepel. A „négyigenes” népszavazás napja (1989. november 26.) azóta igazolt (https://en.wikipedia.org/wiki/1989_Hungarian_referendum), de a leckében nem szerepel.",
       "Munkanélküliségi és inflációs számadatok szándékosan kimaradtak (nem ellenőrizve).",
-      "Az Antall-kormány gazdasági számadatai (a forrás szerint a munkanélküliség 14%-ra nőtt, az infláció évi 23–35% volt; a leckébe számot nem tettem), kárpótlási jegy felső határa, átalakulási törvény, Állami Vagyonügynökség, Csurka/MIÉP, NATO-tagság (1999. márc. 12.), az első Orbán-kormány, 2006 őszi események részletes napjai: tanári állítások, külön forrással nem ellenőriztem, nem vettem át."
+      "Az Antall-kormány gazdasági számadatai (a forrás szerint a munkanélküliség 14%-ra nőtt, az infláció évi 23–35% volt; a leckébe számot nem tettem), kárpótlási jegy felső határa, átalakulási törvény, Állami Vagyonügynökség, Csurka/MIÉP, NATO-tagság (1999. márc. 12.), az első Orbán-kormány, 2006 őszi események részletes napjai: tanári állítások, külön forrással nem ellenőriztem, nem vettem át.",
+      "A tanári vázlat szerint az MSZP 1989 novemberében alakult, és elnöke Horn Gyula volt. Az MSZP valójában 1989 októberében alakult, első elnöke Nyers Rezső volt, Horn Gyula 1990-től vezette. Ezért a lecke a helyes adatot tartalmazza."
     ],
     "atlasz": [
       {
@@ -3372,6 +3639,24 @@
           "A privatizáció során sok veszteséges állami vállalatot eladtak; a hazai vállalkozók tőkeszegények voltak, a külföldi befektetők (pl. autógyárak) adókedvezményeket kaptak.",
           "A munkanélküliség miatt az elmaradottabb keleti régiókból sokan a fővárosba és a Dunántúlra költöztek (**belső migráció**). A társadalom elöregedése miatt emelték a nyugdíjkorhatárt.",
           "Az ország **1996-ban** a honfoglalás 1100., **2000-ben** az államalapítás 1000. évfordulóját ünnepelte."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "A rendszerváltás után a **népszuverenitás** kétféleképpen érvényesül: közvetlenül **népszavazással**, közvetve a választott képviselők által.",
+          "A „**négyigenes népszavazást**” (1989. november 26.) az SZDSZ és a Fidesz kezdeményezte. Eredménye szerint a köztársasági elnököt csak a parlamenti választások után választják meg, így elmaradt Pozsgay Imre közvetlen megválasztása.",
+          "Nagy Imre és társai újratemetése (1989. június 16.) a **Hősök terén** volt. A köztársaságot **1989. október 23-án** a Parlament erkélyéről, a **Kossuth térre** kiáltották ki.",
+          "Gazdasági következmények: a **KGST** felbomlásával (1991) a kivitel Nyugat felé fordult, és Németország lett a legfontosabb partner. A **privatizáció** sok visszaéléssel járt. A kötött árak megszűnésével megjelent az **infláció** és a **munkanélküliség**, ez főleg az idősebb és a képzetlen munkavállalókat sújtotta. Beáramlott a külföldi tőke (bankok, üzemek), a téeszek többsége felbomlott.",
+          "Társadalom: a pártszervezetek kiszorultak a munkahelyekről, az egyházak szabadon működhettek, és sok civil szervezet alakult."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint a rendszerváltás **fogalmait** (rendszerváltás, jogállam, többpártrendszer, privatizáció, népszavazás…) fel kell ismerni, és az esszében használni is kell őket.",
+          "Gyakori esszétéma: **a rendszerváltás gazdasági oldala**, valamint **a magyar országgyűlés és a választási rendszer**."
         ]
       }
     ]
@@ -3562,6 +3847,14 @@
       {
         "nev": "kohéziós politika és közös agrárpolitika",
         "def": "Az EU két fontos kiadási területe. A kohéziós politika az elmaradottabb régiók felzárkózását támogatja; a közös agrárpolitika (1962-től) a gazdák támogatását szolgálja (pl. földalapú támogatások, ártámogatás), részesedése az uniós költségvetésből az évtizedek során csökkent."
+      },
+      {
+        "nev": "minősített többség (EU)",
+        "def": "Az Európai Unió Tanácsának szavazási szabálya: egy javaslat akkor fogadható el, ha a tagállamok legalább 55%-a támogatja, és ezek együtt az EU népességének legalább 65%-át képviselik."
+      },
+      {
+        "nev": "nettó befizető",
+        "def": "Az a tagállam, amely többet fizet be az uniós költségvetésbe, mint amennyi támogatást kap belőle (pl. Németország). Ellentéte a nettó haszonélvező."
       }
     ],
     "szemelyek": [
@@ -3598,30 +3891,6 @@
     ],
     "evszamok": [
       {
-        "ev": "1957",
-        "esemeny": "A római szerződés (az Európai Gazdasági Közösség létrehozása)"
-      },
-      {
-        "ev": "1992",
-        "esemeny": "A maastrichti szerződés (az Európai Unió létrehozása)"
-      },
-      {
-        "ev": "1999",
-        "esemeny": "Magyarország belép a NATO-ba"
-      },
-      {
-        "ev": "2004",
-        "esemeny": "Magyarország belép az Európai Unióba (május 1.)"
-      },
-      {
-        "ev": "2007",
-        "esemeny": "Magyarország csatlakozik a schengeni övezethez"
-      },
-      {
-        "ev": "2012",
-        "esemeny": "Magyarország Alaptörvényének hatálybalépése (január 1.)"
-      },
-      {
         "ev": "1949. május 5.",
         "esemeny": "Az Európa Tanács megalakulása (10 tag)"
       },
@@ -3634,6 +3903,10 @@
         "esemeny": "Az Európai Szén- és Acélközösség létrehozása (párizsi szerződés)"
       },
       {
+        "ev": "1957",
+        "esemeny": "A római szerződés (az Európai Gazdasági Közösség létrehozása)"
+      },
+      {
         "ev": "1965 / 1967",
         "esemeny": "Az egyesítő szerződés aláírása / hatálybalépése"
       },
@@ -3642,12 +3915,32 @@
         "esemeny": "A schengeni megállapodás aláírása (5 állam)"
       },
       {
+        "ev": "1992",
+        "esemeny": "A maastrichti szerződés (az Európai Unió létrehozása)"
+      },
+      {
+        "ev": "1999",
+        "esemeny": "Magyarország belép a NATO-ba"
+      },
+      {
         "ev": "2002. január 1.",
         "esemeny": "Az euró készpénzként forgalomba kerül"
       },
       {
+        "ev": "2004",
+        "esemeny": "Magyarország belép az Európai Unióba (május 1.)"
+      },
+      {
+        "ev": "2007",
+        "esemeny": "Magyarország csatlakozik a schengeni övezethez"
+      },
+      {
         "ev": "2009. december 1.",
         "esemeny": "A lisszaboni szerződés hatályba lép"
+      },
+      {
+        "ev": "2012",
+        "esemeny": "Magyarország Alaptörvényének hatálybalépése (január 1.)"
       }
     ],
     "modszer": {
@@ -3884,12 +4177,17 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
       "A konstruktív bizalmatlansági indítvány, a Kúria és az Állami Számvevőszék szerepe általános alkotmányjogi ismeret, a hatályos szöveg vonatkozó cikkeit külön nem kértük le.",
       "Az Alaptörvény 2026-os (tizenhetedik) módosítása egy későbbi új alkotmányra is utal; a lecke a 2026. október 1-jei hatályos állapotot tükrözi, a későbbi változásokat figyelni kell.",
-      "Az 1995-ös bővítés pontos dátuma, a négy szabadság szövegének forrása, a települési önkormányzat felépítése (polgármester, képviselő-testület, jegyző), az Európai Tanács/Parlament/Bizottság részletei a tanári anyagból, Magyarország 1994-es csatlakozási kérelme és 1998-as tárgyalásai: külön forrással nem ellenőriztem, nem vettem át. Az Alaptörvényre és a 2026-os módosításra vonatkozó állításokat nem írtam át."
+      "Az 1995-ös bővítés pontos dátuma, Magyarország 1994-es csatlakozási kérelme és az 1998-as tárgyalások: a tanári anyagban szerepelnek, külön nem dolgoztam fel őket.",
+      "A tanári vázlat a minősített többséget „55% VAGY 65%” formában írja. A szabály valójában mindkét feltételt egyszerre követeli meg (55% ÉS 65%), a lecke így tartalmazza."
     ],
     "atlasz": [
       {
@@ -3912,6 +4210,24 @@
         "pontok": [
           "A nyugat-európai újjáépítést az amerikai **Marshall-segély** támogatta; a keleti blokk országainak Sztálin megtiltotta az elfogadását.",
           "Az **Európai Parlament** képviselői nem országonként, hanem pártcsaládok szerinti **frakciókban** dolgoznak; az egyes országok képviselőinek száma a lakosságszámtól függ."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Az **Európai Tanács** (a tagállamok állam- vagy kormányfői) az EU csúcsszerve, amely a fő politikai irányokat jelöli ki. Az **Európai Unió Tanácsa** (a szakminiszterek, témánként változó összetételben) az Európai Parlamenttel együtt fogadja el a jogszabályokat.",
+          "A Tanács gyakran **minősített többséggel** dönt: a tagállamok legalább 55%-ának (27-ből 15-nek) kell támogatnia a javaslatot, **és** ezeknek együtt az EU népességének legalább 65%-át kell képviselniük.",
+          "Az uniós költségvetésből a **regionális** és **kohéziós** támogatások a fejletlenebb térségek felzárkózását segítik (pl. utak, környezetvédelem, munkahelyteremtés), a **közös agrárpolitika** a vidéki életforma megtartását szolgálja. A fejlettebb országok **nettó befizetők** (a legnagyobb Németország), a kevésbé fejlettek nettó haszonélvezők, de a befizetők cégei az ő piacaikon is terjeszkednek.",
+          "Az Alaptörvény szerinti **állampolgári kötelességek**: **közteherviselés** (adófizetés), **honvédelmi kötelezettség**, a szülők kötelessége gyermekeik iskoláztatása, a nagykorú gyermekeké pedig rászoruló szüleikről gondoskodni.",
+          "Az **alapvető jogok biztosának** két helyettese van: az egyik a jövő nemzedékek érdekeit, a másik a hazai nemzetiségek jogait védi.",
+          "Az **Alkotmánybírósághoz** fordulhat a köztársasági elnök (még a törvény kihirdetése előtt), a Kormány, a képviselők egynegyede, a Kúria elnöke, a legfőbb ügyész, az alapvető jogok biztosa, valamint bárki, akit alaptörvény-ellenes jogszabály alkalmazása miatt jogsérelem ért (alkotmányjogi panasz)."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint gyakori esszétéma: **az Európai Unió** (bevételek, kiadások, költségvetés) és **a magyar országgyűlés a választási rendszerrel**."
         ]
       }
     ]
@@ -4625,6 +4941,10 @@
       {
         "nev": "porajmos (roma holokauszt)",
         "def": "A második világháborúban a romák és szintik népirtása. A magyarországi romák egy részét is deportálták (becslések szerint mintegy 28–33 ezer főt); a legtöbb áldozat a náci uralom alatti területeken volt."
+      },
+      {
+        "nev": "reszlovakizáció",
+        "def": "1946 után a csehszlovák hatóságok által kínált lehetőség, hogy a magyarok szlováknak vallják magukat; aki ezt vállalta, elkerülhette a kitelepítést és a jogfosztást. Tízezrek éltek vele kényszerből."
       }
     ],
     "szemelyek": [
@@ -4655,8 +4975,16 @@
         "esemeny": "Beneš-dekrétumok Csehszlovákiában; megtorlások a Délvidéken (Csúrog, Járek)"
       },
       {
+        "ev": "1946. február 27.",
+        "esemeny": "A csehszlovák–magyar lakosságcsere-egyezmény aláírása Budapesten"
+      },
+      {
         "ev": "1989",
         "esemeny": "Temesvári események (Tőkés László), a romániai forradalom"
+      },
+      {
+        "ev": "1989. december 25.",
+        "esemeny": "Az RMDSZ megalakulása"
       },
       {
         "ev": "1990",
@@ -4673,14 +5001,6 @@
       {
         "ev": "2022",
         "esemeny": "Népszámlálás Magyarországon: 209 909 cigány és 142 551 német nemzetiségű lakos"
-      },
-      {
-        "ev": "1946. február 27.",
-        "esemeny": "A csehszlovák–magyar lakosságcsere-egyezmény aláírása Budapesten"
-      },
-      {
-        "ev": "1989. december 25.",
-        "esemeny": "Az RMDSZ megalakulása"
       }
     ],
     "modszer": {
@@ -4905,6 +5225,10 @@
       {
         "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
         "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
+      },
+      {
+        "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
+        "hol": "tanari-ppt"
       }
     ],
     "ellenorizetlen": [
@@ -4948,6 +5272,23 @@
         "pontok": [
           "A háború után a kollektív bűnösség elve alapján kitelepítették a **németek (svábok)** jelentős részét, vagyonukat elkobozták.",
           "A cigányság a 19. században vándorló mesterségeket űzött (kovács, kosárfonó, zenész); a letelepedés után sokan falvak szélén, **cigánytelepeken** éltek. Ma főleg az ország keleti, északkeleti részén és a fővárosban élnek, nagy részük a legszegényebb rétegekhez tartozik; az **előítéletek** gyakran hátrányos megkülönböztetéshez vezetnek."
+        ]
+      },
+      {
+        "cim": "A tanári vázlat kiegészítései",
+        "pontok": [
+          "Csehszlovákiában a **reszlovakizáció** során (1946–1948) sok magyar szlováknak vallotta magát, hogy elkerülje a kitelepítést és a jogfosztást. A kitelepítetteknek ingóságaik nagy részét hátra kellett hagyniuk.",
+          "A szovjet típusú diktatúrák kiépülése után a nyílt üldözés enyhült, de a határon túli magyarok kiszolgáltatottak maradtak.",
+          "A **délszláv háború** (1991–1995) idején sok vajdasági magyar Magyarországra költözött. A vajdasági magyarság száma azóta is erősen csökken.",
+          "A **romák** nem egységes csoport: foglalkozásuk, helyzetük és lakóhelyük szerint is különböznek. A rendszerváltás után a szakképzetlen roma munkavállalók tömegesen veszítették el munkájukat. A szegénység, az alacsony iskolázottság és a diszkrimináció ma is fontos belpolitikai kérdés, a felzárkózás kulcsa az oktatás."
+        ]
+      },
+      {
+        "cim": "Tanári tipp: erre figyelj az érettségin",
+        "tipus": "tipp",
+        "pontok": [
+          "A tanár szerint a határon túli magyaroknál a **fogalmakat** (autonómia, asszimiláció, diszkrimináció, szegregáció, önrendelkezés, lakosságcsere) és a **neveket** kérdezik, valamint azt, hogy a dokumentumokat forrás alapján felismerd (pl. lakosságcsere-egyezmény, Beneš-dekrétumok).",
+          "A **cigányság (romák) helyzetéről** alapszinten gyakran van feladat."
         ]
       }
     ]
