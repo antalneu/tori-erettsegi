@@ -66,10 +66,12 @@ Minden tartalom MAGYARUL. Minden fájl UTF-8 JSON, a `src/data/` alatt. Minden �
     "gyors":[{"k":"kérdés","v":"válasz"}],
     "feladatok":[{"szint":"alap|kozepes|erettsegi","kerdes":"...","tippek":["...","..."],"megoldas":"..."}]
   },
+  "reszletek":[{"cim":"csoport címe","pontok":["kiegészítő tény **kiemeléssel**"]}],
   "forrasok":[{"allitas":"mire","hol":"kovetelmeny | K2612 ut 5. o. | https://..."}],
   "ellenorizetlen":[]
 }]
 ```
+- `reszletek` (nem kötelező): a lecke „Részletesebben” fejezete (a „Magyar és egyetemes összefüggések” után). A Sárgakönyv alapján kiegészített, saját szavakkal megírt, tankönyvi alapismerettel egyeztetett részletek; a Sárgakönyv hibáit a pontban dőlt zárójeles megjegyzés jelzi. Forrását a `forrasok` „Részletesebben fejezet …” eleme rögzíti.
 - `jellemzes`: 1–2 **kulcsmondat** `==…==` jelöléssel – a lecke kiemelősávjának „Kulcsgondolatok” kategóriája (sárga aláhúzás). A jelölés nem vághat ketté `**…**` részt. Az évszámokat, a `szemelyek` neveit és a `fogalmak` kifejezéseit a felület magától emeli ki, ezeket nem kell jelölni.
 - Lépések a 7 lépéses lecke-szerkezetre: Áttekintés → Fogalmak → Módszer → Kidolgozott példák → Gyakori hibák → Összefoglalás → Önellenőrzés.
 - Mennyiség leckénként: 5–10 fogalom, 3–8 személy, 4–10 évszám, 3–6 ok-okozat, 2 kidolgozott példa, 3–5 hiba, 5–8 összefoglaló pont,

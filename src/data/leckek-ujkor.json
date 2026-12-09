@@ -419,6 +419,10 @@
    {
     "allitas": "Locke 1632–1704; Montesquieu 1689–1755 és a hatalmi ágak elmélete; 1848: február 22. Párizs, március 13. Bécs, március 15. Pest",
     "hol": "https://en.wikipedia.org/wiki/John_Locke ; https://en.wikipedia.org/wiki/Montesquieu ; https://en.wikipedia.org/wiki/Revolutions_of_1848"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -429,6 +433,18 @@
    {
     "oldal": "42a",
     "cim": "Európa a Szent Szövetség korában, 1815–1849"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Az eszmék közelebbről",
+    "pontok": [
+     "A liberális célokat mindig **adott helyhez és időhöz** kell kötni: az általános elvek (szabadság, jogegyenlőség) mellett minden országban mást jelentettek a konkrét követelések.",
+     "A gazdasági liberálisok egységes **nemzeti piacot** akartak: egységes pénz- és mértékrendszert, a belső vámok eltörlését; a fejletlenebb országokban viszont sokszor **védővámokkal** óvták volna a hazai ipart.",
+     "Államformaként a liberálisok az **alkotmányos monarchiát** vagy a **köztársaságot** fogadták el – mindkettőben érvényesül a hatalommegosztás.",
+     "A nacionalizmus szerint a nemzetet a **közös terület, nyelv, kultúra, hagyományok és történelem** fűzi össze. Kirekesztővé (negatívvá) válik, ha a többség a saját nyelvét, kultúráját akarja ráerőltetni a kisebbségekre.",
+     "A konzervativizmus a francia forradalom **terrorja és egyházellenessége** láttán erősödött meg; a változást csak fokozatos reformokkal, forradalom nélkül tartotta elfogadhatónak."
+    ]
    }
   ]
  },
@@ -927,6 +943,10 @@
    {
     "allitas": "A karburátor Csonka János és Bánki Donát találmánya (szabadalom 1893. február 13.)",
     "hol": "https://en.wikipedia.org/wiki/J%C3%A1nos_Csonka"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -937,6 +957,29 @@
    {
     "oldal": "42b",
     "cim": "Az ipari forradalom Európában 1851-ig"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Az első ipari forradalom részletei",
+    "pontok": [
+     "Az első ipari forradalmat nagyjából **1770 és 1830 közé** teszik. Előfeltétele a **mezőgazdasági forradalom** volt: a birtokok összevonása (tagosítás) és a **vetésforgó**, amellyel elhagyták az ugart, és az egész földet bevetették.",
+     "A gépek tették lehetővé, hogy a gyapjú mellett a gyarmatokról érkező **gyapotot** is tömegesen feldolgozzák.",
+     "A gőzgépet először a **bányák víztelenítésére** (gőzszivattyúként) használták. A bányászok biztonságát a **Davy-lámpa** növelte, amely jelezte a robbanásveszélyes gázt.",
+     "Az **esztergagép** révén szabványos alkatrészeket tudtak gyártani – a gépeket már gépek állították elő.",
+     "A vízi közlekedés átalakulása **Fulton gőzhajójával** (1807) kezdődött.",
+     "A gyors városnövekedés új gondokat hozott: **ivóvízellátás, csatornázás, közlekedés**; erősödött a népmozgás és a környezetszennyezés (levegő, folyók)."
+    ]
+   },
+   {
+    "cim": "A második ipari forradalom és a nagytőke",
+    "pontok": [
+     "A közlekedésben és a technikában új korszakot nyitott a **Zeppelin-léghajó** és a **Wright fivérek** repülőgépe (1903). **Alfred Nobel** feltalálta a dinamitot.",
+     "Az orvostudományban **Louis Pasteur** a kórokozó baktériumok elpusztításán dolgozott (pasztőrözés, védőoltások), **Semmelweis Ignác** pedig a klóros kézfertőtlenítéssel radikálisan csökkentette a gyermekágyi láz okozta halálozást.",
+     "A világgazdaságban kialakult a fejlett **centrum** és az elmaradottabb **periféria**. Nagy-Britannia vezető szerepét gyarmatbirodalma is biztosította – jelképe **Viktória királynő** (ur. 1837–1901) lett.",
+     "A **monopóliumok** formái: a **kartell** (árban, piacfelosztásban egyeznek meg a cégek), a **szindikátus** (közös értékesítés), a **tröszt** (teljes összeolvadás) és a **konszern** (különböző ágazatok vállalatai egy irányítás alatt).",
+     "A tőkések egyre gyakrabban fektettek be gyarmatokon és elmaradott országokban, mert ott nagyobb volt a haszon – ez a **tőkekivitel**. A legismertebb bankárcsalád a **Rothschild** család volt."
+    ]
    }
   ]
  },
@@ -1431,6 +1474,10 @@
    {
     "allitas": "Martinovics 1755–1795, kivégzés 1795. május 20.",
     "hol": "https://en.wikipedia.org/wiki/Ignác_Martinovics"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -1443,6 +1490,45 @@
    {
     "oldal": "43a",
     "cim": "A Magyar Királyság a reformkorban"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "A színtér: intézmények és Pest-Buda",
+    "pontok": [
+     "A szatmári béke után fennmaradt a **rendi dualizmus**: az uralkodó és a rendek megosztoztak a hatalmon. A **Magyar Kancellária** Bécsben, a **Helytartótanács** 1784-től Budán működött, ezért Buda politikai szerepe megnőtt.",
+     "A **Budapest** nevet először Széchenyi használta; a három város (Pest, Buda, Óbuda) hivatalos egyesítésére csak **1873-ban** került sor.",
+     "Az **1838-as pesti árvíz** után klasszicista stílusban épült újjá a város; az árvízi mentésben **Wesselényi Miklós** tűnt ki („az árvízi hajós”).",
+     "A reformkor kezdetét a kutatók **1825-re** (az első reformországgyűlés) vagy **1830-ra** (a *Hitel* megjelenése) teszik; vége 1848. március 15."
+    ]
+   },
+   {
+    "cim": "Előzmények: konjunktúra és válság",
+    "pontok": [
+     "A **napóleoni háborúk** idején a hadseregek ellátása miatt nagy volt a kereslet a magyar gabona iránt – ez gazdasági fellendülést hozott.",
+     "**1815 után** a kereslet visszaesett (dekonjunktúra), a válságot az állami **pénzleértékelés** is mélyítette. I. Ferenc **1812 és 1825 között** nem hívta össze az országgyűlést, rendeletekkel kormányzott."
+    ]
+   },
+   {
+    "cim": "Széchenyi István – kiegészítés",
+    "pontok": [
+     "**1791-ben Bécsben** született; apja, Széchényi Ferenc alapította a **Nemzeti Múzeum** gyűjteményét, anyja a haladó szellemű Festetics családból származott.",
+     "**Angliai útjai** során látta az ipari forradalom eredményeit, és döbbent rá Magyarország elmaradottságára.",
+     "Fő művei: **Hitel** (1830), **Világ** (1831), **Stádium** (1833). A *Hitel* szerint az **ősiség** a fejlődés gátja: a bank nem adhatott hitelt a nemesi birtokra, mert nem foglalhatta le (a kihalt család földje a koronára szállt vissza – **háramlás**).",
+     "A *Stádium* **12 pontja**: jogegyenlőség, a föld szabad adás-vétele (polgár is birtokolhasson), a **robot helyett bérmunka**, a céhek helyett gyárak, a közterhek közös viselése az infrastruktúra (utak, folyószabályozás) kiépítésére.",
+     "Alkotásai közül: a **Lánchíd** – a hídpénzt a nemeseknek is fizetniük kellett, ezért a közteherviselés első lépésének tekintették (a hidat az angol **William Tierney Clark** tervezte, a skót **Clark Ádám** építette) –, a dunai és balatoni **gőzhajózás**, a pesti **hengermalom**, a **Nemzeti Kaszinó** és a lóversenyek (*Lovakrul*).",
+     "1848 szeptemberében idegösszeroppanást kapott, a **döblingi** szanatóriumba került. Ott írt, névtelenül kiadott Bach-ellenes vitairata (*Ein Blick*, 1859) miatt a rendőrség zaklatta; 1860-ban öngyilkos lett."
+    ]
+   },
+   {
+    "cim": "Kossuth és a politikai küzdelmek",
+    "pontok": [
+     "Az udvar az ellenzék vezetőit perbe fogta: **Kossuthot 1837-ben** letartóztatták (a kéziratos országgyűlési és törvényhatósági tudósításai miatt), és **Wesselényit** is elítélték; 1840-ben amnesztiával szabadultak.",
+     "V. Ferdinánd (1835–1848) idején **Metternich** határozottan fellépett a reformerekkel szemben, az 1830-as évek végén lelassult az átalakulás.",
+     "Szabadulása után Kossuth a **Pesti Hírlap** szerkesztője lett (1841) – az udvar egyes vélekedések szerint azért engedte, hogy így cenzúrázni tudja.",
+     "Kossuth elképzelése szerint a jobbágy földjét **állami kárpótlással** váltják meg, amit a jobbágy később részletekben visszafizet; a földesúr a kapott pénzből korszerűsítheti birtokát.",
+     "A konzervatívok közül a **fontolva haladók** (pl. Dessewffy Aurél) elfogadták a lassú reformokat, de a Habsburg-kapcsolatot a Pragmatica Sanctio keretei között akarták megőrizni."
+    ]
    }
   ]
  },
@@ -1842,6 +1928,10 @@
    {
     "allitas": "A Batthyány-kormány tagjai, polgári/nemzeti célok, hiányosságok, március 3. és 14.",
     "hol": "tanári anyag (10. évf. 7/1), saját szavakkal"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -1853,6 +1943,17 @@
    {
     "oldal": "43b",
     "cim": "A Habsburg Birodalom 1848 tavaszán–nyarán"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Március 15. és az áprilisi törvények részletei",
+    "pontok": [
+     "Március 15-én **Petőfi** több helyszínen is elszavalta a *Nemzeti dalt*. A **pesti városháza** tanácsa elfogadta és aláírta a 12 pontot, ettől lett a követelés hivatalos.",
+     "Önálló **külügyminisztérium nem** jött létre, mert a Pragmatica Sanctio alapján a külügy közös volt; helyette a **„király személye körüli” minisztérium** tartotta a kapcsolatot az udvarral.",
+     "A választójog **vagyoni** (földbirtok, városi ház vagy műhely, jövedelem) vagy **műveltségi** cenzushoz kötődött; aki korábban szavazhatott (pl. a nemesek), megtarthatta jogát.",
+     "Megszűnt az úrbéri viszony: a **robot, a kilenced és az úriszék**, eltörölték az ősiséget, és a nemesek is adófizetők lettek (**közteherviselés**)."
+    ]
    }
   ]
  },
@@ -2323,6 +2424,10 @@
    {
     "allitas": "Schwechat, Kápolna, Váci kiáltvány, Segesvár, Temesvár, szegedi nemzetiségi törvény, honvédség és bankjegy",
     "hol": "tanári anyag (10. évf. 7/2–3), saját szavakkal; az atlasz 44a–45b térképei"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -2347,6 +2452,26 @@
    {
     "oldal": "45b",
     "cim": "Szabadságharc 4., 1849. nyár"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "A belső feszültségek",
+    "pontok": [
+     "A jobbágyfelszabadítás és az állami kárpótlás **csak az úrbéres (jobbágy-) telkekre** vonatkozott; a **zsellérek** – akik közül sokan nemzetiségiek voltak – nem jutottak földhöz, ez is élezte a nemzetiségi ellentéteket.",
+     "A nemzetiségek az 1844-es nyelvtörvényt is sérelmezték, és hiányolták az áprilisi törvényekből a rájuk vonatkozó pontokat.",
+     "**1848 júliusában** az országgyűlés Kossuth kérésére **200 ezer fős** honvédsereg felállítását szavazta meg."
+    ]
+   },
+   {
+    "cim": "A harcok részletei",
+    "pontok": [
+     "Pákozd után a magyar sereg sokáig habozott **átlépni a határt** Jellasics után, mert attól tartottak, hogy ez a királlyal szembeni felségárulás lenne; a Bécsben **október 6-án** kitört forradalom megsegítése végül a schwechati vereséggel végződött.",
+     "**Görgei Artúr** egyik legnagyobb érdeme, hogy fegyelmezett, reguláris hadsereggé szervezte a csapatait. **Guyon Richárd** 1849 februárjában áttört a **Branyiszkói-hágón**, így a felvidéki hadtest egyesülhetett a fősereggel.",
+     "A Függetlenségi Nyilatkozat után **Szemere Bertalan** vezetésével új kormány alakult. A köztársaságot nem mondták ki, mert attól tartottak, hogy az európai monarchiák közösen lépnének fel ellenük.",
+     "A szabadságharc végén Kossuth **Szegednél** akarta összevonni a seregeket. A **nemzetiségi törvény** (1849. július 28.) – amely széles nyelvhasználati jogokat adott – már nem tudta megfordítani a helyzetet.",
+     "A megtorlás („**Haynau rémuralma**”) során mintegy 120 embert végeztek ki, és sokakat várfogságra ítéltek vagy besoroztak a császári hadseregbe."
+    ]
    }
   ]
  },
@@ -2882,6 +3007,10 @@
    {
     "allitas": "II. Internacionálé 1889 Párizs; Rerum novarum 1891 (XIII. Leó)",
     "hol": "https://en.wikipedia.org/wiki/Second_International ; https://en.wikipedia.org/wiki/Rerum_novarum"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -2897,6 +3026,35 @@
    {
     "oldal": "48b",
     "cim": "Az amerikai polgárháború, 1861–1865"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Az egyesítések részletei",
+    "pontok": [
+     "A **solferinói csata** (1859) borzalmai láttán a svájci **Henri Dunant** kezdeményezte a sebesültek semleges ellátását – ebből született a **Nemzetközi Vöröskereszt** (1863). *(A Sárgakönyv orvosnak írja, valójában üzletember volt.)*",
+     "**Garibaldi** 1860-ban „vörösinges” önkénteseivel partra szállt Szicíliában, és megdöntötte a **Nápolyi Királyság** (a Bourbonok) uralmát; Róma viszont 1870-ig **francia védelem** alatt maradt.",
+     "Poroszország **1701-től** királyság volt; **II. (Nagy) Frigyes** (1740–1786) felvilágosult abszolutizmusa alatt korszerűsítették a hadsereget, a közigazgatást és az oktatást.",
+     "**Bismarck**, a „vaskancellár” a parlament ellenállása ellenére is végrehajtotta a hadsereg fejlesztését. **1870-ben Sedannál** a poroszok fogságba ejtették III. Napóleon francia császárt."
+    ]
+   },
+   {
+    "cim": "Az amerikai polgárháború háttere",
+    "pontok": [
+     "Az USA északi részén farmergazdaságok és gyorsan fejlődő ipar, délen **rabszolgamunkára épülő ültetvények** voltak. Az északiak **védővámokkal** óvták iparukat, a gyapotot exportáló Dél ezt sérelmezte.",
+     "Az **1820-as missouri kompromisszum** szerint az északi szélesség **36°30′**-tól északra nem lehetett rabszolgaság. A rabszolgaság eltörlését követelő mozgalmat **abolicionizmusnak** nevezik; az új területek (pl. Kansas) hovatartozása körüli vita kiélezte az ellentétet.",
+     "**Lincoln** 1860-as megválasztása után a déli államok kiváltak az Unióból, és 1861-ben kitört a háború. A Délnek jó tisztjei voltak, de Északnak több lakosa, fegyvere és ipara volt; **Grant** tábornok 1865-ben megadásra kényszerítette a déli **Lee** tábornokot.",
+     "Az USA 1854-ben hadihajókkal kényszerítette **Japánt** kikötői megnyitására."
+    ]
+   },
+   {
+    "cim": "Társadalom és eszmék",
+    "pontok": [
+     "A nők először a családon belüli egyenjogúságért, majd a **választójogért** küzdöttek; a harcos tüntetéseket szervező angol nőket **szüfrazsetteknek** nevezték.",
+     "A munkásság rétegzett volt: képzett **szakmunkások** (köztük a jól kereső „munkásarisztokrácia”), betanított és segédmunkások.",
+     "Az **utópikus** szocialisták nevüket **Morus Tamás** *Utópia* című művéről kapták. **Robert Owen** mintatelepeket hozott létre (az amerikai **New Harmony** kísérlet csődbe ment), **Fourier** kis közösségekben, ún. **falanszterekben** gondolkodott.",
+     "A **pozitivizmus** szerint a tudomány és a technika fejlődése magától megoldja a társadalmi problémákat. A szélsőséges, kisebbségeket lenéző nacionalizmus neve **sovinizmus**."
+    ]
    }
   ]
  },
@@ -3343,6 +3501,10 @@
    {
     "allitas": "Októberi diploma (1860. okt. 20.), Februári pátens (1861), Schmerling; delegációk 60–60 fő, kvóta, tízéves újratárgyalás; Cassandra-levél 1867. május 22.",
     "hol": "https://en.wikipedia.org/wiki/October_Diploma ; https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -3354,6 +3516,34 @@
    {
     "oldal": "47b",
     "cim": "A Magyar Királyság közigazgatása, 1849–1860"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "A neoabszolutizmus részletei",
+    "pontok": [
+     "Az udvar Magyarországot **öt katonai-közigazgatási kerületre** osztotta, és leválasztotta róla **Erdélyt, Horvátországot**, valamint a **Szerb Vajdaságot és Temesi Bánságot**.",
+     "A központosított hivatalokat főleg **idegen (német, cseh) hivatalnokok** vezették. Kiépült a rendőrség és a besúgóhálózat, de az oktatás és az egészségügy is fejlődött.",
+     "Az **1853-as úrbéri pátens** lezárta a jobbágyfelszabadítást: rendezte a földesurak állami kárpótlását, de a **szőlődézsma** megmaradt (később meg kellett váltani).",
+     "Az **emigráció** (Kossuth vezetésével) Angliában és az USA-ban keresett pénzt és támogatást a szabadságharc újraindításához."
+    ]
+   },
+   {
+    "cim": "Út a kiegyezéshez",
+    "pontok": [
+     "A **solferinói vereség** (1859) után a birodalom elvesztette Lombardiát; az udvar a magyarok felé közeledett, **Bach-ot menesztették**.",
+     "Deák azért is vállalta a tárgyalást, mert látta, hogy a hosszú ellenállás **tönkreteszi a birtokokat** és megakasztja a gazdasági fejlődést.",
+     "A kiegyezés gazdasági része: **közös pénz és mértékrendszer**, **vámunió** (a belső vámok nélkül), amelyet tízévente újratárgyaltak."
+    ]
+   },
+   {
+    "cim": "Pártok és kormányzás a dualizmus korában",
+    "pontok": [
+     "A kiegyezést támogató Felirati Párt és a hozzá csatlakozó konzervatívok alkották a **Deák-pártot**. Az **1873-as gazdasági válság** a politikai életet is megrázta; **1875-ben** a Deák-párt és Tisza Kálmán balközepe egyesült (**Szabadelvű Párt**).",
+     "A megyerendszert átalakították, de a hivatalokat továbbra is főleg a nemesség töltötte be. **Tisza Kálmán** idején vidéken a **csendőrség**, a városokban a rendőrség épült ki.",
+     "Tisza Kálmán 1890-ben a **honosítási törvény** vitája után mondott le: a törvény szerint aki tíz évnél tovább külföldön élt, elvesztette állampolgárságát, ha nem kérte annak megtartását – ez **Kossuthot** is érintette.",
+     "A századfordulón az ellenzék a parlamentben **obstrukcióval** (szándékos húzással, „túlbeszéléssel”) akasztotta meg a törvényalkotást. **Tisza István** a Szabadelvű Pártot **Nemzeti Munkapárt** néven szervezte újjá, és **1912-ben** keresztülvitte a hadsereg fejlesztését szolgáló véderőtörvényt."
+    ]
    }
   ]
  },
@@ -3823,6 +4013,10 @@
    {
     "allitas": "Gazdaság, társadalom, nemzetiségek részletei",
     "hol": "tanári anyag (11. évf. 2/3–5), saját szavakkal; a részletek webesen nem lettek külön ellenőrizve"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -3837,6 +4031,34 @@
    {
     "oldal": "49b",
     "cim": "A vasúthálózat fejlődése, 1846–1913"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Mezőgazdaság, közlekedés, pénz",
+    "pontok": [
+     "A **Tisza szabályozásával** csökkent az árvíz- és járványveszély, nőtt a szántóterület, és sok **kubikus** (földmunkás) kapott munkát.",
+     "A nagybirtokokon terjedtek a gépek (**cséplő-, vetőgép**), később a műtrágya és az öntözés. A gabona mellett ipari növényeket is termesztettek (**cukorrépa, komló, dohány**) – erre épült a cukor-, sör- és dohánygyártás.",
+     "A vasúthálózat 1848-ban még alig 200 km volt, a világháború előttre kb. **22 ezer km**-re nőtt.",
+     "Kezdetben külföldi (pl. a **Rothschild**-féle) bankok hitelei finanszírozták a fejlődést, később megerősödött a hazai bankrendszer. **Puskás Tivadar** nevéhez a budapesti telefonközpont és a **Telefonhírmondó** kötődik."
+    ]
+   },
+   {
+    "cim": "Népesség és Budapest",
+    "pontok": [
+     "Az ország népessége (Horvátország nélkül) kb. **18 millióra** nőtt a jobb egészségügyi viszonyoknak köszönhetően – mégis sokan **kivándoroltak** az USA-ba.",
+     "Budapest lakossága a századfordulóra **700 ezer fölé** nőtt. A **lóvasút, a villamos, a földalatti** és az új dunai hidak megteremtették a tömegközlekedést.",
+     "A belvárost széles sugárutak és reprezentatív épületek jellemezték (**Andrássy út, Operaház, Országház, Hősök tere, Vajdahunyad vára, Keleti és Nyugati pályaudvar**), a külső kerületekben viszont komfort nélküli munkáslakások épültek. A századforduló évtizedeit „**boldog békeidőknek**” is nevezik."
+    ]
+   },
+   {
+    "cim": "Társadalom és kultúra",
+    "pontok": [
+     "A föld nélküli parasztok **kubikusként** (gát-, vasútépítés), **summásként** (idénymunka: aratás, szüret) vagy **cselédként** dolgoztak.",
+     "A nagypolgárság (terménykereskedők, gyárosok, bankárok) jelentős része zsidó vallású volt; a zsidóság beilleszkedésének egyik ismert alakja **Löw Immánuel** szegedi rabbi.",
+     "A zenei életet a **Zeneakadémia** (Liszt Ferenc), az operett és a **népzenegyűjtés** gazdagította. Az építészetben előbb a régi stílusokat felelevenítő **historizmus**, majd a keleti és népi motívumokat használó magyaros **szecesszió** (Lechner Ödön) hódított.",
+     "A nemzetiségek **Eötvös József** nemzetiségi törvénye alapján az alsó- és középfokú közigazgatásban használhatták anyanyelvüket, de a magyar politika az egységes **politikai nemzet** elvét hangsúlyozta, ezért a nemzetiségi követelések újra és újra fellángoltak."
+    ]
    }
   ]
  }

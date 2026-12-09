@@ -424,6 +424,10 @@
       {
         "allitas": "Drakón törvénykönyve Kr. e. 621/620 (Aristaikhmosz arkhónsága); Peiszisztratosz első hatalomátvétele Kr. e. 561",
         "hol": "https://en.wikipedia.org/wiki/Draco_(lawgiver) ; https://en.wikipedia.org/wiki/Pisistratus"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [],
@@ -443,6 +447,34 @@
       {
         "oldal": "9a",
         "cim": "Az ókori görög kultúra, Kr. e. 8–5. század"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Az előzmények: Krétától a poliszokig",
+        "pontok": [
+          "A **krétai kultúra** a Kr. e. 2. évezredben virágzott: a király a palotából irányította a gazdaságot. Vulkánkitörés és a görög törzsek betörése vetett véget neki.",
+          "A **mükénéi kultúra** (Kr. e. 16–13. sz.) az akhájok fellegváraihoz és zsákmányszerző hadjárataihoz kötődik; ezek emlékét őrzi **Homérosz** két eposza, az *Iliász* és az *Odüsszeia*.",
+          "A Kr. e. 12–8. században a központi irányítás nélkül maradt közösségek vaseszközökkel gazdálkodtak, és önálló városállamokat (**poliszokat**) hoztak létre."
+        ]
+      },
+      {
+        "cim": "A demokrácia felé vezető lépések",
+        "pontok": [
+          "Szolón a polgárokat **vagyonuk szerint négy osztályba** sorolta (ötszáz-, háromszáz- és kétszázmérősök, valamint a napszámosok). A vagyont a gabonatermés mennyiségében mérték, mert Athénban kevés volt a szántóföld.",
+          "Szolón létrehozta a **négyszázak tanácsát**, Kleiszthenész ezt alakította át ötszázak tanácsává – itt került először túlsúlyba a démosz.",
+          "A cserépszavazás csak akkor volt érvényes, ha legalább **6000 polgár** vett részt rajta.",
+          "Az **Areioszpagosz** tagja lett minden arkhón, miután letelt az egyéves hivatali ideje."
+        ]
+      },
+      {
+        "cim": "Háborúk és a poliszvilág válsága",
+        "pontok": [
+          "A görög–perzsa háborúk fő csatái: **Kr. e. 490 Marathón** (Miltiadész), **Kr. e. 480 Szalamisz** (tengeri csata, Themisztoklész), **Kr. e. 479 Plataiai** – itt verték le végleg a perzsa szárazföldi sereget.",
+          "A **peloponnészoszi háborúban** (Kr. e. 431–404) Spárta legyőzte Athént. A háború mindkét felet kimerítette, a poliszrendszer válságba került.",
+          "A meggyengült görög poliszokat **II. Philipposz** makedón király vonta uralma alá (Kr. e. 338, Khairóneia), fia pedig Nagy Sándor volt.",
+          "Periklész korában a rabszolgák már a termelésben is meghatározók lettek (**klasszikus rabszolgaság**), szemben a korábbi, csak háztartási (patriarchális) rabszolgasággal."
+        ]
       }
     ]
   },
@@ -891,6 +923,10 @@
       {
         "allitas": "Az 5. század első felében a hunok birodalmának központja a Kárpát-medence; Attila halála 453, utána a birodalom felbomlik",
         "hol": "https://en.wikipedia.org/wiki/Huns"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [],
@@ -910,6 +946,26 @@
       {
         "oldal": "11b",
         "cim": "Pannónia és Dacia, Kr. u. 1–4. század"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Görög kultúra az épületek mögött",
+        "pontok": [
+          "A görögök **többistenhívők** voltak; főisteneik közé tartozott Zeusz, Pallasz Athéné, Poszeidón és Dionüszosz. A templomok az isteneknek épültek, a hívők kívül, a templom előtt áldoztak.",
+          "**Pheidiasz** készítette Zeusz olümpiai szobrát (az ókori világ egyik csodája) és Athéné szobrát a Parthenónba.",
+          "Az olümpiai játékok idejére az egymással háborúzó poliszok is fegyverszünetet kötöttek; a **delphoi jósdát** csaták előtt is felkeresték.",
+          "Történetírók: **Hérodotosz** a görög–perzsa háborúkról írt (Cicero a „történetírás atyjának” nevezte), **Thuküdidész** a peloponnészoszi háborúról.",
+          "Filozófusok: **Szókratész** az erkölcsi értékeket állította középpontba, **Platón** az ideális államról írt, **Arisztotelész** rendszerezte a tudományokat."
+        ]
+      },
+      {
+        "cim": "Róma: jog és városi élet",
+        "pontok": [
+          "A római jog alapja a **XII táblás törvény** (Kr. e. 5. sz. közepe): védte a magántulajdont, szabályozta az öröklést és a családi viszonyokat; a római gyerekek ezen tanultak olvasni.",
+          "A nagyvárosok miatt az államnak **közműveket** kellett építenie: vízvezetéket, csatornát, utakat – ezek a római mérnöki tudás legismertebb emlékei.",
+          "A hunok (Attila, **451**: catalaunumi csata) és a germánok támadásai gyengítették a birodalmat; **476**-ban megszűnt a Nyugatrómai Birodalom, ehhez kötjük az ókor végét."
+        ]
       }
     ]
   },
@@ -1396,6 +1452,10 @@
       {
         "allitas": "Egyiptom a Nílus völgyében; Alexandria a Nílus-delta nyugati szélén, a Földközi-tenger partján",
         "hol": "https://en.wikipedia.org/wiki/Alexandria"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [],
@@ -1415,6 +1475,32 @@
       {
         "oldal": "11a",
         "cim": "A Római Birodalom a népvándorlás korában, 4–6. század"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Az ókori Kelet vallási háttere",
+        "pontok": [
+          "Egyiptomban a **fáraó** isteni hatalmú uralkodó volt. A **piramisok** a fáraók síremlékei és hatalmuk jelképei; a legnagyobb Kheopsz fáraó piramisa Gízában.",
+          "A **múmiák** készítése a túlvilágba vetett hithez kapcsolódott, és az emberi test megismerésével az orvoslás fejlődését is segítette. A **hieroglifa** a legősibb egyiptomi írás.",
+          "A rómaiak átvették a görög isteneket, csak más nevet adtak nekik: Zeusz – Jupiter, Héra – Juno, Aphrodité – Venus, Arész – Mars, Dionüszosz – Bacchus."
+        ]
+      },
+      {
+        "cim": "A zsidó nép története",
+        "pontok": [
+          "A hagyomány szerint **Mózes** a Kr. e. 13. században vezette ki a zsidókat Egyiptomból; a Sínai-hegyen kapta meg a **Tízparancsolatot**, amelyet a frigyládában őriztek.",
+          "Salamon halála után az ország kettévált (Izrael és Júdea). Júdeát az **Újbabiloni Birodalom** hódította meg, lakóinak nagy részét Mezopotámiába hurcolta (**babiloni fogság**).",
+          "A külső fenyegetés idején az **egyistenhit** erősítette a nép összetartozását."
+        ]
+      },
+      {
+        "cim": "A kereszténység terjedése",
+        "pontok": [
+          "A Római Birodalom válsága idején (romló életkörülmények, magas adók) sokan a keleti misztériumvallásokban, majd a **kereszténységben** kerestek vigaszt.",
+          "Az üldözések idején a keresztények a föld alatti temetkezési helyeken, a **katakombákban** is tartottak szertartásokat.",
+          "A nagyvárosok gyülekezeteinek élén álló püspököket **metropolitáknak** nevezték; belőlük alakult ki az egyházi hierarchia felső szintje."
+        ]
       }
     ]
   },
@@ -1861,6 +1947,10 @@
       {
         "allitas": "Tárik 711-ben kelt át Ibériába; Gibraltár neve az arab Dzsabal Tárik („Tárik hegye”) névből",
         "hol": "https://en.wikipedia.org/wiki/Tariq_ibn_Ziyad"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [],
@@ -1876,6 +1966,19 @@
       {
         "oldal": "13a",
         "cim": "Európa Nagy Károly korában, 768–814"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "A kora középkor többi nagy birodalma",
+        "pontok": [
+          "A **hunok** a 4. században Kelet-Európát hódították meg, birodalmuk központja a Kárpát-medence lett. **Attila** („Isten ostora”) **451**-ben nyugatra támadt, de a catalaunumi csatában nem tudta legyőzni a római–germán sereget.",
+          "A **Bizánci (Keletrómai) Birodalom** túlélte a Nyugatrómai Birodalom bukását: erős állam, fejlett pénzgazdálkodás és kereskedelem jellemezte. Fénykora **Justinianus** császárhoz (6. sz.) kötődik. Konstantinápolyt az arabok is ostromolták, de nem tudták bevenni.",
+          "A frankok királya, **Klodvig** az 5. század végén a római egyházhoz csatlakozott. Később az udvarnagyok (majordomusok) kezébe került a hatalom: közülük **Martell Károly** 732-ben Poitiers-nél megállította az arabokat.",
+          "Fia, **Kis Pippin** 751-ben a pápa támogatásával király lett, cserébe 756-ban földet adományozott az egyháznak – így jött létre a **Pápai Állam**.",
+          "**Nagy Károlyt** 800-ban a pápa császárrá koronázta. Birodalmát **grófságokra** és a határvidékeken **őrgrófságokra** osztotta; a grófok kormányoztak, bíráskodtak, vezették a hadat és beszedték az adót.",
+          "A **verduni szerződés** (843) három részre osztotta a birodalmat; a keleti, német részből jött létre később a **Német-római Császárság** (I. Ottó császárrá koronázása, 962)."
+        ]
       }
     ]
   },
@@ -2283,6 +2386,10 @@
       {
         "allitas": "Genova: a keleti (levantei) kereskedelem egyik vezető városa, Velence vetélytársa; fűszer, selyem",
         "hol": "https://en.wikipedia.org/wiki/Republic_of_Genoa"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -2300,6 +2407,35 @@
       {
         "oldal": "13b",
         "cim": "Európa a 9–10. században"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "A feudalizmus vázlata",
+        "pontok": [
+          "A **feudalizmus** neve a hűbérbirtok (*feudum*) szóból ered. A korszakot négy szempont szerint szokás jellemezni: gazdaság, társadalom, államforma, ideológia.",
+          "Az államforma a középkor során változott: a kora középkorban **keresztény (hűbéri) monarchia**, a 13–15. században **rendi monarchia**, a kora újkorban sok helyen **abszolút monarchia**.",
+          "Az uradalom három részből állt: a földesúr saját kezelésű **majorsága**, a **jobbágytelkek** és a közösen használt erdő, rét, legelő.",
+          "A nehéz **fordítós eke**, a lovak **szügyhám**a és a háromnyomásos gazdálkodás növelte a termést; erdőirtással és mocsárlecsapolással új földeket törtek fel."
+        ]
+      },
+      {
+        "cim": "A középkori város",
+        "pontok": [
+          "A városok kereskedelmi csomópontokon nőttek ki: várak és egyházi központok tövében, folyótorkolatoknál, zarándokhelyeken. Fallal vették körül őket, a főtéren állt a templom és a városháza.",
+          "A **pénz** (nemesfém tartalmú érme) vette át az árupénz (gabona, só, állat) helyét; a cserekereskedelmet felváltotta a pénzgazdálkodás.",
+          "A városi kiváltságok közé tartozott az **árumegállító jog** (az átutazó kereskedőnek egy ideig a városban kellett árulnia), egyes városokban a **pallosjog** (halálbüntetés kiszabása) is.",
+          "A céhben a mester tanítványa az **inas** volt, a kitanult szakember **céhlegény** lett, aki vándorútra ment, majd mesterremekkel lehetett **céhmester**. A céh szabályai a versenyt akarták kizárni (rögzített ár és minőség, a reklám tilalma).",
+          "A városokat a gazdag kereskedőkből és iparosokból álló **patríciusok** vezették; a lakosság zöme a bérből élő városi szegénység (**plebejusok**) volt. A gyakori tűzvészeket a fából épült házak okozták."
+        ]
+      },
+      {
+        "cim": "A kereskedelem nagy útvonalai",
+        "pontok": [
+          "A **Hanza** az északi-tengeri és balti városok (pl. Hamburg, Lübeck) szövetsége volt: Londontól Novgorodig készterméket (posztót, fegyvert) vittek, és nyersanyagot (fát, prémet) hoztak.",
+          "A **levantei kereskedelem** a Földközi-tenger keleti partjáról hozott luxuscikkeket (fűszer, selyem); fő haszonélvezői az itáliai városok, **Velence** és Genova voltak.",
+          "A harmadik fő útvonal a Rajna menti városokat kötötte össze szárazföldön."
+        ]
       }
     ]
   },
@@ -2803,6 +2939,10 @@
       {
         "allitas": "Kis Pippin: 754-es ígéret (Quierzy), 756-os átadás; a ravennai exarchátus és a római dukátus; a longobárdok (Aistulf) ellen",
         "hol": "https://en.wikipedia.org/wiki/Donation_of_Pepin"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [],
@@ -2818,6 +2958,27 @@
       {
         "oldal": "19b",
         "cim": "A román építészeti stílus elterjedése, 8–13. század"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Egyházszakadás és invesztitúraharc",
+        "pontok": [
+          "Az **1054-es egyházszakadás** mögött hatalmi vetélkedés állt (a pápa és a konstantinápolyi pátriárka között), de a szertartások is különböztek: a görögkeleti (ortodox) hívek kovászos kenyérrel és borral, két szín alatt áldoztak, a katolikusok kovásztalan ostyával; eltért az igehirdetés nyelve is.",
+          "Az invesztitúraharcban VII. Gergely kimondta, hogy a pápa leteheti a császárt. IV. Henrik ezért járult **Canossában** (1077) a pápa elé bűnbocsánatért.",
+          "A vitát a **wormsi konkordátum** (1122) zárta le kompromisszummal: a püspököt az egyház választja és az egyházi jelvényeket (gyűrű, pásztorbot) egyházi kéz adja át, a világi hatalom jelképét (jogar) pedig az uralkodó.",
+          "Barbarossa Frigyes császárt az észak-itáliai városok a pápa segítségével **Legnanónál** (1176) legyőzték; ezután erősödtek meg az önálló itáliai városállamok (Velence, Firenze).",
+          "Az **1356-os német Aranybulla** hét **választófejedelemre** bízta a német király megválasztását, és elismerte a fejedelmek önállóságát.",
+          "A 14. században a pápák székhelye Avignon lett (**avignoni fogság**, 1309–1377), ami a pápaság tekintélyét gyengítette."
+        ]
+      },
+      {
+        "cim": "A szerzetesek szerepe és a parasztság helyzete",
+        "pontok": [
+          "A szerzetesek térítettek, kódexeket másoltak, és új mezőgazdasági módszereket adtak át a környező falvak népének.",
+          "A 14. században a fejlődés megtorpant: a **pestisjárvány** (1347) és a romló életkörülmények parasztfelkelésekhez vezettek Nyugat-Európában és Magyarországon is.",
+          "A **Dózsa György** vezette **1514-es** parasztháborút leverték; büntetésül a parasztokat **röghöz kötötték** (megtiltották a szabad költözést)."
+        ]
       }
     ]
   }

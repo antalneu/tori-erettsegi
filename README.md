@@ -26,6 +26,10 @@ Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet n�
 | `scripts/maps/` | térképrajzoló (Natural Earth + térképenkénti tartalom) |
 | `TERKEP-PROMPT.md` | prompt a térképek újratervezéséhez a közös arculatra |
 
+## Részletesebben (Sárgakönyv-kiegészítések)
+
+43 lecke kapott „Részletesebben” fejezetet (kb. 360 pont): a feltöltött Sárgakönyv összefoglalóval összevetve azok a tények, amelyek a leckékből hiányoztak, saját megfogalmazásban, ellenőrizve. A Sárgakönyv észlelt hibái nem kerültek át (pl. Horvátország megszerzése 1091, nem 1081; Buda visszafoglalása 1849. május 21., nem 29.; jóvátétel 132 milliárd, nem millió aranymárka). A holokauszt-lecke már mindent tartalmazott.
+
 ## Használat
 
 ```bash

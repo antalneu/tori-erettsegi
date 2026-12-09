@@ -442,6 +442,10 @@
    {
     "allitas": "Botticelli: Vénusz születése, 1480-as évek közepe, Firenze, görög mitológiai téma",
     "hol": "https://en.wikipedia.org/wiki/The_Birth_of_Venus_(Botticelli)"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -463,6 +467,18 @@
    {
     "oldal": "23b",
     "cim": "Művelődés Európában a 11–16. században"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Tudomány és kultúra a stílusok mögött",
+    "pontok": [
+     "A keresztes hadjáratok (az utolsó keresztes erőd, Akkon eleste: **1291**) révén Európa megismerte az arab tudományt (matematika, orvoslás, csillagászat) és új terményeket, eszközöket (rizs, citrom, szélmalom).",
+     "A 12–13. században alakultak az első **egyetemek** (Bologna, Párizs, Oxford), önkormányzattal és négy karral: a bölcsészkar (a „hét szabad művészet”), a teológiai, a jogi és az orvosi kar.",
+     "A **skolasztika** az ókori filozófiát (főleg Arisztotelészt) a keresztény tanításhoz igazította; legnagyobb alakja **Aquinói Szent Tamás**, aki a világi tudományokat is fontosnak tartotta, de a teológia elsőbbségét hirdette.",
+     "A **román stílusú** templomok és várak védelmi célokat is szolgáltak: innen a vastag falak és a kicsi, lőrésszerű ablakok.",
+     "A reneszánsz művészeket gazdag pártfogók, **mecénások** támogatták – Firenzében például a Medici család."
+    ]
    }
   ]
  },
@@ -897,6 +913,10 @@
    {
     "allitas": "Julianus barát: domonkos, Magna Hungariából 1236-ban hazatérve figyelmeztette IV. Bélát",
     "hol": "https://en.wikipedia.org/wiki/B%C3%A9la_IV_of_Hungary"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -915,6 +935,31 @@
    {
     "oldal": "14b",
     "cim": "A Kárpát-medence a honfoglalás idején"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Mit tudunk az őstörténetről?",
+    "pontok": [
+     "A magyar nyelv sok **török eredetű jövevényszava** (pl. búza, szőlő, bor, ökör) azt mutatja, hogy a vándorlás során őseink szoros kapcsolatban álltak török nyelvű népekkel, és tőlük földművelő, állattartó ismereteket is átvettek.",
+     "A **rovásírás** szintén ezekből a kapcsolatokból eredeztethető; később főleg a székelyek őrizték meg a hagyományát.",
+     "A hét törzs neve **Bíborbanszületett Konstantin** bizánci császár 10. századi munkájából ismert: **Megyer, Nyék, Kürtgyarmat, Tarján, Jenő, Kér, Keszi**. A Megyer törzs nevéből alakult ki a magyar népnév.",
+     "A honfoglalásról szóló legismertebb magyar elbeszélés **Anonymus** (III. Béla király névtelen jegyzője) *Gesta Hungarorum* című műve, kb. 1200 körülről – mivel jóval az események után írta, sok benne a későbbi kor szemlélete."
+    ]
+   },
+   {
+    "cim": "A honfoglalás menete és egy vitatott elmélet",
+    "pontok": [
+     "A hagyomány a **Vereckei-hágót** emeli ki, de a kutatók szerint a magyarság **több irányból**, az Északkeleti- és a Keleti-Kárpátok több hágóján át érkezett a Kárpát-medencébe.",
+     "**László Gyula** régész „kettős honfoglalás” elmélete szerint már a 7. század végén (a késő avar korban) érkezett egy magyar nyelvű népcsoport a medencébe. Ezt a régészeti leletekre alapozta, de a kutatók többsége **nem fogadja el** – érettségin elméletként, nem tényként kezeld."
+    ]
+   },
+   {
+    "cim": "A honfoglaló magyarok társadalma",
+    "pontok": [
+     "A társadalom élén a fejedelem állt; alatta a **törzs- és nemzetségfők** (az előkelők, „urak”) irányítottak, akiknek a gazdagságát a sírokban talált díszes fegyverek, lószerszámok mutatják.",
+     "A **szabad közrendűek** zöme állattartó-földművelő harcos volt. A legalsó réteget a **szolgák** alkották – köztük a kalandozások során elhurcolt foglyok."
+    ]
    }
   ]
  },
@@ -1362,6 +1407,10 @@
    {
     "allitas": "Sarolta: az erdélyi gyula lánya, Géza felesége, István anyja",
     "hol": "https://en.wikipedia.org/wiki/Sarolt"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -1382,6 +1431,32 @@
    {
     "oldal": "18a",
     "cim": "Az Árpád-házi királyok külpolitikai kapcsolatai, 1000–1301"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Géza és István – a részletek",
+    "pontok": [
+     "Géza a kereszténységet felvette, de a régi szokásokkal sem szakított teljesen – egy korabeli német krónikás szerint a keresztény Isten mellett a pogány isteneknek is áldozott.",
+     "Fiát, **Vajkot**, keresztségben **István** névre keresztelték; Géza halála előtt elérte, hogy az előkelők Istvánt fogadják el utódjának.",
+     "István koronázása **nem a ma ismert Szent Koronával** történt: a korona alsó, ún. görög része a **1070-es években** érkezett ajándékként Bizáncból (VII. Mihály Dukász császártól Géza királynak), tehát István halála után jóval.",
+     "István **Székesfehérváron** bazilikát építtetett; ez lett a koronázások és sok király temetkezésének helye. A koronázás joga az **esztergomi érseket** illette."
+    ]
+   },
+   {
+    "cim": "Egyházszervezés és törvények",
+    "pontok": [
+     "Az egyházat két **érsekség (Esztergom, Kalocsa)** és püspökségek irányították. István kolostorokat is alapított vagy támogatott (pl. **Pannonhalma** – ezt még Géza kezdte –, Pécsvárad, Bakonybél).",
+     "Törvényei szerint **tíz falunak kellett közösen templomot építenie**; vasárnap kötelező volt a misén megjelenni és tilos volt dolgozni, csak a tűz őrzője és a betegek maradhattak otthon.",
+     "Aki elvesztette földjét, gyakran az ország peremvidékére költözött, vagy egy nagyobb úr védelme alá adta magát – így indult a függő viszonyok kialakulása."
+    ]
+   },
+   {
+    "cim": "Társadalom és külpolitika",
+    "pontok": [
+     "A szabadok között a **vitézek (katonáskodó réteg)** kiemelkedtek: földjükért katonai szolgálattal tartoztak a királynak, adót nem fizettek.",
+     "István külpolitikája a **béke megőrzésére** törekedett; ha kellett, fegyverrel védekezett: **1030-ban** visszaverte II. Konrád császár támadását, a magyar sereg Bécsig nyomult."
+    ]
    }
   ]
  },
@@ -1826,6 +1901,10 @@
    {
     "allitas": "Andreanum: 1224, II. András, erdélyi szászok, önkormányzat",
     "hol": "https://en.wikipedia.org/wiki/Diploma_Andreanum"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -1844,6 +1923,41 @@
    {
     "oldal": "18a",
     "cim": "Az Árpád-házi királyok külpolitikai kapcsolatai, 1000–1301"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "István utódai: trónharcok",
+    "pontok": [
+     "István halála után **Orseolo Pétert** a német-barát politikája miatt elűzték, helyére **Aba Sámuel** lépett. **1044-ben a ménfői csatában** III. Henrik császár legyőzte Abát, és Péter visszakerült a trónra – hűbéri függésben a császártól.",
+     "**1046-ban** pogánylázadás tört ki (Vata vezetésével), ennek során halt vértanúhalált **Gellért püspök**. A trónt végül I. András szerezte meg."
+    ]
+   },
+   {
+    "cim": "Szent László és Könyves Kálmán",
+    "pontok": [
+     "**I. (Szent) László** (ur. 1077–1095) a trónharcok utáni zűrzavarban **nagyon szigorú törvényekkel** védte a magántulajdont: a lopást akár halállal is büntette.",
+     "**1083-ban** az ő kezdeményezésére avatták szentté Istvánt, Imrét és Gellértet. Az **invesztitúraharcban** a pápát támogatta.",
+     "László **1091-ben** megszállta Horvátország jelentős részét, és megalapította a zágrábi püspökséget. *(A Sárgakönyv itt 1081-et ír – ez elírás.)*",
+     "**Könyves Kálmán** (ur. 1095–1116) a kor egyik legműveltebb uralkodója volt. **1102-ben horvát királlyá** koronázták – a perszonálunió a magyar királyok horvát királyi címével **1918-ig** fennállt.",
+     "Kálmán törvényei **enyhébbek** lettek: halálbüntetés már csak nagyobb értékű (pl. lábas jószág) lopásáért járt. Egy híres pontja szerint a nem létező boszorkányokról (strigákról) ne is folyjon eljárás. Előírta, hogy a halottakat templom körül, keresztény módon temessék el."
+    ]
+   },
+   {
+    "cim": "II. András és az Aranybulla utóélete",
+    "pontok": [
+     "II. András birtokadományai olyan nagyok voltak, hogy egyik oklevelében maga írta: az adományozás legjobb mértéke a **mértéktelenség**.",
+     "Az Aranybulla előírta, hogy ugyanaz a személy ne halmozzon több méltóságot, és hogy az egyházi tizedet **terményben** is be lehessen fizetni (pénzben még kevesen tudtak fizetni).",
+     "**1231-ben** megújították az Aranybullát: az ellenállás jogát ekkor az **esztergomi érsek** kapta meg (a királyt kiközösíthette)."
+    ]
+   },
+   {
+    "cim": "IV. Béla és az Árpád-kor vége",
+    "pontok": [
+     "IV. Béla vissza akarta venni az elajándékozott birtokokat, ez **ellenségessé tette a bárókat** – ezért sokan nem segítették a tatárok ellen.",
+     "A tatárok **1242 tavaszán** váratlanul kivonultak; a lakosság jelentős része elpusztult vagy éhen halt.",
+     "Az Árpád-ház férfiága **1301-ben III. Andrással** kihalt."
+    ]
    }
   ]
  },
@@ -2303,6 +2417,10 @@
    {
     "allitas": "tartományurak területei, Rozgony 1312, 1335 királytalálkozó, 1351 ősiség",
     "hol": "Történelmi atlasz 20a, 20b (ellenőrizve az oldalképen)"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -2326,6 +2444,26 @@
    {
     "oldal": "23a",
     "cim": "Európa gazdasága és kereskedelme, 14–15. század"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "A tartományurak és a reformok részletei",
+    "pontok": [
+     "Károly Róbert legfőbb ellenfelei a tartományurak voltak: **Csák Máté, Aba Amádé (és fiai), a Kőszegiek, Borsa Kopasz, Kán László**. Saját területükön adót, vámot szedtek, és önálló „külpolitikát” folytattak.",
+     "A gazdasági reformok kidolgozásában **Nekcsei Demeter tárnokmester** segítette a királyt.",
+     "**Pénzrontás**: a király rendszeresen beváltatta a forgalomban lévő pénzt, és a kiadott új érmék kevesebb nemesfémet tartalmaztak – a különbség a kamara haszna volt. A kapuadó ezt a bizonytalan jövedelmet váltotta fel; mértéke kapunként **18 dénár** volt.",
+     "Az **urbura** (bányabér) egy részéről a király lemondott a földesúr javára – így a földbirtokosok is érdekeltek lettek abban, hogy bányát nyissanak. A bányavárosok száma nőtt a **Felvidéken és Erdélyben**.",
+     "A **harmincad** a külkereskedelmi forgalom után fizetett vám volt; egyes városok polgárai kiváltságként mentességet kaptak alóla."
+    ]
+   },
+   {
+    "cim": "Nagy Lajos külpolitikája és törvényei",
+    "pontok": [
+     "Öccse, András meggyilkolása után Lajos **hadjáratokat vezetett Nápolyba**, de a pestisjárvány és a távolság miatt nem tudta megtartani.",
+     "**Velencétől visszaszerezte Dalmáciát** (1358), és **1370-től lengyel király** is lett (perszonálunió).",
+     "Az **1351-es törvények**: megerősítették az Aranybullát, kimondták az **„egy és ugyanazon nemesi szabadságot”** (a köznemesek jogilag egyenlők a bárókkal), bevezették az **ősiséget** (az 1848-as áprilisi törvényekig érvényben volt) és a földesúrnak fizetendő **kilencedet**."
+    ]
    }
   ]
  },
@@ -2874,6 +3012,10 @@
    {
     "allitas": "Szegedi béke 1444: a drinápolyi (Edirne) szöveg 1444. június 12-én készült el, Szegeden tárgyalták, 1444. augusztus 15-én Váradon ratifikálták (II. Murád – I. Ulászló, Brankovics György) – a „szegedi béke (1444)” elnevezés helytálló",
     "hol": "https://en.wikipedia.org/wiki/Peace_of_Szeged"
+   },
+   {
+    "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+    "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
    }
   ],
   "ellenorizetlen": [
@@ -2896,6 +3038,34 @@
    {
     "oldal": "22b",
     "cim": "Kelet-Közép-Európa Hunyadi Mátyás korában, 1458–1490"
+   }
+  ],
+  "reszletek": [
+   {
+    "cim": "Luxemburgi Zsigmond kormányzása",
+    "pontok": [
+     "Zsigmond **magyar király (1387)**, **cseh király (1419)** és **német-római császár (1433)** is volt.",
+     "Uralma elején a bárók **ligái** korlátozták; később birtokadományokkal **új, hozzá hű bárói kört** emelt fel (pl. Cillei, Garai család).",
+     "Támogatta a városokat: **1405-ben** városi törvényt adott ki, és a városok képviselőit is meghívta az országgyűlésre.",
+     "Az egyház felett is erősítette a királyi hatalmat: a pápai rendelkezések kihirdetését **királyi engedélyhez** kötötte, és a főpapok kinevezésébe döntő beleszólást szerzett (**főkegyúri jog**).",
+     "A **konstanzi zsinat** (1414–1418) – amelynek összehívásában Zsigmond kulcsszerepet játszott – megszüntette a nyugati egyházszakadást; itt ítélték máglyára **Husz Jánost** (1415), akinek halála után kitörtek a **huszita háborúk**."
+    ]
+   },
+   {
+    "cim": "Erdély 1437-ben és az oszmánok",
+    "pontok": [
+     "**1437-ben** Erdélyben parasztfelkelés tört ki (**Budai Nagy Antal** vezetésével). Leverésére a magyar nemesek, a székely előkelők és a szász városok szövetséget kötöttek (**kápolnai unió**) – ez a „három nemzet” rendi, nem etnikai értelemben.",
+     "Az oszmánok **1354-ben Gallipolinál** léptek először Európa földjére.",
+     "A **szpáhik** szolgálati birtokot kaptak, amelyet nem örökíthettek – így a szultántól függtek."
+    ]
+   },
+   {
+    "cim": "A Hunyadiak és a bárók",
+    "pontok": [
+     "Hunyadi János a kor egyik legnagyobb birtokosa lett (becslések szerint kb. **28 vár** és óriási földterület), ami a főurak ellenszenvét váltotta ki.",
+     "Nándorfehérvár után **Hunyadi László** megölette **Cillei Ulrikot**, a király nagybátyját; V. László ezért **1457-ben** lefejeztette Lászlót, Mátyást pedig fogságba vitte.",
+     "Mátyás uralkodása két szakaszra bontható: először **megszilárdította hatalmát** (lecserélte a nádort és a főbb tisztségviselőket), utána következett a **központosítás** – hivatalnokai ellenőrizték a vármegyéket, az országgyűlés (a rendek) szerepe pedig csökkent."
+    ]
    }
   ]
  }

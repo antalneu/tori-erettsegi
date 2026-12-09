@@ -444,6 +444,10 @@
       {
         "allitas": "1453 (Konstantinápoly eleste), a levantei útvonal szerepe, gentry/yeoman, tőzsde/bank funkciói: tanári anyag és kerettanterv szintű alapismeret",
         "hol": "tematika.json lexika t3; tanári diák (csak összevetésre)"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -462,6 +466,33 @@
       {
         "oldal": "25c",
         "cim": "A világkereskedelem kialakulása"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Okok és eszközök – kiegészítés",
+        "pontok": [
+          "A felfedezések egyik gazdasági oka a **nemesfémhiány** volt: a közép-európai (köztük a magyar és a cseh) bányák hozama csökkent, a kereskedelem bővüléséhez viszont egyre több pénz kellett.",
+          "Az óceáni utakhoz **új, több árbocos hajók** és pontosabb tájékozódási eszközök kellettek; a portugál király hajósiskolát és térképészeket támogatott."
+        ]
+      },
+      {
+        "cim": "A nagy utak részletei",
+        "pontok": [
+          "**Bartolomeu Diaz** 1488-ban jutott el Afrika déli csücskéig, a **Jóreménység fokáig** – ezzel megnyílt a tengeri út India felé.",
+          "**Kolumbusz** első útján a **Bahama-szigetek** egyikén ért partot, majd Kubát és Hispaniolát (a mai Haiti és Dominika szigetét) érte el – haláláig azt hitte, hogy Ázsiába jutott.",
+          "**Amerigo Vespucci** ismerte fel, hogy a felfedezett földek egy **új kontinenst** alkotnak; róla nevezte el egy német térképész (1507) Amerikát.",
+          "**Magellán** útközben, a Fülöp-szigeteken a helyiekkel vívott harcban meghalt, de egyik hajója 1522-ben visszaért Spanyolországba – ez gyakorlatban igazolta, hogy a Föld gömb alakú.",
+          "Amerikában három fejlett, államszervezetben élő civilizáció volt: a **maja**, az **azték** és az **inka**; a többi őslakos nép törzsi keretek között élt."
+        ]
+      },
+      {
+        "cim": "A korai kapitalizmus működése",
+        "pontok": [
+          "**Eredeti tőkefelhalmozás**: az a folyamat, amelyben a termelő (pl. a paraszt) elveszíti a termelőeszközét (a földet), ezért bérmunkára kényszerül, a tőke pedig kevesek kezében gyűlik össze.",
+          "A **kiadási (Verlag-) rendszerben** a kereskedő kiadta a nyersanyagot (pl. gyapjút) a falusi háziiparosoknak, majd átvette és eladta a kész terméket – így megkerülte a céhek korlátait. Ennek továbbfejlődése lett a **manufaktúra**.",
+          "A tőkés gazdálkodás célja a **haszon növelése** volt; a vállalkozók egyre gyakrabban vettek fel hitelt. Ekkor emelkedtek fel a nagy bankárcsaládok, mint az augsburgi **Fuggerek** (ők pénzelték V. Károly császárrá választását, és a felvidéki rézbányászatban is érdekeltek voltak)."
+        ]
       }
     ]
   },
@@ -970,6 +1001,10 @@
       {
         "allitas": "Dávid Ferenc az erdélyi unitárius egyház alapítója; 1568 tordai országgyűlés: katolikus, evangélikus, református, unitárius vallás elismerése; Déva, 1579",
         "hol": "https://en.wikipedia.org/wiki/Ferenc_Dávid"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -987,6 +1022,35 @@
       {
         "oldal": "30b",
         "cim": "Felekezeti és kulturális viszonyok a 16. század végén"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Luther útja és a német reformáció",
+        "pontok": [
+          "A búcsúpénzből az egyház többek között a római **Szent Péter-bazilika** építését finanszírozta – ez is felháborította Luthert.",
+          "A wormsi birodalmi gyűlés után Luthert a szász választófejedelem, **Bölcs Frigyes** vette védelmébe; **Wartburg várában** fordította le németre az Újszövetséget, ami a német irodalmi nyelv kialakulását is segítette.",
+          "A reformáció radikális ága **Münzer Tamás** vezetésével az egyházi birtokok elvételét és közösségi tulajdont követelt. Ebből tört ki a **német parasztháború** (1524–1525), amelyet levertek – Luther a fejedelmek oldalára állt.",
+          "A kereskedő-vállalkozó rétegnek kedvezett, hogy a reformált tanítás (főleg Kálvin) **nem ítélte el a mérsékelt kamatot**, a középkori egyház viszont tiltotta a kamatszedést."
+        ]
+      },
+      {
+        "cim": "A reformáció Magyarországon",
+        "pontok": [
+          "A **lutheri** tanokat elsősorban a német (szász) polgárság fogadta be a **felvidéki és erdélyi városokban**; a magyar mezővárosokban és a nemesség körében inkább a **kálvini (református)** irányzat terjedt – központja **Debrecen** lett.",
+          "A protestáns iskolák és a sok új **nyomda** együtt terjesztették a tanokat és az anyanyelvű írásbeliséget.",
+          "A Habsburg udvar a 17. század második felében gyakran **felségárulási pereket** indított protestáns főurak és lelkészek ellen; ilyenkor fej- és jószágvesztés (vagyonelkobzás) járt, ami a kiürült kincstárnak is jól jött."
+        ]
+      },
+      {
+        "cim": "A katolikus megújulás és a vallásháborúk",
+        "pontok": [
+          "A katolikus egyház azért is akarta visszanyerni a híveket, mert a jobbágyok fizették az **egyházi tizedet**.",
+          "A **jezsuiták** katonás fegyelemben éltek, Krisztus katonáinak tekintették magukat; fő eszközük az oktatás és a hitvita volt.",
+          "A **tiltott könyvek jegyzékét (Index)** IV. Pál pápa adta ki először (1559).",
+          "XIV. Lajos **1685-ben visszavonta** a nantes-i ediktumot, sok hugenotta elhagyta Franciaországot.",
+          "A **harmincéves háború** (1618–1648) négy szakaszban zajlott (cseh–pfalzi, dán, svéd, francia–svéd); a császári hadvezérek közül **Wallenstein** és **Tilly** a legismertebb. A vesztfáliai béke elismerte a német fejedelemségek – kb. **300 állam** – önállóságát, ez meggyengítette a császári hatalmat."
+        ]
       }
     ]
   },
@@ -1495,6 +1559,10 @@
       {
         "allitas": "Bécs 1529 sikertelen ostroma; Fráter (Martinuzzi) György váradi püspök, János Zsigmond gyámja, megölték 1551. december 16-án Alvincon",
         "hol": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529); https://en.wikipedia.org/wiki/George_Martinuzzi"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -1517,6 +1585,31 @@
       {
         "oldal": "30a",
         "cim": "A három részre szakadt ország, 1590"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "A Jagelló-kor gyengeségei",
+        "pontok": [
+          "A rendek azért választották királlyá **II. Ulászlót**, mert gyenge uralkodót akartak, aki nem korlátozza őket; ő **feloszlatta a fekete sereget**, a rendkívüli adót nem tudta behajtani, a tényleges hatalom a bárók kezébe került.",
+          "**Werbőczy István** 1514-ben elkészült **Hármaskönyvét** (*Tripartitum*) 1517-ben Bécsben nyomtatták ki. Bár törvényként sosem hirdették ki, a bíróságok szokásjogként egészen **1848-ig** használták; rögzítette a nemesek „egy és ugyanazon” szabadságát és az 1514 utáni szigorú jobbágytörvényeket.",
+          "Dózsa felkelése után a jobbágyokat **röghöz kötötték** (elvesztették szabad költözési jogukat), és megtiltották nekik a fegyverviselést."
+        ]
+      },
+      {
+        "cim": "Mohács után",
+        "pontok": [
+          "A győzelem után **Szulejmán Budáig vonult**, kifosztotta a várost, de megtartani még nem tudta, ezért kivonult.",
+          "**1527-től** a két király (Szapolyai János és I. Ferdinánd) folyamatosan harcolt egymással: Ferdinándot a birodalmi (német) csapatok segítették, János a szultántól kért katonai támogatást."
+        ]
+      },
+      {
+        "cim": "A végvárak és az 1552-es év",
+        "pontok": [
+          "A végvárakat a kor új haditechnikájához igazították: **olasz rendszerű, előreugró bástyákkal** erősítették meg őket, hogy az ágyútűz ellen is védhetők legyenek.",
+          "A végvárak építését és a katonák zsoldját nagyrészt a **bécsi udvar és a birodalom** fizette, mert a magyar adóbevétel (amelyet csak a jobbágyok fizettek) erre nem volt elég.",
+          "**1552-ben** elesett **Temesvár** is: védője, **Losonczy István** szabad elvonulás ígéretére feladta, de a törökök megszegték a megállapodást, és őt is megölték."
+        ]
       }
     ]
   },
@@ -1953,6 +2046,10 @@
       {
         "allitas": "Dávid Ferenc, Torda 1568 (négy vallás)",
         "hol": "https://en.wikipedia.org/wiki/Ferenc_Dávid"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -1975,6 +2072,25 @@
       {
         "oldal": "34a",
         "cim": "Vallás és kultúra az Erdélyi Fejedelemségben a 17. században"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "A tizenöt éves háború és Bocskai",
+        "pontok": [
+          "A **tizenöt éves háború** (1591/1593–1606) a Habsburgok és az oszmánok között zajlott; a kezdeti keresztény sikerek után **1596-ban Eger elesett** (és a mezőkeresztesi csata is török győzelemmel végződött).",
+          "Bocskai eredetileg a Habsburgok oldalán harcolt; amikor a bécsi udvar **felségárulási pert** indított ellene és el akarta fogatni, a hajdúkra támaszkodva fellázadt.",
+          "A **hajdúk** eredetileg a nyugati piacokra hajtott marhák kísérői voltak – ezért viselhettek fegyvert. Bocskai **kollektív (közösségi) nemességet** adott nekik: adómentesek voltak, amíg a kapott földön éltek és katonai szolgálatot vállaltak.",
+          "A háborút a Habsburgok és az oszmánok között a **zsitvatoroki béke** (1606) zárta le."
+        ]
+      },
+      {
+        "cim": "Bethlen Gábor gazdaságpolitikája",
+        "pontok": [
+          "Bethlen **merkantilista** szellemben irányította a gazdaságot: a **só, a méz, a viasz és a nemesfém** kereskedelme a fejedelem kizárólagos joga (monopóliuma) volt.",
+          "Védővámokkal óvta az erdélyi termékeket, és **külföldi mesterembereket** telepített le.",
+          "Külpolitikai célja az volt, hogy a Habsburgok ellen fellépve **egyesítse a Magyar Királyságot és Erdélyt**; ezért kapcsolódott be protestáns oldalon a harmincéves háborúba."
+        ]
       }
     ]
   },
@@ -2437,6 +2553,10 @@
       {
         "allitas": "Kollonich az Újszerzeményi Bizottság (Neo Acquistica) vezetője",
         "hol": "https://www.cambridge.org/core/journals/austrian-history-yearbook/article/development-of-habsburg-policy-in-hungary-and-the-einrichtungswerk-of-cardinal-kollonich-168390/C8EAA2ECB953A2087D40BD7D1E7E6F5F"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -2460,6 +2580,42 @@
       {
         "oldal": "38a",
         "cim": "Etnikai változások a Kárpát-medencében a 16–18. században"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Élet a hódoltságban – kiegészítés",
+        "pontok": [
+          "A meghódított terület elvben a **szultán tulajdona** volt; a szpáhi csak használatra kapta a birtokát, ezért nem volt érdeke a föld hosszú távú gondozása – a kortársak és a kutatók ezt **rablógazdálkodásnak** nevezik. A túlhasznált talaj sok helyen kimerült, elszikesedett.",
+          "A nem muszlim alattvalók neve **rája** volt. A hódoltság központjaiban (pl. Budán, Pécsett, Egerben) a törökök **dzsámikat, minareteket és fürdőket** építettek – ezek egy része ma is áll."
+        ]
+      },
+      {
+        "cim": "A 17. századi előzmények",
+        "pontok": [
+          "**Zrínyi Miklós**, a költő és hadvezér arra figyelmeztetett, hogy ha a magyarság nem vesz részt **tevékenyen** a török kiűzésében, a felszabadulás után a bécsi udvarnak lesz kiszolgáltatva. **1664-ben** télen felégette az **eszéki hidat**, hogy elvágja a török utánpótlást.",
+          "A kedvezőtlen vasvári béke elleni elégedetlenségből született a főurak szervezkedése (**Wesselényi-összeesküvés**); az udvar a vezetőit **1671-ben kivégeztette**, és abszolutista kormányzásba kezdett.",
+          "Az üldözött protestánsok és az elbocsátott végvári katonák **bujdosókká** lettek, nevük **kuruc** lett (a szót a latin *crux*, ’kereszt’ szóval is kapcsolatba hozzák). **Thököly Imre** vezetésével **1682-ben** a török támogatásával Felső-Magyarországon kuruc fejedelemség jött létre.",
+          "A felszabadító háború után az udvar a végvári katonák nagy részét **elbocsátotta**, és német zsoldosokat állomásoztatott az országban; a katonák beszállásolása és szállítása a jobbágyokat terhelte."
+        ]
+      },
+      {
+        "cim": "A Rákóczi-szabadságharc részletei",
+        "pontok": [
+          "Rákóczi 1703-ban Lengyelországból, Brezán várából adta ki **kiáltványát**, amelyben a nemeseket és a nem nemeseket (jobbágyokat) is fegyverbe szólította.",
+          "Rákóczi számított **XIV. Lajos** támogatására, mert a francia királynak az volt az érdeke, hogy a magyar felkelés lekösse a Habsburg-erőket a spanyol örökösödési háború idején.",
+          "**1704-ben** Gyulafehérváron **erdélyi fejedelemmé** is választották. A kuruc sereg csúcspontján mintegy **70 ezer főre** nőtt.",
+          "A pénzügyi válság miatt Rákóczi a **nemesség megadóztatását** (ideiglenes közteherviselést) is szorgalmazta – ez sok nemest elidegenített a mozgalomtól.",
+          "A harc végén Rákóczi **Nagy Péter orosz cártól** remélt segítséget; a szatmári békét nem fogadta el, és híveivel – köztük **Mikes Kelemennel** (*Törökországi levelek*) – végül az Oszmán Birodalomba, **Rodostóba** került száműzetésbe."
+        ]
+      },
+      {
+        "cim": "Újranépesülés és gazdaság a 18. században",
+        "pontok": [
+          "A betelepülőket **földdel és több évi adókedvezménnyel** csábították; a szervezett telepítéssel érkező németek (**svábok**) gyakran előre felépített falvakba költözhettek, eszközöket és igásállatot is kaptak.",
+          "Benépesült a **Bácska**, a **Bánság (Bánát)** és a határőrvidék is.",
+          "A mezőgazdaságban megjelentek az amerikai eredetű **kapásnövények (kukorica, burgonya)**, és a szabad téri, rideg állattartást fokozatosan felváltotta az **istállózó állattartás**, amelyhez takarmánynövényeket kellett termeszteni."
+        ]
       }
     ]
   },
@@ -2996,6 +3152,10 @@
       {
         "allitas": "Descartes, Bacon, Locke, Montesquieu, Rousseau, Encyclopédie, Adam Smith, felvilágosult abszolutizmus",
         "hol": "https://en.wikipedia.org/wiki/Age_of_Enlightenment"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -3017,6 +3177,43 @@
       {
         "oldal": "41c",
         "cim": "Európa a napóleoni háborúk korában, 1799–1815"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Az angol forradalom szereplői",
+        "pontok": [
+          "A parlament oldalán két csoport állt: a mérsékelt **presbiteriánusok** (a királlyal megegyezésre is hajlottak) és a radikális **independensek**, akiknek vezetője **Oliver Cromwell** volt („vasbordájú” lovassága döntötte el a polgárháborút).",
+          "Cromwell kiszorította a presbiteriánusokat a parlamentből (**csonka parlament**), leverte a földosztást követelő radikálisokat (**levellerek**), majd **Lord Protectorként** egyszemélyi hatalmat gyakorolt; Írországot és Skóciát is fegyverrel vetette alá.",
+          "Az **1651-es hajózási törvény** (Navigation Act) a holland kereskedelmet szorította ki: az angol kikötőkbe gyarmati árut csak angol hajó (vagy a termelő ország hajója) hozhatott be.",
+          "Cromwell halála után visszaállították a királyságot (**restauráció**, 1660)."
+        ]
+      },
+      {
+        "cim": "Az amerikai függetlenség útja",
+        "pontok": [
+          "Az észak-amerikai partvidékre főleg angol **puritánok** települtek, és magukkal vitték az **önkormányzat** hagyományát. Így jött létre a **tizenhárom gyarmat**: északon farmergazdaságok, délen rabszolgamunkára épülő ültetvények.",
+          "A **hétéves háborúban** (1756–1763) Franciaország elvesztette észak-amerikai birtokai nagy részét (Kanadát). A háborús költségek miatt London megadóztatta a gyarmatokat (pl. **bélyegtörvény**), de a gyarmatok tiltakoztak: nincs képviselőjük az angol parlamentben.",
+          "1774-ben ült össze az első **kontinentális kongresszus**. A háború 1781-ben a gyarmatok döntő győzelmével (Yorktown) gyakorlatilag véget ért.",
+          "Az 1787-es alkotmány szerint a képviselőházba az választható, aki betöltötte **25. életévét** és legalább **7 éve** az USA polgára."
+        ]
+      },
+      {
+        "cim": "Felvilágosodás és gazdasági gondolkodás",
+        "pontok": [
+          "**Voltaire** az egyház hatalmát és a vallási türelmetlenséget támadta, de Istent nem tagadta: a **deizmus** szerint Isten megteremtette a világot, ám az azóta saját törvényei szerint működik.",
+          "A **merkantilizmus** (pl. XIV. Lajos idején) az állam gazdagságát a felhalmozott nemesfémben látta: védővámokkal, aktív (exporttöbbletes) külkereskedelemmel és manufaktúrák támogatásával akarta elérni. Ezzel szemben **Adam Smith** (és később **David Ricardo**) szerint az egyéni érdekre épülő **szabad verseny** viszi előre a gazdaságot."
+        ]
+      },
+      {
+        "cim": "A francia forradalom és Napóleon – részletek",
+        "pontok": [
+          "XVI. Lajos az államcsőd miatt **1789-ben** – 1614 óta először – hívta össze a **rendi gyűlést**. A harmadik rend kétszeres létszámot kapott (kb. 600 fő a papság és a nemesség kb. 300–300 fője mellett), de ez csak **fejenkénti szavazással** ért volna valamit, ezért ezt követelte.",
+          "A Bastille **állami börtön** volt, az önkény jelképe. Vidéken a parasztok kastélyokat gyújtottak fel („**nagy félelem**”); erre **1789. augusztus 4-én** éjjel a nemesség lemondott a feudális kiváltságai jelentős részéről.",
+          "Az 1791-es alkotmány **vagyoni cenzushoz** kötötte a választójogot – ez a radikális **jakobinusokat** elégedetlenné tette. A háborút kezdetben a mérsékelt **girondiak** sürgették. **1792 szeptemberében Valmynál** a francia sereg megállította a poroszokat, és kikiáltották a köztársaságot.",
+          "A jakobinus diktatúra alatt **Robespierre** a mérsékeltebb **Dantont** is kivégeztette. A paraszti termények elkobzása (rekvirálás) és a terror elvette a diktatúra támogatottságát.",
+          "Napóleon **1804-ben** császárrá koronázta magát; ugyanebben az évben jelent meg a **polgári törvénykönyv** (Code civil). Oroszországban **Borogyinónál** még győzött, de Kutuzov a „felperzselt föld” taktikájával visszavonulásra kényszerítette; **1813-ban Lipcsénél** („népek csatája”) vereséget szenvedett."
+        ]
       }
     ]
   },
@@ -3451,6 +3648,10 @@
       {
         "allitas": "Horea–Cloșca–Crișan-felkelés 1784, Horea kivégzése 1785, II. József 1785-ös erdélyi jobbágyrendelete",
         "hol": "https://en.wikipedia.org/wiki/Revolt_of_Horea,_Cloșca_and_Crișan"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -3475,6 +3676,26 @@
       {
         "oldal": "40b",
         "cim": "A Magyar Királyság kultúrája és oktatása a 18. század végén"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Mária Terézia – kiegészítés",
+        "pontok": [
+          "Mária Terézia örökölte a Habsburg-tartományokat, de a **német-római császári címet** csak férje, **Lotaringiai Ferenc** viselhette (1745-től).",
+          "A hétéves háborúban **Hadik András** huszárjai 1757-ben rajtaütésszerűen **megsarcolták Berlint**, Sziléziát azonban nem sikerült visszaszerezni.",
+          "Az **úrbéri rendelet** (1767) egy egész jobbágytelek után legfeljebb évi **52 nap igás vagy 104 nap kézi robotot** engedett, és megszabta a telek nagyságát – a földesúr nem csökkenthette önkényesen a jobbágyföldet.",
+          "A magyar ipar nagy része még **céhes** keretek között működött, manufaktúra főleg az ország északi részén volt. Fejlődött a réz- és vasércbányászat; külföldre főleg **bort, gabonát és szarvasmarhát** vittek."
+        ]
+      },
+      {
+        "cim": "II. József egyházpolitikája és rendeletei",
+        "pontok": [
+          "II. József az **alsó papság** megélhetését állami fizetéssel biztosította, és feloszlatta azokat a szerzetesrendeket, amelyek nem tanítottak, nem gyógyítottak (szerinte nem végeztek „hasznos” munkát).",
+          "A pápai rendelkezések kihirdetését királyi engedélyhez kötötte. **VI. Pius pápa** 1782-ben személyesen Bécsbe utazott, hogy jobb belátásra bírja – eredménytelenül.",
+          "**Jobbágyrendelete** (1785) a szabad költözés mellett azt is lehetővé tette, hogy a jobbágyok szabadon **mesterséget tanuljanak**.",
+          "A vármegyék helyett az országot **tíz kerületre** osztotta, élükön királyi biztosokkal."
+        ]
       }
     ]
   }

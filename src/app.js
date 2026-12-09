@@ -297,7 +297,7 @@ LESSONS.forEach(l => { QUIZ[l.id] = Array.isArray(l.miniquiz) ? l.miniquiz : [];
 const qkey = (lid, qid) => `${lid}#${qid}`;
 const wordsOf = (x) => { const s = typeof x === 'string' ? x : JSON.stringify(x || ''); return s.split(/\s+/).length; };
 function stepMinutes(l, i) {
-  const parts = [[l.attekintes, l.jellemzes, l.miert, l.kovetkezmenyek, l.osszefuggesek], [l.fogalmak, l.szemelyek, l.evszamok], [l.modszer], [l.peldak], [l.hibak], [l.osszefoglalas]];
+  const parts = [[l.attekintes, l.jellemzes, l.reszletek, l.miert, l.kovetkezmenyek, l.osszefuggesek], [l.fogalmak, l.szemelyek, l.evszamok], [l.modszer], [l.peldak], [l.hibak], [l.osszefoglalas]];
   if (i === 6) { const o = l.onellenorzes || {}; return Math.max(5, Math.round((o.gyors || []).length * 0.7 + (o.feladatok || []).length * 3)); }
   const q = QUIZ[l.id].filter(x => x.lepes === i).length;
   return Math.max(2, Math.round(wordsOf(parts[i]) / 110 + q * 0.8));
@@ -505,6 +505,7 @@ function lxChaptersT(l) {
   if (ab0.length) { const k = [...new Set(ab0.map(a => LX_ABRA[a.tipus]).filter(Boolean))]; C.push({ id: 'abrak', ph: 0, step: 0, t: 'Ábrákon', sub: (k.length ? k.join(', ').replace(/^./, c => c.toUpperCase()) : 'Vázlatábrák') + ': az összefüggések egy rajzon.' }); }
   if (maps.length || (l.atlasz || []).length) C.push({ id: 'terkep', ph: 0, step: 0, t: maps.length ? 'Térképen' : 'Az atlaszban', sub: maps.length ? 'Hol történt? A térben való tájékozódás az érettségin is pontot ér.' : 'Hol nézd meg az atlaszban? Az érettségin is használhatod.' });
   if (l.osszefuggesek && (l.osszefuggesek.magyar || l.osszefuggesek.egyetemes)) C.push({ id: 'osszefuggesek', ph: 0, step: 0, t: 'Magyar és egyetemes összefüggések', sub: 'Hogyan kapcsolódik egymáshoz a magyar és a világtörténelem?' });
+  if ((l.reszletek || []).length) C.push({ id: 'reszletek', ph: 0, step: 0, t: 'Részletesebben', sub: 'Kiegészítő részletek, amelyekkel a válaszod pontosabb és teljesebb lesz.' });
   if ((l.szemelyek || []).length) C.push({ id: 'szereplok', ph: 0, step: 1, t: 'Szereplők', sub: 'A fontos személyek: ki volt, mikor élt, mit tett.' });
   C.push({ id: 'fogalmak', ph: 0, step: 1, t: 'Fogalmak', sub: 'A szakkifejezések pontos jelentése. A kifejtős feladatban is pontot érnek.' });
   C.push({ id: 'modszer', ph: 1, step: 2, t: 'Módszer', sub: 'Így oldd meg az ehhez a témához tipikus feladattípust.' });
@@ -515,7 +516,7 @@ function lxChaptersT(l) {
   C.push({ id: 'onellenorzes', ph: 2, step: 6, t: 'Önellenőrzés', sub: 'Saját és hivatalos érettségi feladatok ehhez a leckéhez.' });
   return C;
 }
-const LX_PH = [['Megértés', 'Idővonal, okok és következmények, ábrák, térkép, szereplők, fogalmak'], ['Alkalmazás', 'Módszer, kidolgozott példák, tipikus hibák'], ['Ismétlés', 'Összefoglalás, felidézés, önellenőrzés']];
+const LX_PH = [['Megértés', 'Idővonal, okok és következmények, ábrák, térkép, részletek, szereplők, fogalmak'], ['Alkalmazás', 'Módszer, kidolgozott példák, tipikus hibák'], ['Ismétlés', 'Összefoglalás, felidézés, önellenőrzés']];
 /* arányos idősáv (ugyanaz az elem, mint az irodalom oldalon) */
 function lxAxis(pts, y0, y1, label, caption) {
   pts = pts.filter(p => p.y != null && p.y >= y0 && p.y <= y1).sort((a, b) => a.y - b.y);
@@ -595,6 +596,7 @@ function lxBodyT(l, c) {
       return `${maps.map(m => mapFigureHTML(m, true)).join('')}${(l.atlasz || []).length ? `<div class="lx-box"><span class="lx-lbl">Az atlaszban (az érettségin is használhatod)</span><ul>${l.atlasz.map(x => `<li><b>${esc(x.oldal)}</b> – ${esc(x.cim)}</li>`).join('')}</ul></div>` : ''}${maps.length ? `<p class="lx-note"><a href="#/terkepek">Az összes térkép →</a></p>` : ''}`;
     }
     case 'osszefuggesek': return `<div class="lx-cmp hlx"><div><span class="lx-lbl">Magyar történelem</span><div class="prose">${md(l.osszefuggesek.magyar)}</div></div><div><span class="lx-lbl">Egyetemes történelem</span><div class="prose">${md(l.osszefuggesek.egyetemes)}</div></div></div>`;
+    case 'reszletek': return `<div class="lx-more hlx">${l.reszletek.map(g => `<div class="lx-more-g"><h3>${esc(g.cim)}</h3><ul class="lx-long">${(g.pontok || []).map(x => `<li>${inline(x)}</li>`).join('')}</ul></div>`).join('')}</div><p class="lx-note">Kiegészítés a Sárgakönyv alapján, saját megfogalmazásban, ellenőrzött tényekkel. Ha a Sárgakönyvben hibát találtunk, külön jelezzük.</p>`;
     case 'szereplok': return `<ul class="lx-people hlx">${l.szemelyek.map(p => `<li><span class="lx-pn">${esc(p.nev)}${p.evek ? `<small>${esc(p.evek)}</small>` : ''}</span><div class="lx-pr">${inline(p.szerep)}</div></li>`).join('')}</ul><p class="lx-note"><a href="#/szemelyek?temakor=${l.temakor}">A korszak összes személye →</a></p>`;
     case 'fogalmak': return `<dl class="lx-defs hlx">${(l.fogalmak || []).map(f => `<div><dt>${esc(f.nev)}</dt><dd>${inline(f.def)}</dd></div>`).join('')}</dl><p class="lx-note"><a href="#/gyakorlas/kartyak?lecke=${l.id}">Ismételd kártyákkal a lecke fogalmait →</a></p>`;
     case 'modszer': {
@@ -693,7 +695,7 @@ let LESSON_IO = null;
 function yearOf(s) { const m = String(s).match(/(Kr\.\s?e\.\s?)?(\d{1,4})/); return m ? (m[1] ? -+m[2] : +m[2]) : null; }
 function lessonLexika(l) {
   const lx = ((D.tematika.lexika || {}).temakorok || {})[l.temakor] || {};
-  const hay = norm(JSON.stringify([l.jellemzes, l.miert, l.kovetkezmenyek, l.osszefuggesek, l.fogalmak, l.szemelyek, l.evszamok, l.osszefoglalas]));
+  const hay = norm(JSON.stringify([l.jellemzes, l.reszletek, l.miert, l.kovetkezmenyek, l.osszefuggesek, l.fogalmak, l.szemelyek, l.evszamok, l.osszefoglalas]));
   const key = (s) => norm(String(s).replace(/\(.*?\)/g, '').split(',')[0]).replace(/\s+/g, ' ').trim();
   const out = {};
   [['evszamok', 'Évszámok'], ['fogalmak', 'Fogalmak'], ['szemelyek', 'Személyek'], ['topografia', 'Helyszínek']].forEach(([k, lab]) => {
@@ -2870,7 +2872,7 @@ let searchIndex = null;
 function buildIndex() {
   const idx = [];
   D.tematika.temakorok.forEach(k => idx.push({ t: 'Témakör', tkid: k.id, title: k.sorszam + '. ' + k.cim, href: `#/tananyag/tema/${k.id}`, text: [tkYears(k.id), LESSONS.filter(l => l.temakor === k.id).map(l => l.cim).join(' ')].join(' ') }));
-  LESSONS.forEach(l => idx.push({ t: 'Lecke', lid: l.id, title: l.cim, href: `#/tananyag/${l.id}`, text: [l.rovid, l.jellemzes, (l.fogalmak || []).map(f => f.nev + ' ' + f.def).join(' '), (l.szemelyek || []).map(p => p.nev).join(' '), (l.evszamok || []).map(e => e.ev + ' ' + e.esemeny).join(' '), (l.osszefoglalas || []).join(' ')].join(' ') }));
+  LESSONS.forEach(l => idx.push({ t: 'Lecke', lid: l.id, title: l.cim, href: `#/tananyag/${l.id}`, text: [l.rovid, l.jellemzes, (l.fogalmak || []).map(f => f.nev + ' ' + f.def).join(' '), (l.szemelyek || []).map(p => p.nev).join(' '), (l.evszamok || []).map(e => e.ev + ' ' + e.esemeny).join(' '), (l.osszefoglalas || []).join(' '), (l.reszletek || []).map(g => g.cim + ' ' + (g.pontok || []).join(' ')).join(' ').replace(/\*/g, '')].join(' ') }));
   (D.fogalomtar || []).forEach(f => idx.push({ t: 'Fogalom', title: f.nev, href: `#/fogalomtar?q=${encodeURIComponent(f.nev)}`, text: f.def }));
   (D.szemelyek || []).forEach(p => idx.push({ t: 'Személy', title: p.nev, href: `#/szemelyek?q=${encodeURIComponent(p.nev)}`, text: (p.evek || '') + ' ' + p.szerep }));
   (D.idovonal || []).forEach(e => idx.push({ t: 'Évszám', title: `${e.cimke} – ${e.cim}`, href: e.lecke && L[e.lecke] ? `#/tananyag/${e.lecke}/fogalmak` : '#/idovonal', text: '' }));

@@ -518,6 +518,10 @@
       {
         "allitas": "Románia 1916. aug. 27-i hadüzenete a bukaresti egyezmény alapján",
         "hol": "https://en.wikipedia.org/wiki/Treaty_of_Bucharest_(1916)"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -536,6 +540,34 @@
       {
         "oldal": "55b",
         "cim": "Európa a Párizs környéki békék után, 1919–1924"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "A háború előzményei – kiegészítés",
+        "pontok": [
+          "Oroszország a **krími háborúban** (1853–1856) a fekete-tengeri szorosok megszerzéséért harcolt, de vereséget szenvedett.",
+          "Az 1877–1878-as orosz–török háború után a **San Stefanó-i béke** nagy orosz befolyást teremtett a Balkánon – ezt a nagyhatalmak a berlini kongresszuson visszanyesték.",
+          "A szövetségi rendszerek kialakulásának fontos lépése volt az **orosz–francia szövetség** (1893–1894): Németország ezzel két front közé szorult."
+        ]
+      },
+      {
+        "cim": "A hadszínterek részletei",
+        "pontok": [
+          "Keleten a németek **Hindenburg** vezetésével **Tannenbergnél** (1914) súlyos vereséget mértek az orosz seregre. **1915-ben Gorlicénél** a központi hatalmak – magyar csapatokkal – áttörték az orosz frontot.",
+          "Harci gázt először nagy tömegben a németek vetettek be **Ypernnél** (1915). A repülőgépeket eleinte főleg felderítésre használták.",
+          "Szerbiát 1914-ben nem sikerült legyőzni, csak **1915-ben**. Olaszország az ígért területekért **1915-ben** az antanthoz csatlakozott. Az 1916-ban betörő román sereget német segítséggel visszaszorították, és elfoglalták **Bukarestet**; **1917-ben Caporettónál** áttörték az olasz frontot.",
+          "A **Lusitania** brit utasszállító elsüllyesztése (1915), amelyen sok amerikai utazott, az amerikai közvéleményt a németek ellen fordította."
+        ]
+      },
+      {
+        "cim": "Magyarország és a hátország",
+        "pontok": [
+          "A háború kitörését a lakosság nagy része **lelkesen** fogadta – gyors győzelemre számítottak. A háború során mintegy **3,8 millió** magyarországi katonát mozgósítottak.",
+          "A hátországban **jegyrendszert** kellett bevezetni; a férfiak helyett a **nők** dolgoztak a gyárakban (hadiüzemekben is) és ápolóként a hadikórházakban.",
+          "A hadifoglyokat nemzetközi egyezmények elvben védték, de a fogolytáborokban nagyon nehéz körülmények uralkodtak.",
+          "**IV. Károly** (1916–1918) titokban **különbékét** próbált kötni az antanttal, de kísérlete kudarcot vallott."
+        ]
       }
     ]
   },
@@ -1014,6 +1046,10 @@
       {
         "allitas": "szegedi kormány 1919. máj. 30.; Horthy 1920. márc. 1-jei kormányzóvá választása és jogkörei",
         "hol": "https://en.wikipedia.org/wiki/Miklós_Horthy"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -1036,6 +1072,16 @@
       {
         "oldal": "59a",
         "cim": "Csonka-Magyarország területének megszállása, 1919–1921"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Az őszirózsás forradalom és a Tanácsköztársaság – részletek",
+        "pontok": [
+          "**Jászi Oszkár** nemzetiségi miniszter a „**Keleti Svájc**” tervével (széles nemzetiségi autonómia, svájci kantonokhoz hasonló berendezkedés) akarta megőrizni az ország egységét, de a nemzetiségek vezetői már az elszakadást választották.",
+          "Amikor a szociáldemokraták 1919 márciusában egyesültek a kommunistákkal, a jobboldali szociáldemokrata **Garami Ernő** tiltakozásul kilépett a pártból.",
+          "A Tanácsköztársaság **Vörös Hadserege** **Stromfeld Aurél** vezérkari főnök irányításával sikeres északi hadjáratot vívott (pl. **Miskolc, Salgótarján** visszafoglalása), de a román túlerővel szemben nem tudott győzni. *(A Sárgakönyv itt összekeveri a Vörös Őrséget – a karhatalmat – a Vörös Hadsereggel.)*"
+        ]
       }
     ]
   },
@@ -1434,6 +1480,10 @@
       {
         "allitas": "aláírók (Benárd, Drasche-Lázár); átadás 1920. máj. 6.; ratifikálás 1920. nov. 16.; Fiume elvesztése; 350 000 menekült 1918–1924; 551 000 német és 142 000 szlovák anyanyelvű (1920); szénbányászat esése; Csehszlovákia mint kereskedelmi partner",
         "hol": "https://en.wikipedia.org/wiki/Treaty_of_Trianon"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -1459,6 +1509,24 @@
       {
         "oldal": "60a",
         "cim": "Területi átrendeződés Közép-Európában, 1918–1921"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "A Párizs környéki békék – kiegészítés",
+        "pontok": [
+          "A versailles-i béke Németországnak **132 milliárd aranymárka** jóvátételt írt elő, hadseregét **100 ezer főben** maximálta. *(A Sárgakönyvben „132 millió” szerepel – ez elírás.)*",
+          "A Törökországgal kötött sèvres-i békét a **Musztafa Kemál** vezette török nemzeti mozgalom nem fogadta el; a szultánság megszűnt, köztársaság alakult, és az új békét csak **1923-ban (Lausanne)** kötötték meg.",
+          "A békék nyomán **Lengyelország** újra független lett, **Csehszlovákia** a cseh és a szlovák területekből jött létre, **Románia** pedig Erdéllyel is bővült."
+        ]
+      },
+      {
+        "cim": "A trianoni béke következményei – kiegészítés",
+        "pontok": [
+          "A béke értelmében Magyarország (Horvátország nélküli) területe kb. **283 ezer km²-ről 93 ezer km²-re** csökkent.",
+          "A revíziós gondolkodásban két irányzat élt: az egyik az **etnikai elvű** (a magyarlakta határsávokra kiterjedő) revíziót, a másik a jogfolytonosságra hivatkozva a **teljes történelmi terület** visszaszerzését akarta.",
+          "Súlyos csapás volt a **Fiume** és a tengeri kijárat, valamint az odavezető vasútvonal elvesztése. A megmaradt ipar szerkezetváltásra szorult: az élelmiszeripar mellett a **textil-, villamos- és vegyipar, a gyógyszergyártás** fejlődött."
+        ]
       }
     ]
   },
@@ -2004,6 +2072,10 @@
       {
         "allitas": "Weimari Köztársaság: sörpuccs, Ruhr-megszállás, Dawes-terv 1924, Locarno 1925, Népszövetség 1926, Hindenburg 1925",
         "hol": "https://en.wikipedia.org/wiki/Weimar_Republic"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -2023,6 +2095,33 @@
       {
         "oldal": "60c",
         "cim": "A náci Németország területi terjeszkedése, 1935–1942"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "A Szovjetunió – kiegészítés",
+        "pontok": [
+          "A bolsevikok hatalomátvétele után azonnal kiadták a **dekrétumokat a békéről és a földről**.",
+          "Az erőltetett iparosítás jelképe a **Sztahanov-mozgalom** lett: egy bányász brigádja többszörösen túlteljesítette a normát, a párt ezt munkaversenyekre használta fel. Új nyersanyaglelőhelyeket nyitottak Szibériában, sokszor a **GULAG** rabjainak munkájával.",
+          "A gabona egy részét akkor is exportálták, amikor éhínség pusztított – a pénzből külföldi gépeket vettek.",
+          "**Kirov** leningrádi pártvezető 1934-es meggyilkolása után indult meg a **nagy tisztogatás**: koncepciós perek, a hadsereg vezérkarának kivégzése – ez a háború elején súlyosan meggyengítette a Vörös Hadsereget."
+        ]
+      },
+      {
+        "cim": "Olaszország és Németország – kiegészítés",
+        "pontok": [
+          "Olaszország a háború után megkapta **Dél-Tirolt és az Isztriát**, de gyarmatokat nem – ez a „megcsonkított győzelem” élménye segítette Mussolinit. **1922-ben** a feketeingesek „**menetelése Rómába**” után III. Viktor Emánuel király kormányfővé nevezte ki.",
+          "Mussolini katonai kiképzést vezetett be a polgári lakosság számára, és agresszív külpolitikát folytatott: elfoglalta **Abesszíniát (Etiópiát, 1935–1936)** és **Albániát (1939)**.",
+          "Hitler a sörpuccs utáni börtönévei alatt írta meg a **Mein Kampf** (Harcom) című könyvét. Külpolitikájában **1933-ban** kilépett a Népszövetségből, **1935-ben** visszaállította az általános hadkötelezettséget – ezzel megszegte a versailles-i békét."
+        ]
+      },
+      {
+        "cim": "A gazdasági világválság – kiegészítés",
+        "pontok": [
+          "A válság azért volt **világválság**, mert egyszerre sújtotta az ipart és a mezőgazdaságot, és az egész világra kiterjedt. Kiindulópontja az USA volt, amely a világ termelésének és aranykészletének nagy részével rendelkezett.",
+          "A túltermelést kétségbeesett módon is próbálták csökkenteni: kávét öntöttek a tengerbe, gabonával fűtöttek.",
+          "Roosevelt **New Deal** politikája állami beruházásokkal (utak, erőművek, kórházak, erdőtelepítés) csökkentette a munkanélküliséget; az ilyen állami beavatkozás szükségességét **Keynes** angol közgazdász fogalmazta meg elméletben."
+        ]
       }
     ]
   },
@@ -2537,6 +2636,10 @@
       {
         "allitas": "Simonyi-Semadam mint miniszterelnök a 1920-as választás után",
         "hol": "https://en.wikipedia.org/wiki/1920_Hungarian_parliamentary_election"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -2561,6 +2664,24 @@
       {
         "oldal": "63a",
         "cim": "Területek visszacsatolása Magyarországhoz, 1938–1941"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Gazdaság és társadalom – kiegészítés",
+        "pontok": [
+          "A Nagyatádi-féle földreform főleg **törpebirtokokat** (néhány holdat) osztott, a nagybirtokrendszer megmaradt; a háborúban kitüntetett katonák nagyobb földet és **vitézi címet** kaphattak.",
+          "A világválság Magyarországon az **agrárolló** kinyílásával járt: a mezőgazdasági termékek ára zuhant, az ipari termékeké magas maradt, így a parasztság nem tudott vásárolni.",
+          "A válság kezelésére a kormány újabb hiteleket, majd költségvetési **megszorításokat** és a külföldi adósságtörlesztés felfüggesztését alkalmazta; nőtt a munkanélküliség, sztrájkok törtek ki."
+        ]
+      },
+      {
+        "cim": "Az iskolarendszer a Horthy-korban",
+        "pontok": [
+          "A négy elemi után a **polgári iskola** (4 év) hivatalnoki-gyakorlati pályára készített; a gimnáziumi képzés **humán és reál** irányra vált, a reform nagyobb hangsúlyt adott a reáltárgyaknak.",
+          "Mivel a trianoni béke megtiltotta az általános hadkötelezettséget, a fiúk testnevelési és katonai előképzését a **levente** mozgalom pótolta.",
+          "Az elcsatolt területeken maradt egyetemek (Pozsony, Kolozsvár) **Pécsre és Szegedre** költöztek, a debreceni egyetem pedig ekkor bontakozott ki. A korszak iskolarendszerében tanult többek közt **Szent-Györgyi Albert** Nobel-díjas tudós is."
+        ]
       }
     ]
   },
@@ -3125,6 +3246,10 @@
       {
         "allitas": "Leningrád blokádja 1941. szeptember 8. – 1944. január 27.; a civil áldozatok többsége éhen halt (becslések: több százezer – egymillió fő)",
         "hol": "https://en.wikipedia.org/wiki/Siege_of_Leningrad"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -3148,6 +3273,22 @@
       {
         "oldal": "64b",
         "cim": "A II. világháború veszteségei Európában, 1939–1945"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "A hadszínterek – kiegészítés",
+        "pontok": [
+          "1940-ben a németek a Franciaországban harcoló angol sereget **Dunkerque-nél** a tengerpartra szorították (a katonák nagy részét hajókon kimentették), majd **júniusban elfoglalták Párizst**.",
+          "Az olaszok Görögországban és Észak-Afrikában is kudarcot vallottak, mindkét helyen **német segítségre** szorultak. Hitler azért is támadta meg Jugoszláviát, mert attól tartott, hogy segítséget nyújt a görögöknek.",
+          "Németországnak nyersanyagra, főleg olajra volt szüksége – ezért volt fontos számára a **kaukázusi olajmezők** megszerzése, ami a sztálingrádi csatához vezetett."
+        ]
+      },
+      {
+        "cim": "A háború vége és a felelősségre vonás",
+        "pontok": [
+          "Hitler, **Goebbels** és **Himmler** öngyilkos lett. A **nürnbergi perben** (1945–1946) a fővádlott **Göring** volt, aki az ítélet végrehajtása előtt cellájában öngyilkosságot követett el; a 22 vádlott közül **12-t** halálra ítéltek."
+        ]
       }
     ]
   },
@@ -3650,6 +3791,10 @@
       {
         "allitas": "Kamenyec-Podolszkij 1941. aug. 27–28., 23 600 áldozat",
         "hol": "https://en.wikipedia.org/wiki/Kamianets-Podilskyi_massacre"
+      },
+      {
+        "allitas": "Részletesebben fejezet: a Sárgakönyv (feltöltött érettségi összefoglaló) alapján kiegészített, saját szavakkal megfogalmazott, általános tankönyvi ismeretekkel egyeztetett tények",
+        "hol": "Sárgakönyv (feltöltött PDF); középiskolai tankönyvi alapismeret"
       }
     ],
     "ellenorizetlen": [
@@ -3672,6 +3817,22 @@
       {
         "oldal": "65a",
         "cim": "Hadműveletek a Kárpát-medencében, 1944. augusztus – 1945. április"
+      }
+    ],
+    "reszletek": [
+      {
+        "cim": "Teleki és Kállay politikája – kiegészítés",
+        "pontok": [
+          "Teleki Pál (1939–1941) célja a **békés revízió** volt: semlegességre törekedett, de a német szövetséget fenntartotta – Magyarország 1939-ben csatlakozott az **antikomintern paktumhoz**.",
+          "Amikor Németország 1939 szeptemberében megtámadta Lengyelországot, Teleki **megtagadta**, hogy a német csapatok a kassai vasútvonalon átvonuljanak, és befogadta a lengyel menekülteket.",
+          "Kállay Miklós megbízásából **Szent-Györgyi Albert** is tárgyalt Isztambulban az angolokkal a kiugrás lehetőségéről. A háborúellenes hangulatot mutatta a **Népszava** 1941-es karácsonyi száma is."
+        ]
+      },
+      {
+        "cim": "A háború vége Magyarországon",
+        "pontok": [
+          "A nyilas uralom idején az országból **nyugatra szállították** az élelmiszer nagy részét, a gyárak gépeit, múzeumi gyűjteményeket és a **Magyar Nemzeti Bank aranykészletét** is (ezt az amerikaiak 1946-ban visszaadták)."
+        ]
       }
     ]
   },
