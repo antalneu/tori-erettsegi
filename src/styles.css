@@ -2088,6 +2088,6 @@ h1 .sz-num{font-size:.45em;vertical-align:.4em;margin-right:.15em}
 @media print{.bv-card,.bv-lead{break-inside:avoid}}
 
 /* Részletesebben (Sárgakönyv-kiegészítések) */
-.lx-more{display:grid;gap:18px}
-.lx-more-g h3{margin:0 0 2px;font-size:1.02rem}
-.lx-more-g .lx-long{margin-top:8px}
+.lx-det{display:grid;gap:20px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.lx-det-g h3{margin:0 0 2px;font-size:1.02rem}
+.lx-det-g .lx-long{margin-top:8px}
