@@ -511,12 +511,12 @@ function lxChaptersT(l) {
   C.push({ id: 'modszer', ph: 1, step: 2, t: 'Módszer', sub: 'Így oldd meg az ehhez a témához tipikus feladattípust.' });
   C.push({ id: 'peldak', ph: 1, step: 3, t: 'Kidolgozott példák', sub: 'Gondold végig magad, aztán nézd meg a megoldást lépésről lépésre.' });
   C.push({ id: 'hibak', ph: 1, step: 4, t: 'Gyakori hibák', sub: 'Amin a legtöbben pontot veszítenek, és a helyes változat.' });
-  C.push({ id: 'osszefoglalas', ph: 2, step: 5, t: 'Összefoglalás', sub: 'A lecke kulcsgondolatai egy helyen.' });
-  if ((o.gyors || []).length) C.push({ id: 'felidezes', ph: 2, step: 6, t: 'Felidézés', sub: 'Aktív ismétlés: mondd ki a választ, és csak utána fordítsd meg a kártyát.' });
+  /* nincs külön Összefoglalás: a lényeg a Bevezetésben van, az ismétlés a Felidézés (lásd LENYEG-PROMPT) */
+  if ((o.gyors || []).length) C.push({ id: 'felidezes', ph: 2, step: 5, t: 'Felidézés', sub: 'Aktív ismétlés: mondd ki a választ, és csak utána fordítsd meg a kártyát.' });
   C.push({ id: 'onellenorzes', ph: 2, step: 6, t: 'Önellenőrzés', sub: 'Saját és hivatalos érettségi feladatok ehhez a leckéhez.' });
   return C;
 }
-const LX_PH = [['Megértés', 'Idővonal, a korszak részletesen, okok és következmények, ábrák, térkép, szereplők, fogalmak'], ['Alkalmazás', 'Módszer, kidolgozott példák, tipikus hibák'], ['Ismétlés', 'Összefoglalás, felidézés, önellenőrzés']];
+const LX_PH = [['Megértés', 'Idővonal, a korszak részletesen, okok és következmények, ábrák, térkép, szereplők, fogalmak'], ['Alkalmazás', 'Módszer, kidolgozott példák, tipikus hibák'], ['Ismétlés', 'Felidézés, önellenőrzés']];
 /* arányos idősáv (ugyanaz az elem, mint az irodalom oldalon) */
 function lxAxis(pts, y0, y1, label, caption) {
   pts = pts.filter(p => p.y != null && p.y >= y0 && p.y <= y1).sort((a, b) => a.y - b.y);
@@ -555,6 +555,10 @@ function lxTimeline(l) {
     <p class="lx-note"><a href="#/idovonal?temakor=${l.temakor}">A korszak teljes idővonala →</a> · <a href="#/gyakorlas/evszam">Évszám-gyakorló →</a></p>`;
 }
 /* konkrét bevezető: miről szól a lecke (kiemelt kulcsmondattal), és mit kell biztosan tudni belőle */
+/* a bevezető kulcselemének helye a teljes listában (név egyezés vagy előtag) */
+const keyIdx = (arr, name) => { const b = norm(name); return (arr || []).findIndex(f => { const a = norm(f.nev); return a === b || a.startsWith(b + ' ') || b.startsWith(a + ' ') || a.startsWith(b + ',') || b.startsWith(a + ','); }); };
+const keySet = (arr, keys) => new Set((keys || []).map(k => keyIdx(arr, k.nev)).filter(i => i >= 0));
+const keyFirst = (arr, keys) => { const ks = keySet(arr, keys); return (arr || []).map((x, i) => ({ x, i, k: ks.has(i) })).sort((a, b) => (b.k - a.k) || (a.i - b.i)); };
 function bevHTML(l) {
   const b = l.bevezeto, a = l.attekintes || {}, lx = lessonLexika(l), pre = (a.elofeltetelek || []).filter(x => L[x]);
   const li = (k, t) => `<li><b class="bv-k">${esc(k)}</b> <span class="bv-t">${inline(t)}</span></li>`;
@@ -564,8 +568,8 @@ function bevHTML(l) {
     <h3 class="bv-h">Ezt kell tudni</h3>
     <div class="bv-grid">
       ${card('ev', 'cal', 'Évszámok', (b.evszamok || []).map(x => li(x.ev, x.mi)))}
-      ${card('nv', 'person', 'Személyek', (b.szemelyek || []).map(x => li(x.nev, x.ki)))}
-      ${card('fo', 'glossary', 'Fogalmak', (b.fogalmak || []).map(x => li(x.nev, x.mi)))}
+      ${card('nv', 'person', 'Személyek', (b.szemelyek || []).map(x => { const i = keyIdx(l.szemelyek, x.nev); return i < 0 ? li(x.nev, x.ki) : `<li class="bv-ref"><a href="#/tananyag/${l.id}/szereplok#sz-${i}">${esc(x.nev)}</a></li>`; }))}
+      ${card('fo', 'glossary', 'Fogalmak', (b.fogalmak || []).map(x => { const i = keyIdx(l.fogalmak, x.nev); return i < 0 ? li(x.nev, x.mi) : `<li class="bv-ref"><a href="#/tananyag/${l.id}/fogalmak#fo-${i}">${esc(x.nev)}</a></li>`; }))}
     </div>
     ${(b.helyszinek || []).length ? `<p class="bv-hely"><b>${SV('map')}Helyszínek</b> ${b.helyszinek.map(h => `<span class="chip">${esc(h)}</span>`).join(' ')}</p>` : ''}
     ${a.erettsegi ? `<div class="bv-er"><span class="lx-lbl nb">${SV('exam')} Így kérdezik az érettségin</span><div class="prose">${md(a.erettsegi)}</div></div>` : ''}
@@ -596,8 +600,8 @@ function lxBodyT(l, c) {
       return `${maps.map(m => mapFigureHTML(m, true)).join('')}${(l.atlasz || []).length ? `<div class="lx-box"><span class="lx-lbl">Az atlaszban (az érettségin is használhatod)</span><ul>${l.atlasz.map(x => `<li><b>${esc(x.oldal)}</b> – ${esc(x.cim)}</li>`).join('')}</ul></div>` : ''}${maps.length ? `<p class="lx-note"><a href="#/terkepek">Az összes térkép →</a></p>` : ''}`;
     }
     case 'osszefuggesek': return `<div class="lx-cmp hlx"><div><span class="lx-lbl">Magyar történelem</span><div class="prose">${md(l.osszefuggesek.magyar)}</div></div><div><span class="lx-lbl">Egyetemes történelem</span><div class="prose">${md(l.osszefuggesek.egyetemes)}</div></div></div>`;
-    case 'szereplok': return `<ul class="lx-people hlx">${l.szemelyek.map(p => `<li><span class="lx-pn">${esc(p.nev)}${p.evek ? `<small>${esc(p.evek)}</small>` : ''}</span><div class="lx-pr">${inline(p.szerep)}</div></li>`).join('')}</ul><p class="lx-note"><a href="#/szemelyek?temakor=${l.temakor}">A korszak összes személye →</a></p>`;
-    case 'fogalmak': return `<dl class="lx-defs hlx">${(l.fogalmak || []).map(f => `<div><dt>${esc(f.nev)}</dt><dd>${inline(f.def)}</dd></div>`).join('')}</dl><p class="lx-note"><a href="#/gyakorlas/kartyak?lecke=${l.id}">Ismételd kártyákkal a lecke fogalmait →</a></p>`;
+    case 'szereplok': return `<ul class="lx-people hlx">${keyFirst(l.szemelyek, (l.bevezeto || {}).szemelyek).map(({ x: p, i, k }) => `<li id="sz-${i}" tabindex="-1"${k ? ' class="key"' : ''}><span class="lx-pn">${esc(p.nev)}${k ? '<span class="kulcs">kulcs</span>' : ''}${p.evek ? `<small>${esc(p.evek)}</small>` : ''}</span><div class="lx-pr">${inline(p.szerep)}</div></li>`).join('')}</ul><p class="lx-note"><a href="#/szemelyek?temakor=${l.temakor}">A korszak összes személye →</a></p>`;
+    case 'fogalmak': return `<dl class="lx-defs hlx">${keyFirst(l.fogalmak, (l.bevezeto || {}).fogalmak).map(({ x: f, i, k }) => `<div id="fo-${i}" tabindex="-1"${k ? ' class="key"' : ''}><dt>${esc(f.nev)}${k ? '<span class="kulcs">kulcs</span>' : ''}</dt><dd>${inline(f.def)}</dd></div>`).join('')}</dl><p class="lx-note"><a href="#/gyakorlas/kartyak?lecke=${l.id}">Ismételd kártyákkal a lecke fogalmait →</a></p>`;
     case 'modszer': {
       const m = l.modszer || {}, gy = (D.gyakorlas && D.gyakorlas.tipusok || []).find(t => t.id === m.tipus);
       return `<span class="chip acc">${esc(TIPUS_NEV[m.tipus] || m.tipus || '')}</span><h3 style="margin-top:12px">${esc(m.cim || '')}</h3><ol class="lx-steps">${(m.lepesek || []).map(s => `<li>${inline(s)}</li>`).join('')}</ol>${m.tipp ? `<div class="notice tip"><b class="nb">${SV('bulb')}Tipp</b>${inline(m.tipp)}</div>` : ''}${gy ? `<p class="lx-note"><a href="#/gyakorlas/${gy.id}">Gyakorold külön is: ${esc(gy.cim)} →</a></p>` : ''}`;
@@ -671,7 +675,7 @@ function viewLesson(main, id, stepSlug) {
   hlPage(main, { names: (l.szemelyek || []).map(p => p.nev), terms: (l.fogalmak || []).map(f => f.nev), bold: 'fo' });
   $$('.lxc', main).forEach(s => { if (s.id !== 'sec-fogalmak') glossify(s); });
   fitMaps(main);
-  const anc = (location.hash.split('#')[2] || ''); const tgt = anc ? document.getElementById(anc) : stepSlug ? document.getElementById('sec-' + stepSlug) : null;
+  const anc = (location.hash.split('#')[2] || ''); const tgt = anc ? document.getElementById(anc) : stepSlug ? document.getElementById('sec-' + (stepSlug === 'osszefoglalas' ? 'felidezes' : stepSlug)) : null;
   if (tgt) setTimeout(() => { tgt.scrollIntoView({ block: 'start' }); tgt.focus({ preventScroll: true }); }, 0);
   if (!('IntersectionObserver' in window)) return;
   const links = $$('.lx-ml a[data-sec]', main), curN = $('[data-curn]', main), curT = $('[data-curt]', main);

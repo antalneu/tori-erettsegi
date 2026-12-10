@@ -75,7 +75,7 @@
     "Firenze"
    ]
   },
-  "jellemzes": "A középkorban a legfontosabb és legnagyobb épületek a templomok voltak: a hit központjai, a város büszkeségei és a megrendelő (király, főpap, szerzetesrend, városi polgárság) hatalmának jelképei. Az építészet ezért jól tükrözi a korszak változásait.\n\n==A **román stílus** (a 11. századtól a 13. század elejéig) a kolostorok és a megszilárduló keresztény királyságok világát mutatja: vastag falak, kis ablakok, félköríves boltívek, erődszerű tömegek.== A **gótikus stílus** a 12. század közepén Párizs környékén született meg, és a késő középkor végéig uralkodott. ==A gazdagodó városok égbe törő, fényes katedrálisai a **csúcsívnek**, a **bordás boltozatnak** és a **támívek** rendszerének köszönhetők.==\n\nA **reneszánsz** a 15. század elején Firenzében indult, és már az újkor felé mutat. Az antik görög–római építészetet élesztette újjá szimmetriával, arányossággal, oszloprendekkel és kupolával; a képzőművészetben a valósághű, **térbeli (perspektivikus)** ábrázolás és az **ember** került a középpontba (**humanizmus**).\n\nMagyarország a középkor folyamán mindhárom stílust átvette. Román: Ják, Lébény, a bélapátfalvi ciszterci templom. Gótikus: a kassai dóm és a budavári Nagyboldogasszony-templom (Mátyás-templom). Reneszánsz: Mátyás király budai és visegrádi építkezései és az esztergomi Bakócz-kápolna. A magyar reneszánsz különlegessége, hogy Itálián kívül az elsők között jelent meg.",
+  "jellemzes": "A középkorban a legfontosabb és legnagyobb épületek a templomok voltak: a hit központjai, a város büszkeségei és a megrendelő (király, főpap, szerzetesrend, városi polgárság) hatalmának jelképei. Az építészet ezért jól tükrözi a korszak változásait.\n\n==A **román stílus** (a 11. századtól a 13. század elejéig) a kolostorok és a megszilárduló keresztény királyságok világát mutatja: vastag falak, kis ablakok, félköríves boltívek, erődszerű tömegek.== A **gótikus stílus** a 12. század közepén Párizs környékén született meg, és a késő középkor végéig uralkodott. ==A gazdagodó városok égbe törő, fényes katedrálisai a **csúcsívnek**, a **bordás boltozatnak** és a **támívek** rendszerének köszönhetők.==\n\nA **reneszánsz** a 15. század elején Firenzében indult, és már az újkor felé mutat. Az antik görög–római építészetet élesztette újjá szimmetriával, arányossággal, oszloprendekkel és kupolával; a képzőművészetben a valósághű, **térbeli (perspektivikus)** ábrázolás és az **ember** került a középpontba (**humanizmus**).\n\nMagyarország a középkor folyamán mindhárom stílust átvette. Gótikus: a kassai dóm és a budavári Nagyboldogasszony-templom (Mátyás-templom). Reneszánsz: Mátyás király budai és visegrádi építkezései és az esztergomi Bakócz-kápolna. A magyar reneszánsz különlegessége, hogy Itálián kívül az elsők között jelent meg.",
   "miert": [
    {
     "ok": "A román korban a templomokat kőből, nehéz kőboltozattal fedték, a boltozat súlyát pedig maguk a falak hordták.",
@@ -626,7 +626,7 @@
    },
    {
     "nev": "fejedelem",
-    "def": "A törzsszövetség legfőbb vezetője. A 9. században kettős volt a vezetés: a szakrális kende mellett a gyula volt a katonai vezető; később (Kurszán halála után) Árpád utódai egyedül vezettek."
+    "def": "A törzsszövetség legfőbb vezetője."
    },
    {
     "nev": "kabarok",
@@ -1065,7 +1065,7 @@
     "Pannonhalma"
    ]
   },
-  "jellemzes": "A 955-ös augsburgi vereség után a magyarság válaszút elé került: a kalandozó életmód nem volt fenntartható, a szomszédos keresztény államok (Német-római Császárság, Bizánc) között csak keresztény királyságként maradhatott fenn.\n\n==**Géza fejedelem** (kb. 972–997) a nyugati kereszténység és a béke mellett döntött.== 973-ban követeket küldött I. Ottó császár quedlinburgi gyűlésére, megkeresztelkedett, nyugati hittérítőket fogadott, és kemény kézzel félreállította a hatalmára törő rokonait. Fiát a bajor Gizellával házasította össze: a **házasságpolitika** a nyugati kapcsolatok eszköze volt.\n\nFia, **I. (Szent) István** (997/1000–1038) fejezte be a munkát. 997-ben legyőzte a trónt magának követelő **Koppányt**. 1000 karácsonyán vagy 1001. január 1-jén a pápától kapott koronával királlyá koronázták, majd legyőzte a többi független urat is (Gyula Erdélyben, Ajtony a Maros vidékén).\n\nKiépítette az egyházszervezetet (két érsekség: Esztergom és Kalocsa, több püspökség, kolostorok), a királyi **vármegyék** rendszerét az **ispánok** vezetésével, és törvényekkel védte a magántulajdont és a keresztény rendet. A föld nagy része királyi birtok lett, ez adta a király hatalmának gazdasági alapját. ==Így jött létre a keresztény Magyar Királyság, amely a nyugati keresztény Európa része lett.==",
+  "jellemzes": "==**Géza fejedelem** (kb. 972–997) a nyugati kereszténység és a béke mellett döntött.== 973-ban követeket küldött I. Ottó császár quedlinburgi gyűlésére, megkeresztelkedett, nyugati hittérítőket fogadott, és kemény kézzel félreállította a hatalmára törő rokonait. Fiát a bajor Gizellával házasította össze: a **házasságpolitika** a nyugati kapcsolatok eszköze volt.\n\nFia, **I. (Szent) István** (997/1000–1038) fejezte be a munkát. 997-ben legyőzte a trónt magának követelő **Koppányt**. 1000 karácsonyán vagy 1001. január 1-jén a pápától kapott koronával királlyá koronázták, majd legyőzte a többi független urat is (Gyula Erdélyben, Ajtony a Maros vidékén).\n\nKiépítette az egyházszervezetet (két érsekség: Esztergom és Kalocsa, több püspökség, kolostorok), a királyi **vármegyék** rendszerét az **ispánok** vezetésével, és törvényekkel védte a magántulajdont és a keresztény rendet. ==Így jött létre a keresztény Magyar Királyság, amely a nyugati keresztény Európa része lett.==",
   "miert": [
    {
     "ok": "A kalandozások 955-ben (Augsburg) és 970-ben kudarcba fulladtak, a portyázó életmód fenntarthatatlanná vált.",
@@ -1130,11 +1130,11 @@
    },
    {
     "nev": "királyi birtok (földbirtokrendszer)",
-    "def": "István korában a föld nagyobb része a király tulajdonában volt (várbirtokok és udvarbirtokok); ezek jövedelme és népei adták a királyi hatalom alapját. Mellette egyházi és világi (előkelői) birtokok léteztek."
+    "def": "István korában a föld nagyobb része a király tulajdonában volt (várbirtokok és udvarbirtokok); ezek jövedelme és népei adták a királyi hatalom alapját."
    },
    {
     "nev": "Szent Korona",
-    "def": "A magyar királyok koronája, amellyel a koronázás érvényes volt; a hagyomány István koronájához köti. Később maga a magyar állam jelképe lett."
+    "def": "A magyar királyok koronája, amellyel a koronázás érvényes volt; a hagyomány István koronájához köti."
    },
    {
     "nev": "kettős kereszt",
@@ -1169,7 +1169,7 @@
    {
     "nev": "Géza",
     "evek": "fejedelem kb. 972–997",
-    "szerep": "Fejedelem, István apja. Békét kötött a Német-római Császársággal (973, Quedlinburg), megkeresztelkedett, nyugati hittérítőket fogadott, leszámolt riválisaival, fia és a bajor Gizella házasságát elrendezte; egy oklevél szerint ő alapította a pannonhalmi apátságot."
+    "szerep": "Fejedelem, István apja."
    },
    {
     "nev": "I. (Szent) István",
@@ -1576,7 +1576,7 @@
     "Buda"
    ]
   },
-  "jellemzes": "A 13. század az Árpád-kori Magyarország nagy átalakulásának kora. **II. András** (ur. 1205–1235) az „új berendezkedés” (novae institutiones) politikájával hatalmas királyi birtokokat adományozott híveinek, és a királyi jövedelmeket pénzbeli bevételekből (**regálék**: vámok, pénzrontás, bérbeadás) próbálta pótolni. Hadjáratai (pl. Halics ellen) sokba kerültek és kudarcot vallottak.\n\nEz a királyi birtokrendszert és a várszervezetet gyengítette, a kimaradó bárók és a királyi **szerviensek** (a király közvetlen katonáskodó szabad birtokosai) elégedetlenkedtek. Az elégedetlenség 1213-ban a királyné, Gertrúd meggyilkolásához is vezetett.\n\n==A belső válság eredménye az **Aranybulla** (1222, Székesfehérvár): a király 31 cikkelyes kiváltságlevélben rögzítette a szerviensek, a későbbi köznemesség jogait==, korlátozta a bárók hatalmát, és ellenállási jogot adott a nemeseknek, ha ő megszegi a rendelkezéseket.\n\nFia, **IV. Béla** (ur. 1235–1270) a királyi hatalom helyreállítására törekedett: visszavette apja birtokadományainak egy részét, ami a bárókat ellene fordította. 1239-ben befogadta a mongolok elől menekülő **kunokat**. A hírt a tatár veszélyről **Julianus barát** hozta, aki keleten magyarul beszélő népet is talált.\n\nA **tatárok/mongolok** 1241-ben Batu kán vezetésével betörtek, és **Muhinál** (1241. április 11.) megsemmisítették a magyar sereget. A tatárjárás (1241–1242) óriási pusztítást okozott, a népesség jelentős része (becslések szerint 15–25%-a) elpusztult.\n\n==Kivonulásuk után IV. Béla gyökeresen új politikába kezdett==: kővárak építésére ösztönözte a birtokosokat, birtokokat adományozott, betelepítette a **hospeseket** (vendégeket), visszahívta a kunokat, kiépítette Buda várát, és dinasztikus házasságokkal szövetségeseket keresett. Ezért nevezik „második honalapítónak”. Az újjáépítés ára az volt, hogy a várakkal és **bandériumokkal** rendelkező nagybirtokosok (bárók) megerősödtek.",
+  "jellemzes": "A 13. század az Árpád-kori Magyarország nagy átalakulásának kora. **II. András** (ur. 1205–1235) az „új berendezkedés” (novae institutiones) politikájával hatalmas királyi birtokokat adományozott híveinek, és a királyi jövedelmeket pénzbeli bevételekből (**regálék**: vámok, pénzrontás, bérbeadás) próbálta pótolni. Hadjáratai (pl. Halics ellen) sokba kerültek és kudarcot vallottak.\n\nEz a királyi birtokrendszert és a várszervezetet gyengítette, a kimaradó bárók és a királyi **szerviensek** (a király közvetlen katonáskodó szabad birtokosai) elégedetlenkedtek.\n\n==A belső válság eredménye az **Aranybulla** (1222, Székesfehérvár): a király 31 cikkelyes kiváltságlevélben rögzítette a szerviensek, a későbbi köznemesség jogait==, korlátozta a bárók hatalmát, és ellenállási jogot adott a nemeseknek, ha ő megszegi a rendelkezéseket.\n\nFia, **IV. Béla** (ur. 1235–1270) a királyi hatalom helyreállítására törekedett: visszavette apja birtokadományainak egy részét, ami a bárókat ellene fordította. 1239-ben befogadta a mongolok elől menekülő **kunokat**. A hírt a tatár veszélyről **Julianus barát** hozta, aki keleten magyarul beszélő népet is talált.\n\nA **tatárok/mongolok** 1241-ben Batu kán vezetésével betörtek, és **Muhinál** (1241. április 11.) megsemmisítették a magyar sereget. A tatárjárás (1241–1242) óriási pusztítást okozott, a népesség jelentős része (becslések szerint 15–25%-a) elpusztult.\n\n==Kivonulásuk után IV. Béla gyökeresen új politikába kezdett==: kővárak építésére ösztönözte a birtokosokat, birtokokat adományozott, betelepítette a **hospeseket** (vendégeket), visszahívta a kunokat, kiépítette Buda várát, és dinasztikus házasságokkal szövetségeseket keresett.",
   "miert": [
    {
     "ok": "II. András „új berendezkedése”: a királyi birtokok nagyarányú eladományozása és a pénzbeli jövedelmekre (vám, pénzrontás) való áttérés.",
@@ -1658,7 +1658,7 @@
    },
    {
     "nev": "regálé",
-    "def": "Az uralkodó felségjogán szedett jövedelem (pl. vám, pénzváltás, pénzrontás haszna). II. András idején ezek növelésével próbálták pótolni az eladományozott birtokok kiesését."
+    "def": "Az uralkodó felségjogán szedett jövedelem (pl. vám, pénzváltás, pénzrontás haszna)."
    },
    {
     "nev": "Andreanum",
@@ -1670,7 +1670,7 @@
    },
    {
     "nev": "várjobbágy",
-    "def": "A királyi vármegyék katonáskodó rétege: a várföldek után katonai szolgálattal tartoztak. Az Aranybulla idején helyzetük romlott."
+    "def": "A királyi vármegyék katonáskodó rétege: a várföldek után katonai szolgálattal tartoztak."
    }
   ],
   "szemelyek": [
@@ -2014,7 +2014,8 @@
      "IV. Béla vissza akarta venni az elajándékozott birtokokat, ez **ellenségessé tette a bárókat** – ezért sokan nem segítették a tatárok ellen.",
      "A tatárok **1242 tavaszán** váratlanul kivonultak; a lakosság jelentős része elpusztult vagy éhen halt.",
      "Az Árpád-ház férfiága **1301-ben III. Andrással** kihalt.",
-     "IV. Béla a tatárok elől a dalmát tengerparti **Trau** (Trogir) várába menekült."
+     "IV. Béla a tatárok elől a dalmát tengerparti **Trau** (Trogir) várába menekült.",
+     "Térképen: a tatár főerők az Orosz-kapun (Vereckei-hágó) törtek be, Muhinál győztek; Béla Pestről Dalmáciába (Trogir) menekült; 1242-ben a Balkán felé vonultak ki."
     ]
    },
    {
@@ -2102,7 +2103,7 @@
     "Körmöcbánya"
    ]
   },
-  "jellemzes": "1301-ben III. András halálával kihalt az Árpád-ház férfiága, és hét évig **király nélküli állapot (interregnum)** következett. Az országban ekkor már a **tartományurak** (oligarchák) – pl. Csák Máté, az Aba nemzetség – uralkodtak saját területeiken, mintha kiskirályok lennének: birtokokat foglaltak, várakat és magánhadsereget tartottak, a királyi jogokat (bíráskodás, adó) maguknak gyakorolták.\n\nA trónért több jelölt harcolt (a cseh Vencel, majd a bajor Ottó). Végül a nápolyi Anjou-házból származó, leányágon Árpád-leszármazott **Károly Róbert** győzött a pápa (VIII. Bonifác) támogatásával: 1308-ban Pesten királlyá választották, 1310-ben a Szent Koronával koronázták meg Székesfehérváron. Csak ez a koronázás számított teljesen törvényesnek.\n\n**I. Károly** (ur. 1308–1342) a városokra, az egyházra és a hozzá hű nemesekre támaszkodva egyenként legyőzte a tartományurakat: 1312-ben **Rozgonynál** az Abák felett aratott győzelmet, 1321-ben meghalt Csák Máté. ==A visszaszerzett várakat és birtokokat nem örökre, hanem tisztséghez kötve (**honorbirtok**) adta híveinek, így új, neki mindent köszönhető arisztokrácia jött létre (pl. Lackfi, Szécsi, Garai, Drugeth család).==\n\n==A királyi birtokok jövedelme már nem volt elég, ezért a **regálékra** (királyi felségjogokból származó jövedelmekre) építette gazdaságpolitikáját==: bányareform (a bányabér harmada a földesúré), értékálló **aranyforint**, **kapuadó**, **harmincad**. A **házasságpolitika** is a hatalmát szolgálta: felesége a lengyel király lánya volt, fiát, Andrást pedig a nápolyi trón örökösével jegyezték el.\n\nSzékhelye **Visegrád** lett, ahol 1335-ben a cseh és a lengyel királlyal **királytalálkozót** tartott. Uralkodása végére Magyarország jelentős közép-európai hatalommá vált, fia, I. (Nagy) Lajos erős kincstárat örökölt.",
+  "jellemzes": "1301-ben III. András halálával kihalt az Árpád-ház férfiága, és hét évig **király nélküli állapot (interregnum)** következett. Az országban ekkor már a **tartományurak** (oligarchák) – pl. Csák Máté, az Aba nemzetség – uralkodtak saját területeiken, mintha kiskirályok lennének: birtokokat foglaltak, várakat és magánhadsereget tartottak, a királyi jogokat (bíráskodás, adó) maguknak gyakorolták.\n\nA trónért több jelölt harcolt (a cseh Vencel, majd a bajor Ottó). Végül a nápolyi Anjou-házból származó, leányágon Árpád-leszármazott **Károly Róbert** győzött a pápa (VIII. Bonifác) támogatásával: 1308-ban Pesten királlyá választották, 1310-ben a Szent Koronával koronázták meg Székesfehérváron. Csak ez a koronázás számított teljesen törvényesnek.\n\n**I. Károly** (ur. 1308–1342) a városokra, az egyházra és a hozzá hű nemesekre támaszkodva egyenként legyőzte a tartományurakat: 1312-ben **Rozgonynál** az Abák felett aratott győzelmet, 1321-ben meghalt Csák Máté. ==A visszaszerzett várakat és birtokokat nem örökre, hanem tisztséghez kötve (**honorbirtok**) adta híveinek, így új, neki mindent köszönhető arisztokrácia jött létre (pl. Lackfi, Szécsi, Garai, Drugeth család).==\n\n==A királyi birtokok jövedelme már nem volt elég, ezért a **regálékra** (királyi felségjogokból származó jövedelmekre) építette gazdaságpolitikáját==: bányareform (a bányabér harmada a földesúré), értékálló **aranyforint**, **kapuadó**, **harmincad**. A **házasságpolitika** is a hatalmát szolgálta: felesége a lengyel király lánya volt, fiát, Andrást pedig a nápolyi trón örökösével jegyezték el.\n\nUralkodása végére Magyarország jelentős közép-európai hatalommá vált, fia, I. (Nagy) Lajos erős kincstárat örökölt.",
   "miert": [
    {
     "ok": "Az Árpád-kor végén (IV. Béla után) a várakkal és bandériumokkal rendelkező nagybirtokosok megerősödtek, a királyi hatalom meggyengült.",
@@ -2630,7 +2631,7 @@
     "Bécs"
    ]
   },
-  "jellemzes": "==A 14. század végén az **Oszmán Birodalom** elérte a Magyar Királyság déli határait, és a következő másfél évszázadban a török elleni védekezés lett a magyar politika fő kérdése.== **Luxemburgi Zsigmond** (ur. 1387–1437) először támadással próbálkozott, de az 1396-os **nikápolyi** keresztes hadjárat katasztrófával végződött. Ezután védekezésre rendezkedett be: szerb szövetséggel ütközőállamot teremtett, és kiépítette a déli **végvárrendszert**, amelynek kulcsa, **Nándorfehérvár** 1427-ben került magyar kézbe.\n\nZsigmond halála után **trónviszály** tört ki: a Habsburg Albert (1437–1439) halála után özvegye, Erzsébet 1440-ben megkoronáztatta újszülött fiát, **V. Lászlót**, a rendek viszont a lengyel **I. Ulászlót** hívták meg.\n\n**Hunyadi János** (szörényi bán, erdélyi vajda, temesi ispán, nándorfehérvári kapitány) új, támadó stratégiát követett: zsoldos sereggel, huszita mintájú **szekérvárral** az ellenség területén kereste a döntést. 1442-ben Marosszentimrénél vereséget szenvedett, de utána győzött; az 1443–1444-es **hosszú hadjárat** mélyen a Balkánra vezetett, de 1444-ben a **várnai csatában** I. Ulászló király elesett, 1448-ban pedig Rigómezőn Hunyadi is vereséget szenvedett.\n\nHunyadi 1446–1452 között **kormányzóként** vezette az országot, 1456-ban pedig a **nándorfehérvári diadallal** II. Mehmed szultán (a szultán az Oszmán Birodalom uralkodója) seregét verte vissza. ==Ez mintegy 70 évre megállította az oszmán előrenyomulást.==\n\nFia, **I. (Hunyadi) Mátyás** (ur. 1458–1490) a déli határon inkább védekezett (Jajca 1463, Szabács 1476, kenyérmezei csata 1479), erőit nyugatra fordította. Megszerezte a cseh korona melléktartományait (Morvaország, Szilézia, Lausitz) és az **osztrák tartományok** egy részét Béccsel (1485). A forrásokból az is kiderül, hogy a német-római cím megszerzésére is törekedett.\n\nEhhez központosított királyi hatalmat, rendkívüli adókat és állandó zsoldos hadsereget, a **fekete sereget** teremtett meg, udvara pedig a reneszánsz kultúra egyik közép-európai központja lett.",
+  "jellemzes": "==A 14. század végén az **Oszmán Birodalom** elérte a Magyar Királyság déli határait, és a következő másfél évszázadban a török elleni védekezés lett a magyar politika fő kérdése.== **Luxemburgi Zsigmond** (ur. 1387–1437) először támadással próbálkozott, de az 1396-os **nikápolyi** keresztes hadjárat katasztrófával végződött. Ezután védekezésre rendezkedett be: szerb szövetséggel ütközőállamot teremtett, és kiépítette a déli **végvárrendszert**, amelynek kulcsa, **Nándorfehérvár** 1427-ben került magyar kézbe.\n\nZsigmond halála után **trónviszály** tört ki: a Habsburg Albert (1437–1439) halála után özvegye, Erzsébet 1440-ben megkoronáztatta újszülött fiát, **V. Lászlót**, a rendek viszont a lengyel **I. Ulászlót** hívták meg.\n\n**Hunyadi János** (szörényi bán, erdélyi vajda, temesi ispán, nándorfehérvári kapitány) új, támadó stratégiát követett: zsoldos sereggel, huszita mintájú **szekérvárral** az ellenség területén kereste a döntést. 1442-ben Marosszentimrénél vereséget szenvedett, de utána győzött; az 1443–1444-es **hosszú hadjárat** mélyen a Balkánra vezetett, de 1444-ben a **várnai csatában** I. Ulászló király elesett, 1448-ban pedig Rigómezőn Hunyadi is vereséget szenvedett.\n\n==Ez mintegy 70 évre megállította az oszmán előrenyomulást.==\n\nFia, **I. (Hunyadi) Mátyás** (ur. 1458–1490) a déli határon inkább védekezett (Jajca 1463, Szabács 1476, kenyérmezei csata 1479), erőit nyugatra fordította. Megszerezte a cseh korona melléktartományait (Morvaország, Szilézia, Lausitz) és az **osztrák tartományok** egy részét Béccsel (1485). A forrásokból az is kiderül, hogy a német-római cím megszerzésére is törekedett.\n\nEhhez központosított királyi hatalmat, rendkívüli adókat és állandó zsoldos hadsereget, a **fekete sereget** teremtett meg, udvara pedig a reneszánsz kultúra egyik közép-európai központja lett.",
   "miert": [
    {
     "ok": "Az Oszmán Birodalom a 14. század végére meghódította a Balkán nagy részét, és Magyarország szomszédja lett.",
@@ -2740,7 +2741,7 @@
    {
     "nev": "I. (Hunyadi) Mátyás",
     "evek": "ur. 1458–1490",
-    "szerep": "Hunyadi János fia (Kolozsváron született); 1458. január 24-én a rendek a befagyott Dunán választották királlyá, miközben még Podjebrád György prágai fogságában volt. Központosított hatalom, adóreform, fekete sereg, délen védekezés, nyugati terjeszkedés (cseh tartományok, Bécs 1485), reneszánsz udvar. 1490-ben Bécsben halt meg."
+    "szerep": "Hunyadi János fia (Kolozsváron született); 1458. január 24-én a rendek a befagyott Dunán választották királlyá, miközben még Podjebrád György prágai fogságában volt."
    },
    {
     "nev": "I. Ulászló",
@@ -3172,14 +3173,14 @@
      "Nándorfehérvár után **Hunyadi László** megölette **Cillei Ulrikot**, a király nagybátyját; V. László ezért **1457-ben** lefejeztette Lászlót, Mátyást pedig fogságba vitte.",
      "Mátyás uralkodása két szakaszra bontható: először **megszilárdította hatalmát** (lecserélte a nádort és a főbb tisztségviselőket), utána következett a **központosítás** – hivatalnokai ellenőrizték a vármegyéket, az országgyűlés (a rendek) szerepe pedig csökkent.",
      "Hunyadi János **hosszú hadjáratának** (1443–44) célja **Drinápoly** (a török főváros) elérése volt. Nem jutott el odáig, de több győzelmet aratott.",
-     "Mátyás **központosított** monarchiája a tőle függő hivatalnokokra, a **köznemességre** és a városokra támaszkodott. Udvarának humanista történetírói **Antonio Bonfini** és **Galeotto Marzio** voltak."
+     "Mátyás **központosított** monarchiája a tőle függő hivatalnokokra, a **köznemességre** és a városokra támaszkodott. Udvarának humanista történetírói **Antonio Bonfini** és **Galeotto Marzio** voltak.",
+     "Mátyás belpolitikája: központosítás, tehetséges köznemesek felemelése, 1467 adóreform (kincstári adó, koronavám), rendkívüli hadiadó; jövedelmek: kb. 200–250 ezerről közel 1 millió forintra."
     ]
    },
    {
     "cim": "Tanári tipp: erre figyelj az érettségin",
     "tipus": "tipp",
     "pontok": [
-     "A tanár szerint **Mátyásról legalább 9 sima feladat** volt már (belpolitika, gazdaságpolitika, külpolitika), és szinte mindig ugyanazokat az adatokat kérik vissza. Semmiképp ne hagyd ki!",
      "Esszénél Mátyásnál a térnél **2 helyszínt** kérnek (a „Magyar Királyság” nem számít). Használd az atlaszt."
     ]
    }

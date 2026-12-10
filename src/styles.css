@@ -2093,3 +2093,11 @@ h1 .sz-num{font-size:.45em;vertical-align:.4em;margin-right:.15em}
 .lx-det-g .lx-long{margin-top:8px}
 .lx-det-tipp{background:var(--warn-soft);border-left:3px solid var(--warn);border-radius:10px;padding:14px 16px 6px}
 .lx-det-tipp h3{color:var(--warn)}
+/* „csak a lényeg”: a bevezető kulcselemei hivatkozásként, a definíció egyszer, a teljes listában */
+.bv-list li.bv-ref{display:inline-block;border-top:0;padding:4px 0;margin:0 6px 0 0}
+.bv-ref a{display:inline-block;font-weight:650;background:var(--bvk);color:var(--ink);border-radius:6px;padding:.2em .55em;text-decoration:none;line-height:1.45}
+.bv-ref a::after{content:" →";font-weight:400;opacity:.55}
+.bv-ref a:hover,.bv-ref a:focus-visible{text-decoration:underline}
+.kulcs{display:inline-block;margin-left:8px;padding:0 .45em;border-radius:999px;font-size:.6875rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;vertical-align:.12em;background:var(--hl-km);color:var(--ink)}
+.lx-people li.key .lx-pn,.lx-defs>div.key dt{font-weight:650}
+.lx-people li:target,.lx-defs>div:target,.lx-people li:focus,.lx-defs>div:focus{outline:2px solid var(--hl-km-b);outline-offset:2px;border-radius:var(--r-s)}
