@@ -197,7 +197,7 @@ function save(key, val) {
   S[key] = val;
   if (ACTIVITY.includes(key) && S.settings) { const d = isoDay(today()); const days = Array.isArray(S.settings.days) ? S.settings.days : []; if (!days.includes(d)) { S.settings = Object.assign({}, S.settings, { days: days.concat(d).slice(-120) }); try { if (storageOK) localStorage.setItem(PREFIX + 'settings', JSON.stringify(S.settings)); } catch (e) {} } }
   if (!storageOK) { mem[key] = val; return; }
-  try { localStorage.setItem(PREFIX + key, JSON.stringify(val)); }
+  try { localStorage.setItem(PREFIX + key, JSON.stringify(val)); ERS.touch('t'); }
   catch (e) { storageOK = false; mem[key] = val; showStorageBanner(); }
 }
 const S = {}; KEYS.forEach(k => { S[k] = load(k); });
@@ -271,8 +271,9 @@ function parseHash() {
   try { parts = h.split('/').filter(Boolean).map(decodeURIComponent); } catch (e) { parts = ['__hibas']; }
   return { parts, query: new URLSearchParams(q) };
 }
-let firstRender = true, refocus = '', lastRouteKey = null;
+let firstRender = true, refocus = '', lastRouteKey = null, KSESSION = false;
 function render() {
+  KSESSION = false;
   const { parts, query } = parseHash();
   const name = parts[0] || '';
   const view = routes[name];
@@ -1291,7 +1292,7 @@ function bindQuiz(root, l) {
     const finish = (good, idk) => {
       if (done) return; done = true; card.classList.add('answered');
       save('quiz', Object.assign({}, S.quiz, { [k]: good ? 'ok' : 'bad' }));
-      if (!good) { const cid = 'q:' + k; const due = new Date(today()); due.setDate(due.getDate() + 1); save('leitner', Object.assign({}, S.leitner, { [cid]: { box: 1, due: isoDay(due) } })); }
+      if (!good) srsSet('q:' + k, ERS.srs.next(null, 1, srsOpt()));
       res.innerHTML = `<div class="notice ${good ? 'ok' : 'bad'}"><b>${good ? '✓ Helyes!' : idk ? 'A helyes válasz:' : '✗ Nem egészen.'}</b> ${good ? '' : `<span>${inline(quizAnswerText(q))}</span><br>`}${inline(q.magyarazat || '')}${good ? '' : '<br><span class="small muted">Ez a kérdés bekerült az ismétlőkártyák közé – holnap újra előjön.</span>'}</div>`;
       $$('button', card).forEach(b => { if (!b.closest('.qres')) b.setAttribute('aria-disabled', 'true'); });   // nem disabled: a billentyűzetfókusz ne vesszen el
       $$('select', card).forEach(b => { b.setAttribute('aria-disabled', 'true'); b.addEventListener('mousedown', ev => ev.preventDefault()); });
@@ -1607,7 +1608,10 @@ function essayWorkshop(k, ckey) {
 }
 
 /* ---- Leitner ---- */
-const BOX_DAYS = [0, 0, 1, 3, 7, 14];
+/* közös ütemező (ERS.srs): 1, 3, 8, 21, 45 nap, a vizsga dátumához igazítva; a tárolás formátuma változatlan ({ box 1–5, due 'ÉÉÉÉ-HH-NN' }) */
+const srsOpt = () => ({ today: isoDay(today()), exam: ERS.exams.t || D.vizsga.irasbeli.datum });
+function srsSet(id, r) { save('leitner', Object.assign({}, S.leitner, { [id]: { box: r.box, due: r.dueDay } })); return r; }
+const srsGrade = (id, g) => srsSet(id, ERS.srs.next(S.leitner[id] || null, g, srsOpt()));
 function allCards() {
   const c = [];
   (D.fogalomtar || []).forEach(f => c.push({ id: 'f:' + f.id, tipus: 'fogalom', q: f.nev, a: f.def, temakor: f.temakor, leckek: f.leckek || [] }));
@@ -1629,32 +1633,47 @@ function viewKartyak(main, query) {
   const boxes = [1, 2, 3, 4, 5].map(b => cards.filter(c => (S.leitner[c.id] || {}).box === b).length);
   const fresh = cards.filter(c => !S.leitner[c.id] && c.tipus !== 'kerdes');
   const due = dueCards(flt);
+  const weakDeck = cards.filter(c => (S.leitner[c.id] || {}).box === 1);
+  const tkById = Object.fromEntries(D.tematika.temakorok.map(t => [t.id, t])), tkByName = {};
+  const ov = ERS.srs.overview(cards.filter(c => S.leitner[c.id]).map(c => { const t = tkById[c.temakor]; if (t) tkByName[t.cim] = t.id; return { due: S.leitner[c.id].due, box: S.leitner[c.id].box, topic: t ? t.cim : '' }; }), isoDay(today()));
   main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/gyakorlas">Gyakorlás</a></nav><h1>Kártyaismétlés</h1>
-  <p class="lead">Ismétlés dobozokkal (Leitner-módszer): ha tudtad a választ, a kártya legközelebb 1, majd 3, 7 és 14 nap múlva jön elő újra; ha nem tudtad, holnap újra megkérdezzük.</p>
+  <p class="lead">Ismétlés dobozokkal (Leitner-módszer). ${esc(ERS.srs.scheduleText(srsOpt().exam, isoDay(today())))}</p>
   <form class="filters" id="kf"><label class="field">Típus<select name="tipus"><option value="">Mind</option><option value="fogalom">Fogalmak</option><option value="szemely">Személyek</option><option value="evszam">Évszámok</option></select></label>
   <label class="field">Témakör<select name="temakor">${tkOptions(st.temakor)}</select></label>
   <label class="field">Lecke<select name="lecke">${lessonOptions(st.temakor, st.lecke)}</select></label></form>
   <div class="leitner-boxes" aria-label="Dobozok">${boxes.map((n, i) => `<div><b>${n}</b>${i + 1}. doboz</div>`).join('')}</div>
+  ${ERS.srs.panelHTML(ov, { weakHref: (t) => '#/gyakorlas/kartyak?temakor=' + encodeURIComponent(tkByName[t] || '') })}
   <p>${cards.length} kártya a szűrésben · <b>${due.length}</b> esedékes · ${fresh.length} új</p>
-  <div class="row"><button class="btn primary" id="k-due" ${due.length ? '' : 'disabled'}>Esedékesek ismétlése (${Math.min(due.length, 20)})</button><button class="btn" id="k-new" ${fresh.length ? '' : 'disabled'}>Új kártyák (${Math.min(fresh.length, 10)})</button></div>
+  <div class="row"><button class="btn primary" id="k-due" ${due.length ? '' : 'disabled'}>Esedékesek ismétlése (${Math.min(due.length, 20)})</button><button class="btn" id="k-weak" ${weakDeck.length ? '' : 'disabled'}>Nehéz kártyák (${Math.min(weakDeck.length, 20)})</button><button class="btn" id="k-new" ${fresh.length ? '' : 'disabled'}>Új kártyák (${Math.min(fresh.length, 10)})</button></div>
+  <p id="k-st" class="small muted" role="status" aria-live="polite"></p>
   <div id="kbox" style="margin-top:16px"></div>`;
   const form = $('#kf'); Object.entries(st).forEach(([k, v]) => form.elements[k].value = v);
   bindLessonFilter(form);
   form.onchange = (e) => { refocus = '#kf [name="' + e.target.name + '"]'; const qs = new URLSearchParams(Object.entries(Object.fromEntries(new FormData(form))).filter(([, v]) => v)); location.hash = '#/gyakorlas/kartyak' + (qs.toString() ? '?' + qs : ''); };
   $('#k-due').onclick = () => session(shuffle(due).slice(0, 20));
+  $('#k-weak').onclick = () => session(shuffle(weakDeck).slice(0, 20));
   $('#k-new').onclick = () => session(shuffle(fresh).slice(0, 10));
   function session(deck) {
-    let i = 0, ok = 0; const box = $('#kbox');
+    let i = 0, ok = 0; const box = $('#kbox'), n0 = deck.length, missed = new Set();
+    KSESSION = true;
     const next = () => {
-      if (i >= deck.length) { box.innerHTML = `<div class="card"><h2>Kész!</h2><p>${ok}/${deck.length} kártyát tudtál.</p><button class="btn" id="k-again">Vissza a kártyákhoz</button></div>`; $('#k-again').onclick = render; $('#k-again').focus(); return; }
+      if (i >= deck.length) { KSESSION = false; box.innerHTML = `<div class="card"><h2>Kész!</h2><p>${ok}/${n0} kártyát tudtál elsőre.${missed.size ? ` A többit a kör végén még egyszer átnézted; holnaptól újra sorra kerülnek.` : ''}</p><button class="btn" id="k-again">Vissza a kártyákhoz</button></div>`; $('#k-again').onclick = render; $('#k-again').focus(); return; }
       const c = deck[i];
       box.innerHTML = `<div class="card flashcard"><div class="small muted">${i + 1}/${deck.length} · ${{ fogalom: 'Fogalom', szemely: 'Személy', evszam: 'Mikor történt?', kerdes: 'Visszakérdezés' }[c.tipus]}</div><div class="q">${esc(c.q)}</div>
         <div id="k-a" hidden><hr><div>${inline(c.a)}</div></div>
         <div class="row" style="justify-content:center;margin-top:12px" id="k-btns"><button class="btn primary" id="k-show">Megfordítás</button></div></div>`;
       const sb = $('#k-show'); sb.focus();
-      sb.onclick = () => { $('#k-a').hidden = false; $('#k-btns').innerHTML = '<button class="btn bad" id="k-no">Nem tudtam</button><button class="btn ok" id="k-yes">Tudtam</button>'; $('#k-yes').focus();
-        const grade = (good) => { const cur = S.leitner[c.id] || { box: 0 }; const nb = good ? Math.min(5, (cur.box || 0) + 1) : 1; const due = new Date(today()); due.setDate(due.getDate() + BOX_DAYS[nb]); save('leitner', Object.assign({}, S.leitner, { [c.id]: { box: nb, due: isoDay(due) } })); if (good) ok++; i++; next(); };
-        $('#k-yes').onclick = () => grade(true); $('#k-no').onclick = () => grade(false); };
+      sb.onclick = () => { $('#k-a').hidden = false; $('#k-btns').innerHTML = '<button class="btn bad" id="k-no">Nem tudtam</button><button class="btn" id="k-mid">Bizonytalan</button><button class="btn ok" id="k-yes">Tudtam</button>'; $('#k-yes').focus();
+        const grade = (g) => {
+          const again = missed.has(c.id);
+          /* a kör végi második próbálkozás nem lépteti a kártyát: holnap újra előjön */
+          const r = again ? srsSet(c.id, ERS.srs.next(null, 1, srsOpt())) : srsGrade(c.id, g);
+          if (g === 0 && !again) { missed.add(c.id); deck.push(c); }
+          if (g === 2 && !again) ok++;
+          $('#k-st').textContent = (g === 2 ? 'Tudtad' : g === 1 ? 'Bizonytalan voltál' : 'Nem tudtad') + ` – ${r.box}. doboz, ${g === 0 && !again ? 'a kör végén még egyszer előjön' : ERS.srs.describe(r.interval)}.`;
+          i++; next();
+        };
+        $('#k-yes').onclick = () => grade(2); $('#k-mid').onclick = () => grade(1); $('#k-no').onclick = () => grade(0); };
     };
     next();
   }
@@ -2840,6 +2859,9 @@ function viewHaladas(main) {
   ${stats.map(s => `<tr><th scope="row">${esc(s.tk.sorszam + '. ' + s.tk.cim)}</th><td>${s.lDone}/${s.ls}<div class="progress" aria-hidden="true"><span style="width:${pct(s.steps, s.ls * 7)}%"></span></div></td><td>${s.tOk}✓ ${s.tBad}✗ / ${s.ts}</td><td>${s.cKnown}/${s.cards}</td><td>${s.qOk}/${s.q}</td></tr>`).join('')}
   </tbody></table></div>
   <h2>Mentés és visszatöltés</h2>
+  <div class="card"><h3>Közös mentőfájl (mindhárom tantárgy)</h3><div id="ers-bk"></div></div>
+  <h3>Csak a történelem</h3>
+  <p class="small muted">Ha csak ezt a tantárgyat akarod átvinni: a régi formátumú mentés és a másolható kód továbbra is működik.</p>
   <div class="grid-2">
     <div class="card"><h3>Mentés</h3><div class="row"><button class="btn primary" id="exp-file">Letöltés JSON-fájlként</button><button class="btn" id="exp-code">Másolható kód</button></div><textarea id="code-out" readonly hidden aria-label="Mentési kód" style="margin-top:8px"></textarea></div>
     <div class="card"><h3>Visszatöltés</h3><label class="field">JSON-fájl<input type="file" id="imp-file" accept="application/json,.json"></label>
@@ -2868,6 +2890,7 @@ function viewHaladas(main) {
   };
   $('#imp-file').onchange = (e) => { const f = e.target.files[0]; if (!f) return; if (f.size > 5e6) { $('#imp-msg').innerHTML = '<div class="notice bad">Túl nagy fájl.</div>'; return; } const r = new FileReader(); r.onload = () => doImport(String(r.result)); r.onerror = () => { $('#imp-msg').innerHTML = '<div class="notice bad">A fájl nem olvasható.</div>'; }; r.readAsText(f); e.target.value = ''; };
   $('#imp-go').onclick = () => { const v = $('#imp-code').value.trim(); if (v) doImport(v); };
+  ERS.backup.panel($('#ers-bk'));
   $('#reset').onclick = () => confirmDlg('Minden haladás törlése', '<p>Biztosan törlöd az összes haladást? Előtte érdemes menteni. Ez nem vonható vissza.</p>', 'Törlés', () => { KEYS.forEach(k => save(k, {})); applyTheme(); toast('Törölve'); render(); });
 }
 function confirmDlg(title, html, okText, onOk) {
@@ -3013,8 +3036,16 @@ $('#drawer-nav').innerHTML = $('#side-nav').innerHTML;
 (() => { let sh = null; try { sh = localStorage.getItem(THEME_KEY); } catch (e) {} if (['auto', 'light', 'dark'].includes(sh) && sh !== (S.settings.theme || 'auto')) save('settings', Object.assign({}, S.settings, { theme: sh })); })();
 applyTheme(); showStorageBanner();
 window.addEventListener('hashchange', () => { if (location.hash && !location.hash.startsWith('#/')) return; render(); });
-window.addEventListener('storage', (e) => { if (e.key && e.key.startsWith(PREFIX)) { KEYS.forEach(k => { S[k] = load(k); }); } });
+/* másik fül (pl. a közös Ismétlés) írt: újraolvasás, hogy a következő mentés ne írja felül; az áttekintő oldalak frissülnek */
+ERS.sync.watch([PREFIX], () => {
+  KEYS.forEach(k => { S[k] = load(k); });
+  const name = parseHash().parts[0] || '', ae = document.activeElement;
+  const typing = ae && (ae.tagName === 'TEXTAREA' || (ae.tagName === 'INPUT' && ae.type !== 'checkbox' && ae.type !== 'radio'));
+  if (!typing && !KSESSION && ['', 'haladas', 'terv'].includes(name) || (name === 'gyakorlas' && parseHash().parts[1] === 'kartyak' && !KSESSION && !typing)) render();
+});
+ERS.setExam('t', ERS.exams.t || D.vizsga.irasbeli.datum);
 render();
+ERS.backup.reminder();
 window.__app = { D, S, KEYS, validateImport };
 } /* boot */
 })();

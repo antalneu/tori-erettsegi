@@ -127,7 +127,7 @@
       var today = o.today || U.today(), box = prev && prev.box >= 1 ? Math.min(5, Math.floor(prev.box)) : 0, nb, iv;
       if (grade <= 0) { nb = 1; iv = 0; }
       else if (grade === 1) { nb = Math.max(1, box); iv = nb <= 1 ? 1 : Math.max(1, Math.round(BOX_DAYS[nb] / 2)); }
-      else { nb = Math.min(5, Math.max(1, box) + 1); iv = BOX_DAYS[nb]; }
+      else { nb = box ? Math.min(5, box + 1) : 1; iv = BOX_DAYS[nb]; } // új kártya: 1. doboz (1 nap), utána 3, 8, 21, 45 nap
       iv = fit(iv, today, o.exam);
       var dueDay = U.addDays(today, iv), mid = U.parseDay(dueDay).getTime();
       return { box: nb, interval: iv, dueDay: dueDay, dueMs: mid, againMs: iv === 0 ? (o.now || Date.now()) + 10 * 60000 : mid };
@@ -140,7 +140,45 @@
       return k < 0 ? 'overdue' : k === 0 ? 'due' : k <= 3 ? 'soon' : 'later';
     }
     function describe(iv) { return iv <= 0 ? 'még ma újra előjön' : iv === 1 ? 'holnap jön újra' : iv + ' nap múlva jön újra'; }
-    return { BOX_DAYS: BOX_DAYS, next: next, status: status, fit: fit, describe: describe };
+    /* áttekintés: items = [{ due (ms vagy nap), box, topic? }] → darabszámok, a következő 7 nap, a nehéz témák */
+    var DOW = ['vasárnap', 'hétfő', 'kedd', 'szerda', 'csütörtök', 'péntek', 'szombat'], DOW_S = ['V', 'H', 'K', 'Sze', 'Cs', 'P', 'Szo'];
+    function overview(items, today) {
+      today = today || U.today();
+      var o = { total: 0, overdue: 0, due: 0, soon: 0, later: 0, weak: 0, days: [], weakTopics: [] }, byDay = {}, tp = {};
+      (items || []).forEach(function (it) {
+        if (!it || !(it.box >= 1)) return;
+        var d = U.toDay(it.due) || today, k = U.diffDays(d, today);
+        o.total++;
+        if (k < 0) o.overdue++; else if (k === 0) o.due++; else if (k <= 3) o.soon++; else o.later++;
+        if (k >= 1 && k <= 7) byDay[k] = (byDay[k] || 0) + 1;
+        if (it.box <= 1) { o.weak++; if (it.topic) tp[it.topic] = (tp[it.topic] || 0) + 1; }
+      });
+      for (var i = 1; i <= 7; i++) { var day = U.addDays(today, i), wd = U.parseDay(day).getDay(); o.days.push({ day: day, n: byDay[i] || 0, label: i === 1 ? 'holnap' : DOW[wd], short: DOW_S[wd] }); }
+      o.weakTopics = Object.keys(tp).map(function (t) { return { topic: t, n: tp[t] }; }).sort(function (a, b) { return b.n - a.n || (a.topic < b.topic ? -1 : 1); }).slice(0, 3);
+      return o;
+    }
+    /* áttekintő doboz (mindhárom tantárgyban ugyanaz): o.weakHref(topic) → link az adott téma kártyáihoz */
+    function panelHTML(ov, o) {
+      o = o || {};
+      var max = Math.max.apply(null, ov.days.map(function (d) { return d.n; }).concat([1]));
+      var cell = function (cls, n, label) { return '<div class="' + cls + '"><dt>' + label + '</dt><dd>' + n + '</dd></div>'; };
+      return '<section class="ers-srs" aria-label="' + U.esc(o.label || 'Az ismétlés állása') + '">' +
+        '<dl class="ers-srs-k">' + cell('od', ov.overdue, 'lejárt') + cell('du', ov.due, 'ma esedékes') + cell('so', ov.soon, '1–3 napon belül') + cell('la', ov.later, 'később') + '</dl>' +
+        '<div class="ers-srs-w"><p class="ers-srs-h">A következő 7 nap</p><ol class="ers-srs-days">' + ov.days.map(function (d) {
+          return '<li><span class="ers-srs-bar" style="height:' + Math.round(6 + 34 * d.n / max) + 'px" aria-hidden="true"></span><b>' + d.n + '</b><span aria-hidden="true">' + U.esc(d.short) + '</span><span class="ers-sr"> kártya: ' + U.esc(d.label) + '</span></li>';
+        }).join('') + '</ol></div>' +
+        (ov.weak ? '<p class="ers-srs-weak"><b>Érdemes átismételni:</b> ' + ov.weak + ' kártya van az 1. dobozban (ezeket legutóbb nem tudtad)' +
+          (ov.weakTopics.length ? '; a legtöbb itt: ' + ov.weakTopics.map(function (t) { var lbl = U.esc(t.topic) + ' (' + t.n + ')'; return o.weakHref ? '<a href="' + U.esc(o.weakHref(t.topic)) + '">' + lbl + '</a>' : lbl; }).join(', ') : '') + '.</p>' : '') +
+        '</section>';
+    }
+    /* az időközök leírása a magyarázó szövegekhez */
+    function scheduleText(exam, today) {
+      var t = 'Ha tudtad, a kártya egyre ritkábban jön elő: 1, 3, 8, 21, végül 45 nap múlva. Ha bizonytalan voltál, ugyanabban a dobozban marad, fele akkora szünettel; ha nem tudtad, az 1. dobozba kerül, és még ma újra előjön.';
+      var left = exam ? U.diffDays(exam, today || U.today()) : null;
+      if (left != null && left > 0) t += ' A vizsgáig ' + left + ' nap van: minden kártya legkésőbb a vizsga előtti második napon újra sorra kerül' + (left <= 14 ? ', és most már legfeljebb a hátralévő idő felét várja.' : '.');
+      return t;
+    }
+    return { BOX_DAYS: BOX_DAYS, next: next, status: status, fit: fit, describe: describe, overview: overview, panelHTML: panelHTML, scheduleText: scheduleText };
   })();
 
   /* ================= subjects: a tantárgyak tárolása ================= */
