@@ -3,13 +3,46 @@
 'use strict';
 
 /* ============ Adatok ============ */
-let D;
+/* A lap egy kis „core” adatot kap beágyazva (app-data); a többi rész külön fájlban van, és az ERS.data tölti be,
+   amikor egy nézetnek kell (tanulás: indításkor; feladatmegoldások, szóbeli tételek, térképek: első használatkor).
+   Az egyfájlos, internet nélküli változatban minden darab a lapba van ágyazva, ugyanígy töltődik. */
+function fatal(msg) {
+  const m = document.getElementById('main');
+  m.removeAttribute('aria-busy');
+  m.innerHTML = '<h1>Hiba</h1><p>' + msg + '</p><p><button type="button" class="btn" onclick="location.reload()">Újratöltés</button></p>';
+}
+let D0;
 try {
-  D = JSON.parse(document.getElementById('app-data').textContent);
+  D0 = JSON.parse(document.getElementById('app-data').textContent);
 } catch (e) {
-  document.getElementById('main').innerHTML = '<h1>Hiba</h1><p>Az oldal adatai nem tölthetők be. Frissítsd az oldalt.</p>';
+  fatal('Az oldal adatai nem tölthetők be. Frissítsd az oldalt.');
   return;
 }
+if (!window.ERS || !ERS.data) { fatal('Az oldal közös modulja (ERS) hiányzik. Frissítsd az oldalt.'); return; }
+/* Darab beolvasztása: a feladat- és tételobjektumok ugyanazok maradnak (T, TASKS, MAPS ezekre mutat), csak kiegészülnek. */
+function mergeChunk(name, obj) {
+  if (name === 'tanulas') Object.assign(D0, obj);
+  else if (name === 'feladatok') D0.feladatok.forEach(t => { if (obj[t.id]) Object.assign(t, obj[t.id]); });
+  else if (name === 'szobeli') (D0.szobeli.tetelek || []).forEach(t => { if (obj[t.id]) Object.assign(t, obj[t.id]); });
+  else if (name.startsWith('map-')) { const m = (D0.terkepek || []).find(x => x.id === name.slice(4)); if (m) m.svg_tartalom = obj; }
+}
+ERS.data.init(mergeChunk);
+document.getElementById('main').setAttribute('aria-busy', 'true');
+ERS.data.need(['tanulas']).then(() => boot(D0), (e) => {
+  fatal(location.protocol === 'file:' ? 'A tananyag külön fájlban van, ami fájlként megnyitva nem tölthető be. Használd az egyfájlos, internet nélküli változatot (tori-erettsegi-offline.html).'
+    : 'A tananyag nem töltődött be (' + esc(e && e.message || 'hálózati hiba') + '). Ellenőrizd az internetkapcsolatot, majd töltsd újra az oldalt.');
+});
+
+/* Darab-igény a nézetekben: ha egy nézetnek még be nem töltött rész kell, NeedData kivétel → a render() betölti, majd újrarajzol. */
+function NeedData(names) { this.names = names; }
+function requireData(names) {
+  const miss = names.filter(n => !ERS.data.has(n));
+  if (miss.length) throw new NeedData(miss);
+}
+const mapChunks = (ids) => ids.filter(id => id).map(id => 'map-' + id);
+
+function boot(D) {
+document.getElementById('main').removeAttribute('aria-busy');
 const IMGS = window.__IMGS || null;           // offline változat: beágyazott képek
 const imgSrc = (s) => (IMGS && IMGS[s]) || s;
 const LESSONS = D.leckek;                     // tömb, sorrend szerint
@@ -252,11 +285,14 @@ function render() {
     if (!view) throw new NotFound();
     view(main, parts.slice(1), query);
   } catch (e) {
-    const nf = e instanceof NotFound;
-    if (!nf) console.error(e);
-    main.innerHTML = `<h1>${nf ? 'Ez az oldal nem található' : 'Hiba történt az oldal megjelenítésekor'}</h1><p class="lead">${nf ? `A cím (${esc(location.hash || '#/')}) hibás vagy elavult.` : 'Az adatok egy része hiányos lehet. Próbáld újra, vagy lépj egy másik oldalra.'}</p>
+    if (e instanceof NeedData) loadThenRender(main, e.names);
+    else {
+      const nf = e instanceof NotFound;
+      if (!nf) console.error(e);
+      main.innerHTML = `<h1>${nf ? 'Ez az oldal nem található' : 'Hiba történt az oldal megjelenítésekor'}</h1><p class="lead">${nf ? `A cím (${esc(location.hash || '#/')}) hibás vagy elavult.` : 'Az adatok egy része hiányos lehet. Próbáld újra, vagy lépj egy másik oldalra.'}</p>
       <div class="row"><a class="btn primary" href="#/">Kezdőlap</a><a class="btn" href="#/tananyag">Tananyag</a><a class="btn" href="#/kereses">Keresés</a></div>`;
-    document.title = 'Nem található – Töri érettségi';
+      document.title = 'Nem található – Töri érettségi';
+    }
   }
   const top = '#/' + name;
   $$('.nav-list a, .topnav a').forEach(a => a.getAttribute('href') === top || (name === '' && a.getAttribute('href') === '#/') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -276,6 +312,20 @@ function render() {
   setupReveal(main);
 }
 function NotFound() {}
+/* Betöltés közben: jelzés (aria-busy), majd ugyanarra a címre újrarajzolás; hálózati hibánál üzenet és „Újra” gomb. */
+function loadThenRender(main, names) {
+  const at = location.hash;
+  main.setAttribute('aria-busy', 'true');
+  main.innerHTML = '<div class="ers-loading" role="status"><span class="ers-spin" aria-hidden="true"></span> Betöltés…</div>';
+  ERS.data.need(names).then(() => { main.removeAttribute('aria-busy'); if (location.hash === at) render(); }, (err) => {
+    main.removeAttribute('aria-busy');
+    if (location.hash !== at) return;
+    main.innerHTML = `<h1>Ez a rész most nem tölthető be</h1><p class="lead">${navigator.onLine === false ? 'Nincs internetkapcsolat, és ez a rész még nincs elmentve a böngészőben.' : 'A szükséges adatfájl nem érkezett meg (' + esc(err && err.message || 'hálózati hiba') + ').'} A már megnyitott részek internet nélkül is működnek.</p>
+      <div class="row"><button type="button" class="btn primary" id="need-retry">Újra</button><a class="btn" href="#/">Kezdőlap</a></div>`;
+    $('#need-retry').addEventListener('click', () => render());
+    $('#need-retry').focus();
+  });
+}
 let REVEAL_IO = null;
 function setupReveal(main) {
   if (REVEAL_IO) { try { REVEAL_IO.disconnect(); } catch (e) {} REVEAL_IO = null; }
@@ -620,6 +670,7 @@ function lxBodyT(l, c) {
 }
 function viewLesson(main, id, stepSlug) {
   const l = L[id]; if (!l) throw new NotFound();
+  requireData(mapChunks(lessonMaps(l).map(m => m.id)));   /* a lecke térképei (SVG) külön fájlban */
   if (stepSlug === 'reszletek') stepSlug = 'korszak'; /* a régi „Részletesebben” fejezet a korszak-fejezetbe olvadt */
   const C = lxChaptersT(l), ids = C.map(c => c.id);
   if (stepSlug && !ids.includes(stepSlug)) throw new NotFound();
@@ -731,6 +782,7 @@ function legendSym(j) {
   }
 }
 function mapFigureHTML(m, inLesson) {
+  requireData(mapChunks([m.id]));
   return `<figure class="mapfig"><div class="map-figure" role="img" aria-label="${esc(m.alt || m.cim)}">${m.svg_tartalom || ''}</div>
   ${m.jelmagyarazat && m.jelmagyarazat.length ? `<figcaption class="legend">${inLesson ? `<b class="mf-t">${esc(m.cim)}</b>` : ''}${m.jelmagyarazat.map(j => `<span>${legendSym(j)}${esc(j.cimke)}</span>`).join('')}</figcaption>` : ''}
   ${inLesson ? `<p class="small"><a href="#/terkepek/${m.id}">A térkép magyarázata: mit figyelj meg? →</a></p>` : ''}</figure>`;
@@ -1356,6 +1408,7 @@ function bindLessonFilter(form, cnt) {
 }
 function statusChip(id) { const s = officialStatus(id); return s === 'ok' ? '<span class="chip ok">sikerült</span>' : s === 'bad' ? '<span class="chip bad">nem sikerült</span>' : '<span class="chip">még nem csináltad</span>'; }
 function viewErettsegi(main, parts, query) {
+  requireData(['feladatok']);   /* megoldások, képek, keresőszöveg */
   if (parts[0]) return viewTask(main, parts[0]);
   setTitle('Hivatalos feladatok');
   const f = { csop: query.get('csop') || '', temakor: query.get('temakor') || '', lecke: query.get('lecke') || '', sor: query.get('sor') || '', resz: query.get('resz') || '', allapot: query.get('allapot') || '', pont: query.get('pont') || '', altema: query.get('altema') || '', q: query.get('q') || '' };
@@ -1819,6 +1872,7 @@ function viewMintaesszek(main, id) {
 
 /* ---- esszéíró mód (hivatalos kifejtős feladatokkal) ---- */
 function viewEsszeiro(main, id, query) {
+  requireData(['feladatok']);
   if (!id) {
     setTitle('Esszéíró');
     const ef = { temakor: query.get('temakor') || '', lecke: query.get('lecke') || '', hossz: query.get('hossz') || '', allapot: query.get('allapot') || '', csop: query.get('csop') || '' };
@@ -1891,6 +1945,7 @@ function viewEsszeiro(main, id, query) {
 
 /* ---- próbaérettségi ---- */
 function viewProba(main, parts) {
+  requireData(['feladatok']);
   const sor = parts[0];
   if (!sor) {
     setTitle('Próbaérettségi');
@@ -2466,6 +2521,7 @@ function viewSzim(main) {
   const byId = (id) => tt.find(t => t.id === id);
   const hist = (Array.isArray(S.szim.hist) ? S.szim.hist : []).filter(h => byId(h.id));
   let cur = S.szim.cur && byId(S.szim.cur.id) ? Object.assign({}, S.szim.cur) : null;
+  requireData(['szobeli'].concat(cur && cur.map && MAPS[cur.map] ? mapChunks([cur.map]) : []));
   const crumbs = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/szobeli">Szóbeli</a> › <span>Tételhúzás</span></nav>`;
   const head = (t) => `${crumbs}<h1><span class="sz-num">${esc(t.sorszam)}</span> ${esc(t.cim)}</h1><div class="row small"><span class="chip">${t.magyar ? 'magyar' : 'egyetemes'}</span><span class="chip teal">${esc(t.terulet)}</span></div>`;
   const sources = (t, open) => {
@@ -2593,6 +2649,7 @@ function gyMapT(compact) {
   return gyMapHTML(compact ? [{ items: it }] : [{ label: 'Egyetemes történelem', items: it.filter(x => !x.magyar) }, { label: 'Magyar történelem', items: it.filter(x => x.magyar) }], compact ? { compact: true, more: '#/szobeli', title: 'Szóbeli tételek', hid: 'gy-hh' } : { how: GY_HOW_T });
 }
 function viewSzobeli(main, parts, query) {
+  requireData(['szobeli']);
   const sz = D.szobeli || { tetelek: [] };
   const fo = sz.tetelek.filter(t => !t.kiegeszito);
   const kor = t => t['1849_utan'] ? '1849 után' : '1849 előtt';
@@ -2704,6 +2761,7 @@ function viewTerkepek(main, parts) {
   const ms = D.terkepek || [];
   if (parts[0]) {
     const m = MAPS[parts[0]]; if (!m) throw new NotFound();
+    requireData(mapChunks([m.id]));
     setTitle(m.cim);
     main.innerHTML = `<nav class="crumbs" aria-label="Morzsamenü"><a href="#/terkepek">Térképek</a></nav><h1>${esc(m.cim)}</h1>
     ${mapFigureHTML(m, false)}
@@ -2898,6 +2956,7 @@ function searchTopicCard(i) {
   return `<div class="card topic-card"><div class="small muted">Témakör · ${LESSONS.filter(l => l.temakor === k.id).length} lecke</div><h2>${esc(k.sorszam + '. ' + k.cim)}</h2><div class="row"><a class="btn primary" href="#/tananyag/tema/${k.id}">Témakör megnyitása</a><a class="btn" href="#/erettsegi?temakor=${k.id}&csop=tema">${n.length} érettségi feladat</a>${en ? `<a class="btn" href="#/gyakorlas/esszeiro?temakor=${k.id}">${en} esszé</a>` : ''}</div></div>`;
 }
 function viewKereses(main, parts, query) {
+  requireData(['feladatok', 'szobeli']);   /* a keresőindex a feladatok és tételek teljes szövegét is tartalmazza */
   setTitle('Keresés');
   const q0 = query.get('q') || '';
   const TYPES = ['Témakör', 'Lecke', 'Fogalom', 'Személy', 'Évszám', 'Hivatalos feladat', 'Szóbeli', 'Térkép', 'Gyakorlás']; let ftype = query.get('t') || '';
@@ -2957,4 +3016,5 @@ window.addEventListener('hashchange', () => { if (location.hash && !location.has
 window.addEventListener('storage', (e) => { if (e.key && e.key.startsWith(PREFIX)) { KEYS.forEach(k => { S[k] = load(k); }); } });
 render();
 window.__app = { D, S, KEYS, validateImport };
+} /* boot */
 })();

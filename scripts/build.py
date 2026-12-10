@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build: mindent egy HTML-be (CSS, JS, adatok, betűtípusok, SVG-térképek).
+"""Build: HTML (CSS, JS, közös ERS-modul, kis „core” adat) + külön adatdarabok és betűk.
 Kimenetek:
-  dist/site/index.html  + img/ + pdf/       (artifact: a feladatképek és PDF-ek külön fájlok)
+  dist/site/index.html + data/*.json + fonts/ + img/ + pdf/   (közös oldal, artifact: a darabok lustán töltődnek, ERS.data)
   dist/offline/tori-erettsegi-offline.html  (egyetlen fájl, a feladatképek is beágyazva; a PDF-gombok a pdf/ mappát keresik mellette)
 """
-import base64, json, shutil, sys, glob
+import base64, json, shutil, sys, glob, hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,14 +23,20 @@ def jload(name, default=None):
     return json.loads(p.read_text(encoding='utf-8'))
 
 
-def fonts_css():
+def fonts_css(files=None):
+    """Betűk: files=None → base64 a lapba (egyfájlos változat); files=(mappa, előtag) → külön .woff2 fájlok, a CSS ezekre hivatkozik."""
     out = []
     def face(fam, fname, style, weight, rng):
         f = SRC / 'fonts' / fname
-        if f.exists():
-            b64 = base64.b64encode(f.read_bytes()).decode()
-            out.append(f"@font-face{{font-family:'{fam}';font-style:{style};font-display:swap;font-weight:{weight};"
-                       f"src:url(data:font/woff2;base64,{b64}) format('woff2');unicode-range:{rng}}}")
+        if not f.exists():
+            return
+        if files:
+            shutil.copyfile(f, files[0] / fname)
+            url = files[1] + fname
+        else:
+            url = 'data:font/woff2;base64,' + base64.b64encode(f.read_bytes()).decode()
+        out.append(f"@font-face{{font-family:'{fam}';font-style:{style};font-display:swap;font-weight:{weight};"
+                   f"src:url({url}) format('woff2');unicode-range:{rng}}}")
     for sub, rng in (('latin', LATIN), ('latin-ext', LATIN_EXT)):
         face('Geist', f'geist-{sub}-wght-normal.woff2', 'normal', '100 900', rng)
         face('Geist Mono', f'geist-mono-{sub}-wght-normal.woff2', 'normal', '100 900', rng)
@@ -84,21 +90,70 @@ def collect():
     }
 
 
+# Adatdarabok: a lap csak a kis „core” részt kapja beágyazva; a többi külön JSON-fájl (lusta betöltés, ERS.data).
+TASK_HEAVY = ('kereso', 'kifejtos', 'megoldas', 'tipp', 'kepek')
+ORAL_LITE = ('id', 'sorszam', 'cim', 'magyar', 'kiegeszito', 'leckek', 'terulet', '1849_utan')
+
+
+def split(data):
+    core = {k: v for k, v in data.items() if k not in ('leckek', 'fogalomtar', 'szemelyek', 'idovonal', 'feladatok', 'terkepek', 'szobeli')}
+    core['feladatok'] = [{k: v for k, v in t.items() if k not in TASK_HEAVY} for t in data['feladatok']]
+    core['terkepek'] = [{k: v for k, v in m.items() if k != 'svg_tartalom'} for m in data['terkepek']]
+    sz = data['szobeli']
+    core['szobeli'] = dict(sz, tetelek=[{k: v for k, v in t.items() if k in ORAL_LITE} for t in sz.get('tetelek', [])])
+    chunks = {
+        'tanulas': {k: data[k] for k in ('leckek', 'fogalomtar', 'szemelyek', 'idovonal')},
+        'feladatok': {t['id']: {k: t[k] for k in TASK_HEAVY if k in t} for t in data['feladatok']},
+        'szobeli': {t['id']: {k: v for k, v in t.items() if k not in ORAL_LITE} for t in sz.get('tetelek', [])},
+    }
+    for m in data['terkepek']:
+        chunks['map-' + m['id']] = m.get('svg_tartalom', '')
+    return core, chunks
+
+
+def jdump(o):
+    return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+
+
+def page(tpl, css, js, ers_css, ers_js, fonts, core, chunks_tag, preload, imgs=''):
+    return (tpl.replace('/*FONTS*/', fonts).replace('/*CSS*/', css)
+            .replace('<!--ERS-CSS-->', f'<style id="ers-css">{ers_css}</style>')
+            .replace('<!--PRELOAD-->', preload)
+            .replace('/*DATA*/', jdump(core)).replace('<!--CHUNKS-->', chunks_tag)
+            .replace('<!--IMGS-->', imgs)
+            .replace('<!--ERS-JS-->', '<script id="ers-js">' + ers_js.replace('</script', '<\\/script') + '</script>')
+            .replace('/*JS*/', js.replace('</script', '<\\/script')))
+
+
 def main():
     data = collect()
+    core, chunks = split(data)
     tpl = (SRC / 'index.html').read_text(encoding='utf-8')
     css = (SRC / 'styles.css').read_text(encoding='utf-8')
     js = (SRC / 'app.js').read_text(encoding='utf-8')
-    djson = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-    html = (tpl.replace('/*FONTS*/', fonts_css()).replace('/*CSS*/', css)
-               .replace('/*DATA*/', djson).replace('/*JS*/', js.replace('</script', '<\\/script')))
+    ers_css = (SRC / 'shared' / 'ers-core.css').read_text(encoding='utf-8')
+    ers_js = (SRC / 'shared' / 'ers-core.js').read_text(encoding='utf-8')
     site = DIST / 'site'
     if site.exists(): shutil.rmtree(site)
     (site / 'img').mkdir(parents=True)
+    (site / 'data').mkdir()
+    (site / 'fonts').mkdir()
     shutil.copytree(SRC / 'img' / 'feladat', site / 'img' / 'feladat')
     shutil.copytree(ROOT / 'pdf', site / 'pdf', ignore=shutil.ignore_patterns('kovetelmeny*'))
-    (site / 'index.html').write_text(html.replace('<!--IMGS-->', ''), encoding='utf-8')
-    # offline, egyfájlos változat
+    # 1) több fájlos változat (közös oldal, artifact): darabok tartalomhash-es néven
+    urls = {}
+    for name, obj in chunks.items():
+        body = json.dumps(obj, ensure_ascii=False, separators=(',', ':'))
+        h = hashlib.sha1(body.encode()).hexdigest()[:10]
+        fn = f'data/{name}.{h}.json'
+        (site / fn).write_text(body, encoding='utf-8')
+        urls[name] = fn
+    tag = '<script type="application/json" id="app-chunks">' + jdump(urls) + '</script>'
+    pre = f'<link rel="preload" href="{urls["tanulas"]}" as="fetch" crossorigin="anonymous">'
+    html = page(tpl, css, js, ers_css, ers_js, fonts_css((site / 'fonts', 'fonts/')), core, tag, pre)
+    (site / 'index.html').write_text(html, encoding='utf-8')
+    # 2) egyfájlos, internet nélküli változat: minden darab és kép beágyazva (a PDF-gombok a pdf/ mappát keresik mellette)
+    inl = ''.join(f'<script type="application/json" id="chunk-{n}">{jdump(o)}</script>' for n, o in chunks.items())
     imgs = {}
     for t in data['feladatok']:
         for k in t.get('kepek', []):
@@ -106,9 +161,10 @@ def main():
             imgs[k['src']] = 'data:image/webp;base64,' + base64.b64encode(p.read_bytes()).decode()
     off = DIST / 'offline'; off.mkdir(parents=True, exist_ok=True)
     blob = '<script>window.__IMGS=' + json.dumps(imgs, separators=(',', ':')) + ';</script>'
-    (off / 'tori-erettsegi-offline.html').write_text(html.replace('<!--IMGS-->', blob), encoding='utf-8')
+    (off / 'tori-erettsegi-offline.html').write_text(page(tpl, css, js, ers_css, ers_js, fonts_css(), core, inl, '', blob), encoding='utf-8')
     kb = lambda p: f'{p.stat().st_size/1e6:.2f} MB'
-    print('site/index.html', kb(site / 'index.html'), '| offline', kb(off / 'tori-erettsegi-offline.html'),
+    dsz = sum((site / f).stat().st_size for f in urls.values())
+    print('site/index.html', kb(site / 'index.html'), f'+ {len(urls)} adatdarab ({dsz/1e6:.2f} MB)', '| offline', kb(off / 'tori-erettsegi-offline.html'),
           '| leckék', len(data['leckek']), 'tartalommal', sum(1 for l in data['leckek'] if l.get('attekintes')),
           '| feladatok', len(data['feladatok']), 'megoldással', sum(1 for t in data['feladatok'] if t.get('megoldas') or t.get('kifejtos')))
 

@@ -260,7 +260,7 @@ def main():
         if page.evaluate("document.querySelectorAll('main a[href*=\"temakor=\"]').length"): fail('gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista (a Feladatok menüben van)')
         # konkrét leckebevezető: a lényeg a fejlécben, leírás kiemelésekkel, „Ezt kell tudni” kártyák (nincs „Röviden, egy perc alatt”)
         page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek'); page.wait_for_selector('.bv-lead')
-        bv = page.evaluate("[!!document.querySelector('.lx-head .bv-lenyeg strong'), document.querySelectorAll('#sec-attekintes .bv-card').length, document.querySelectorAll('.bv-lead .hl').length, document.querySelectorAll('.bv-card .bv-k').length, /Röviden, egy perc alatt|Mit tanulsz meg[?]/.test(document.querySelector('#sec-attekintes').innerText)]")
+        bv = page.evaluate("[!!document.querySelector('.lx-head .bv-lenyeg strong'), document.querySelectorAll('#sec-attekintes .bv-card').length, document.querySelectorAll('.bv-lead .hl').length, document.querySelectorAll('.bv-card .bv-k, .bv-card .bv-ref').length, /Röviden, egy perc alatt|Mit tanulsz meg[?]/.test(document.querySelector('#sec-attekintes').innerText)]")
         if not bv[0] or bv[1] != 3 or bv[2] < 5 or bv[3] < 10 or bv[4]: fail(f'leckebevezető: hiányos vagy régi (lényeg, kártyák, kiemelések, kulcselemek, régi doboz) {bv}')
         # szóbeli gyakorló
         page.goto(base + '#/szobeli/e1'); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop'); page.click('#op-stop'); page.wait_for_selector('#op-res')
@@ -432,7 +432,35 @@ def main():
         if page.is_hidden('#banner'): fail('tiltott tárolás: nincs figyelmeztetés')
         page.evaluate(f"location.hash='#/erettsegi/{t0}'"); page.wait_for_selector('[data-st="ok"]'); page.click('[data-st="ok"]')
         if errs: fail(f'tiltott tárolás: hibák {errs[:3]}')
-        ctx.close(); br.close()
+        ctx.close()
+        # lusta betöltés: induláskor csak a tananyag-darab jön le; a feladatmegoldások az első feladatnál; hálózati hibánál „Újra”
+        ctx = br.new_context(viewport={'width': 390, 'height': 800}); page = ctx.new_page(); errs = []; got = []
+        page.on('pageerror', lambda e: errs.append(str(e)))
+        page.on('request', lambda r: got.append(r.url.rsplit('/', 1)[-1]) if '/data/' in r.url else None)
+        page.goto(base); page.wait_for_selector('main h1')
+        if [g for g in got if not g.startswith('tanulas.')] or not any(g.startswith('tanulas.') for g in got): fail(f'lusta betöltés: induláskor rossz darabok {got}')
+        page.route('**/data/feladatok.*', lambda r: r.abort())
+        page.evaluate(f"location.hash='#/erettsegi/{t0}'"); page.wait_for_selector('#need-retry')
+        page.unroute('**/data/feladatok.*'); page.click('#need-retry'); page.wait_for_selector('[data-st="ok"]')
+        if page.evaluate("document.activeElement && document.activeElement.id") == 'need-retry': fail('lusta betöltés: az Újra után a fókusz a régi gombon maradt')
+        page.evaluate("location.hash='#/tananyag/vilaghaboruk-trianon/terkep'"); page.wait_for_timeout(50)
+        page.wait_for_function("!document.querySelector('#main').hasAttribute('aria-busy')")
+        if errs: fail(f'lusta betöltés: hibák {errs[:3]}')
+        ctx.close()
+        # egyfájlos, internet nélküli változat (file://): minden darab a lapban
+        off = ROOT / 'dist' / 'offline' / 'tori-erettsegi-offline.html'
+        if off.exists():
+            ctx = br.new_context(viewport={'width': 1280, 'height': 800}); page = ctx.new_page(); errs = []
+            page.on('pageerror', lambda e: errs.append(str(e)))
+            page.goto(off.as_uri()); page.wait_for_selector('main h1')
+            page.evaluate(f"location.hash='#/erettsegi/{t0}'"); page.wait_for_selector('[data-st="ok"]')
+            if maps:
+                page.evaluate(f"location.hash='#/terkepek/{maps[0]['id']}'"); page.wait_for_selector('.map-figure svg')
+            page.evaluate("location.hash='#/szobeli/e1'"); page.wait_for_selector('#op-start')
+            page.evaluate("location.hash='#/kereses?q=trianon'"); page.wait_for_selector('#sr a')
+            if errs: fail(f'offline változat: hibák {errs[:3]}')
+            ctx.close()
+        br.close()
     srv.shutdown()
     for f in FAIL: print('HIBA:', f)
     print(f'\nFüsttesztek: {len(FAIL)} hiba ({len(routes)} útvonal × 3 szélesség × 2 mód + működési tesztek)')
