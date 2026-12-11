@@ -734,7 +734,7 @@ function viewLesson(main, id, stepSlug) {
   <p class="kicker"><span>${esc(tk ? tk.sorszam + '. korszak' : '')}</span><span>${esc(tkYears(l.temakor))}</span><span>${l.sorrend}. lecke</span></p>
   <h1 class="lesson-h1">${esc(l.cim)}</h1>${l.bevezeto ? `<p class="standfirst bv-lenyeg">${inline(l.bevezeto.lenyeg)}</p>` : l.rovid ? `<p class="standfirst">${esc(l.rovid)}</p>` : ''}
   <div class="lx-meta"><span class="lx-mi lm-time">${SV('clock')}${left ? `kb. ${left} perc van hátra` : 'A lecke kész'}</span><span class="lx-mi">${C.length} fejezet</span>${setsForLesson(l.id) ? `<span class="lx-mi">${setsForLesson(l.id)}/${SETS.length} érettségin volt belőle feladat</span>` : ''}${frequent(l) ? '<span class="chip acc">Gyakran jön az érettségin</span>' : ''}</div>
-  <div class="lx-go" role="group" aria-label="Gyakorold ezt a leckét">${offN.length ? `<a class="btn small primary" href="#/tananyag/${id}/onellenorzes" data-scroll="erettsegi-feladatok">${SV('target')}${offN.length} érettségi feladat${essN ? ` · ebből ${essN} esszé` : ''}</a>` : '<span class="small muted">Ehhez a leckéhez 2020 óta nem volt érettségi feladat.</span>'}<a class="btn small" href="#/tananyag/tema/${l.temakor}">A témakör összes feladata (${tkN})</a>${tkN && SHARED_REVIEW() ? `<a class="btn small ghost" href="${esc(reviewHref(l.temakor))}">Ismétlés PDF-ben</a>` : ''}</div>
+  <div class="lx-go" role="group" aria-label="Gyakorold ezt a leckét">${offN.length ? `<a class="btn small primary" href="#/tananyag/${id}/onellenorzes" data-scroll="erettsegi-feladatok">${SV('target')}${offN.length} érettségi feladat${essN ? ` · ebből ${essN} esszé` : ''}</a>` : '<span class="small muted">Ehhez a leckéhez 2020 óta nem volt érettségi feladat.</span>'}<a class="btn small" href="#/tananyag/tema/${l.temakor}">A témakör összes feladata (${tkN})</a>${tkN && SHARED_REVIEW() ? `<a class="btn small ghost" href="${esc(reviewHref(l.temakor, offN.some(t => t.temakor === l.temakor) ? id : ''))}">Ismétlés PDF-ben</a>` : ''}</div>
   <div class="lx-prog"><div class="lx-bar" aria-hidden="true"><span style="width:${pct(nSeen, C.length)}%"></span></div><span class="lx-pl"><b data-lxn>${nSeen}</b>/${C.length} fejezet kész</span></div></header>
   <nav class="lx-map" aria-label="A lecke fejezetei"><button type="button" class="lx-mt" aria-expanded="false" aria-controls="lx-ml"><span class="lx-mt-n" data-curn>01</span><span class="lx-mt-t" data-curt>${esc(C[0].t)}</span><span class="lx-mt-c">Fejezetek</span></button><div class="lx-ml" id="lx-ml">`;
   LX_PH.forEach((p, pi) => {
@@ -1682,7 +1682,7 @@ function essayWorkshop(k, ckey) {
    A közös oldalon témakörönkénti feladatgyűjtő (hivatalos feladatok PDF-ben); önállóan a hivatalos feladatok témakör szerint.
    A régi kártyaállapot (tortkozep.v1.leitner) megmarad a tárolóban és a mentésben, de a felület már nem használja. */
 function SHARED_REVIEW() { return !!(window.__SITE__ && window.__SITE__.review); }
-function reviewHref(tk) { return SHARED_REVIEW() ? window.__SITE__.review + '?s=t' + (tk ? '&t=' + encodeURIComponent(tk) : '') : (tk ? `#/erettsegi?temakor=${encodeURIComponent(tk)}&csop=tema` : '#/ismetles'); }
+function reviewHref(tk, lecke) { return SHARED_REVIEW() ? window.__SITE__.review + '?s=t' + (tk ? '&t=' + encodeURIComponent(tk) + (lecke ? '&l=' + encodeURIComponent(lecke) : '') : '') : (tk ? `#/erettsegi?temakor=${encodeURIComponent(tk)}&csop=tema` : '#/ismetles'); }
 function viewReview(main) {
   setTitle('Ismétlés');
   const shared = SHARED_REVIEW();
