@@ -2103,3 +2103,32 @@ h1 .sz-num{font-size:.45em;vertical-align:.4em;margin-right:.15em}
 .kulcs{display:inline-block;margin-left:8px;padding:0 .45em;border-radius:999px;font-size:.6875rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;vertical-align:.12em;background:var(--hl-km);color:var(--ink)}
 .lx-people li.key .lx-pn,.lx-defs>div.key dt{font-weight:650}
 .lx-people li:target,.lx-defs>div:target,.lx-people li:focus,.lx-defs>div:focus{outline:2px solid var(--hl-km-b);outline-offset:2px;border-radius:var(--r-s)}
+
+/* --- ok-okozati áttekintés (okok → esemény → következmények) --- */
+.lx-cx{margin:6px 0 22px;padding:16px;border:1px solid var(--line);border-radius:var(--lx-rs);background:var(--card)}
+.lx-cx-cap{display:grid;gap:4px;font-size:.875rem;line-height:1.5;color:var(--muted);margin:0 0 14px}
+.lx-cx-cap b{color:var(--ink);font-weight:600}
+.lx-cx-g{display:grid;grid-template-columns:1fr;gap:6px;align-items:center}
+.lx-cx-col{border-radius:var(--lx-rs);padding:12px 14px}
+.lx-cx-ok{background:var(--p-sand-soft)}
+.lx-cx-kv{background:var(--p-steel-soft)}
+.lx-cx-h{margin:0 0 6px;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.lx-cx-ok .lx-cx-h{color:var(--p-walnut)}
+.lx-cx-kv .lx-cx-h{color:var(--p-steel)}
+.lx-cx-col ol,.lx-cx-col ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.lx-cx-col li{display:flex;gap:8px;align-items:baseline;font-size:.875rem;line-height:1.45;color:var(--ink)}
+.lx-cx-n{flex:none;min-width:1.5em;height:1.5em;display:inline-grid;place-items:center;border-radius:999px;font-size:.75rem;font-weight:700;font-variant-numeric:tabular-nums;background:var(--card);border:1px solid currentColor}
+.lx-cx-ok .lx-cx-n{color:var(--p-walnut)}
+.lx-cx-kv .lx-cx-n{color:var(--p-steel);border-color:transparent;background:none}
+.lx-cx-mid{display:grid;gap:2px;text-align:center;padding:12px 14px;border:2px solid var(--p-orange);border-radius:var(--lx-rs);background:var(--card)}
+.lx-cx-mid b{font-size:1rem;line-height:1.3;color:var(--ink)}
+.lx-cx-k{font-size:.75rem;color:var(--muted)}
+.lx-cx-ar{display:grid;place-items:center;color:var(--p-walnut);height:26px}
+.lx-cx-ar svg{transform:rotate(90deg);width:30px}
+@media (min-width:900px){
+  .lx-cx-g{grid-template-columns:minmax(0,1fr) 36px minmax(120px,148px) 36px minmax(0,1fr);gap:2px}
+  .lx-cx-ar{height:auto}
+  .lx-cx-ar svg{transform:none;width:34px}
+  .lx-cx-col li{font-size:.8125rem}
+}
+@media print{.lx-cx{break-inside:avoid}}

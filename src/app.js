@@ -632,6 +632,44 @@ function bevHTML(l) {
     <p class="lx-note"><a href="#/tananyag/${l.id}/onellenorzes" data-scroll="sec-onellenorzes">Tudom már: ugrás az önellenőrzésre →</a></p>
   </div>`;
 }
+/* ok-okozati áttekintés: rövid címkék a teljes mondatokból (az első tagmondat vagy szóhatáron vágva, kiegyensúlyozott zárójelekkel) */
+const cxShort = (t, n = 80) => {
+  t = String(t || '').replace(/\*\*|__|`/g, '').replace(/\s+/g, ' ').trim();
+  const bal = s => (s.split('(').length === s.split(')').length) && (s.split('„').length === s.split('”').length);
+  const re = /; |: | – | — |\. /g; let m;
+  while ((m = re.exec(t))) {
+    const i = m.index, h = t.slice(0, i); if (i < 18) continue; if (i > n) break;
+    if (m[0] === '. ' && (!/[a-záéíóöőúüű]{3}$/.test(h) || /(?:^|\s)(?:pl|kb|stb|ill|kr|sz|ún)$/i.test(h))) continue;
+    if (!bal(h)) continue;
+    return { s: h, cut: false };
+  }
+  const t2 = t.replace(/\.$/, '');
+  if (t2.length <= n) return { s: t2, cut: false };
+  let best = -1, comma = -1;
+  for (let i = Math.min(n, t2.length); i > n * 0.45; i--) {
+    if (t2[i] !== ' ') continue; const h = t2.slice(0, i).replace(/[,;:(–\s]+$/, '');
+    if (!bal(h)) continue; if (best < 0) best = i; if (comma < 0 && /,$/.test(t2.slice(0, i))) comma = i;
+  }
+  let k = comma > n * 0.6 ? comma : best; if (k < 0) { const o = t2.lastIndexOf(' (', n); k = o >= 15 ? o : t2.lastIndexOf(' ', n); }
+  let c = t2.slice(0, k); for (let j = 0; j < 3; j++) c = c.replace(/[,;:(–\s]+$/, '').replace(/\s(?:a|az|és|is|s|hogy|de|mert|egy|the)$/i, '');
+  return { s: c.replace(/[,;:(–\s]+$/, ''), cut: true };
+};
+const CX_AR = '<svg viewBox="0 0 44 16" width="44" height="16" focusable="false"><path d="M2 8h36M32 3l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function lxCause(l) {
+  const ok = l.miert || [], kv = l.kovetkezmenyek || [];
+  if (!ok.length || !kv.length) return '';
+  const cim = (L[l.id] || {}).cim || l.cim || 'a lecke eseményei', id = 'cx-' + l.id;
+  const item = (t, mark) => { const r = cxShort(t); return `<li><span class="lx-cx-n" aria-hidden="true">${mark}</span><span>${esc(r.s)}${r.cut ? '<span aria-hidden="true">…</span>' : ''}</span></li>`; };
+  return `<figure class="lx-cx hlx" aria-labelledby="${id}">
+    <figcaption id="${id}" class="lx-cx-cap hl-skip"><span class="lx-lbl nb">Áttekintés egy pillantással</span><span>${ok.length} ok vezetett ide: <b>${esc(cim)}</b>; ebből ${kv.length} hosszabb távú következmény lett. A rövidített sorok teljes szövegét lent, a részletes láncban olvasod.</span></figcaption>
+    <div class="lx-cx-g">
+      <div class="lx-cx-col lx-cx-ok"><p class="lx-cx-h" id="${id}-o">Okok</p><ol aria-labelledby="${id}-o">${ok.map((x, i) => item(x.ok, i + 1)).join('')}</ol></div>
+      <div class="lx-cx-ar" aria-hidden="true">${CX_AR}</div>
+      <div class="lx-cx-mid hl-skip"><span class="lx-cx-k">A lecke eseménye</span><b>${esc(cim)}</b></div>
+      <div class="lx-cx-ar" aria-hidden="true">${CX_AR}</div>
+      <div class="lx-cx-col lx-cx-kv"><p class="lx-cx-h" id="${id}-k">Következmények</p><ul aria-labelledby="${id}-k">${kv.map(x => item(x, '→')).join('')}</ul></div>
+    </div></figure>`;
+}
 function lxBodyT(l, c) {
   const a = l.attekintes || {}, o = l.onellenorzes || {};
   switch (c.id) {
@@ -653,7 +691,7 @@ function lxBodyT(l, c) {
         (more.length ? `<div class="hlx">${more.map(g => ERS.more(g.cim, ul(g))).join('')}</div>` : '');
     }
     case 'okok':
-      return `${(l.miert || []).length ? `<ol class="lx-flow hlx" aria-label="Ok-okozati lánc">${l.miert.map((x, i) => `<li><div class="lx-c"><span class="lx-lbl">${i + 1}. ok</span>${inline(x.ok)}</div><div class="lx-ar" aria-hidden="true"></div><div class="lx-e"><span class="lx-lbl">Következmény</span>${inline(x.okozat)}</div></li>`).join('')}</ol>` : ''}
+      return `${lxCause(l)}${(l.miert || []).length ? `<ol class="lx-flow hlx" aria-label="Ok-okozati lánc">${l.miert.map((x, i) => `<li><div class="lx-c"><span class="lx-lbl">${i + 1}. ok</span>${inline(x.ok)}</div><div class="lx-ar" aria-hidden="true"></div><div class="lx-e"><span class="lx-lbl">Következmény</span>${inline(x.okozat)}</div></li>`).join('')}</ol>` : ''}
         ${(l.kovetkezmenyek || []).length ? `<h3>Hosszabb távú következmények</h3><ul class="lx-long hlx">${l.kovetkezmenyek.map(x => `<li>${inline(x)}</li>`).join('')}</ul>` : ''}`;
     case 'abrak': return abrakHTML(l, 0);
     case 'terkep': {
