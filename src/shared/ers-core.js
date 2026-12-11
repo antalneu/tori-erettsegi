@@ -893,7 +893,8 @@
         var left = tot[s] ? Math.max(1, tot[s] - done) : 10, days = ERS.exams[s] ? U.diffDays(ERS.exams[s], today) : null;
         w[s] = left / Math.max(7, days == null || days < 0 ? 365 : days); sum += w[s];
       });
-      prof.subjects.forEach(function (s) { out[s] = Math.max(10, Math.round(prof.dailyMin * w[s] / (sum || 1) / 5) * 5); });
+      var floor = prof.dailyMin / prof.subjects.length >= 10 ? 10 : 5; // kis napi időnél se lépje túl nagyon a keretet
+      prof.subjects.forEach(function (s) { out[s] = Math.max(floor, Math.round(prof.dailyMin * w[s] / (sum || 1) / 5) * 5); });
       return out;
     }
     function formHTML(prof, idp) {

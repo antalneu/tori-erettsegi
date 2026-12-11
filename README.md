@@ -15,12 +15,13 @@ Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet n�
 | Mappa / fájl | Tartalom |
 | --- | --- |
 | `src/index.html`, `src/app.js`, `src/styles.css` | az oldal sablonja, kódja és stílusa (keretrendszer nélkül) |
+| `src/shared/` | a három tantárgy közös kódjának (`ers-core.js` + `.css`, `window.ERS`) **pontos másolata**; a forrás a magyar tároló `shared/` mappája, itt nem szerkesztendő |
 | `src/data/` | leckék, kvízek, ábrák, fogalomtár, idővonal, feladatok és megoldások (JSON) |
 | `src/maps/` | a térképek SVG-ben |
 | `src/img/feladat/` | a hivatalos feladatlapok feladatonkénti kivágásai |
 | `src/fonts/` | Geist (felület és olvasószöveg), Geist Mono, Literata (forrásszövegek) – SIL Open Font License |
 | `pdf/` | a hivatalos feladatlapok és javítási-értékelési útmutatók (Oktatási Hivatal) |
-| `scripts/build.py` | összeállítja az oldalt: `dist/site/` (képek külön fájlban) és `dist/offline/` (egyetlen fájl) |
+| `scripts/build.py` | összeállítja az oldalt: `dist/site/` (az adat tartalomhash-es darabokban: `data/<darab>.<hash>.json`, betűk és képek külön fájlban) és `dist/offline/` (egyetlen fájl) |
 | `scripts/validate.py` | adatellenőrzés (lefedettség, évszámok, pontszámok, sémák) |
 | `scripts/smoke.py` | böngészős tesztek 320/390/1280 px-en, világos és sötét módban |
 | `scripts/maps/` | térképrajzoló (Natural Earth + térképenkénti tartalom) |
@@ -42,9 +43,13 @@ A térképek újrarajzolásához (`python3 scripts/maps/specs.py [térkép-id]`)
 valamint a Natural Earth GeoJSON-fájljai kellenek a `/home/claude/ne` mappában
 (forrás: https://github.com/nvkelso/natural-earth-vector, `geojson/` mappa).
 
+## Közös modul
+
+A leckék fejezetenként jelennek meg („Kész, következő” gomb, „Teljes lecke egyben” kapcsoló), a hivatalos feladatoknál lépcsőzetes segítség van (feladatértelmezés → első támpont → részlépések → teljes megoldás), a Fogalomtár, a Személyek és a Követelmények kereshető, szűrhető, összecsukható. Ezek, a Leitner-ütemező (1, 3, 8, 21, 45 nap, a vizsga dátumához igazítva), a mentőfájl és az eligazítás a közös `ERS` modulból jönnek. Az ismétlőkártyák azonosítóit az `ERS.cards.tori` adja (`f:`, `p:`, `e:`, `q:<lecke>#<kérdés>`), a tárolás változatlanul `tortkozep.v1.leitner` (`due`: ISO-nap). A közös kulcsok leírása a magyar tároló `SCHEMA.md` 14. pontjában van.
+
 ## Közös oldal
 
-A magyar és az emelt matek tanulóoldallal közös, egy címen elérhető változatot a magyar tároló `scripts/build-combined.mjs` szkriptje állítja össze ennek a tárolónak a `dist/site` mappájából. Ilyenkor a tantárgyváltó, a menü „Másik tantárgy” sorai és a lábléc ugyanazon a címen a magyar és a matek oldalra visznek; a listát a build a `window.__SITE__.subjects` objektumban adja át. A közös változat telepíthető app is (ikon a kezdőképernyőn, internet nélkül is működik); ennek fájljait (manifest, service worker) szintén a magyar tároló építi.
+A magyar és az emelt matek tanulóoldallal közös, egy címen elérhető változatot a magyar tároló `scripts/build-combined.mjs` szkriptje állítja össze ennek a tárolónak a `dist/site` mappájából. Ilyenkor a tantárgyváltó, a menü „Másik tantárgy” sorai és a lábléc ugyanazon a címen a magyar és a matek oldalra visznek; a listát a build a `window.__SITE__.subjects` objektumban adja át. A közös változatban az Ismétlés oldalról a három tárgy közös Ismétlésére (`../ismetles.html`) is el lehet jutni, ahol a kártyák keverve jönnek, és hivatalos feladatokból PDF-feladatsor is összeállítható. A közös változat telepíthető app is (ikon a kezdőképernyőn, internet nélkül is működik); ennek fájljait (manifest, service worker) szintén a magyar tároló építi.
 
 A Szóbeli oldal tetején a **gyengeségtérkép** színes rácsban mutatja a 20 tételt. A szín az önértékelésből, a felelet-gyakorlóból, a tételhúzás-szimulátorból és a kapcsolódó leckék visszakérdezéseiből számolódik; részletek a `SCHEMA.md` 6. pontjában.
 
