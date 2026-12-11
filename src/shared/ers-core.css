@@ -102,7 +102,7 @@
 
 /* lépcsőzetes segítség */
 .ers-lad{margin:20px 0;padding:18px 18px 16px;border:1px solid var(--line,#e6e6e6);border-radius:18px;background:var(--card,#fff)}
-.ers-lad>h2{margin:0 0 4px;font-size:20px;line-height:1.25}
+.ers-lad>.ers-lad-t{margin:0 0 4px;font-size:20px;line-height:1.25}
 .ers-lad>.ers-sub{margin:0}
 .ers-lad-list{list-style:none;margin:16px 0 4px;padding:0}
 .ers-lad-s{position:relative;margin:0;padding:0 0 16px 46px;min-height:44px}
@@ -122,8 +122,14 @@
 .ers-lad-sub{margin:0;padding-left:0!important;list-style:none}
 .ers-lad-sub>li{margin:0 0 8px;padding:10px 12px;border-radius:12px;background:var(--sunk,#f7f7f7);border:1px solid var(--line,#e6e6e6)}
 .ers-lad-sub>li:focus{outline:none}
-.ers-lad-sl{margin-right:4px}
+.ers-lad-sub>li:not([hidden]){display:flex;gap:8px;align-items:baseline}
+.ers-lad-sl{flex:none}
+.ers-lad-st{flex:1;min-width:0}
+.ers-lad-st>:first-child{margin-top:0}
+.ers-lad-st>:last-child{margin-bottom:0}
 .ers-lad-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
 .ers-lad-act .ers-btn[hidden]{display:none}
 @media (max-width:719px){.ers-lad{padding:16px 14px 14px}.ers-lad-s{padding-left:42px}.ers-lad-act .ers-btn{flex:1 1 100%}}
 @media print{.ers-lad-act{display:none!important}.ers-lad-b[hidden],.ers-lad-sub>li[hidden]{display:block!important}.ers-lad-lk{display:none!important}}
+.ers-lad-gate{margin:4px 0 10px;padding:10px 14px;border-radius:12px;border:1px dashed var(--line-2,var(--line2,#b3b3b3));font-size:15px;line-height:1.45}
+.ers-lad-act .ers-btn.is-gated{opacity:.55;cursor:not-allowed}

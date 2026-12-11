@@ -285,17 +285,23 @@
       if (!live) { live = document.createElement('div'); live.className = 'ers-sr'; live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite'); document.body.appendChild(live); }
       live.textContent = ''; setTimeout(function () { live.textContent = msg; }, 30);
     }
-    /* o: { title, body (HTML), actions: [{ label, value, kind: 'primary'|'ghost'|'bad' }], onOpen(dlg) } → Promise<value|null> */
+    /* o: { title, body (HTML), actions: [{ label, value, kind: 'primary'|'ghost'|'bad' }], onOpen(dlg), beforeClose(dlg, value) } → Promise<value|null>
+       beforeClose: gombnyomáskor, a bezárás előtt fut – itt olvasható ki az ablak űrlapjának állapota */
     function dialog(o) {
       return new Promise(function (resolve) {
         var opener = document.activeElement, d = document.createElement('dialog');
         d.className = 'ers-dlg'; d.setAttribute('aria-labelledby', 'ers-dlg-t');
         d.innerHTML = '<form method="dialog" class="ers-dlg-in"><h2 id="ers-dlg-t">' + U.esc(o.title) + '</h2><div class="ers-dlg-b">' + (o.body || '') + '</div><div class="ers-dlg-a">' +
-          (o.actions || [{ label: 'Rendben', value: 'ok', kind: 'primary' }]).map(function (a) { return '<button type="submit" class="ers-btn ' + (a.kind || '') + '" value="' + U.esc(a.value) + '">' + U.esc(a.label) + '</button>'; }).join('') + '</div></form>';
+          (o.actions || [{ label: 'Rendben', value: 'ok', kind: 'primary' }]).map(function (a) { return '<button type="button" class="ers-btn ' + (a.kind || '') + '" value="' + U.esc(a.value) + '">' + U.esc(a.label) + '</button>'; }).join('') + '</div></form>';
         document.body.appendChild(d);
         var done = false, finish = function (v) { if (done) return; done = true; try { d.close(); } catch (e) { /* már zárva */ } d.remove(); if (opener && opener.focus) opener.focus({ preventScroll: true }); resolve(v); };
         d.addEventListener('close', function () { finish(d.returnValue || null); });
         d.addEventListener('cancel', function () { d.returnValue = ''; });
+        /* a gombok maguk zárnak: az appok globális submit-kezelője (preventDefault) így nem akaszthatja meg az ablakot */
+        d.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); e.stopPropagation(); });
+        [].forEach.call(d.querySelectorAll('.ers-dlg-a .ers-btn'), function (b) {
+          b.addEventListener('click', function () { if (o.beforeClose) { try { o.beforeClose(d, b.value); } catch (e) { /* a bezárás ettől még megtörténik */ } } d.returnValue = b.value; if (typeof d.close === 'function' && d.open) d.close(b.value); else finish(b.value); });
+        });
         if (o.onOpen) o.onOpen(d);
         if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
         var first = d.querySelector('[autofocus]') || d.querySelector('.ers-dlg-a .ers-btn.ghost') || d.querySelector('.ers-dlg-a .ers-btn');
@@ -379,7 +385,7 @@
       return ERS.ui.dialog({
         title: 'Visszatöltés mentőfájlból', body: body,
         actions: [{ label: 'Mégse', value: '', kind: 'ghost' }, { label: 'Visszatöltés', value: 'go', kind: 'primary' }],
-        onOpen: function (d) { d.addEventListener('submit', function () { list.forEach(function (r) { var x = d.querySelector('input[name="rs-' + r.id + '"]:checked'); choice[r.id] = x ? x.value : 'keep'; }); var sh = d.querySelector('input[name="rs-shared"]'); choice.shared = sh && sh.checked ? 'file' : 'keep'; }); }
+        beforeClose: function (d) { (function () { list.forEach(function (r) { var x = d.querySelector('input[name="rs-' + r.id + '"]:checked'); choice[r.id] = x ? x.value : 'keep'; }); var sh = d.querySelector('input[name="rs-shared"]'); choice.shared = sh && sh.checked ? 'file' : 'keep'; })(); }
       }).then(function (v) {
         if (v !== 'go') return { done: false };
         var take = Object.keys(choice).filter(function (k) { return choice[k] === 'file'; });
@@ -657,7 +663,11 @@
      Mindig csak a következő lépcső nyílik; a teljes megoldás a részlépések után, vagy külön, megerősített kérésre.
      Az állás feladatonként megmarad (erettsegi:ladder → { "<tárgy>:<feladat>": { l: 0–4, s: megnyitott részlépések } }).
      Csak a meglévő adatból dolgozik: amelyik lépcsőhöz nincs tartalom, az kimarad.
-     html(o) → jelölés; mount(root, o) → működés. o: { id, title, lead, read, hint, steps: [{ label, html }], full, fullLabel, onChange(st) } */
+     html(o) → jelölés; mount(root, o) → működés. o: { id, title, lead, read, hint, steps: [{ label, html }], full, fullLabel, onChange(st),
+       gate: { from: 3, open: false, note, onBlocked() } } – „előbb próbáld meg”: a from-adik lépcsőtől csak unlock() után lehet továbblépni.
+     ERS.ladder.unlock(gyökér) a gyökérben lévő összes lépcső zárját feloldja (pl. amikor a diák leírta a válaszát).
+     Lusta tartalom: ha egy lépcső (vagy részlépés html-je) értéke true, a jelölésben üres marad, és a mount o.fill(lépcső, részlépés-index)
+     függvénye tölti ki, amikor kinyílik (pl. képletek kirajzolása csak akkor, ha a diák tényleg megnézi). o.level: a cím szintje (alap: 2). */
   ERS.ladder = (function () {
     var KEY = ERS.SHARED_PREFIX + 'ladder', MAX = 600;
     var NAMES = ['', 'Feladatértelmezés', 'Első támpont', 'Részlépések', 'Teljes megoldás'];
@@ -678,21 +688,23 @@
     function slug(id) { return 'lad-' + String(id).replace(/[^a-zA-Z0-9_-]+/g, '-'); }
     function has(o, lv) { return lv === 1 ? !!o.read : lv === 2 ? !!o.hint : lv === 3 ? !!(o.steps && o.steps.length) : !!o.full; }
     function html(o) {
-      var p = slug(o.id), steps = o.steps || [];
-      var rung = function (lv, body) {
+      var p = slug(o.id), steps = o.steps || [], hl = Math.min(Math.max(+o.level || 2, 2), 5), ht = 'h' + hl, hr = 'h' + (hl + 1);
+      var lazy = function (x) { return x === true ? ' data-fill=""' : ''; }, body = function (x) { return x === true ? '' : x; };
+      var rung = function (lv, b, lz) {
         if (!has(o, lv)) return '';
         var name = lv === 4 && o.fullLabel ? o.fullLabel : NAMES[lv];
         return '<li class="ers-lad-s is-locked" data-lv="' + lv + '"><span class="ers-lad-n" aria-hidden="true">' + lv + '</span>' +
-          '<h3 class="ers-lad-h" id="' + p + '-h' + lv + '" tabindex="-1">' + U.esc(name) + (lv === 3 ? ' <span class="ers-lad-c">(' + steps.length + ')</span>' : '') +
-          '<span class="ers-lad-lk"> – még zárva</span></h3><div class="ers-lad-b" id="' + p + '-b' + lv + '" hidden>' + body + '</div></li>';
+          '<' + hr + ' class="ers-lad-h" id="' + p + '-h' + lv + '" tabindex="-1">' + U.esc(name) + (lv === 3 ? ' <span class="ers-lad-c">(' + steps.length + ')</span>' : '') +
+          '<span class="ers-lad-lk"> – még zárva</span></' + hr + '><div class="ers-lad-b" id="' + p + '-b' + lv + '"' + (lz || '') + ' hidden>' + b + '</div></li>';
       };
       var sub = '<ol class="ers-lad-sub">' + steps.map(function (s, i) {
-        return '<li data-si="' + i + '" tabindex="-1" hidden>' + (s.label ? '<b class="ers-lad-sl">' + U.esc(s.label) + '</b> ' : '') + s.html + '</li>';
+        return '<li data-si="' + i + '" tabindex="-1" hidden>' + (s.label ? '<b class="ers-lad-sl">' + U.esc(s.label) + '</b> ' : '') + '<div class="ers-lad-st"' + lazy(s.html) + '>' + body(s.html) + '</div></li>';
       }).join('') + '</ol>';
       return '<section class="ers-lad" data-lad="' + U.esc(o.id) + '" aria-labelledby="' + p + '-t">' +
-        '<h2 id="' + p + '-t">' + U.esc(o.title || 'Segítség lépésenként') + '</h2>' +
+        '<' + ht + ' class="ers-lad-t" id="' + p + '-t">' + U.esc(o.title || 'Segítség lépésenként') + '</' + ht + '>' +
         '<p class="ers-sub">' + (o.lead || 'Előbb próbáld meg egyedül. Ha elakadsz, mindig csak a következő lépcsőt nyisd ki: így a megoldás nagyobb része a tiéd marad.') + '</p>' +
-        '<ol class="ers-lad-list">' + rung(1, o.read) + rung(2, o.hint) + rung(3, sub) + rung(4, o.full) + '</ol>' +
+        '<ol class="ers-lad-list">' + rung(1, body(o.read), lazy(o.read)) + rung(2, body(o.hint), lazy(o.hint)) + rung(3, sub) + rung(4, body(o.full), lazy(o.full)) + '</ol>' +
+        (o.gate ? '<p class="ers-lad-gate" id="' + p + '-gate" hidden>' + (o.gate.note || 'Előbb próbáld meg megoldani: utána nyílik a következő lépcső.') + '</p>' : '') +
         '<div class="ers-lad-act"><button type="button" class="ers-btn primary" data-lad-next></button>' +
         '<button type="button" class="ers-btn ghost" data-lad-full>Teljes megoldás most</button>' +
         '<button type="button" class="ers-btn ghost" data-lad-reset hidden>Elölről</button></div>' +
@@ -704,9 +716,12 @@
       o = o || {};
       var id = o.id || box.getAttribute('data-lad'), nSteps = box.querySelectorAll('.ers-lad-sub > li').length;
       var levels = [].map.call(box.querySelectorAll('.ers-lad-s'), function (li) { return +li.getAttribute('data-lv'); });
+      var gate = o.gate || null, gateEl = box.querySelector('.ers-lad-gate');
       var st = get(id), next = box.querySelector('[data-lad-next]'), full = box.querySelector('[data-lad-full]'), reset = box.querySelector('[data-lad-reset]'), live = box.querySelector('[data-lad-live]');
       if (levels.indexOf(st.l) < 0 && st.l) st.l = levels.filter(function (x) { return x <= st.l; }).pop() || 0;
       if (st.s > nSteps) st.s = nSteps;
+      if (gate && !gate.open && st.l >= gate.from) { st.l = levels.filter(function (x) { return x < gate.from; }).pop() || 0; st.s = 0; }
+      function gated() { if (!gate || gate.open) return false; var nx = st.l === 3 && st.s < nSteps ? 3 : nextLevel(); return !!nx && nx >= gate.from; }
       function nextLevel() { return levels.filter(function (x) { return x > st.l; })[0] || 0; }
       function label() {
         if (st.l === 3 && st.s < nSteps) return 'Következő részlépés (' + (st.s + 1) + '/' + nSteps + ')';
@@ -717,17 +732,27 @@
         if (nx === 3) return 'Első részlépés (1/' + nSteps + ')';
         return 'Mutasd a teljes megoldást';
       }
+      function fill(el, lv, si) {
+        if (!el || !el.hasAttribute('data-fill')) return;
+        el.removeAttribute('data-fill');
+        if (o.fill) { try { el.innerHTML = o.fill(lv, si) || ''; } catch (e) { el.textContent = 'Ez a rész most nem jeleníthető meg.'; } }
+      }
       function apply() {
         [].forEach.call(box.querySelectorAll('.ers-lad-s'), function (li) {
           var lv = +li.getAttribute('data-lv'), open = lv <= st.l;
+          if (open) fill(li.querySelector('.ers-lad-b'), lv);
           li.classList.toggle('is-locked', !open); li.classList.toggle('is-open', open);
           li.querySelector('.ers-lad-b').hidden = !open;
           var lk = li.querySelector('.ers-lad-lk'); if (lk) lk.hidden = open;
         });
-        [].forEach.call(box.querySelectorAll('.ers-lad-sub > li'), function (li, i) { li.hidden = !(st.l > 3 || (st.l === 3 && i < st.s)); });
-        var lb = label();
+        [].forEach.call(box.querySelectorAll('.ers-lad-sub > li'), function (li, i) { li.hidden = !(st.l > 3 || (st.l === 3 && i < st.s)); if (!li.hidden) fill(li.querySelector('.ers-lad-st'), 3, i); });
+        var lb = label(), g = gated();
         next.hidden = !lb; next.textContent = lb;
-        full.hidden = st.l >= 4 || levels.indexOf(4) < 0 || nextLevel() === 4;
+        if (g) { next.setAttribute('aria-disabled', 'true'); if (gateEl) next.setAttribute('aria-describedby', gateEl.id); }
+        else { next.removeAttribute('aria-disabled'); next.removeAttribute('aria-describedby'); }
+        next.classList.toggle('is-gated', g);
+        if (gateEl) gateEl.hidden = !g;
+        full.hidden = st.l >= 4 || levels.indexOf(4) < 0 || nextLevel() === 4 || (!!gate && !gate.open);
         reset.hidden = !st.l;
         box.classList.toggle('is-done', st.l >= 4);
       }
@@ -737,6 +762,7 @@
       }
       function changed() { put(id, st); if (o.onChange) o.onChange({ l: st.l, s: st.s }); }
       function step() {
+        if (gated()) { announce(gateEl, gateEl ? gateEl.textContent : ''); if (gate.onBlocked) gate.onBlocked(); return; }
         if (st.l === 3 && st.s < nSteps) {
           st.s++; apply(); changed();
           var li = box.querySelector('.ers-lad-sub > li[data-si="' + (st.s - 1) + '"]');
@@ -769,9 +795,16 @@
         announce(null, 'A segítség újra zárva. Próbáld meg előbb egyedül.');
       });
       apply();
-      return { state: function () { return { l: st.l, s: st.s }; } };
+      var ctl = {
+        state: function () { return { l: st.l, s: st.s }; },
+        unlock: function () { if (!gate || gate.open) return false; gate.open = true; apply(); return true; },
+        focus: function () { if (!next.hidden) next.focus({ preventScroll: true }); }
+      };
+      box._ersLad = ctl;
+      return ctl;
     }
-    return { html: html, mount: mount, get: get, KEY: KEY };
+    function unlock(root) { var n = 0; [].forEach.call((root || document).querySelectorAll('.ers-lad'), function (b) { if (b._ersLad && b._ersLad.unlock()) n++; }); return n; }
+    return { html: html, mount: mount, unlock: unlock, get: get, KEY: KEY };
   })();
 
   root.ERS = ERS;
