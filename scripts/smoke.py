@@ -56,6 +56,7 @@ def main():
     data = json.loads((ROOT / 'src' / 'data' / 'tematika.json').read_text(encoding='utf-8'))
     idx = json.loads((ROOT / 'src' / 'data' / 'feladatok-index.json').read_text(encoding='utf-8'))
     l0 = sorted(data['leckek'], key=lambda l: l['sorrend'])[0]['id']
+    LESSON_IDS = [l['id'] for l in sorted(data['leckek'], key=lambda l: l['sorrend'])]
     t0 = idx['feladatok'][6]['id']; t1 = idx['feladatok'][14]['id']
     routes = ['#/', '#/tananyag', '#/tananyag#tk-t5', '#/tananyag/vilaghaboruk-trianon/attekintes', '#/tananyag/vilaghaboruk-trianon/fogalmak', '#/kereses?q=kisantant&t=Lecke', '#/proba', '#/felmeres', '#/felmeres/t4', '#/gyakorlas/esszeiro', '#/gyakorlas/esszeiro?hossz=hosszu&csop=tema', '#/erettsegi?resz=II-rovid', '#/gyakorlas/esszeiro/K2612-15', '#/gyakorlas/mintaesszek', '#/gyakorlas/mintaesszek/me11', f'#/tananyag/{l0}', f'#/tananyag/{l0}/fogalmak', f'#/tananyag/{l0}/modszer', f'#/tananyag/{l0}/onellenorzes',
               '#/gyakorlas', '#/gyakorlas/kifejtos', '#/gyakorlas/forras', '#/gyakorlas/kartyak', '#/gyakorlas/evszam', '#/gyakorlas/diagnozis',
@@ -279,10 +280,22 @@ def main():
         if page.evaluate("document.activeElement && document.activeElement.closest('#esz-F') ? 0 : 1"): fail('esszé-útmutató: a jelmagyarázat nem ugrik az F szemponthoz')
         page.goto(base + '#/gyakorlas'); page.wait_for_selector('.gy-off')
         if page.evaluate("document.querySelectorAll('main a[href*=\"temakor=\"]').length"): fail('gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista (a Feladatok menüben van)')
-        # konkrét leckebevezető: a lényeg a fejlécben, leírás kiemelésekkel, „Ezt kell tudni” kártyák (nincs „Röviden, egy perc alatt”)
-        page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek'); page.wait_for_selector('.bv-lead')
-        bv = page.evaluate("[!!document.querySelector('.lx-head .bv-lenyeg strong'), document.querySelectorAll('#sec-attekintes .bv-card').length, document.querySelectorAll('.bv-lead .hl').length, document.querySelectorAll('.bv-card .bv-k, .bv-card .bv-ref').length, /Röviden, egy perc alatt|Mit tanulsz meg[?]/.test(document.querySelector('#sec-attekintes').innerText)]")
-        if not bv[0] or bv[1] != 3 or bv[2] < 5 or bv[3] < 10 or bv[4]: fail(f'leckebevezető: hiányos vagy régi (lényeg, kártyák, kiemelések, kulcselemek, régi doboz) {bv}')
+        # „A lényeg”: a Bevezetés és a korszak-fejezet egyben – a lényeg a fejlécben, a korszak szövege kiemelésekkel, „Ezt kell tudni”, nincs külön bevezető szöveg
+        page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek'); page.wait_for_selector('#sec-attekintes .ln')
+        bv = page.evaluate("[!!document.querySelector('.lx-head .bv-lenyeg strong'), document.querySelectorAll('#sec-attekintes .ln-col').length, document.querySelectorAll('#sec-attekintes .lx-ledewrap .hl').length, document.querySelectorAll('#sec-attekintes .ln-years li, #sec-attekintes .ln-refs li').length, /Röviden, egy perc alatt|Mit tanulsz meg[?]/.test(document.querySelector('#sec-attekintes').innerText), document.querySelector('#h-attekintes').textContent, !!document.querySelector('.bv-lead, .bv-card, #sec-korszak, #sec-szereplok, .lx-cx, .lx-flow')]")
+        if not bv[0] or bv[1] != 3 or bv[2] < 5 or bv[3] < 10 or bv[4] or bv[5] != 'A lényeg' or bv[6]: fail(f'A lényeg: hiányos vagy régi szerkezet (lényeg, oszlopok, kiemelések, kulcselemek, régi doboz, cím, régi elemek) {bv}')
+        # minden leckében: nincs külön Bevezetés és korszak-fejezet, az ok–okozat pontosan egyszer (egy ábra), a szereplők a fogalmakkal egy fejezetben
+        for lid in LESSON_IDS:
+            page.goto(base + f'#/tananyag/{lid}'); page.wait_for_selector('#sec-attekintes', state='attached')
+            r = page.evaluate("""[[...document.querySelectorAll('.lxc[data-sec]')].map(s => s.dataset.sec), document.querySelectorAll('.cx').length, document.querySelectorAll('#sec-okok .cx').length, [...document.querySelectorAll('.lxc h2')].filter(h => /^(Bevezetés|A korszak részletesen|A korszak röviden|Szereplők)$/.test(h.textContent.trim())).length, [...document.querySelectorAll('.lxc h2')].filter(h => h.textContent.trim() === 'Okok és következmények').length]""")
+            if 'korszak' in r[0] or 'szereplok' in r[0] or r[3]: fail(f'{lid}: maradt külön Bevezetés/korszak/Szereplők fejezet {r[0]}')
+            if r[1] != 1 or r[2] != 1 or r[4] != 1: fail(f'{lid}: az ok–okozat nem pontosan egyszer szerepel (ábra {r[1]}, fejezetben {r[2]}, cím {r[4]})')
+        # régi fejezetcímek (könyvjelzők, régi linkek) az új fejezetre mutatnak, a régi pipák megmaradnak
+        page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek/korszak'); page.wait_for_selector('#sec-attekintes:not([hidden])')
+        page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek/szereplok#sz-0'); page.wait_for_selector('#sec-fogalmak:not([hidden]) #sz-0')
+        page.evaluate("""() => { const k = 'tortkozep.v1.lessons', o = JSON.parse(localStorage.getItem(k) || '{}'); o['ujkor-reformkor'] = { steps: [], ch: ['korszak', 'szereplok'] }; localStorage.setItem(k, JSON.stringify(o)); }""")
+        page.goto(base + '#/tananyag/ujkor-reformkor'); page.reload(); page.wait_for_selector('.lx-ml', state='attached')
+        if page.evaluate("document.querySelectorAll('.lx-ml a.seen[data-sec=\"attekintes\"], .lx-ml a.seen[data-sec=\"fogalmak\"]').length") != 2: fail('haladás: a régi korszak/szereplők pipa nem került át az új fejezetre')
         # szóbeli gyakorló
         page.goto(base + '#/szobeli/e1'); page.wait_for_selector('#op-start'); page.click('#op-start'); page.wait_for_selector('#op-stop'); page.click('#op-stop'); page.wait_for_selector('#op-res')
         # témakör-felmérés

@@ -27,9 +27,20 @@ Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet n�
 | `scripts/maps/` | térképrajzoló (Natural Earth + térképenkénti tartalom) |
 | `TERKEP-PROMPT.md` | prompt a térképek újratervezéséhez a közös arculatra |
 
-## A korszak részletesen (Sárgakönyv-kiegészítések)
+## A lecke szerkezete (letisztítva)
 
-43 lecke korszak-fejezete kapott alcímes részleteket (kb. 360 pont; korábban külön „Részletesebben” fejezet volt, ma a lényeg után, ugyanabban a fejezetben olvasható): a feltöltött Sárgakönyv összefoglalóval összevetve azok a tények, amelyek a leckékből hiányoztak, saját megfogalmazásban, ellenőrizve. A Sárgakönyv észlelt hibái nem kerültek át (pl. Horvátország megszerzése 1091, nem 1081; Buda visszafoglalása 1849. május 21., nem 29.; jóvátétel 132 milliárd, nem millió aranymárka). A holokauszt-lecke már mindent tartalmazott.
+A megértés-szakasz fejezetei: **A lényeg** → Idővonal → **Okok és következmények** → Ábrákon → Térképen → Összefüggések → **Szereplők és fogalmak**.
+
+- **A lényeg** a régi Bevezetés és „A korszak részletesen” egyben. Felülről lefelé: a korszak szövege (`jellemzes`, a kulcsmondatok kiemelve), a tanári tipp (a feltöltött tanári anyagból), „Ezt kell tudni” (évszámok, személyek, fogalmak; a nevek és a fogalmak a Szereplők és fogalmak fejezetre ugranak), helyszínek, „Így kérdezik az érettségin”, a Sárgakönyv-részletek „Bővebben” alatt összecsukva, végül összecsukva az előzmények és a kerettanterv. A `bevezeto.szoveg` nem jelenik meg, mert ugyanazt mondja, mint a jellemzés; a fejléc kiemelt mondata a `bevezeto.lenyeg`.
+- **Okok és következmények** egyszer, egyetlen ábrán (`lxCause`): számozott okok egy gerincvonalon, mindegyik mellett „mi lett belőle”, alatta narancs csomópont, majd a hosszabb távú következmények. Ahol a mondat természetesen tagolódik (első tagmondat 100 karakteren belül), a fő gondolat félkövér, a magyarázat halványabb. Ez a lecke egyetlen markáns eleme; a régi rövidített áttekintő ábra és a külön lista megszűnt.
+- **Szereplők és fogalmak** egy fejezetben (két alcím).
+- **Haladás:** a régi fejezetazonosítók (`korszak`, `reszletek` → `attekintes`; `szereplok` → `fogalmak`) a régi linkekben és a mentett pipákban is az új fejezetre mutatnak (`LX_ALIAS`, `lxSeen`).
+- **Ábrák:** a folyamatábra számozott, összekötött lépéssor (évszám külön oszlopban), a szerkezeti ábra vékony vonalas nyilakkal és a nyíl mellé írt kapcsolattal, az összevetés valódi táblázat (mobilon szempontonként).
+- A `smoke.py` mind a 44 leckén ellenőrzi, hogy nincs külön Bevezetés/korszak/Szereplők fejezet, az ok–okozat pontosan egyszer szerepel, és a régi azonosítók átirányítanak.
+
+## Sárgakönyv-kiegészítések
+
+43 lecke kapott alcímes részleteket (kb. 360 pont; ma „A lényeg” fejezetben, „Bővebben” alatt összecsukva olvashatók): a feltöltött Sárgakönyv összefoglalóval összevetve azok a tények, amelyek a leckékből hiányoztak, saját megfogalmazásban, ellenőrizve. A Sárgakönyv észlelt hibái nem kerültek át (pl. Horvátország megszerzése 1091, nem 1081; Buda visszafoglalása 1849. május 21., nem 29.; jóvátétel 132 milliárd, nem millió aranymárka). A holokauszt-lecke már mindent tartalmazott.
 
 ## Használat
 
