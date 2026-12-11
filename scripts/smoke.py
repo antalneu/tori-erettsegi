@@ -96,7 +96,11 @@ def main():
         page.on('pageerror', lambda e: errs.append(str(e)))
         # egyoldalas lecke: fejezetek végigolvasása → fejezet- és lépésmentés; fejezettérkép; „Lecke kész”
         page.goto(base + f'#/tananyag/{l0}/attekintes'); page.wait_for_selector('#sec-attekintes')
+        if not page.query_selector('.ers-chbar .ers-chtog'): fail('fejezetnézet: nincs „Teljes lecke egyben” kapcsoló')
+        if page.evaluate("[...document.querySelectorAll('.lxc[data-sec]')].filter(s => !s.hidden).length") != 1: fail('fejezetnézet: nem pontosan egy fejezet látszik')
         for sid in page.evaluate("[...document.querySelectorAll('.lxc[data-step=\"0\"]')].map(s => s.dataset.sec)"):
+            if page.evaluate("id => document.querySelector('#sec-' + id).hidden", sid):
+                page.goto(base + f'#/tananyag/{l0}/{sid}'); page.wait_for_selector(f'#sec-{sid}:not([hidden])')
             page.evaluate("id => document.querySelector('#sec-' + id + ' .lxc-end').scrollIntoView({block: 'center'})", sid); page.wait_for_timeout(160)
         st = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.lessons')||'{}')").get(l0, {})
         if 0 not in st.get('steps', []): fail('lecke: a 0. lépés nem mentődött a fejezetek végigolvasása után')
@@ -108,6 +112,13 @@ def main():
         page.click('.lx-ml a[data-sec="fogalmak"]'); page.wait_for_timeout(200)
         if page.query_selector('.lx-map.open'): fail('lecke: a fejezettérkép nem csukódott be ugrás után')
         if page.evaluate("Math.abs(document.querySelector('#sec-fogalmak').getBoundingClientRect().top) > 200"): fail('lecke: a fejezetre ugrás nem működik')
+        if page.is_visible('#lesson-done'): fail('fejezetnézet: a „Lecke kész” a lecke vége előtt is látszik')
+        for _ in range(40):
+            if page.is_visible('#lesson-done'): break
+            before = page.evaluate("[...document.querySelectorAll('.lxc[data-sec]')].find(s => !s.hidden).dataset.sec")
+            page.click('.lxc[data-sec]:not([hidden]) [data-ch="next"]'); page.wait_for_timeout(60)
+            after = page.evaluate("(document.querySelector('.lxc[data-sec]:not([hidden])') || {}).dataset?.sec")
+            if after == before and not page.is_visible('#lesson-done'): fail('fejezetnézet: a „Kész, következő” nem lépett tovább'); break
         page.click('#lesson-done'); page.wait_for_timeout(100)
         if len(page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.lessons')||'{}')").get(l0, {}).get('steps', [])) != 7: fail('lecke: a „Lecke kész” nem jelölte késznek')
         page.goto(base + f'#/tananyag/{l0}/felidezes'); page.wait_for_selector('#sec-felidezes [data-flip]')
@@ -213,23 +224,33 @@ def main():
         page.click('#today-next'); page.wait_for_timeout(200)
         if 'kartyak' not in page.url: fail('napi terv: a 2. elem nem a kártyák')
         # mini-kérdések
-        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.wait_for_selector('.quiz')
+        def open_sec(lesson, sel):
+            # fejezetenkénti nézet: annak a fejezetnek a megnyitása, amelyben a keresett elem van
+            if page.is_visible(sel): return
+            page.goto(base + f'#/tananyag/{lesson}/attekintes'); page.wait_for_selector('.lxc[data-sec]', state='attached')
+            sid = page.evaluate("s => { const q = document.querySelector(s); const c = q && q.closest('.lxc[data-sec]'); return c ? c.dataset.sec : ''; }", sel)
+            if sid: page.goto(base + f'#/tananyag/{lesson}/{sid}')
+            page.wait_for_selector(sel)
+        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.wait_for_selector('.quiz', state='attached')
+        open_sec('vilaghaboruk-trianon', '.quiz[data-qid="q1"]')
         page.click('.quiz[data-qid="q1"] .opt[data-i="1"]'); page.wait_for_timeout(50)
         if 'Helyes' not in page.inner_text('.quiz[data-qid="q1"] .qres'): fail('kvíz: a helyes feleletválasztás nem helyes')
+        open_sec('vilaghaboruk-trianon', '.quiz[data-qid="q2"]')
         page.click('.quiz[data-qid="q2"] [data-idk]'); page.wait_for_timeout(50)
         lt = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.leitner')||'{}')")
         if 'q:vilaghaboruk-trianon#q2' not in lt: fail('kvíz: a „Nem tudom” nem került az ismétlőkártyák közé')
         # sorrend: helyes sorrend kirakása
+        open_sec('vilaghaboruk-trianon', '.quiz[data-qid="q3"]')
         page.evaluate("""(() => { const ol = document.querySelector('.quiz[data-qid="q3"] .order'); [...ol.children].sort((a,b)=>a.dataset.i-b.dataset.i).forEach(li=>ol.appendChild(li)); })()""")
         page.click('.quiz[data-qid="q3"] [data-check]'); page.wait_for_timeout(50)
         if 'Helyes' not in page.inner_text('.quiz[data-qid="q3"] .qres'): fail('kvíz: a helyes sorrendet nem fogadta el')
-        page.goto(base + '#/tananyag/vilaghaboruk-trianon/fogalmak'); page.wait_for_selector('.quiz[data-qid="q4"]')
+        page.goto(base + '#/tananyag/vilaghaboruk-trianon/fogalmak'); open_sec('vilaghaboruk-trianon', '.quiz[data-qid="q4"]')
         page.evaluate("""(() => { const q = document.querySelector('.quiz[data-qid="q4"]'); q.querySelectorAll('select').forEach(s => { const lab = s.closest('label').textContent; const m = {'Apponyi':'küldöttség','Teleki':'vörös térkép','Clemenceau':'elnöke','Wilson':'önrendelkezési'}; const key = Object.keys(m).find(k => lab.includes(k)); s.value = [...s.options].find(o => o.text.includes(m[key])).text; }); })()""")
         page.click('.quiz[data-qid="q4"] [data-check]'); page.wait_for_timeout(50)
         if 'Helyes' not in page.inner_text('.quiz[data-qid="q4"] .qres'): fail('kvíz: a helyes párosítást nem fogadta el')
         # fogalom-magyarázat
-        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.wait_for_selector('button.gl')
-        page.click('button.gl'); page.wait_for_timeout(50)
+        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.wait_for_selector('.lxc:not([hidden]) button.gl')
+        page.click('.lxc:not([hidden]) button.gl'); page.wait_for_timeout(50)
         if not page.query_selector('.gl-pop'): fail('fogalom-magyarázat: nem nyílt meg')
         # próbaérettségi
         page.goto(base + '#/proba/26okt'); page.wait_for_selector('#pr-start'); page.click('#pr-start'); page.wait_for_selector('#pr-clock')
@@ -295,7 +316,7 @@ def main():
         if q.get('vilaghaboruk-trianon#g1') != 'ok': fail(f'import: a régi kulcs nem állt át ({q})')
         # 4. kvíz: válasz után a fókusz nem vész el, a második kattintás nem írja felül, az eredmény aria-live
         page.evaluate("localStorage.setItem('tortkozep.v1.settings', JSON.stringify({onboarded:true}))")
-        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.reload(); page.wait_for_selector('.quiz[data-qid="q1"]')
+        page.goto(base + '#/tananyag/vilaghaboruk-trianon/attekintes'); page.reload(); open_sec('vilaghaboruk-trianon', '.quiz[data-qid="q1"]')
         if page.get_attribute('.quiz[data-qid="q1"] .qres', 'aria-live') != 'polite': fail('kvíz: a visszajelzés nem aria-live')
         page.focus('.quiz[data-qid="q1"] .opt[data-i="1"]'); page.keyboard.press('Enter'); page.wait_for_timeout(80)
         if page.evaluate("document.activeElement.tagName") == 'BODY': fail('kvíz: válasz után elveszett a billentyűzetfókusz')

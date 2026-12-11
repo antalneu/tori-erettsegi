@@ -11,6 +11,7 @@
      ERS.backup   – mentőfájl, emlékeztető, visszatöltés ütközéskezeléssel
      ERS.ui       – párbeszédablak, értesítés
      ERS.chapters – fejezetenkénti leckenézet „Kész, következő” gombbal
+     ERS.filter – kereshető, szűrhető, összecsukható referencialisták (fogalomtár, követelmények)
      ERS.ladder   – lépcsőzetes segítség (feladatértelmezés → támpont → részlépések → teljes megoldás)
      ERS.onboard  – első használatkori eligazítás
    Nem ES-modul, hogy file:// alatt (egyfájlos offline változat) is fusson. */
@@ -36,6 +37,8 @@
   U.lsDel = function (k) { try { root.localStorage.removeItem(k); } catch (e) { /* nincs tárolás */ } };
   U.lsKeys = function () { var out = []; try { for (var i = 0; i < root.localStorage.length; i++) out.push(root.localStorage.key(i)); } catch (e) { /* nincs tárolás */ } return out; };
   U.json = function (k, def) { var r = U.lsGet(k); if (r == null) return def; try { var v = JSON.parse(r); return v == null ? def : v; } catch (e) { return def; } };
+  /* kereséshez: kisbetű, ékezet nélkül, egyszerű szóközökkel */
+  U.norm = function (s) { return String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim(); };
   U.isObj = function (o) { return !!o && typeof o === 'object' && !Array.isArray(o); };
   U.huDate = function (ms) { var d = new Date(ms); return isNaN(d) ? '' : d.toLocaleDateString('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }) + ' ' + U.pad(d.getHours()) + ':' + U.pad(d.getMinutes()); };
   U.ago = function (ms) {
@@ -464,6 +467,311 @@
       d.querySelector('[data-r="later"]').onclick = function () { U.lsSet(SNOOZE, String(Date.now() + 3 * 864e5)); d.remove(); };
     }
     return { collect: collect, build: build, save: save, parse: parse, rows: rows, apply: apply, undo: undo, restoreDialog: restoreDialog, panel: panel, reminder: reminder, reminderDue: due, hideReminder: function () { var d = document.getElementById('ers-remind'); if (d) d.remove(); }, groupOf: groupOf, PREFIXES: PREFIXES };
+  })();
+
+  /* ================= chapters: fejezetenkénti leckenézet ================= */
+  /* A három tantárgy közös leckeszerkezetére (.lx > .lx-main > .lx-phase + .lxc[data-sec] … + záró rész) épül.
+     Alapból egyszerre egy fejezet látszik, a végén „Kész, következő: <cím>” gombbal; a „Teljes lecke egyben” kapcsoló
+     a régi, egyoldalas nézetet adja vissza (a választás megmarad: erettsegi:chapters). Cím nélküli megnyitáskor
+     az első még nem kész fejezetnél folytatódik. o: { seen, start, end (szelektor), onFinish(sid), href(sid), onShow(sid) } */
+  ERS.chapters = (function () {
+    var KEY = ERS.SHARED_PREFIX + 'chapters', last = null;
+    function pref() { return U.lsGet(KEY) === 'all' ? 'all' : 'one'; }
+    function mount(root, o) {
+      o = o || {};
+      var secs = [].slice.call(root.querySelectorAll('.lxc[data-sec]'));
+      if (secs.length < 2) { last = null; return null; }
+      var ids = secs.map(function (x) { return x.getAttribute('data-sec'); });
+      var byId = function (sid) { return secs[ids.indexOf(sid)]; };
+      var title = function (x) { var h = x.querySelector('.lxc-h h2') || x.querySelector('h2'); return h ? h.textContent.replace(/\s+/g, ' ').trim() : ''; };
+      var main = root.querySelector('.lx-main') || root, end = o.end ? root.querySelector(o.end) : null;
+      var phases = [].slice.call(main.querySelectorAll('.lx-phase')), phaseOf = {}, ph = null;
+      [].forEach.call(main.querySelectorAll('.lx-phase, .lxc[data-sec]'), function (el) { if (el.classList.contains('lx-phase')) ph = el; else phaseOf[el.getAttribute('data-sec')] = ph; });
+      if (end) end.classList.add('ers-ch-end');
+      var seen = (o.seen || []).slice();
+      var cur = o.start && ids.indexOf(o.start) >= 0 ? o.start : (ids.filter(function (x) { return seen.indexOf(x) < 0; })[0] || ids[0]);
+      var m = pref();
+      var bar = document.createElement('div'); bar.className = 'ers-chbar';
+      bar.innerHTML = '<p class="ers-chpos"></p><button type="button" class="ers-btn ghost ers-chtog" aria-pressed="false">Teljes lecke egyben</button>';
+      main.insertBefore(bar, main.firstChild);
+      var pos = bar.querySelector('.ers-chpos'), tog = bar.querySelector('.ers-chtog');
+      secs.forEach(function (x, i) {
+        var nx = secs[i + 1], nav = document.createElement('nav');
+        nav.className = 'ers-chn'; nav.setAttribute('aria-label', 'Lépés a fejezetek között');
+        nav.innerHTML = (i ? '<button type="button" class="ers-btn ghost" data-ch="prev">Előző fejezet</button>' : '') +
+          '<button type="button" class="ers-btn primary" data-ch="next">' + (nx ? 'Kész, következő: ' + U.esc(title(nx)) : 'Kész, a lecke végére') + '</button>';
+        var em = x.querySelector('.lxc-end'); x.insertBefore(nav, em && em.parentNode === x ? em : null);
+      });
+      function apply() {
+        var one = m === 'one';
+        root.classList.toggle('ers-ch-one', one);
+        tog.setAttribute('aria-pressed', String(!one));
+        secs.forEach(function (x) { x.hidden = one && x.getAttribute('data-sec') !== cur; });
+        phases.forEach(function (p) { p.hidden = one && p !== phaseOf[cur]; });
+        if (end) end.hidden = one && cur !== ids[ids.length - 1];
+        var i = ids.indexOf(cur);
+        pos.textContent = one ? (i + 1) + ' / ' + ids.length + ' fejezet' : ids.length + ' fejezet egy oldalon';
+      }
+      function focusSec(x) {
+        try { x.scrollIntoView({ block: 'start' }); } catch (e) { /* régi böngésző */ }
+        var h = x.querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+      }
+      function go(sid) {
+        cur = sid; apply(); focusSec(byId(sid));
+        if (o.href) { try { history.replaceState(history.state, '', o.href(sid)); } catch (e) { /* file:// vagy beágyazás */ } }
+        if (o.onShow) o.onShow(sid);
+      }
+      function inView() { var best = cur; secs.some(function (x) { var r = x.getBoundingClientRect(); if (r.bottom > window.innerHeight * 0.3) { best = x.getAttribute('data-sec'); return true; } return false; }); return best; }
+      tog.addEventListener('click', function () {
+        if (m === 'one') { m = 'all'; apply(); focusSec(byId(cur)); }
+        else { cur = inView(); m = 'one'; apply(); focusSec(byId(cur)); }
+        tog.focus({ preventScroll: true });
+        U.lsSet(KEY, m); ERS.ui.say(m === 'one' ? 'Fejezetenkénti nézet' : 'A teljes lecke egy oldalon');
+      });
+      root.addEventListener('click', function (e) {
+        var b = e.target.closest && e.target.closest('[data-ch]');
+        if (b && root.contains(b)) {
+          e.preventDefault();
+          var x = b.closest('.lxc'), sid = x.getAttribute('data-sec'), i = ids.indexOf(sid);
+          if (b.getAttribute('data-ch') === 'prev') { if (i > 0) go(ids[i - 1]); return; }
+          if (seen.indexOf(sid) < 0) seen.push(sid);
+          if (o.onFinish) o.onFinish(sid);
+          if (i < ids.length - 1) go(ids[i + 1]);
+          else if (end) { end.hidden = false; focusSec(end); }
+          return;
+        }
+        /* fejezettérkép, ugrólinkek: ha a cél egy rejtett fejezetben van, előbb azt mutatjuk (a lap saját kezelője görget) */
+        var a = e.target.closest && e.target.closest('[data-scroll]');
+        if (a) { var tg = document.getElementById(a.getAttribute('data-scroll')); if (tg) reveal(tg); }
+      }, true);
+      function reveal(el) {
+        if (!el) return;
+        var d = el.closest('details'); if (d && !d.open) d.open = true;
+        if (m !== 'one') return;
+        var x = el.closest('.lxc[data-sec]');
+        if (x && x.hidden) { cur = x.getAttribute('data-sec'); apply(); if (o.onShow) o.onShow(cur); }
+        else if (end && end.contains(el) && end.hidden) { cur = ids[ids.length - 1]; apply(); }
+      }
+      apply();
+      last = { reveal: reveal, show: function (sid) { if (ids.indexOf(sid) >= 0) { cur = sid; apply(); } }, mode: function () { return m; }, current: function () { return cur; } };
+      return last;
+    }
+    return { mount: mount, reveal: function (el) { if (last) last.reveal(el); }, pref: pref };
+  })();
+
+  /* „Bővebben”: kiegészítő rész összecsukva (semmi nem vész el, csak nem ez az első, amit látsz) */
+  ERS.more = function (summary, html) {
+    return '<details class="ers-more"><summary><span class="ers-more-k">Bővebben</span><span class="ers-more-t">' + U.esc(summary) + '</span></summary><div class="ers-more-b">' + html + '</div></details>';
+  };
+
+  /* ================= filter: kereshető, szűrhető, csoportosított referencialisták ================= */
+  /* Az app a teljes listát rajzolja ki; ez csak elrejt és kinyit. Szerkezet:
+       form.ers-fl > input[data-fl-q] (+ select[data-fl-g]) + [data-fl-n] (élő találatszám) + button[data-fl-all]
+       details.ers-flg (csoport; summary-ban [data-fl-c] darabszám) > … [data-fq="ékezet nélküli szöveg"][data-fg="szűrőkulcs …"]
+     Mobilon a csoportok alapból csukva, asztalin nyitva; kereséskor/szűréskor a találatos csoportok kinyílnak.
+     o: { noun: 'fogalom', onChange(q, g) – pl. az URL frissítése } */
+  ERS.filter = (function () {
+    function isMobile(root) { var w = root.ownerDocument.defaultView; return !!(w.matchMedia && w.matchMedia('(max-width: 719px)').matches); }
+    /* a csoportok állapota a (már elrejtett/megjelenített) tételek alapján: üres csoport rejtve, darabszám,
+       szűrésnél a találatos csoport nyitva; alaphelyzetben (initial) mobilon csukva, asztalin nyitva */
+    function syncGroups(root, item, active, initial) {
+      var mobile = isMobile(root);
+      /* alcsoport (pl. egy lecke kártyái): rejtve, ha nincs benne látható tétel */
+      [].forEach.call(root.querySelectorAll('[data-fl-sub]'), function (sb) { sb.hidden = ![].some.call(sb.querySelectorAll(item), function (x) { return !x.hidden; }); });
+      [].forEach.call(root.querySelectorAll('.ers-flg'), function (gr) {
+        var k = [].filter.call(gr.querySelectorAll(item), function (x) { return !x.hidden; }).length;
+        gr.hidden = !k;
+        var c = gr.querySelector('[data-fl-c]'); if (c) c.textContent = String(k);
+        if (active) { if (k) gr.open = true; }
+        else if (initial) gr.open = !mobile;
+      });
+      allLabel(root);
+    }
+    function allLabel(root) {
+      var all = root.querySelector('[data-fl-all]'); if (!all) return;
+      var vis = [].filter.call(root.querySelectorAll('.ers-flg'), function (g) { return !g.hidden; }), openN = vis.filter(function (g) { return g.open; }).length;
+      var shut = vis.length && openN === vis.length;
+      all.textContent = shut ? 'Összes becsukása' : 'Összes kinyitása';
+      all.setAttribute('data-shut', shut ? '1' : '');
+    }
+    function wireAll(root) {
+      if (root.getAttribute('data-fl-wired')) return; root.setAttribute('data-fl-wired', '1');
+      var all = root.querySelector('[data-fl-all]');
+      if (all) all.addEventListener('click', function () {
+        var shut = all.getAttribute('data-shut') === '1';
+        [].forEach.call(root.querySelectorAll('.ers-flg'), function (gr) { if (!gr.hidden) gr.open = !shut; });
+        allLabel(root);
+      });
+      [].forEach.call(root.querySelectorAll('.ers-flg'), function (gr) { gr.addEventListener('toggle', function () { allLabel(root); }); });
+    }
+    function mount(root, o) {
+      o = o || {};
+      var form = root.querySelector('.ers-fl'); if (!form) return null;
+      var qi = form.querySelector('[data-fl-q]'), gs = form.querySelector('[data-fl-g]'), cnt = root.querySelector('[data-fl-n]');
+      var empty = root.querySelector('[data-fl-empty]'), items = [].slice.call(root.querySelectorAll('[data-fq]'));
+      var total = items.length, noun = o.noun || 'tétel', timer = null;
+      function run(initial) {
+        var q = U.norm(qi ? qi.value : ''), g = gs ? gs.value : '', words = q ? q.split(' ') : [], n = 0;
+        items.forEach(function (it) {
+          var t = it.getAttribute('data-fq') || '', fg = ' ' + (it.getAttribute('data-fg') || '') + ' ';
+          var ok = (!g || fg.indexOf(' ' + g + ' ') >= 0) && words.every(function (w) { return t.indexOf(w) >= 0; });
+          it.hidden = !ok; if (ok) n++;
+        });
+        syncGroups(root, '[data-fq]', !!(q || g), initial);
+        if (cnt) cnt.textContent = (q || g) ? n + ' találat (összesen ' + total + ' ' + noun + ')' : total + ' ' + noun;
+        if (empty) empty.hidden = n > 0;
+        if (!initial && o.onChange) o.onChange(qi ? qi.value : '', g);
+      }
+      if (qi) qi.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { run(false); }, 120); });
+      if (gs) gs.addEventListener('change', function () { run(false); });
+      form.addEventListener('submit', function (e) { e.preventDefault(); clearTimeout(timer); run(false); });
+      wireAll(root);
+      run(true);
+      return { run: function () { run(false); } };
+    }
+    /* saját szűrőlogikájú oldalakhoz (a tételek hidden-jét az app állítja): o: { item: szelektor, active: van-e szűrés, initial } */
+    function sync(root, o) {
+      if (!root) return;
+      o = o || {};
+      wireAll(root);
+      syncGroups(root, o.item || '[data-fq]', !!o.active, !!o.initial);
+    }
+    /* segéd a jelöléshez: a kereső űrlap HTML-je (opts: { id, label, value, groupLabel, groupOptions:[[érték, felirat]], groupValue }) */
+    function formHTML(x) {
+      var id = x.id || 'fl';
+      return '<form class="ers-fl" role="search" aria-label="' + U.esc(x.aria || 'Szűrés') + '">' +
+        '<div class="ers-fl-f"><label for="' + id + '-q">' + U.esc(x.label || 'Keresés') + '</label><input type="search" id="' + id + '-q" data-fl-q autocomplete="off" value="' + U.esc(x.value || '') + '"></div>' +
+        (x.groupOptions && x.groupOptions.length ? '<div class="ers-fl-f"><label for="' + id + '-g">' + U.esc(x.groupLabel || 'Témakör') + '</label><select id="' + id + '-g" data-fl-g><option value="">Mind</option>' +
+          x.groupOptions.map(function (o) { return '<option value="' + U.esc(o[0]) + '"' + (o[0] === x.groupValue ? ' selected' : '') + '>' + U.esc(o[1]) + '</option>'; }).join('') + '</select></div>' : '') +
+        '<button type="button" class="ers-btn ghost" data-fl-all>Összes kinyitása</button></form>' +
+        '<p class="ers-fl-n" data-fl-n role="status" aria-live="polite"></p><p class="ers-fl-empty" data-fl-empty hidden>Nincs találat. Próbáld rövidebb szóval, vagy válaszd a „Mind” szűrőt.</p>';
+    }
+    function groupHTML(title, inner, extraCls) {
+      return '<details class="ers-flg' + (extraCls ? ' ' + extraCls : '') + '"><summary><span class="ers-flg-t">' + U.esc(title) + '</span><span class="ers-flg-c" data-fl-c></span></summary><div class="ers-flg-b">' + inner + '</div></details>';
+    }
+    return { mount: mount, sync: sync, formHTML: formHTML, groupHTML: groupHTML };
+  })();
+
+  /* ================= ladder: lépcsőzetes segítség ================= */
+  /* Négy lépcső: 1. feladatértelmezés → 2. első támpont → 3. részlépések egyenként → 4. teljes megoldás.
+     Mindig csak a következő lépcső nyílik; a teljes megoldás a részlépések után, vagy külön, megerősített kérésre.
+     Az állás feladatonként megmarad (erettsegi:ladder → { "<tárgy>:<feladat>": { l: 0–4, s: megnyitott részlépések } }).
+     Csak a meglévő adatból dolgozik: amelyik lépcsőhöz nincs tartalom, az kimarad.
+     html(o) → jelölés; mount(root, o) → működés. o: { id, title, lead, read, hint, steps: [{ label, html }], full, fullLabel, onChange(st) } */
+  ERS.ladder = (function () {
+    var KEY = ERS.SHARED_PREFIX + 'ladder', MAX = 600;
+    var NAMES = ['', 'Feladatértelmezés', 'Első támpont', 'Részlépések', 'Teljes megoldás'];
+    function load() { var m = U.json(KEY, {}); return U.isObj(m) ? m : {}; }
+    function get(id) {
+      var e = load()[id];
+      if (!U.isObj(e)) return { l: 0, s: 0 };
+      var l = Math.round(Number(e.l)), s = Math.round(Number(e.s));
+      return { l: l >= 0 && l <= 4 ? l : 0, s: s > 0 ? s : 0 };
+    }
+    function put(id, st) {
+      var m = load();
+      if (!st.l) delete m[id]; else m[id] = { l: st.l, s: st.s, t: Date.now() };
+      var ks = Object.keys(m);
+      if (ks.length > MAX) ks.sort(function (a, b) { return (m[a].t || 0) - (m[b].t || 0); }).slice(0, ks.length - MAX).forEach(function (k) { delete m[k]; });
+      U.lsSet(KEY, JSON.stringify(m));
+    }
+    function slug(id) { return 'lad-' + String(id).replace(/[^a-zA-Z0-9_-]+/g, '-'); }
+    function has(o, lv) { return lv === 1 ? !!o.read : lv === 2 ? !!o.hint : lv === 3 ? !!(o.steps && o.steps.length) : !!o.full; }
+    function html(o) {
+      var p = slug(o.id), steps = o.steps || [];
+      var rung = function (lv, body) {
+        if (!has(o, lv)) return '';
+        var name = lv === 4 && o.fullLabel ? o.fullLabel : NAMES[lv];
+        return '<li class="ers-lad-s is-locked" data-lv="' + lv + '"><span class="ers-lad-n" aria-hidden="true">' + lv + '</span>' +
+          '<h3 class="ers-lad-h" id="' + p + '-h' + lv + '" tabindex="-1">' + U.esc(name) + (lv === 3 ? ' <span class="ers-lad-c">(' + steps.length + ')</span>' : '') +
+          '<span class="ers-lad-lk"> – még zárva</span></h3><div class="ers-lad-b" id="' + p + '-b' + lv + '" hidden>' + body + '</div></li>';
+      };
+      var sub = '<ol class="ers-lad-sub">' + steps.map(function (s, i) {
+        return '<li data-si="' + i + '" tabindex="-1" hidden>' + (s.label ? '<b class="ers-lad-sl">' + U.esc(s.label) + '</b> ' : '') + s.html + '</li>';
+      }).join('') + '</ol>';
+      return '<section class="ers-lad" data-lad="' + U.esc(o.id) + '" aria-labelledby="' + p + '-t">' +
+        '<h2 id="' + p + '-t">' + U.esc(o.title || 'Segítség lépésenként') + '</h2>' +
+        '<p class="ers-sub">' + (o.lead || 'Előbb próbáld meg egyedül. Ha elakadsz, mindig csak a következő lépcsőt nyisd ki: így a megoldás nagyobb része a tiéd marad.') + '</p>' +
+        '<ol class="ers-lad-list">' + rung(1, o.read) + rung(2, o.hint) + rung(3, sub) + rung(4, o.full) + '</ol>' +
+        '<div class="ers-lad-act"><button type="button" class="ers-btn primary" data-lad-next></button>' +
+        '<button type="button" class="ers-btn ghost" data-lad-full>Teljes megoldás most</button>' +
+        '<button type="button" class="ers-btn ghost" data-lad-reset hidden>Elölről</button></div>' +
+        '<p class="ers-sr" data-lad-live role="status" aria-live="polite"></p></section>';
+    }
+    function mount(root, o) {
+      var box = root && (root.matches && root.matches('.ers-lad') ? root : root.querySelector('.ers-lad'));
+      if (!box) return null;
+      o = o || {};
+      var id = o.id || box.getAttribute('data-lad'), nSteps = box.querySelectorAll('.ers-lad-sub > li').length;
+      var levels = [].map.call(box.querySelectorAll('.ers-lad-s'), function (li) { return +li.getAttribute('data-lv'); });
+      var st = get(id), next = box.querySelector('[data-lad-next]'), full = box.querySelector('[data-lad-full]'), reset = box.querySelector('[data-lad-reset]'), live = box.querySelector('[data-lad-live]');
+      if (levels.indexOf(st.l) < 0 && st.l) st.l = levels.filter(function (x) { return x <= st.l; }).pop() || 0;
+      if (st.s > nSteps) st.s = nSteps;
+      function nextLevel() { return levels.filter(function (x) { return x > st.l; })[0] || 0; }
+      function label() {
+        if (st.l === 3 && st.s < nSteps) return 'Következő részlépés (' + (st.s + 1) + '/' + nSteps + ')';
+        var nx = nextLevel();
+        if (!nx) return '';
+        if (nx === 1) return 'Mutasd a feladatértelmezést';
+        if (nx === 2) return 'Kérek egy támpontot';
+        if (nx === 3) return 'Első részlépés (1/' + nSteps + ')';
+        return 'Mutasd a teljes megoldást';
+      }
+      function apply() {
+        [].forEach.call(box.querySelectorAll('.ers-lad-s'), function (li) {
+          var lv = +li.getAttribute('data-lv'), open = lv <= st.l;
+          li.classList.toggle('is-locked', !open); li.classList.toggle('is-open', open);
+          li.querySelector('.ers-lad-b').hidden = !open;
+          var lk = li.querySelector('.ers-lad-lk'); if (lk) lk.hidden = open;
+        });
+        [].forEach.call(box.querySelectorAll('.ers-lad-sub > li'), function (li, i) { li.hidden = !(st.l > 3 || (st.l === 3 && i < st.s)); });
+        var lb = label();
+        next.hidden = !lb; next.textContent = lb;
+        full.hidden = st.l >= 4 || levels.indexOf(4) < 0 || nextLevel() === 4;
+        reset.hidden = !st.l;
+        box.classList.toggle('is-done', st.l >= 4);
+      }
+      function announce(el, txt) {
+        if (el) { try { el.scrollIntoView({ block: 'nearest' }); } catch (e) { /* régi böngésző */ } }
+        if (live) { live.textContent = ''; setTimeout(function () { live.textContent = txt; }, 30); }
+      }
+      function changed() { put(id, st); if (o.onChange) o.onChange({ l: st.l, s: st.s }); }
+      function step() {
+        if (st.l === 3 && st.s < nSteps) {
+          st.s++; apply(); changed();
+          var li = box.querySelector('.ers-lad-sub > li[data-si="' + (st.s - 1) + '"]');
+          announce(li, st.s + '. részlépés: ' + (li ? li.textContent.replace(/\s+/g, ' ').trim().slice(0, 160) : ''));
+          return;
+        }
+        var nx = nextLevel(); if (!nx) return;
+        st.l = nx; if (nx === 3) st.s = 1; if (nx === 4) st.s = nSteps;
+        apply(); changed();
+        var b = box.querySelector('#' + slug(id) + '-b' + nx);
+        announce(b, nx + '. lépcső megnyitva: ' + NAMES[nx] + '. ' + (b ? b.textContent.replace(/\s+/g, ' ').trim().slice(0, 160) : ''));
+        if (st.l >= 4) { var h = box.querySelector('#' + slug(id) + '-h4'); if (h) h.focus({ preventScroll: true }); }
+      }
+      next.addEventListener('click', step);
+      full.addEventListener('click', function () {
+        ERS.ui.dialog({
+          title: 'Megnézed most a teljes megoldást?',
+          body: '<p>A részlépéseket egyenként kinyitva többet tanulsz: minden lépés után még te gondolhatod tovább. A teljes megoldás után már nehéz „elfelejteni”, mi volt a jó válasz.</p>',
+          actions: [{ label: 'Mégse, inkább lépésenként', value: 'no', kind: 'ghost' }, { label: 'Igen, mutasd', value: 'yes', kind: 'primary' }]
+        }).then(function (v) {
+          if (v !== 'yes') return;
+          st.l = 4; st.s = nSteps; apply(); changed();
+          var h = box.querySelector('#' + slug(id) + '-h4');
+          announce(h, 'A teljes megoldás megnyitva.');
+          if (h) h.focus({ preventScroll: true });
+        });
+      });
+      reset.addEventListener('click', function () {
+        st = { l: 0, s: 0 }; apply(); changed(); next.focus({ preventScroll: true });
+        announce(null, 'A segítség újra zárva. Próbáld meg előbb egyedül.');
+      });
+      apply();
+      return { state: function () { return { l: st.l, s: st.s }; } };
+    }
+    return { html: html, mount: mount, get: get, KEY: KEY };
   })();
 
   root.ERS = ERS;

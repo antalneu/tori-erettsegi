@@ -416,6 +416,7 @@ details.must .chip{margin:2px 0}
 @media (max-width:520px){.cause{grid-template-columns:1fr}.cause .arr{transform:rotate(90deg);justify-self:center}}
 .term{border-bottom:1px solid var(--line);padding:14px 2px}
 .term b{font-weight:600}
+.lexi b{font-weight:600}
 .flip{border:1px solid var(--line);border-radius:var(--radius-s);padding:14px 16px;margin:10px 0;background:var(--card)}
 .flip .ans{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
 .lesson-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:48px;padding-top:20px;border-top:1px solid var(--line)}
@@ -829,7 +830,7 @@ details.box>summary{min-height:52px;padding:14px 0;font-weight:400;font-size:.93
 details.box>summary:hover{color:var(--muted)}
 details.box>summary::after{width:7px;height:7px;border-width:0 1.25px 1.25px 0;border-color:var(--ink)}
 details.box>.inner{padding:0 0 18px}
-input[type="text"],input[type="search"],input[type="number"],input[type="date"],select,textarea{border:1px solid var(--line-2);border-radius:var(--r-s);background:var(--bg);font-size:.9375rem}
+input[type="text"],input[type="search"],input[type="number"],input[type="date"],select,textarea{border:1px solid var(--line-2);border-radius:var(--r-s);background-color:var(--bg);font-size:.9375rem}
 input:focus,select:focus,textarea:focus{border-color:var(--ink);box-shadow:0 0 0 3px var(--bg-2)}
 label.field{font-weight:400;font-size:.8125rem;color:var(--muted)}
 .opt{border:1px solid var(--line);border-radius:var(--radius-s);background:var(--bg);padding:12px 16px}
@@ -861,6 +862,7 @@ main.enter>*{animation:enter .6s var(--ease) both}
 .switch .sd.e{background:#6a55b5}
 :root[data-theme="dark"] .switch .sd.e{background:#a898e6}
 .switch{flex-wrap:wrap}
+@media (max-width:719px){.intro>.switch{display:none}}
 
 /* színpad */
 .stage{position:relative;margin:56px auto 0;max-width:1180px!important;border-radius:var(--radius);overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,var(--tint2) 0%,var(--tint) 60%,color-mix(in srgb,var(--tint) 75%,var(--bg-2)) 100%);padding:clamp(40px,7vw,96px) var(--margin);display:grid;place-items:center}
