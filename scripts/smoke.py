@@ -182,9 +182,10 @@ def main():
         if not page.evaluate("document.querySelector('#drawer .panel').contains(document.activeElement)"): fail('menü: a fókusz kicsúszott a menüből')
         page.keyboard.press('Escape'); page.wait_for_timeout(100)
         if page.evaluate("document.activeElement.id") != 'menu-btn' or page.get_attribute('#menu-btn', 'aria-expanded') != 'false': fail('menü: Esc után a fókusz nem a menügombon')
-        # kártyaszűrő: a select megtartja a fókuszt
-        page.evaluate("location.hash='#/gyakorlas/kartyak'"); page.wait_for_selector('#kf'); page.focus('#kf [name=tipus]'); page.select_option('#kf [name=tipus]', 'fogalom'); page.wait_for_timeout(200)
-        if page.evaluate("document.activeElement.name") != 'tipus': fail('kártyaszűrő: a fókusz elveszett választás után')
+        # a régi kártyás cím (#/gyakorlas/kartyak) az Ismétlés átirányító oldalát adja (témakörönkénti feladatgyűjtő)
+        page.evaluate("location.hash='#/gyakorlas/kartyak'"); page.wait_for_function("document.querySelector('main h1') && document.querySelector('main h1').textContent.includes('Ismétlés')")
+        if page.query_selector('#k-new') or page.query_selector('.flashcard'): fail('régi kártyás cím: még kártyás ismétlés jelenik meg')
+        if not page.evaluate("[...document.querySelectorAll('main a')].some(a => /temakor=/.test(a.getAttribute('href')))"): fail('Ismétlés: nincs témakörönkénti link a hivatalos feladatokra')
         # a window.claude hiánya / hibás volta nem okoz hibát a letöltésnél
         page.evaluate("location.hash='#/haladas'"); page.wait_for_selector('#exp-file'); page.evaluate("delete window.claude"); page.click('#exp-file'); page.wait_for_timeout(200)
         page.evaluate("window.claude = {use: () => Promise.reject(new Error('nem'))}"); page.click('#exp-file'); page.wait_for_timeout(200)
@@ -197,11 +198,10 @@ def main():
         # keresés ékezet nélkül
         page.evaluate("location.hash='#/kereses?q=tatarjaras'"); page.wait_for_timeout(250)
         if '0 találat' in page.inner_text('#sc'): fail('keresés: ékezet nélküli keresés nem talál')
-        # Leitner kör
-        page.evaluate("location.hash='#/gyakorlas/kartyak'"); page.wait_for_selector('#k-new')
-        if page.is_enabled('#k-new'):
-            page.click('#k-new'); page.click('#k-show'); page.click('#k-yes'); page.wait_for_timeout(50)
-            if not page.evaluate("Object.keys(JSON.parse(localStorage.getItem('tortkozep.v1.leitner')||'{}')).length"): fail('kártyák: az értékelés nem mentődött')
+        # a régi kártyaadat megmarad (a felület már nem használja): az Ismétlés oldal nem ír bele
+        page.evaluate("localStorage.setItem('tortkozep.v1.leitner', JSON.stringify({'f:demokracia': {box: 3, due: '2026-12-20'}}))")
+        page.evaluate("location.hash='#/ismetles'"); page.wait_for_selector('main h1'); page.wait_for_timeout(100)
+        if page.evaluate("localStorage.getItem('tortkozep.v1.leitner')") != '{"f:demokracia":{"box":3,"due":"2026-12-20"}}': fail('régi kártyaadat: megváltozott')
         if errs: fail(f'működési teszt hibák: {errs[:5]}')
         ctx.close()
         # ---- v3 funkciók
@@ -222,7 +222,7 @@ def main():
         page.click('#ma-start'); page.wait_for_selector('#today-next')
         if '#/tananyag/' not in page.url: fail('napi terv: a Kezdés nem a leckére vitt')
         page.click('#today-next'); page.wait_for_timeout(200)
-        if 'kartyak' not in page.url: fail('napi terv: a 2. elem nem a kártyák')
+        if '#/gyakorlas/evszam' not in page.url: fail('napi terv: a 2. elem nem az évszám-gyakorló')
         # mini-kérdések
         def open_sec(lesson, sel):
             # fejezetenkénti nézet: annak a fejezetnek a megnyitása, amelyben a keresett elem van
@@ -238,7 +238,7 @@ def main():
         open_sec('vilaghaboruk-trianon', '.quiz[data-qid="q2"]')
         page.click('.quiz[data-qid="q2"] [data-idk]'); page.wait_for_timeout(50)
         lt = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.leitner')||'{}')")
-        if 'q:vilaghaboruk-trianon#q2' not in lt: fail('kvíz: a „Nem tudom” nem került az ismétlőkártyák közé')
+        if lt: fail('kvíz: a kártyás ismétlés megszűnt, a „Nem tudom” mégis kártyát írt')
         # sorrend: helyes sorrend kirakása
         open_sec('vilaghaboruk-trianon', '.quiz[data-qid="q3"]')
         page.evaluate("""(() => { const ol = document.querySelector('.quiz[data-qid="q3"] .order'); [...ol.children].sort((a,b)=>a.dataset.i-b.dataset.i).forEach(li=>ol.appendChild(li)); })()""")
@@ -291,7 +291,6 @@ def main():
         for i in range(n): page.evaluate(f"document.querySelectorAll('#fm-list .quiz')[{i}].querySelector('[data-idk]').click()")
         page.wait_for_timeout(200)
         if 'helyes válasz' not in page.inner_text('#fm-res'): fail('felmérés: nincs eredmény a végén')
-        # visszakérdezés-kártya megjelenik az esedékesek közt holnapután
         if errs: fail(f'v3 tesztek hibái: {errs[:5]}')
         ctx.close()
         # ---- v3 regressziós tesztek (ellenőrző: működés és akadálymentesség)

@@ -4,9 +4,7 @@
    Részei:
      ERS.util     – dátum, escape, localStorage, letöltés, ellenőrzőösszeg
      ERS.data     – adatdarabok lusta betöltése (a build data/<darab>.<hash>.json fájlokat ír; az egyfájlos változatban beágyazva)
-     ERS.srs      – Leitner-ütemező (5 doboz, hosszú időközök, a vizsga dátumához igazítva)
-     ERS.cards    – a három tantárgy ismétlőkártyái egységes alakban (az alkalmazások és a build ugyanezt használja)
-     ERS.subjects – a három tantárgy tárolási formátuma (kártyaállapot olvasása és írása)
+     ERS.subjects – a három tantárgy tárolási formátuma (haladás röviden, megoldott hivatalos feladatok)
      ERS.sync     – másik fülben történt változás figyelése
      ERS.profile  – közös beállítások (melyik tantárgyak, napi idő)
      ERS.backup   – mentőfájl, emlékeztető, visszatöltés ütközéskezeléssel
@@ -110,125 +108,6 @@
     };
   })();
 
-  /* ================= srs: Leitner-ütemező ================= */
-  /* Doboz → a következő ismétlésig eltelő napok, ha tudtad (1. doboz: 1 nap … 5. doboz: 45 nap).
-     „Nem tudtam”: 1. doboz, még ma újra. „Bizonytalan”: marad a dobozban, fél időközzel.
-     A vizsga dátumához igazítás: az utolsó 14 napban legfeljebb a hátralévő idő fele, és minden kártya
-     legkésőbb a vizsga előtti 2. napon esedékes – így a korán tanult anyag is előjön még a vizsga előtt. */
-  ERS.srs = (function () {
-    var BOX_DAYS = [0, 1, 3, 8, 21, 45];
-    function fit(iv, today, exam) {
-      if (!exam || iv <= 0 || !U.isDay(exam)) return iv;
-      var left = U.diffDays(exam, today);
-      if (left == null || left <= 0) return iv;
-      if (left <= 14) iv = Math.min(iv, Math.max(1, Math.floor(left / 2)));
-      if (left >= 3) iv = Math.min(iv, left - 2); else iv = 1;
-      return Math.max(1, iv);
-    }
-    /* prev: {box} vagy null; grade: 0 nem tudtam, 1 bizonytalan, 2 tudtam */
-    function next(prev, grade, o) {
-      o = o || {};
-      var today = o.today || U.today(), box = prev && prev.box >= 1 ? Math.min(5, Math.floor(prev.box)) : 0, nb, iv;
-      if (grade <= 0) { nb = 1; iv = 0; }
-      else if (grade === 1) { nb = Math.max(1, box); iv = nb <= 1 ? 1 : Math.max(1, Math.round(BOX_DAYS[nb] / 2)); }
-      else { nb = box ? Math.min(5, box + 1) : 1; iv = BOX_DAYS[nb]; } // új kártya: 1. doboz (1 nap), utána 3, 8, 21, 45 nap
-      iv = fit(iv, today, o.exam);
-      var dueDay = U.addDays(today, iv), mid = U.parseDay(dueDay).getTime();
-      return { box: nb, interval: iv, dueDay: dueDay, dueMs: mid, againMs: iv === 0 ? (o.now || Date.now()) + 10 * 60000 : mid };
-    }
-    /* esedékesség állapota: overdue (lejárt), due (ma), soon (3 napon belül), later */
-    function status(due, today) {
-      var d = U.toDay(due); today = today || U.today();
-      if (!d) return 'new';
-      var k = U.diffDays(d, today);
-      return k < 0 ? 'overdue' : k === 0 ? 'due' : k <= 3 ? 'soon' : 'later';
-    }
-    function describe(iv) { return iv <= 0 ? 'még ma újra előjön' : iv === 1 ? 'holnap jön újra' : iv + ' nap múlva jön újra'; }
-    /* áttekintés: items = [{ due (ms vagy nap), box, topic? }] → darabszámok, a következő 7 nap, a nehéz témák */
-    var DOW = ['vasárnap', 'hétfő', 'kedd', 'szerda', 'csütörtök', 'péntek', 'szombat'], DOW_S = ['V', 'H', 'K', 'Sze', 'Cs', 'P', 'Szo'];
-    function overview(items, today) {
-      today = today || U.today();
-      var o = { total: 0, overdue: 0, due: 0, soon: 0, later: 0, weak: 0, days: [], weakTopics: [] }, byDay = {}, tp = {};
-      (items || []).forEach(function (it) {
-        if (!it || !(it.box >= 1)) return;
-        var d = U.toDay(it.due) || today, k = U.diffDays(d, today);
-        o.total++;
-        if (k < 0) o.overdue++; else if (k === 0) o.due++; else if (k <= 3) o.soon++; else o.later++;
-        if (k >= 1 && k <= 7) byDay[k] = (byDay[k] || 0) + 1;
-        if (it.box <= 1) { o.weak++; if (it.topic) tp[it.topic] = (tp[it.topic] || 0) + 1; }
-      });
-      for (var i = 1; i <= 7; i++) { var day = U.addDays(today, i), wd = U.parseDay(day).getDay(); o.days.push({ day: day, n: byDay[i] || 0, label: i === 1 ? 'holnap' : DOW[wd], short: DOW_S[wd] }); }
-      o.weakTopics = Object.keys(tp).map(function (t) { return { topic: t, n: tp[t] }; }).sort(function (a, b) { return b.n - a.n || (a.topic < b.topic ? -1 : 1); }).slice(0, 3);
-      return o;
-    }
-    /* áttekintő doboz (mindhárom tantárgyban ugyanaz): o.weakHref(topic) → link az adott téma kártyáihoz */
-    function panelHTML(ov, o) {
-      o = o || {};
-      var max = Math.max.apply(null, ov.days.map(function (d) { return d.n; }).concat([1]));
-      var cell = function (cls, n, label) { return '<div class="' + cls + '"><dt>' + label + '</dt><dd>' + n + '</dd></div>'; };
-      return '<section class="ers-srs" aria-label="' + U.esc(o.label || 'Az ismétlés állása') + '">' +
-        '<dl class="ers-srs-k">' + cell('od', ov.overdue, 'lejárt') + cell('du', ov.due, 'ma esedékes') + cell('so', ov.soon, '1–3 napon belül') + cell('la', ov.later, 'később') + '</dl>' +
-        '<div class="ers-srs-w"><p class="ers-srs-h">A következő 7 nap</p><ol class="ers-srs-days">' + ov.days.map(function (d) {
-          return '<li><span class="ers-srs-bar" style="height:' + Math.round(6 + 34 * d.n / max) + 'px" aria-hidden="true"></span><b>' + d.n + '</b><span aria-hidden="true">' + U.esc(d.short) + '</span><span class="ers-sr"> kártya: ' + U.esc(d.label) + '</span></li>';
-        }).join('') + '</ol></div>' +
-        (ov.weak ? '<p class="ers-srs-weak"><b>Érdemes átismételni:</b> ' + ov.weak + ' kártya van az 1. dobozban (ezeket legutóbb nem tudtad)' +
-          (ov.weakTopics.length ? '; a legtöbb itt: ' + ov.weakTopics.map(function (t) { var lbl = U.esc(t.topic) + ' (' + t.n + ')'; return o.weakHref ? '<a href="' + U.esc(o.weakHref(t.topic)) + '">' + lbl + '</a>' : lbl; }).join(', ') : '') + '.</p>' : '') +
-        '</section>';
-    }
-    /* az időközök leírása a magyarázó szövegekhez */
-    function scheduleText(exam, today) {
-      var t = 'Ha tudtad, a kártya egyre ritkábban jön elő: 1, 3, 8, 21, végül 45 nap múlva. Ha bizonytalan voltál, ugyanabban a dobozban marad, fele akkora szünettel; ha nem tudtad, az 1. dobozba kerül, és még ma újra előjön.';
-      var left = exam ? U.diffDays(exam, today || U.today()) : null;
-      if (left != null && left > 0) t += ' A vizsgáig ' + left + ' nap van: minden kártya legkésőbb a vizsga előtti második napon újra sorra kerül' + (left <= 14 ? ', és most már legfeljebb a hátralévő idő felét várja.' : '.');
-      return t;
-    }
-    return { BOX_DAYS: BOX_DAYS, next: next, status: status, fit: fit, describe: describe, overview: overview, panelHTML: panelHTML, scheduleText: scheduleText };
-  })();
-
-  /* ================= cards: a tantárgyak ismétlőkártyái egységes alakban =================
-     Ugyanaz a függvény állítja elő a kártyákat az alkalmazásban és a buildben (a közös Ismétléshez), így az azonosítók egyeznek.
-     Egységes alak: { id, q, a, k (fajta), t (témakör-azonosító), l: [leckék] } */
-  ERS.cards = (function () {
-    function quizAnswer(q) {
-      if (q.tipus === 'valaszt' || q.tipus === 'hianyzo') return (q.opciok || [])[q.helyes];
-      if (q.tipus === 'igazhamis') return q.helyes ? 'Igaz' : 'Hamis';
-      if (q.tipus === 'parosit') return (q.parok || []).map(function (p) { return p[0] + ' – ' + p[1]; }).join('; ');
-      if (q.tipus === 'sorrend') return (q.elemek || []).map(function (e) { return e.ev + ': ' + e.t; }).join(' → ');
-      return '';
-    }
-    /* töri: d = { fogalomtar, szemelyek, idovonal, leckek: [{ id, temakor, miniquiz }] } */
-    function tori(d) {
-      var c = [];
-      (d.fogalomtar || []).forEach(function (f) { c.push({ id: 'f:' + f.id, k: 'fogalom', q: f.nev, a: f.def, t: f.temakor, l: f.leckek || [] }); });
-      (d.szemelyek || []).forEach(function (p) { c.push({ id: 'p:' + p.id, k: 'szemely', q: p.nev, a: (p.evek ? p.evek + ' – ' : '') + p.szerep, t: p.temakor, l: p.leckek || [] }); });
-      (d.idovonal || []).filter(function (e) { return e.kulcs; }).forEach(function (e) { c.push({ id: 'e:' + e.id, k: 'evszam', q: e.cim, a: e.cimke, t: e.temakor, l: e.lecke ? [e.lecke] : [] }); });
-      (d.leckek || []).forEach(function (l) {
-        (Array.isArray(l.miniquiz) ? l.miniquiz : []).forEach(function (q) {
-          c.push({ id: 'q:' + l.id + '#' + q.id, k: 'kerdes', q: q.tipus === 'igazhamis' ? 'Igaz vagy hamis? ' + q.k : String(q.k || '').replace('___', '_____'), a: quizAnswer(q) + (q.magyarazat ? ' – ' + q.magyarazat : ''), t: l.temakor, l: [l.id] });
-        });
-      });
-      return c;
-    }
-    /* magyar: d = { cards: [{ id, lesson, kind, front, back }], lessons: [{ id, topic, stepQuiz }] }
-       a lépéskérdések (sq:) csak akkor kerülnek ismétlésre, ha a diák egyszer hibázott bennük (van állapotuk) */
-    function magyar(d) {
-      var top = {}, c = [];
-      (d.lessons || []).forEach(function (l) { top[l.id] = l.topic || ''; });
-      (d.cards || []).forEach(function (x) { c.push({ id: x.id, k: x.kind, q: x.front, a: x.back, t: top[x.lesson] || '', l: [x.lesson] }); });
-      (d.lessons || []).forEach(function (l) {
-        (l.stepQuiz || []).forEach(function (q) { c.push({ id: 'sq:' + l.id + ':' + q.id, k: 'kerdes', q: q.q, a: '**' + (q.options || [])[q.answer] + '** – ' + (q.explain || ''), t: l.topic || '', l: [l.id] }); });
-      });
-      return c;
-    }
-    /* matek: lessons = [{ id, topic, cards: [[előlap, hátlap]] }] – az azonosító „lecke:sorszám” */
-    function matek(lessons) {
-      var c = [];
-      (lessons || []).forEach(function (l) { (l.cards || []).forEach(function (x, i) { c.push({ id: l.id + ':' + i, k: 'kepletkartya', q: x[0], a: x[1], t: l.topic, l: [l.id] }); }); });
-      return c;
-    }
-    return { tori: tori, magyar: magyar, matek: matek, quizAnswer: quizAnswer };
-  })();
-
   /* ================= subjects: a tantárgyak tárolása ================= */
   var SUBJ = ERS.subjects = {
     t: { id: 't', slug: 'tori', name: 'Történelem', short: 'Töri', prefixes: ['tortkozep.v1.'] },
@@ -237,71 +116,25 @@
   };
   ERS.SUBJECT_IDS = ['m', 't', 'e'];
   ERS.SHARED_PREFIX = 'erettsegi:';
-  /* kártyaállapotok: { kártyaazonosító: { box, dueDay } } */
-  SUBJ.t.readCards = function (map) {
-    var o = parseIn(map, 'tortkozep.v1.leitner', {}), out = {};
-    Object.keys(U.isObj(o) ? o : {}).forEach(function (k) { var v = o[k]; if (U.isObj(v) && v.box >= 1) out[k] = { box: v.box, dueDay: U.toDay(v.due) }; });
-    return out;
-  };
-  SUBJ.t.writeCard = function (id, st) {
-    var k = 'tortkozep.v1.leitner', o = U.json(k, {}); if (!U.isObj(o)) o = {};
-    o[id] = { box: st.box, due: st.dueDay }; return U.lsSet(k, JSON.stringify(o)) && ERS.touch('t');
-  };
-  SUBJ.m.readCards = function (map) {
-    var s = parseIn(map, 'mner1:state', {}), c = U.isObj(s) && U.isObj(s.cards) ? s.cards : {}, out = {};
-    Object.keys(c).forEach(function (k) { var v = c[k]; if (U.isObj(v) && v.box >= 1) out[k] = { box: v.box, dueDay: U.toDay(v.due) || U.today() }; });
-    return out;
-  };
-  SUBJ.m.writeCard = function (id, st) {
-    var k = 'mner1:state', s = U.json(k, null);
-    if (!U.isObj(s)) return false; // a magyar oldal még nem hozta létre az állapotot: ilyenkor nincs mit frissíteni
-    if (!U.isObj(s.cards)) s.cards = {};
-    s.cards[id] = { box: st.box, due: st.dueMs }; return U.lsSet(k, JSON.stringify(s)) && ERS.touch('m');
-  };
-  SUBJ.e.readCards = function (map) {
-    var c = parseIn(map, 'emm.cards', {}), out = {};
-    Object.keys(U.isObj(c) ? c : {}).forEach(function (k) { var v = c[k]; if (U.isObj(v) && v.box >= 1) out[k] = { box: v.box, dueDay: U.toDay(v.due) || U.today() }; });
-    return out;
-  };
-  SUBJ.e.writeCard = function (id, st) {
-    var k = 'emm.cards', c = U.json(k, {}); if (!U.isObj(c)) c = {};
-    c[id] = { box: st.box, due: st.againMs }; return U.lsSet(k, JSON.stringify(c)) && ERS.touch('e');
-  };
+  /* A régi kártyás ismétlés állapota (tortkozep.v1.leitner, mner1:state.cards, emm.cards) a tárolóban és a mentésben
+     megmarad, de a felület már nem használja: az Ismétlés témakörönként hivatalos feladatokat gyűjt PDF-be. */
   /* haladás röviden (mentés-összevetéshez és a közös kezdőoldalhoz) – map: { kulcs: nyers érték } vagy null (= localStorage) */
   SUBJ.t.summary = function (map) {
     var ls = parseIn(map, 'tortkozep.v1.lessons', {}), done = 0, started = 0;
     Object.keys(U.isObj(ls) ? ls : {}).forEach(function (k) { var v = ls[k]; if (!U.isObj(v)) return; var n = Array.isArray(v.steps) ? v.steps.length : 0; if (n >= 7) done++; else if (n || (Array.isArray(v.ch) && v.ch.length)) started++; });
-    return { done: done, started: started, cards: Object.keys(SUBJ.t.readCards(map)).length };
+    return { done: done, started: started, tasks: Object.keys(SUBJ.t.triedTasks(map)).length };
   };
   SUBJ.m.summary = function (map) {
     var s = parseIn(map, 'mner1:state', {}), ls = U.isObj(s) && U.isObj(s.lessons) ? s.lessons : {}, done = 0, started = 0;
     Object.keys(ls).forEach(function (k) { var v = ls[k]; if (!U.isObj(v)) return; if (v.done) done++; else if ((v.steps || []).length || v.st) started++; });
-    return { done: done, started: started, cards: Object.keys(SUBJ.m.readCards(map)).length };
+    return { done: done, started: started, tasks: Object.keys(SUBJ.m.triedTasks(map)).length };
   };
   SUBJ.e.summary = function (map) {
     var st = parseIn(map, 'emm.status', {}), done = 0, started = 0;
     Object.keys(U.isObj(st) ? st : {}).forEach(function (k) { var v = +st[k] || 0; if (v >= 2) done++; else if (v === 1) started++; });
-    return { done: done, started: started, cards: Object.keys(SUBJ.e.readCards(map)).length };
+    return { done: done, started: started, tasks: Object.keys(SUBJ.e.triedTasks(map)).length };
   };
-  /* leckénkénti állapot: { leckeazonosító: 'done' | 'started' } (a közös ismétlés az elkezdett leckék új kártyáit hozza előbb) */
-  SUBJ.t.lessonState = function (map) {
-    var ls = parseIn(map, 'tortkozep.v1.lessons', {}), out = {};
-    Object.keys(U.isObj(ls) ? ls : {}).forEach(function (k) { var v = ls[k]; if (!U.isObj(v)) return; var n = Array.isArray(v.steps) ? v.steps.length : 0; if (n >= 7) out[k] = 'done'; else if (n || (Array.isArray(v.ch) && v.ch.length)) out[k] = 'started'; });
-    return out;
-  };
-  SUBJ.m.lessonState = function (map) {
-    var s = parseIn(map, 'mner1:state', {}), ls = U.isObj(s) && U.isObj(s.lessons) ? s.lessons : {}, lr = parseIn(map, 'mner1:learn', {}), ch = U.isObj(lr) && U.isObj(lr.ch) ? lr.ch : {}, out = {};
-    Object.keys(ch).forEach(function (k) { if (Array.isArray(ch[k]) && ch[k].length) out[k] = 'started'; });
-    Object.keys(ls).forEach(function (k) { var v = ls[k]; if (!U.isObj(v)) return; if (v.done) out[k] = 'done'; else if ((v.steps || []).length || v.st) out[k] = 'started'; });
-    return out;
-  };
-  SUBJ.e.lessonState = function (map) {
-    var st = parseIn(map, 'emm.status', {}), sp = parseIn(map, 'emm.steps', {}), out = {};
-    Object.keys(U.isObj(sp) ? sp : {}).forEach(function (k) { if (Array.isArray(sp[k]) && sp[k].length) out[k] = sp[k].length >= 7 ? 'done' : 'started'; });
-    Object.keys(U.isObj(st) ? st : {}).forEach(function (k) { var v = +st[k] || 0; if (v >= 2) out[k] = 'done'; else if (v === 1 && !out[k]) out[k] = 'started'; });
-    return out;
-  };
-  /* hivatalos feladatok: amelyikhez a diák már jelölt eredményt (a közös feladatsor-összeállító „csak még nem megoldott” szűrője) */
+  /* hivatalos feladatok: amelyikhez a diák már jelölt eredményt (a közös Ismétlés „csak még meg nem oldott” szűrője) */
   SUBJ.t.triedTasks = function (map) { var o = parseIn(map, 'tortkozep.v1.official', {}), out = {}; Object.keys(U.isObj(o) ? o : {}).forEach(function (k) { if (U.isObj(o[k]) && (o[k].status || o[k].score != null)) out[k] = 1; }); return out; };
   SUBJ.m.triedTasks = function (map) { var s = parseIn(map, 'mner1:state', {}), o = U.isObj(s) && U.isObj(s.official) ? s.official : {}, out = {}; Object.keys(o).forEach(function (k) { if (o[k] === 'ok' || o[k] === 'fail') out[k] = 1; }); return out; };
   /* matek: részfeladatonként tárolja (pl. „24maj-3b”); a feladat („24maj-3”) akkor számít, ha bármelyik részét jelölte */
@@ -319,7 +152,7 @@
   (function () { var s = root.__SITE__; if (s && U.isObj(s.exams)) Object.keys(s.exams).forEach(function (k) { if (U.isDay(s.exams[k])) ERS.exams[k] = s.exams[k]; }); })();
   ERS.setExam = function (subj, day) { if (U.isDay(day)) ERS.exams[subj] = day; };
 
-  /* ================= sync: másik fülben (pl. a közös ismétlésben) történt változás ================= */
+  /* ================= sync: másik fülben (pl. egy másik tantárgy oldalán) történt változás ================= */
   ERS.sync = {
     watch: function (prefixes, cb) {
       root.addEventListener('storage', function (e) {
@@ -400,7 +233,7 @@
         return { app: 'erettsegi', kind: 'mentes', v: 1, created: new Date().toISOString(), keys: keys, fnv: U.fnv(c), sha256: h || undefined };
       });
     }
-    function hasProgress(map) { return ERS.SUBJECT_IDS.some(function (s) { var x = SUBJ[s].summary(map); return x.done || x.started || x.cards; }); }
+    function hasProgress(map) { return ERS.SUBJECT_IDS.some(function (s) { var x = SUBJ[s].summary(map); return x.done || x.started || x.tasks; }); }
     function save() {
       var keys = collect();
       return build(keys).then(function (o) {
@@ -437,7 +270,7 @@
       });
       return list;
     }
-    function sumText(x, mod) { return x.done + ' kész lecke, ' + x.started + ' elkezdett, ' + x.cards + ' kártya' + (mod ? ' · módosítva: ' + U.huDate(mod) : ''); }
+    function sumText(x, mod) { return x.done + ' kész lecke, ' + x.started + ' elkezdett, ' + x.tasks + ' megoldott hivatalos feladat' + (mod ? ' · módosítva: ' + U.huDate(mod) : ''); }
     /* visszatöltés párbeszéddel: tantárgyanként választható, felülírás előtt biztonsági másolat */
     function restoreDialog(file) {
       var list = rows(file);
@@ -493,7 +326,7 @@
       o = o || {};
       var last = Number(U.lsGet(LAST)) || 0, pre = !!U.lsGet(PRE);
       el.innerHTML = '<div class="ers-bk"><p class="ers-bk-st">' + (last ? 'Legutóbbi mentés: <b>' + U.esc(U.huDate(last)) + '</b> (' + U.esc(U.ago(last)) + ').' : '<b>Még nem készült mentőfájl.</b> A haladásod csak ebben a böngészőben van meg: böngészőváltás vagy az adatok törlése után elveszne.') + '</p>' +
-        '<p class="ers-sub">A mentőfájl mindhárom tantárgy haladását, az ismétlési ütemezést és a közös beállításokat tartalmazza. Bármelyik böngészőben visszatölthető, akár a kezdőoldalon, akár egy tantárgy Haladás oldalán.</p>' +
+        '<p class="ers-sub">A mentőfájl mindhárom tantárgy haladását, a próbaérettségik eredményeit és a közös beállításokat tartalmazza. Bármelyik böngészőben visszatölthető, akár a kezdőoldalon, akár egy tantárgy Haladás oldalán.</p>' +
         '<div class="ers-row"><button type="button" class="ers-btn primary" data-bk="save">Mentőfájl letöltése</button>' +
         '<label class="ers-btn ghost ers-file">Visszatöltés fájlból…<input type="file" accept="application/json,.json" data-bk="file"></label>' +
         (pre ? '<button type="button" class="ers-btn ghost" data-bk="pre">Visszatöltés előtti állapot letöltése</button><button type="button" class="ers-btn ghost" data-bk="undo">…visszaállítása</button>' : '') + '</div>' +
@@ -957,7 +790,7 @@
         el.innerHTML = !sp
           ? '<p class="ers-ob-h">Közös terv mindhárom tárgyhoz</p><p>Egy perc: add meg, mely tárgyakból készülsz és mennyi időd van naponta – szétosztjuk a tárgyak között a vizsgáig hátralévő idő szerint.</p><div class="ers-row"><button type="button" class="ers-btn primary" data-ob="open">Beállítom</button></div>'
           : '<p class="ers-ob-h">Mai közös terv</p><p><b>' + U.esc(summaryText(p, sp)) + '</b>' + (sp[subj] ? ' – ebből itt ' + sp[subj] + ' perc.' : '.') + ' Hetente ' + p.days + ' nap.</p>' +
-            '<div class="ers-row">' + (site.review ? '<a class="ers-btn" href="' + U.esc(site.review) + '">Közös ismétlés</a>' : '') + '<button type="button" class="ers-btn" data-ob="open">Módosítom</button></div>';
+            '<div class="ers-row">' + (site.review ? '<a class="ers-btn" href="' + U.esc(site.review) + '">Ismétlés: feladatsor PDF-ben</a>' : '') + '<button type="button" class="ers-btn" data-ob="open">Módosítom</button></div>';
         var b = el.querySelector('[data-ob="open"]');
         if (b) b.onclick = function () { open().then(function (ok) { if (ok) { draw(); if (typeof el.onsaved === 'function') el.onsaved(); } }); };
       };

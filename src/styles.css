@@ -486,11 +486,6 @@ dialog.viewer .icon-btn:hover{background:rgba(255,255,255,.12)}
 .op-rows li{padding:8px 10px;border-radius:10px}
 .op-rows li.now{background:var(--accent-soft);outline:1.5px solid var(--accent)}
 .weak li{margin:.5em 0}
-.flashcard{min-height:220px;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:1.1875rem}
-.flashcard .q{font-size:1.375rem;font-weight:620;letter-spacing:-.024em}
-.leitner-boxes{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden}
-.leitner-boxes div{text-align:center;background:var(--card);padding:10px 2px;font-size:.75rem;color:var(--muted)}
-.leitner-boxes b{display:block;font-size:1.25rem;font-weight:620;color:var(--ink);letter-spacing:-.03em}
 .map-figure{background:var(--map-sea);border-radius:var(--radius-s);overflow:hidden;border:1px solid var(--line)}
 .map-figure svg{display:block;width:100%;height:auto}
 .map-figure.zoomable{cursor:zoom-in}
@@ -1001,9 +996,7 @@ details.must b{color:var(--ink);font-weight:500}
 .today-bar .btn.primary{background:#ffffff;color:#000000}
 .exam-clock{border-radius:var(--radius-s);border:0;background:var(--bg-2)}
 .exam-clock b{font-weight:400}
-.big-num,.flashcard .q,.leitner-boxes b{font-family:var(--f-sans);font-weight:400;font-stretch:100%}
-.leitner-boxes{border:0;background:var(--line);border-radius:var(--radius-s)}
-.leitner-boxes div{background:var(--sunk)}
+.big-num{font-family:var(--f-sans);font-weight:400;font-stretch:100%}
 .week{border-left:1px solid var(--line-2)}
 .week.now{border-color:var(--ink)}
 .map-figure{border:0;border-radius:var(--radius)}

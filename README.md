@@ -5,7 +5,7 @@ Tanulóoldal a középszintű történelem érettségihez: egyetlen, internet n�
 Élő változat (közös oldal a magyarral és az emelt matekkal): https://antalneu.github.io/magyar-erettsegi-kozepszint/tori/
 
 - 44 lecke a követelmény minden pontjához (7 lépéses felépítés, mini-kvízek, ok–okozati láncok, 87 saját vázlatábra)
-- „Ma” oldal napi tervvel, sorozattal, heti céllal, Leitner-kártyákkal és tanulási tervvel
+- „Ma” oldal napi tervvel, sorozattal, heti céllal és tanulási tervvel; az Ismétlés a közös oldalon témakörönként hivatalos feladatokat gyűjt PDF-be (a régi `#/gyakorlas/kartyak` cím átirányító oldal, a `leitner` kulcs megőrzött, de nem használt)
 - a 2020 és 2026 közötti 14 hivatalos írásbeli feladatsor 215 feladata (eredeti feladatlapok és útmutatók; a 2020–2023-as sorokból kivettük azt a 9 feladatot, amelynek témája 2024 óta nem középszintű követelmény), leckékhez és témakörökhöz rendelve; mindegyikhez saját szavas kidolgozott megoldással (a hivatalos útmutató alapján, oldalszámos hivatkozással; a 2020–2023-as soroknál a 2024 előtti pontozás szerint). A feladatlista téma (lecke) szerint is csoportosítható.
 - 180 perces próbaérettségi, esszéíró szószámlálóval, 14 mintaesszé, szóbeli tételvázlatok 15 perces gyakorlóval
 - 17 saját rajzolású térkép (alap: Natural Earth, közkincs), idővonal, fogalomtár, személyek, keresés
@@ -45,7 +45,7 @@ valamint a Natural Earth GeoJSON-fájljai kellenek a `/home/claude/ne` mappában
 
 ## Közös modul
 
-A leckék fejezetenként jelennek meg („Kész, következő” gomb, „Teljes lecke egyben” kapcsoló), a hivatalos feladatoknál lépcsőzetes segítség van (feladatértelmezés → első támpont → részlépések → teljes megoldás), a Fogalomtár, a Személyek és a Követelmények kereshető, szűrhető, összecsukható. Ezek, a Leitner-ütemező (1, 3, 8, 21, 45 nap, a vizsga dátumához igazítva), a mentőfájl és az eligazítás a közös `ERS` modulból jönnek. Az ismétlőkártyák azonosítóit az `ERS.cards.tori` adja (`f:`, `p:`, `e:`, `q:<lecke>#<kérdés>`), a tárolás változatlanul `tortkozep.v1.leitner` (`due`: ISO-nap). A közös kulcsok leírása a magyar tároló `SCHEMA.md` 14. pontjában van.
+A leckék fejezetenként jelennek meg („Kész, következő” gomb, „Teljes lecke egyben” kapcsoló), a hivatalos feladatoknál lépcsőzetes segítség van (feladatértelmezés → első támpont → részlépések → teljes megoldás), a Fogalomtár, a Személyek és a Követelmények kereshető, szűrhető, összecsukható. Ezek, a mentőfájl és az eligazítás a közös `ERS` modulból jönnek. A kártyás ismétlés megszűnt; a régi `tortkozep.v1.leitner` adat a mentésben megmarad, de a felület nem használja. A közös kulcsok leírása a magyar tároló `SCHEMA.md` 14. pontjában van.
 
 ## Közös oldal
 
