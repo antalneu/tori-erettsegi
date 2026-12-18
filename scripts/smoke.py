@@ -176,13 +176,16 @@ def main():
         page.evaluate(f"location.hash='#/erettsegi/{t0}'"); page.wait_for_selector('[data-zoom]'); page.focus('[data-zoom]'); page.keyboard.press('Enter'); page.wait_for_selector('#viewer[open]')
         page.keyboard.press('Escape'); page.wait_for_timeout(100)
         if page.evaluate("document.activeElement.hasAttribute('data-zoom')") is not True: fail('nagyító: Esc után a fókusz nem tért vissza')
-        # mobil menü: nyit, fókusz bent, Tab-csapda, Esc, fókusz vissza
+        # beállítások (közös keret): nyit, fókusz bent, Esc, fókusz vissza a nyitó gombra
         page.evaluate("location.hash='#/'"); page.wait_for_timeout(100)
-        page.click('#menu-btn'); page.wait_for_timeout(100)
-        for _ in range(25): page.keyboard.press('Tab')
-        if not page.evaluate("document.querySelector('#drawer .panel').contains(document.activeElement)"): fail('menü: a fókusz kicsúszott a menüből')
-        page.keyboard.press('Escape'); page.wait_for_timeout(100)
-        if page.evaluate("document.activeElement.id") != 'menu-btn' or page.get_attribute('#menu-btn', 'aria-expanded') != 'false': fail('menü: Esc után a fókusz nem a menügombon')
+        page.click('[data-ers=settings]'); page.wait_for_selector('.ers-dlg[open]')
+        for _ in range(4): page.keyboard.press('Tab')
+        if not page.evaluate("!!document.querySelector('.ers-dlg[open]') && document.querySelector('.ers-dlg[open]').contains(document.activeElement)"): fail('beállítások: a fókusz kicsúszott az ablakból')
+        page.keyboard.press('Escape'); page.wait_for_timeout(150)
+        if page.query_selector('.ers-dlg[open]') or page.evaluate("document.activeElement.getAttribute('data-ers')") != 'settings': fail('beállítások: Esc után az ablak nyitva maradt, vagy a fókusz nem a nyitó gombon')
+        # tárgyváltó nélküli önálló oldal: a fő menü négy pontja a fejlécben, a mostani jelölve
+        if page.evaluate("document.querySelectorAll('#ers-hd .ers-prim a').length") != 4: fail('fejléc: nem négy fő menüpont')
+        if page.evaluate("(document.querySelector('#ers-hd .ers-prim a[aria-current=page]')||{}).textContent") != 'Ma': fail('fejléc: a Ma nincs jelölve a kezdőlapon')
         # a régi kártyás cím (#/gyakorlas/kartyak) az Ismétlés átirányító oldalát adja (témakörönkénti feladatgyűjtő)
         page.evaluate("location.hash='#/gyakorlas/kartyak'"); page.wait_for_function("document.querySelector('main h1') && document.querySelector('main h1').textContent.includes('Ismétlés')")
         if page.query_selector('#k-new') or page.query_selector('.flashcard'): fail('régi kártyás cím: még kártyás ismétlés jelenik meg')
@@ -278,8 +281,8 @@ def main():
         if 'Hosszú esszé' not in page.inner_text('#eu-mebox'): fail('esszé-útmutató: a hosszú minta nem jelenik meg')
         page.click('.ek-legend a >> nth=2'); page.wait_for_timeout(150)
         if page.evaluate("document.activeElement && document.activeElement.closest('#esz-F') ? 0 : 1"): fail('esszé-útmutató: a jelmagyarázat nem ugrik az F szemponthoz')
-        page.goto(base + '#/gyakorlas'); page.wait_for_selector('.gy-off')
-        if page.evaluate("document.querySelectorAll('main a[href*=\"temakor=\"]').length"): fail('gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista (a Feladatok menüben van)')
+        page.goto(base + '#/gyakorlas'); page.wait_for_selector('main a[href="#/erettsegi"]')
+        if page.evaluate("document.querySelectorAll('main a[href*=\"temakor=\"]').length"): fail('gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista (az Érettségi feladatok oldalon van)')
         # „A lényeg”: a Bevezetés és a korszak-fejezet egyben – a lényeg a fejlécben, a korszak szövege kiemelésekkel, „Ezt kell tudni”, nincs külön bevezető szöveg
         page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek'); page.wait_for_selector('#sec-attekintes .ln')
         bv = page.evaluate("[!!document.querySelector('.lx-head .bv-lenyeg strong'), document.querySelectorAll('#sec-attekintes .ln-col').length, document.querySelectorAll('#sec-attekintes .lx-ledewrap .hl').length, document.querySelectorAll('#sec-attekintes .ln-years li, #sec-attekintes .ln-refs li').length, /Röviden, egy perc alatt|Mit tanulsz meg[?]/.test(document.querySelector('#sec-attekintes').innerText), document.querySelector('#h-attekintes').textContent, !!document.querySelector('.bv-lead, .bv-card, #sec-korszak, #sec-szereplok, .lx-cx, .lx-flow')]")
