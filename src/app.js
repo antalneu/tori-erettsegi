@@ -726,6 +726,7 @@ function viewLesson(main, id, stepSlug) {
   requireData(mapChunks(lessonMaps(l).map(m => m.id)));   /* a lecke térképei (SVG) külön fájlban */
   if (LX_ALIAS[stepSlug]) stepSlug = LX_ALIAS[stepSlug]; /* összevont fejezetek régi címe (régi linkek, könyvjelzők) */
   const C = lxChaptersT(l), ids = C.map(c => c.id);
+  if (stepSlug === 'osszefoglalas' && ids.includes('felidezes')) stepSlug = 'felidezes'; /* az 5. lépés régi címe: „Kezdés”, Mai terv, régi mentések */
   if (stepSlug && !ids.includes(stepSlug)) throw new NotFound();
   setTitle(l.cim);
   const tk = TK[l.temakor], st = lessonState(id), seen = lxSeen(st), lastOf = {};
@@ -789,7 +790,7 @@ function viewLesson(main, id, stepSlug) {
     const nn = C.filter(x => ch.includes(x.id)).length; const b = $('.lx-bar>span', main), lb = $('[data-lxn]', main); if (b) b.style.width = pct(nn, C.length) + '%'; if (lb) lb.textContent = nn;
   };
   /* fejezetenkénti nézet (ERS.chapters): egyszerre egy fejezet, „Kész, következő” gombbal; cím nélkül az első még nem kész fejezet */
-  const slugSec = stepSlug === 'osszefoglalas' && ids.includes('felidezes') ? 'felidezes' : stepSlug;
+  const slugSec = stepSlug;
   ERS.chapters.mount($('.lx', main), { seen, start: slugSec || '', end: '.lx-end', onFinish: finish, href: (sid) => `#/tananyag/${id}/${sid}`, onShow: () => { lastRouteKey = parseHash().parts.join('/'); } });
   const anc = (location.hash.split('#')[2] || ''); const tgt = anc ? document.getElementById(anc) : slugSec ? document.getElementById('sec-' + slugSec) : null;
   if (tgt) { ERS.chapters.reveal(tgt); setTimeout(() => { tgt.scrollIntoView({ block: 'start' }); tgt.focus({ preventScroll: true }); }, 0); }

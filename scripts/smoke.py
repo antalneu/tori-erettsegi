@@ -293,6 +293,9 @@ def main():
         # régi fejezetcímek (könyvjelzők, régi linkek) az új fejezetre mutatnak, a régi pipák megmaradnak
         page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek/korszak'); page.wait_for_selector('#sec-attekintes:not([hidden])')
         page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek/szereplok#sz-0'); page.wait_for_selector('#sec-fogalmak:not([hidden]) #sz-0')
+        # az 5. lépés régi címe (osszefoglalas) a Felidézésre visz, nem „nem található” oldalra (a „Kezdés” gomb és a Mai terv is ide mutathat)
+        page.goto(base + '#/tananyag/ujkor-reformkor/osszefoglalas'); page.wait_for_selector('#sec-felidezes:not([hidden])')
+        if 'nem található' in page.inner_text('main').lower(): fail('az osszefoglalas régi lépéscím zsákutcába visz')
         page.evaluate("""() => { const k = 'tortkozep.v1.lessons', o = JSON.parse(localStorage.getItem(k) || '{}'); o['ujkor-reformkor'] = { steps: [], ch: ['korszak', 'szereplok'] }; localStorage.setItem(k, JSON.stringify(o)); }""")
         page.goto(base + '#/tananyag/ujkor-reformkor'); page.reload(); page.wait_for_selector('.lx-ml', state='attached')
         if page.evaluate("document.querySelectorAll('.lx-ml a.seen[data-sec=\"attekintes\"], .lx-ml a.seen[data-sec=\"fogalmak\"]').length") != 2: fail('haladás: a régi korszak/szereplők pipa nem került át az új fejezetre')
