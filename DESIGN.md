@@ -1,160 +1,112 @@
-# Tervezési rendszer – érettségi (7. változat, Truffle-ihletésű)
+# Tervezési rendszer – érettségi (8. változat, „Feladatlap”)
 
-Elsődleges referencia: truffle.net/at. A tokenek a referencia valódi CSS-éből (Tailwind-témaváltozók) származnak; a márkát, a logót és a tartalmat nem vettük át. A magyar és a töri oldal ugyanazt a rendszert használja, csak a tantárgyi árnyalat különbözik.
+A 7. változatot váltja (REDESIGN-PROMPT.md §7). A diák 2026. december 18-án a B irányt választotta; a minta és a döntés anyaga: `docs/redesign/directions/` (README, `b/`, összehasonlító képek a `compare/` mappában).
 
-## Színek
-A paletta a fekete átlátszósági skálájára épül, fehér alapon (a fehérre számolt tömör értékekkel):
+**Világ:** a vizsgaasztal. Meleg szürke asztal, rajta egyszerre egy fehér lap. Tágas, nagy betűs, sok levegővel. Ami a lapon belül kiemelendő (vers, idővonal, térkép, képlet ábrával, kidolgozott példa), az egy halvány szürke **lemezre** kerül.
 
-| Szerep | Truffle-token | Érték (világos) | Érték (sötét) |
+**Jel:** a hivatalos érettségi feladatlapok kétcellás **pontdoboza**: bal cella az elérhető, jobb cella az elért érték. Ez az egyetlen haladásjelző: feladatsor, önellenőrzés („5 | 2 tudtad”), a lecke részei („6 | 2”), a tárgy leckéi („47 | 12”), próbaérettségi, Haladás. Csík, kör és százalék nincs.
+
+**Jellem:** türelmes, pontos, nyugodt. Nem lelkesít, hanem megmutatja, mi a következő lépés.
+
+## Felületek
+
+| Felület | Mód | Siker |
+|---|---|---|
+| Kezdőoldal (portál) | Persuade-lite | Egy pillantással: mi ez, hol tartok, mi a következő lépés mindhárom tárgyból; egy koppintás a folytatásig. A legutóbbi tárgy nagy lapon, a másik kettő kisebben. Telepítés, mentés, Ismétlés PDF, névjegy a hajtás alatt. |
+| Lecke | Read | Hat számozatlan rész, egy lapon. Telefonon 18 px-es törzs és egy „Tartalom” kapcsoló; asztalon ragadós vázlat a lap mellett. |
+| Ma, Gyakorlás, Haladás, Kézikönyv | Operate | A folytatás az első képernyőn; listák, nem kártyarácsok; nincs ismétlődő összefoglaló. |
+
+## Tokenek
+
+Egy helyen élnek: `shared/ers-core.css` (`:root` és `[data-theme=dark]`). Az alkalmazások nem definiálnak saját színt, méretet vagy árnyékot.
+
+### Színek
+
+| Token | Szerep | Világos | Sötét |
 |---|---|---|---|
-| Háttér | `--color-bg` | `#ffffff` | `#000000` |
-| Elsődleges szöveg | `--color-primary` | `#000000` | `#ffffff` |
-| Másodlagos szöveg | `black-60` | `#666666` | `#999999` |
-| Felület / szürke sáv | `grey-95`, `black-05` | `#f2f2f2` | `#1a1a1a` |
-| Halvány felület | `black-03` | `#f7f7f7` | `#0d0d0d` |
-| Hajszálvonal | `black-10` | `#e6e6e6` | `#262626` |
-| Lista- és táblavonal | `black-30` | `#b3b3b3` | `#4d4d4d` |
-| Elsődleges gomb | `black-80` → hover `black` | `#333333` → `#000000` | `#cccccc` → `#ffffff` |
-| Másodlagos gomb | `black-07` → hover `black-15` | `#ededed` → `#d9d9d9` | `#202020` → `#404040` |
-| Dokk (fejléc) | `button-bg-primary` | `rgba(0,0,0,.8)` + elmosás | `rgba(26,26,26,.86)` |
+| `--desk` | asztal (háttér) | `#f3f3f1` | `#0c0c0d` |
+| `--sheet` | lap | `#ffffff` | `#19191a` |
+| `--plate` | lemez a lapon belül | `#f6f6f4` | `#222224` |
+| `--fill`, `--fill-2` | hover, szegmens háttér | `#ececea`, `#e4e4e1` | `#232325`, `#2c2c2f` |
+| `--ink` | szöveg | `#111111` | `#f2f2f2` |
+| `--ink-2` | másodlagos szöveg | `#4d4d4d` | `#b0b0b0` |
+| `--ink-3` | halvány szöveg (≥ 4,5:1 asztalon, lapon és lemezen is) | `#6e6e6e` | `#8c8c8c` |
+| `--line` | hajszálvonal | 8 % tinta | 9 % |
+| `--line-2` | erősebb vonal (vezető, kapcsoló) | 18 % | 20 % |
+| `--box` | pontdoboz kerete | 42 % | 45 % |
+| `--mark` | kulcsmondat-kiemelő | `#fff3c4` | `#3a3320` |
 
-Tantárgyi árnyalat (csak felületen és apró jelzésen):
-- **Irodalom**: krém felület `#f2ebe2` (Truffle `brand-cream`), narancs jel `#fc4c02` (Truffle `brand-orange`).
-- **Történelem**: köd/acélkék felület `#e4ebef` (Truffle `brand-fog` és a halványkék termékpanel), palakék jel `#46708a`.
+**Tárgyszín** (`--acc`, `--acc-soft`): irodalom `#c2410c` / sötétben `#f08a55`; töri `#3f6a84` / `#8fb4cc`; matek `#1d6b57` / `#6ccaa9` (táblazöld; a régi `#2b5c76` túl közel volt a töri kékjéhez). `--acc-soft` a tárgyszín 8–12 %-a. A tárgyszín csak ezekre jó: fő gomb, kijelölt elem (vázlatsor, fő menüpont pontja, tárgyváltó pontja), haladás (pontdoboz „elért” cellája, kész pipa, kulcsdátum pontja). A fő gomb szövege világosban fehér, sötétben `#111`. A portál a tárgyak színét csak a saját lapjukon használja.
 
-Visszajelzés-színek (helyes / hibás / figyelmeztetés) csak visszajelzésre.
+**Visszajelzés:** helyes, hibás és figyelem szín csak visszajelzésben, mindig ikonnal vagy szóval együtt. Színátmenet, ragyogás, színes árnyék és dekoratív üveg nincs. A fejléc és az alsó sáv elmosott háttere funkcionális (tartalom fut alatta), nem díszítés.
 
-## Betűk
-- **Geist** (SIL OFL) – a Truffle ABC Diatype-jának legközelebbi szabad megfelelője; minden felületi és olvasószöveg, 400-as súly (kiemelés 500).
-- **Literata** – kizárólag versek és irodalmi idézetek.
-- Skála: oldalcím 28–36 px / 400 / −0,02em; szakaszcím 18 px (Truffle `body-1`); olvasószöveg 17 px / 1,65; törzs 16 px / 1,5; metaadat 13 px / 1,4 / +0,01em (Truffle `body-3`); gombcímke 12 px nagybetű, +0,07em (Truffle `button-label`).
+### Betűk
 
-## Elrendezés
-- Margó 24 px, rácsköz 24 px, legnagyobb szélesség 1440 px; olvasóoszlop 680 px (Truffle `container-text`), általános oldalak 880 px.
-- **Címke | tartalom szakasz** (`.split`): bal oldalt 18 px-es cím és rövid leírás, jobb oldalt hajszálvonalas sorok vagy specifikáció-lista – mint a Truffle „Tech specs” és „FAQ” részei. Váltakozó szürke sáv (`.band`).
-- **Bevezető** (`.intro`): középre zárt, kis cím, tantárgyválasztó szegmentált kapcsoló.
-- **Színpad** (`.stage`): halvány tantárgyi árnyalatú panel, benne a „folytasd” kártya lépés-pöttyökkel.
-- Sarkok: gomb 4 px, panel 8–12 px, kapcsoló kerek.
+- **Geist** (UI és törzs, `--sans`), **Literata** (`--serif`: vers, irodalmi idézet, dőlt műcím), **KaTeX** (matek). Geist dőlt nincs; a böngésző sehol nem hamisíthat dőltet.
+- **Méretek (6):** 12 (alsó sáv felirata, pontdoboz-jelmagyarázat), 14 (meta, címkék, másodlagos sorok), 18 (törzs, h3, gombok), 24 (h2, vers a lemezen), 32 (h1 telefonon, kiemelt portállap), 40 (h1 asztalon). Leckében a törzsben legfeljebb négy méret.
+- **Vastagság:** 400 és 500; 600 csak ritka kiemelésre. Nagybetűs, ritkított címke és szemöldökcím nincs.
+- Sorköz 1,6 (vers 1,5–1,6). Címeken `text-wrap: balance`, bekezdésen és listaelemen `pretty`. Sorhossz legfeljebb kb. 75 karakter.
+- **Magyar tipográfia:** „…” és »…«, gondolatjel (–), tizedesvessző, nem törő szóköz a mértékegység és a szám között (45 perc, 4 pont, 137 nap), mondatkezdő nagybetű a címekben is, tegezés.
+
+### Tér, sarkok, ikonok, mozgás
+
+- 4 px-es rács. Margó: telefonon a lap 8 px-re a képernyő szélétől, belül 20 px; asztalon 24 px külső, 64 px belső margó. Cím fölött több hely, mint alatta (részek között 72 px, telefonon 56 px).
+- Sarkok: lap 20 px, lemez 14–16 px, vezérlő 10–12 px, pontdoboz 6 px; beágyazott sarok = külső sarok − belső margó, legalább 6 px. Nem minden tabletta: csak a fő menü kijelölése és a keresőmező az.
+- Ikonok: saját SVG-k, 24-es rács, 1,5-ös vonal, 18 px (alsó sávban 22 px), a szöveg színében. Emoji nincs a felületen (a forráskódban sem kulcsként).
+- Mozgás: egy görbe, `cubic-bezier(.2,.7,.2,1)`, 150–200 ms, csak `transform` és `opacity`. Görgetésre előtűnő elem, oldalváltó animáció és ráhúzásra emelkedő kártya nincs (kivétel: a portál tárgylapjai 2 px-t emelkednek). `prefers-reduced-motion` alatt semmi nem mozog.
+
+## Keret
+
+- **Fejléc** (64 px asztalon, 56 px telefonon, az asztal színén): szóvédjegy („érettségi”, a portálra visz), tárgyváltó, a négy fő menüpont, keresés, beállítások.
+  - Asztalon: a tárgyváltó szegmens (Magyar | Töri | Matek, a kijelöltben tárgyszínű pont), középen a fő menü (Ma, Tananyag, Gyakorlás, Haladás; a mostani kitöltött tabletta), jobbra a keresőmező és a beállítások. Fiók nincs.
+  - Telefonon: szóvédjegy, tárgyváltó tabletta (pont, név, lefelé nyíl), keresés ikon, beállítások ikon. A fő menü az alsó sávban: négy elem, ikon és 12 px-es felirat; a mostaniban tárgyszínű ikon. Összesen legfeljebb 8 navigációs vezérlő.
+  - A tárgyváltó ugyanarra az oldalra visz a másik tárgyban, ha van megfelelője (Ma → Ma, Haladás → Haladás), különben a tárgy Ma képernyőjére.
+- **Kézikönyv** a beállításokból és a Haladás aljáról, nem fő menüpont.
+- **Lábléc:** egy sor (névjegy, adatvédelem, mentés), nem navigáció.
+
+## Lecke
+
+Egy lap, hat számozatlan rész, mindig ebben a sorrendben; ami nincs, az kimarad.
+
+1. **Lényeg:** 3–5 pont (kulcsmondat kiemelővel), alatta egy lemezen „Az érettségin.” (egy-két mondat), töriben a „Tanári tipp.”, és az „Előtte:” sor linkekkel. A lecke egyetlen összefoglalója.
+2. **Tananyag:** tárgyanként saját forma (REDESIGN-PROMPT.md §5.3). Irodalom: kor és irányzat, a szerző pályaszakaszai (lemezeken), életrajzi évszámok egy „Bővebben” blokkban, a művek listája (cím, műfaj, év; a mű saját oldalára visz). Töri: elbeszélés kiemelt kulcsmondatokkal, időarányos idővonal lemezen, okok és következmények, térkép lemezen, szereplők és fogalmak egyszer. Matek: fogalmak és képletek (minden képlet egyszer), szemléltetés (ábra és képlet egy lemezen), mikor melyik módszer, bizonyítás lépéslétrával.
+3. **Így csináld:** a módszer számozott lépései (kör alakú, lemezszínű számok), legfeljebb 3 kidolgozott példa lemezen, lépéslétrával; a csapda a példa alatt, bal oldali vonallal. Külön „Gyakori hibák” lista nincs.
+4. **Ellenőrizd magad:** egy felidéző lista (kérdés → „Válasz” → „Tudtam / Még nem”), utána a régi kvíz- és feladatelemek. A rész címe mellett a pontdoboz („5 | 2 tudtad”).
+5. **Érettségi feladatok:** sorok (cím, forrás: év, rész, feladat), jobbra pontdoboz (max | elért); a lista fölött egyszer „max | elért” jelmagyarázat. Csak a lecke saját feladatai (`tags[0]`). Alattuk „Ismétlés PDF ebből a leckéből”.
+6. **Kapcsolódik:** lemezszínű címkék (lecke, szóbeli tétel). Nem kötelező.
+
+A lap alján: „Kész, tovább: <következő lecke>” (fő gomb) és „Még tanulom” (csendes gomb).
+
+**Vázlat:** asztalon a lap mellett az asztalon, ragadós: a lecke címe, hat sor (kész: tárgyszínű pipa; most: fehér, kiemelt sor; hátra: üres pont), alatta a pontdoboz („6 | 2 rész kész”). 1100 px alatt helyette a lap tetején egy „Tartalom” kapcsoló (lemez, kinyitva a hat sor).
 
 ## Komponensek
-Dokk-fejléc (`.capsule`), teljes képernyős fehér menü, világos áttetsző alsó sáv szegmentált aktív elemmel, `.btn` (elsődleges / másodlagos / ghost), `.rows` / `.row`, `.spec`, `.faq`, `.chapter` (fejezet címke-oszloppal), `.dots`, `.switch`, `.progress` (2 px).
 
-## Tanulási rendszer (leckeoldal, mindkét tantárgy)
-Egy platform, két szakosodott tanulási élmény. A váz közös, a fejezetek tartalma tantárgyanként eltér.
+Mind a `shared/ers-core.css`-ben és a `shared/ers-core.js`-ben.
 
-**Közös váz.** Egy lecke egyetlen oldal, három szakaszban:
-- **I. Megértés:** bevezetés, a tantárgyi fejezetek, fogalmak.
-- **II. Alkalmazás:** módszer, kidolgozott példák, gyakori hibák.
-- **III. Ismétlés:** összefoglalás (kulcsgondolatok), felidézés (aktív ismétlés kártyákkal), önellenőrzés.
+| Komponens | Leírás |
+|---|---|
+| Lap, lemez | `.sheet` (20 px, hajszálkeret árnyék nélkül), `.plate` (lemezszín, 16 px, belül 32 px / telefonon 20 px). Lapon lap nincs, lemezen lemez nincs. |
+| Pontdoboz | `.pbox`: két cella, 30 px magas, cellánként ≥ 36 px, 1 px `--box` keret, táblázatos számok. Elért cella: tárgyszínű szám `--acc-soft` alapon; üresen üres. `role="img"` és kiírt `aria-label` („6 pontból 4”). |
+| Rész | `section` + `h2`, mellette jobbra opcionális pontdoboz. |
+| Felidéző kérdés | `details`: kérdés és „Válasz”; kinyitva lemezszín, válasz, „Tudtam / Még nem” (a „Tudtam” tárgyszínű kerettel jelöl). |
+| Kidolgozott példa | lemez, feladat, lépéslétra, csapda. |
+| Lépéslétra | egy vezérlő: „Következő lépés 2/3”. A lépések keretes dobozok; a súgó szövege egyszer szerepel, nem minden lépés alatt. |
+| Hivatalos feladat sor | cím, forrás, pontdoboz; az egész sor link. |
+| Kiemelés | `mark` (kulcsmondat), versben aláhúzásszerű kiemelés. |
+| „Bővebben” blokk | `details`, lefelé nyíllal; csak Sárgakönyv-mélységű kiegészítéshez. |
+| Gombok | fő (tárgyszín, 48 px), másodlagos (lemezszín, 44 px), csendes (szöveg, 40 px; telefonon 44 px). Gombon nincs nyíl, a felirat a műveletet nevezi meg. |
+| Űrlapelemek | 44 px, 10 px sarok, `--line-2` keret, fókuszban 2 px tárgyszínű körvonal. |
+| Üres, betöltő, hiba állapot | egy mondat: mi történt és mi a teendő; betöltésnél a tartalom helyén halvány lemez, pörgő ikon nincs. |
+| Értesítés (toast), párbeszédablak | lap a lap fölött (az egyetlen kivétel), alul középen, 4 mp; a párbeszédablak `dialog`, a fókusz bent marad. |
 
-Minden fejezet felépítése: sorszám, cím, egymondatos cél (`.lxc-h`), tartalom, a végén az ahhoz a lépéshez tartozó „Ellenőrizd magad” kérdések. A fejezettérkép (`.lx-map`) asztali nézetben bal oldalon áll, mobilon a fejléc alatt kinyitható sáv; a fejezet végére érve pipa kerül mellé. A fejlécben a haladássáv mutatja, hány fejezet van kész.
-
-**Irodalom.**
-- **Fejezetek:** kor és irányzat (korszakjelölő, kontextus) → szerző (szerzői adatlap, életút-idősáv és időrendi lista; több szerzőnél élettartam-sáv) → művek (művenként keletkezés, műfaj, téma, szerkezet és kompozíció, értelmezési kulcsok; összesítő cím–műfaj–év táblázat) → a művek szövege → témák és motívumok → értelmezés (vezérszavas szempontkártyák, memoriter-idézetek) → fogalmak és eszközök.
-- **Alkalmazás és ismétlés:** elemzés lépésről lépésre, kapcsolódások és összevetés.
-- **Nem irodalmi leckék:** nyelvtan és szövegalkotás ugyanezt a vázat kapja, tantárgyi fejezetek nélkül.
-
-**Történelem.**
-- **Fejezetek:** idővonal (korszakjelölő, arányos idősáv, időrendi lista, kulcsévszám kiemelve) → a korszak röviden → okok és következmények (ok → következmény lánc, hosszú távú következmények) → ábrákon (szerkezet, folyamat, összevetés) → térkép és atlasz → magyar és egyetemes összefüggések → szereplők → fogalmak.
-
-**Haladás.**
-- **Mentett lépések:** a 7 mentett lépés (0–6) változatlan. Egy lépés akkor teljesül, ha a hozzá tartozó utolsó fejezet végére értél.
-- **Lecke kész:** irodalomban a „Kész” állapotgombbal, történelemben a „Lecke kész” gombbal.
-- **Fejezetenkénti haladás:** irodalomban `mner1:learn` → `ch`, történelemben `tortkozep.v1.lessons` → `ch`.
-- **Régi linkek:** a régi lépéslinkek (`#/tananyag/<lecke>/<lépés>`) a megfelelő fejezetre ugranak.
-
-**Közös CSS.** A `/* LX-BEGIN */` … `/* LX-END */` blokk a két `styles.css`-ben betűre azonos. Előtte egy-egy sor `--lx-*` álnév köti az oldal saját tokenjeihez.
-
-Komponensek:
-- **Szerkezet:** `.lx-phase`, `.lxc`, `.lx-take`, `.lx-recall`/`.lx-rc`.
-- **Idő:** `.lx-tl`, `.lx-axis`, `.lx-era`, `.lx-life`.
-- **Kapcsolatok:** `.lx-flow`, `.lx-long`, `.lx-cmp`.
-- **Szereplők és művek:** `.lx-people`, `.lx-works`/`.lx-work`, `.lx-wt`, `.lx-themes`.
-- **Szövegszerkezet:** `.lx-leads`, `.lx-steps`, `.lx-defs`, `.lx-box`, `.lx-end`.
-
-## Paletta (Truffle márka- és termékszínek)
-A truffle.net/at stíluslapjának márkaszínei: krém `#f2ebe2`, köd `#e9ebed`, narancs `#fc4c02`, meleg fekete `#262420`. A termékfotók tónusai: homok, dió, mályva, acél, égkék és rózsa. Minden szín jelentést hordoz, mindkét tantárgyban ugyanazt (a `--p-*` tokenek a közös LX-blokkban vannak, világos és sötét változattal):
-- **narancs:** érettségin ez kell, kulcsévszám, haladássáv, aktuális fejezet;
-- **homok, dió:** jegyezd meg, okok, elemzési vázlat, szereplők csomópontjai;
-- **mályva:** felidézés, önellenőrzés, idézet, gyakorlás;
-- **égkék:** tipp;
-- **rózsa:** gyakori hiba, valamint szerelem a kapcsolati ábrán;
-- **acél:** következmény, kapcsolódás, szerkezeti lépések;
-- **meleg fekete:** elsődleges gomb, kiemelt korszak, a főhős csomópontja.
-
-## Felületi réteg (UI) – Truffle-alapú finomítás
-Forrás: a truffle.net/at oldal böngészőben megnyitva, a stíluslapjából kiolvasott tokenekkel. Másodlagos minták: Linear (halványuló menü, éles 1 px keret), Fey (törtfehér oldal), Onepond (hajszálvonalas pirulagombok).
-
-**Központi tokenek** (a `/* UI-BEGIN */` … `/* UI-END */` blokk betűre azonos a két `styles.css`-ben):
-- **Gombok:** `--btn` (fekete 84% → 100%), `--btn2` (fekete 6% → 11%), `--ghost-hover`. Átlátszóságra épülnek, ezért színes háttéren is jók.
-- **Vonalak és kitöltések:** `--u-line*`, `--u-fill-1…3`.
-- **Árnyékok:** `--u-shadow-1`, `--u-shadow-2`, `--u-shadow-pop`.
-- **Mozgás:** `--u-ease-in` (be: 250 ms, cubic-bezier(.16,1,.3,1)), `--u-ease-out` (ki: 300 ms, cubic-bezier(.22,1,.36,1)).
-- **Sötét mód:** mindegyik tokennek van saját értéke.
-
-A `/* UI-SUBJ-BEGIN */` sor adja a tantárgyi árnyalatot:
-- **Oldalháttér:** törtfehér.
-- **Derengés a lap tetején:** `--u-page-glow`.
-- **Színmező a kiemelt panel mögött:** `--u-field`, irodalomban barack-rózsa, történelemben ködös acélkék.
-- **A sötét sáv derengése:** `--u-band-glow`.
-
-**Hátterek.** A Haladás blokk (`.band`) sötét szakasz, amelyben a szín-tokenek helyben vannak újradefiniálva. A „vizsga” blokk (`.band.tint`) tantárgyi színmezőt kap.
-
-**Komponensek.**
-- **Gombok:** egységes 8 px sarok, finom árnyék az elsődleges gombon, hajszálvonalas szellemgomb, lenyomáskor 0,97-es kicsinyítés.
-- **Fenti sáv:** az aktív pont narancs pötty és kitöltött pirula; rámutatáskor a többi menüpont elhalványul; az ikongombokon súgócímke jelenik meg.
-- **Alsó menü:** az aktív elem fehér pirulát és narancs ikont kap.
-- **Kártyák:** fehérek, hajszálvonallal, rámutatáskor 2 px-et emelkednek.
-- **Listasorok:** rámutatáskor kitöltés áttűnik be, a nyíl elmozdul.
-- **Haladássáv:** 3 px, narancs, növekvő animációval.
-- **Mezők:** rámutatáskor sötétedő keret, fókuszkor gyűrű.
-- **Lenyílók:** csak nyitáskor animálnak, a tartalom azonnal fókuszálható.
-- **Felugró elemek:** a párbeszédablak elmosott háttérrel és felugró animációval jelenik meg; az értesítés és a fogalom-magyarázat sötét, Truffle-szerű panel.
-
-**Akadálymentesség.**
-- **Fókusz:** jól látható fókuszkeret mindenhol.
-- **Kontraszt:** az ellenőrzött tokenek hexa értékek maradtak.
-- **Mozgáscsökkentés:** a `prefers-reduced-motion` minden animációt és áttűnést kikapcsol.
-
-**Közös téma.** A világos/sötét/rendszer szerinti beállítás a két tantárgyban és a közös kezdőoldalon közös: a választás az `erettsegi:theme` kulcsba is bekerül, és a másik tantárgy betöltéskor ezt veszi át (a saját beállítását is frissítve). Külön, egymástól független oldalként futtatva is működik, ott egyszerűen nincs mit átvenni.
-
-## Térképek – „Csendes atlaszlap”
-A 17 vázlattérkép az oldal arculatát követi: papírszínű szárazföld, hűvös, halvány tenger, tompított tárgyszínek és **térképenként legfeljebb egy narancs kiemelés**. Két irányt próbáltunk ki három mintán (Trianon, kétpólusú Európa, földrajzi felfedezések; világos és sötét): **A „Papír + acél”** és B „Köd + homok”. Az A lett a végleges, mert a szárazföld és a tenger jobban elválik, a meleg papírszín illik az oldal krémes alapjához, az acélkék tárgyszín a Truffle semleges színeivel rokon, és sötét módban is tisztább.
-
-**Tokenek** (`--map-*`, világos / sötét; a két sötét blokk azonos):
-
-| Token | Világos | Sötét | Szerep |
-|---|---|---|---|
-| `--map-sea` / `--map-land` | `#e4ecef` / `#f7f4ef` | `#111a1e` / `#1c1b19` | tenger / szárazföld (papír) |
-| `--map-coast`, `--map-line` | `#a8a29a`, `#a3988a` | `#4f4b45`, `#6c645a` | partvonal, mai határ (szaggatott) |
-| `--map-text` / `--map-text-2` | `#2f2c28` / `#5c574f` | `#ece7df` / `#b8b0a5` | felirat / tájnév |
-| `--map-river`, `--map-water-ink` | `#7fa2b3`, `#3f6b7b` | `#5f8c9f`, `#8db5c6` | folyó, víznév |
-| `--map-halo` | `#f7f4ef` | `#1c1b19` | a feliratok papírszínű glóriája |
-| `--map-a`…`e` | rózsa `#9b3b55`, acél `#3c6878`, okker `#a87f33`, mályva `#6d5776`, olíva `#6e7f3e` | `#d27b93`, `#86b3c6`, `#d6b264`, `#b39cc0`, `#a9b979` | tárgyszínek (terület, útvonal) |
-| `--map-mix-a`…`e` | 36 / 30 / 40 / 46 / 30% | 24 / 38 / 30 / 28 / 22% | a terület kitöltése: tárgyszín ennyi %-a a papíron |
-| `--map-key`, `--map-key-ink` | `#fc4c02`, `#a63300` | `#ff6a2b`, `#ff9a6b` | az egyetlen kiemelés vonala / felirata |
-| `--map-bat` | `#a8405d` | `#e58ba3` | csatahely |
-
-A keverési arányok **világosság-létrát** adnak (világosban a kitöltések L* értéke 72–83), így a szomszédos területek színtévesztéssel is elválnak; minden területnek teljes színű körvonala és a térképen saját felirata is van, tehát semmi sem csak színnel különül el.
-
-**Rétegek és vonalak.** Tenger → szárazföld (0,7 px-es partvonal) → területek (kitöltés + 0,9 px körvonal) → folyók (1 px) → határok (régi: 1,5 px szaggatott, új: 2,1 px) → útvonalak (1,8 px, egységes nyílhegy) → frontok (2,2 px) → jelek → feliratok. A vonalvastagság képernyőpixelben értendő (`vector-effect:non-scaling-stroke`).
-
-**Kiemelés.** A térkép kulcseleme `class="key"`-t kap (narancs, 2,2–2,4 px, vékony papírszegéllyel, hogy színes kitöltésen is elváljon), a hozzá tartozó jelmagyarázat-sor `"kiemel": true`-t. Jelenleg: Trianon – az 1920-as új határ; kétpólusú Európa – a vasfüggöny; honfoglalás – a honfoglalás útja; első világháború – a frontvonalak. A `validate.py` ellenőrzi, hogy térképenként legfeljebb egy fajta kiemelt elem van, és egyezik a jelmagyarázattal.
-
-**Jelek.** Képernyőn 6–9 px, minden térképen azonos: város r = 3, főváros r = 3,6 belső ponttal, csata 8 egységes X, csillag 9 egység. Keskeny kijelzőn a `fitMapLabels()` felnagyítja őket (≈ 0,85/k-szorosra), és a saját feliratukat ugyanannyival kijjebb tolja.
-
-**Feliratok.** Öt méretlépcső: 15 (nagy terület) / 13 (ország) / 12 (táj, víz) / 11 (város, megjegyzés) / 10 (kisebb hely, csata) egység – 10 alá nem megy. Ország: verzál, 650, 0,08 em ritkítás; táj: dőlt 500, `text-2`; város 600; víz: dőlt acélkék; az évszám (3–4 jegyű szám, tartomány, a „Kr. e.” utáni szám) külön `<tspan class="y">`-ban Geist Monóval – a „Kr. e.”, a zárójel és a hónap marad a felirat betűjével. Minden feliratnak 3 px-es papírszínű glóriája van (`paint-order:stroke`).
-
-**Keret és jelmagyarázat.** A térkép, a számozott nevek és a jelmagyarázat egy 14 px-es sarkú kártyában áll; a minták a térkép jeleivel azonosak (3 px sarok, ugyanaz a keverés és körvonal, a kiemelt sor narancs). A térképlista előnézetein nincs felirat (ekkora méretben csak zaj). A „Mit figyelj meg?” `lx-box tint` doboz.
-
-**Mobil.** Ha egy felirat így sem fér el, a víz- és mellékfeliratok (`sea`, `opt`) elmaradnak, a többi helyére számjelölő kerül (Geist Mono, a lista alatta két oszlopban). Ha a jelölő nem fér a helye mellé, vékony mutatóvonal köti oda (terület esetén kis ponttal a felirat helyén); zsúfolt helyen kisebb jelölőt kap.
-
-**Buktató.** Az oldal általános osztályai (`.small`, `.opt`) az SVG-feliratokra is illeszkednének, és felülírnák a `font-size` attribútumot – ezért ezek a szabályok `:not(:where(text))` megszorítást kapnak.
-
-**Ellenőrzés (utolsó mérés).** Feliratütközés 1280 px-en 0, 390 és 320 px-en 0 (elforgatott feliratok valódi alakjával); felirat × jel takarás 1280 px-en 0. Számozott / elrejtett felirat összesen 390 px-en 61 / 75, 320 px-en 110 / 131 (a csata- és helynevek most valóban skálázódnak – korábban a `.small` ütközés miatt mobilon ~6 px-esek voltak). Szövegkontraszt a glórián mindenhol ≥ 4,87:1; tárgyszín-körvonal a papíron ≥ 3,33:1; a kitöltések legkisebb CIEDE2000-eltérése protan/deutan/tritan szimulációval világosban 4,8, sötétben 5,3 (korábban 1,0 és 0,7). Méret: +8,8 KB.
-
-## Mozgás
-Truffle-görbék: `cubic-bezier(.22,1,.36,1)` és `(.16,1,.3,1)`. Rövid beúszás oldalváltáskor, görgetésre előtűnő szakaszok, finom hover-átmenetek, haladássáv-növekedés. `prefers-reduced-motion` mindent kikapcsol; alapállapotban minden látszik.
+**Tárgyi pillanatok** (itt van a gazdagság, minden más csendes):
+- **Irodalom:** a vers Literatában, lemezen (24 px, telefonon 20 px), a kulcsszavak („még” – „már”) kiemelve, alatta a lépéslétrás elemzés. A meglévő szereplőtérkép („buboréktó”) lemezre kerül, a v8 tokenjeivel.
+- **Töri:** az időarányos idővonal (a pont a valódi időpontnál, a felirat legalább 48 px-re az előzőtől, könyökös vezetővonallal; kulcsdátum tárgyszínű ponttal) és a térkép, mindkettő lemezen.
+- **Matek:** a képlet és az ábrája egy lemezen, egymás mellett (telefonon egymás alatt).
 
 ## Szabályok
-Kontraszt ≥ 4,5:1, érintési célpont ≥ 44 px, nincs vízszintes görgetés – a füsttesztek ellenőrzik.
+
+- Egy leckében minden tény egyszer szerepel; ami ismétlődne, az link.
+- Kontraszt ≥ 4,5:1 (szöveg), ≥ 3:1 (vonal, ikon, pontdoboz kerete); érintési célpont ≥ 44 px telefonon; látható fókusz; nincs vízszintes görgetés. Az axe 0 hibát jelez 390 px sötétben és 1280 px világosban.
+- Nincs kártyarács egyforma kártyákkal, kártya a kártyában, egyoldalú színes csík, jelvény és „Új” címke, „A · B · C” jellegű pontokkal elválasztott meta.
+- A szöveg rövid, konkrét, tegező; felkiáltójel és töltelékszöveg nincs; a számok mellé kerül, mihez képest értendők („3 lecke van hátra a témakörből”).
