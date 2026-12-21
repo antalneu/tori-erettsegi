@@ -530,8 +530,8 @@
       var pos = bar.querySelector('.ers-chpos'), tog = bar.querySelector('.ers-chtog');
       secs.forEach(function (x, i) {
         var nx = secs[i + 1], nav = document.createElement('nav');
-        nav.className = 'ers-chn'; nav.setAttribute('aria-label', 'Lépés a fejezetek között');
-        nav.innerHTML = (i ? '<button type="button" class="ers-btn ghost" data-ch="prev">Előző fejezet</button>' : '') +
+        nav.className = 'ers-chn'; nav.setAttribute('aria-label', 'Lépés a részek között');
+        nav.innerHTML = (i ? '<button type="button" class="ers-btn ghost" data-ch="prev">Előző rész</button>' : '') +
           '<button type="button" class="ers-btn primary" data-ch="next">' + (nx ? 'Kész, következő: ' + U.esc(title(nx)) : 'Kész, a lecke végére') + '</button>';
         var em = x.querySelector('.lxc-end'); x.insertBefore(nav, em && em.parentNode === x ? em : null);
       });
@@ -543,7 +543,7 @@
         phases.forEach(function (p) { p.hidden = one && p !== phaseOf[cur]; });
         if (end) end.hidden = one && cur !== ids[ids.length - 1];
         var i = ids.indexOf(cur);
-        pos.textContent = one ? (i + 1) + ' / ' + ids.length + ' fejezet' : ids.length + ' fejezet egy oldalon';
+        pos.textContent = one ? (i + 1) + ' / ' + ids.length + ' rész' : ids.length + ' rész egy oldalon';
       }
       function focusSec(x) {
         try { x.scrollIntoView({ block: 'start' }); } catch (e) { /* régi böngésző */ }
@@ -559,7 +559,7 @@
         if (m === 'one') { m = 'all'; apply(); focusSec(byId(cur)); }
         else { cur = inView(); m = 'one'; apply(); focusSec(byId(cur)); }
         tog.focus({ preventScroll: true });
-        U.lsSet(KEY, m); ERS.ui.say(m === 'one' ? 'Fejezetenkénti nézet' : 'A teljes lecke egy oldalon');
+        U.lsSet(KEY, m); ERS.ui.say(m === 'one' ? 'Részenkénti nézet' : 'A teljes lecke egy oldalon');
       });
       root.addEventListener('click', function (e) {
         var b = e.target.closest && e.target.closest('[data-ch]');
