@@ -277,14 +277,6 @@
   ],
   "hibak": [
    {
-    "hiba": "A liberalizmust az általános választójoggal azonosítani.",
-    "helyesen": "A 19. századi liberálisok többsége vagyoni vagy műveltségi cenzushoz kötötte a választójogot; az általános választójogot a demokraták követelték."
-   },
-   {
-    "hiba": "A konzervativizmust minden változás elutasításának tekinteni.",
-    "helyesen": "A konzervatívok a forradalmat és a hirtelen változást utasították el, a fokozatos reformot elfogadták."
-   },
-   {
     "hiba": "A nacionalizmust mindig szembeállítani a liberalizmussal.",
     "helyesen": "A 19. század első felében a kettő gyakran szövetséges volt (liberális nacionalizmus): a nemzetállam és az alkotmányos szabadság együtt volt a cél."
    },
@@ -298,15 +290,11 @@
    }
   ],
   "osszefoglalas": [
-   "A 19. század három nagy eszméje: liberalizmus, nacionalizmus, konzervativizmus.",
-   "Liberalizmus: egyéni szabadság, szabadságjogok, jogegyenlőség, alkotmányosság, népképviselet, hatalmi ágak megosztása, szabad verseny.",
-   "Nacionalizmus: a nemzet a legfontosabb közösség; cél a nemzeti egység és önállóság, a nemzetállam.",
+   "A 19. század három nagy eszméje a liberalizmus, a nacionalizmus és a konzervativizmus; mindhárom a felvilágosodásra és a francia forradalom tapasztalatára felelt.",
+   "Liberalizmus: egyéni szabadság, szabadságjogok, jogegyenlőség, alkotmányosság, népképviselet, hatalmi ágak megosztása; gazdasági ága (Adam Smith) a szabad versenyt hirdette.",
+   "Nacionalizmus: a nemzet a legfontosabb közösség; előbb kulturális téren (nyelv, múlt, irodalom) jelent meg, majd politikai célt kapott: a nemzetállamot.",
    "Konzervativizmus: hagyomány, vallás, tekintély, fokozatosság; a forradalom elutasítása (Burke, Metternich).",
-   "A gazdasági liberalizmus megalapozója Adam Smith: szabad verseny, „láthatatlan kéz”.",
-   "Az 1848-as forradalmak liberális és nemzeti célokat tűztek ki.",
-   "Magyarországon a reformkor vezetői (Kossuth) liberális nacionalisták voltak; a politikai nemzet elve ütközött a nemzetiségek törekvéseivel.",
-   "Az eszmék három forradalmi hullámban ütköztek az 1815-ös renddel: 1820-as évek, 1830-as évek, 1848 („népek tavasza”: Párizs, Bécs, Pest).",
-   "A nacionalizmus előbb kulturális téren jelent meg (nyelv, múlt, irodalom), majd politikai célt kapott: a nemzetállamot."
+   "Az eszmék forradalmi hullámokban ütköztek a bécsi kongresszus rendjével; a „népek tavasza” liberális és nemzeti célokat tűzött ki. Magyarországon a reformkor vezetői liberális nacionalisták voltak, a politikai nemzet elve viszont ütközött a nemzetiségek törekvéseivel."
   ],
   "onellenorzes": {
    "gyors": [
@@ -448,10 +436,9 @@
      "A nacionalizmus szerint a nemzetet a **közös terület, nyelv, kultúra, hagyományok és történelem** fűzi össze. Kirekesztővé (negatívvá) válik, ha a többség a saját nyelvét, kultúráját akarja ráerőltetni a kisebbségekre.",
      "A konzervativizmus a francia forradalom **terrorja és egyházellenessége** láttán erősödött meg; a változást csak fokozatos reformokkal, forradalom nélkül tartotta elfogadhatónak.",
      "A **felvilágosodás** a 18. században Angliából indult, és Franciaországban érte el csúcspontját. Az ész erejébe vetett hittel készítette elő a 19. század eszméit.",
-     "A nacionalizmus két szinten jelent meg. **Kulturálisan**: a nemzeti nyelvért folyó küzdelem, a történelmi múlt kutatása, a hagyományok, népzene, néptánc, irodalom ápolása. **Politikailag**: az egységes, független nemzetállam megteremtése, ez közös cél volt a liberalizmussal.",
-     "A konzervativizmus jelszava lehetne: „régiből, ami jó, megtartani, s egyszerre javítani”. Nem gyökeres változást, hanem lassú, fokozatos reformokat akart.",
-     "A forradalmi hullámok: az **1820-as években** Spanyolország, Itália (Nápoly, Piemont) és Görögország (szabadságharc a török ellen); **1830-ban** a párizsi júliusi forradalom, Belgium függetlenné válása és a lengyel felkelés; **1848-ban** a „népek tavasza”.",
-     "A munkásság érdekeit képviselő **szocializmust** és **marxizmust** (Marx és Engels: *Kommunista kiáltvány*, 1848) a Polgári nemzetállam és marxizmus lecke tárgyalja."
+     "A nacionalizmus a kulturális szakasz után **politikai** célt kapott: az egységes, független nemzetállam megteremtését – ez közös cél volt a liberalizmussal.",
+     "A konzervativizmus jelszava lehetne: „régiből, ami jó, megtartani, s egyszerre javítani”.",
+     "A hullámok részletei: Itáliában Nápoly és Piemont mozdult meg, a görögök a török ellen vívtak szabadságharcot; Párizsban 1830-ban a júliusi forradalom győzött, Belgium pedig függetlenné vált."
     ]
    },
    {
@@ -587,7 +574,7 @@
    "Az elektromosság átalakította a mindennapokat: villanyvilágítás, villamos, telefon; a munka függetlenné vált a napszakoktól."
   ],
   "osszefuggesek": {
-   "magyar": "Magyarországon az iparosodás késve indult. A reformkorban kezdődött a gőzhajózás és a vasútépítés, Széchenyi a közlekedés fejlesztését sürgette; a svájci származású **Ganz Ábrahám** 1844-ben Budán öntödét alapított, ahol kéregöntésű vasúti kerekeket gyártott. A dualizmus korában (1867 után) gyorsult fel a fejlődés: a Ganz gyár mérnökei (Zipernowsky Károly, Bláthy Ottó, Déri Miksa) kifejlesztették a transzformátort, Kandó Kálmán a villamos vasúti vontatásban alkotott; Budapest a malomipar és a gépipar központja lett. Az állam vasútépítéssel és iparfejlesztéssel segítette a felzárkózást (lásd a dualizmus kori gazdaságról szóló leckét).",
+   "magyar": "Magyarországon az iparosodás késve indult. A reformkorban kezdődött a gőzhajózás és a vasútépítés, Széchenyi a közlekedés fejlesztését sürgette; a svájci származású **Ganz Ábrahám** 1844-ben Budán öntödét alapított, ahol kéregöntésű vasúti kerekeket gyártott. A dualizmus korában (1867 után) gyorsult fel a fejlődés: a Ganz gyár mérnökei (Zipernowsky Károly, Bláthy Ottó, Déri Miksa) kifejlesztették a transzformátort, Kandó Kálmán a villamos vasúti vontatásban alkotott; Budapest a malomipar és a gépipar központja lett. Az állam vasútépítéssel és iparfejlesztéssel segítette a felzárkózást.",
    "egyetemes": "Az első hullám központja Nagy-Britannia (Manchester – a pamutipar központja, „Cottonopolis”), ezért nevezték a „világ műhelyének”; a Brit Birodalom gyarmatai adták a nyersanyagot és a piacot. A második hullámban az USA (Edison, Ford; New York – az első nagy központi áramelosztó erőművek egyike, a Pearl Street Station, 1882) és Németország (vegyipar, elektrotechnika) vette át a vezetést."
   },
   "fogalmak": [
@@ -832,16 +819,11 @@
    }
   ],
   "osszefoglalas": [
-   "Az ipari forradalom a kézi termelésről a gépi nagyiparra való áttérés.",
-   "Első hullám (kb. 1760-tól, Nagy-Britannia): textilipar (fonógép, szövőgép), Watt gőzgépe (1769), gyár, vasút (1825, 1830), gőzhajó.",
-   "Az első hullám okai Angliában: tőke, gyarmatok (gyapot, piac), munkaerő, szén és vas, kereskedelem.",
-   "Második hullám (19. sz. utolsó harmada–1914, USA és Németország): kutatás-fejlesztés, elektromosság, kőolaj, vegyipar, acél, robbanómotor, autó.",
-   "Edison (izzólámpa, 1879), Ford (T-modell 1908, futószalag 1913) – tömegtermelés.",
-   "Magyarország: Ganz Ábrahám öntödéje (1844), Ganz gyár – transzformátor, Kandó Kálmán; a dualizmus korában gyors iparosodás.",
-   "Következmények: urbanizáció, munkásság kialakulása, munkanélküliség, környezetszennyezés, monopóliumok, világgazdaság.",
-   "Az angliai kezdet feltételei: gyarmati nyersanyag és piac, bekerítések, manufaktúrák, 1689-es jognyilatkozat és alkotmányos monarchia.",
-   "A második hullám új ágazatai: acél, robbanómotor, autó, elektromosság, vegyipar, telefon; magyar vonatkozás: Csonka–Bánki, Galamb, Puskás, Bláthy–Déri–Zipernowsky, Kandó.",
-   "A tőkekoncentráció monopóliumokhoz és pénztőkéhez vezetett, a szabad verseny helyét részben a nagyvállalatok vették át."
+   "Az ipari forradalom Nagy-Britanniában indult: gyarmati nyersanyag és piac, kereskedelmi tőke, a bekerítésekkel felszabaduló munkaerő, szén és vas, valamint az alkotmányos monarchia adta a feltételeket.",
+   "Az első hullám a textilipar munkagépeivel, Watt gőzgépével, a gyárral, a vasúttal és a gőzhajóval alakította át a termelést és a közlekedést.",
+   "A második hullámban a kutatás-fejlesztés hozta az újításokat: elektromosság, kőolaj, vegyipar, acél, robbanómotor, autó, telefon; a futószalag a tömegtermelést indította el.",
+   "Magyar vonatkozások: Ganz Ábrahám öntödéje és a Ganz gyár (transzformátor: Bláthy–Déri–Zipernowsky; Kandó Kálmán), Csonka–Bánki, Galamb, Puskás; a dualizmus korában gyors iparosodás.",
+   "Következmények: urbanizáció, munkásság, munkanélküliség, környezetszennyezés, világgazdaság; a tőkekoncentráció monopóliumokhoz és pénztőkéhez vezetett, a szabad verseny helyét részben a nagyvállalatok vették át."
   ],
   "onellenorzes": {
    "gyors": [
@@ -991,9 +973,7 @@
      "A gőzgépet először a **bányák víztelenítésére** (gőzszivattyúként) használták. A bányászok biztonságát a **Davy-lámpa** növelte, amely jelezte a robbanásveszélyes gázt.",
      "Az **esztergagép** révén szabványos alkatrészeket tudtak gyártani – a gépeket már gépek állították elő.",
      "A vízi közlekedés átalakulása **Fulton gőzhajójával** (1807) kezdődött.",
-     "A gyors városnövekedés új gondokat hozott: **ivóvízellátás, csatornázás, közlekedés**; erősödött a népmozgás és a környezetszennyezés (levegő, folyók).",
-     "Időrend: az **első ipari forradalom** a 18. század második felében Angliában indult (textilipar, gőzgép, vasút, gőzhajó), a **második** a 19. század második felében, főleg Németországban és az USA-ban (elektromosság, vegyipar, robbanómotor, acél, autó).",
-     "Második hullám (19. sz. utolsó harmada–1914, USA és Németország): kutatás-fejlesztés, elektromosság, kőolaj, vegyipar, acél, robbanómotor, autó."
+     "A gyors városnövekedés új gondokat hozott: **ivóvízellátás, csatornázás, közlekedés**; erősödött a népmozgás és a környezetszennyezés (levegő, folyók)."
     ]
    },
    {
@@ -1004,8 +984,7 @@
      "A világgazdaságban kialakult a fejlett **centrum** és az elmaradottabb **periféria**. Nagy-Britannia vezető szerepét gyarmatbirodalma is biztosította – jelképe **Viktória királynő** (ur. 1837–1901) lett.",
      "A **monopóliumok** formái: a **kartell** (árban, piacfelosztásban egyeznek meg a cégek), a **szindikátus** (közös értékesítés), a **tröszt** (teljes összeolvadás) és a **konszern** (különböző ágazatok vállalatai egy irányítás alatt).",
      "A tőkések egyre gyakrabban fektettek be gyarmatokon és elmaradott országokban, mert ott nagyobb volt a haszon – ez a **tőkekivitel**. A legismertebb bankárcsalád a **Rothschild** család volt.",
-     "Az autógyártás húzóágazat lett: a robbanómotorhoz benzin kellett, ez felpörgette a kőolaj-finomítást. A **Ford T-modell** (tervezésében **Galamb József** is részt vett) futószalagon készült, de igazi tömegtermék csak a két világháború között lett.",
-     "A második ipari forradalom végére a szabadversenyes kapitalizmust a **monopolkapitalizmus** váltotta fel: néhány óriásvállalat határozta meg a piacot és az árakat."
+     "Az autógyártás húzóágazat lett: a robbanómotorhoz benzin kellett, ez felpörgette a kőolaj-finomítást. A **Ford T-modell** (tervezésében **Galamb József** is részt vett) futószalagon készült, de igazi tömegtermék csak a két világháború között lett."
     ]
    },
    {
@@ -1334,7 +1313,7 @@
    },
    {
     "ev": "1841",
-    "esemeny": "Kossuth a Pesti Hírlap szerkesztője; Széchenyi–Kossuth vita (Kelet népe)"
+    "esemeny": "Széchenyi–Kossuth vita (Kelet népe)."
    },
    {
     "ev": "1841–1844",
@@ -1406,24 +1385,16 @@
     "helyesen": "Az érdekegyesítés átfogó program (a nemesség és a nép érdekeinek összekapcsolása), a közteherviselés ennek egyik eleme (a nemesség is adózzon)."
    },
    {
-    "hiba": "A reformkor pártjai közül a Konzervatív Pártot Dessewffy Aurélhoz kötni.",
-    "helyesen": "Dessewffy Aurél 1842-ben meghalt; az 1846-os Konzervatív Párt vezetője öccse, Emil Dessewffy volt."
-   },
-   {
     "hiba": "Azt gondolni, hogy a vármegye élén a király kinevezettje, a főispán irányított mindent.",
     "helyesen": "A megyei élet gyakorlati irányítója a választott alispán és a közgyűlés volt; a megye így a rendi ellenállás bástyájává válhatott."
    }
   ],
   "osszefoglalas": [
-   "Reformkor: 1830–1848; nyitánya Széchenyi *Hitel* című műve (1830); az első reformországgyűlés 1832–1836, Pozsonyban.",
-   "Fő kérdések: a magyar nyelv ügye (1844: magyar államnyelv), a jobbágykérdés (örökváltság, jobbágyfelszabadítás), a polgári alkotmányosság (közteherviselés, jogegyenlőség, népképviselet).",
-   "A reformellenzék programja az érdekegyesítés: kiváltságok feladása, jogkiterjesztés.",
-   "Széchenyi: gazdasági modernizáció, fokozatosság, Béccsel egyetértésben (MTA, Lánchíd, gőzhajózás, Duna-szabályozás).",
-   "Kossuth: Pesti Hírlap, nyilvánosság, kötelező örökváltság állami kárpótlással, közteherviselés, iparfejlesztés, Védegylet (1844); a reformellenzék vezére lett.",
-   "1847: Ellenzéki Párt és Ellenzéki nyilatkozat (Deák) – az 1848-as törvények előképe.",
-   "A magyar nemzetállami törekvések (politikai nemzet) és a nemzetiségek érdekei között feszültség alakult ki.",
-   "A reformkor pártjai: a Konzervatív Párt (1846), az Ellenzéki Kör és Ellenzéki Nyilatkozat (1847), a centralisták és a Fiatal Magyarország.",
-   "Gazdaság: gőzhajózás, Pest–Vác vasút (1846), bankok (Pesti Takarékpénztár 1840), gyáripar; kivitel: búza, szarvasmarha, bor."
+   "A reformkor a polgári átalakulás előkészítése volt, nyitánya Széchenyi *Hitel* című műve; fő kérdései a magyar nyelv ügye, a jobbágykérdés (örökváltság, jobbágyfelszabadítás) és a polgári alkotmányosság (közteherviselés, jogegyenlőség, népképviselet).",
+   "A reformellenzék programja az érdekegyesítés volt: a nemesség feladja kiváltságait, a jogokat pedig kiterjesztik a nem nemesekre.",
+   "Széchenyi a gazdaság felől, fokozatosan és Béccsel egyetértésben modernizált (MTA, Lánchíd, gőzhajózás, Duna-szabályozás); Kossuth a nyilvánosságra támaszkodva gyorsabb politikai átalakítást, kötelező örökváltságot állami kárpótlással és iparvédelmet (Védegylet) sürgetett.",
+   "A politikai erők pártokba szerveződtek: Konzervatív Párt, Ellenzéki Párt és Deák Ellenzéki nyilatkozata – az 1848-as törvények előképe –, mellettük a centralisták és a Fiatal Magyarország.",
+   "Megindult a gazdasági modernizáció (gőzhajózás, vasút, bankok, gyáripar), a magyar nemzetállami törekvések (politikai nemzet) és a nemzetiségek érdekei között viszont feszültség alakult ki."
   ],
   "onellenorzes": {
    "gyors": [
@@ -1562,7 +1533,7 @@
      "A **Budapest** nevet először Széchenyi használta; a három város (Pest, Buda, Óbuda) hivatalos egyesítésére csak **1873-ban** került sor.",
      "Az **1838-as pesti árvíz** után klasszicista stílusban épült újjá a város; az árvízi mentésben **Wesselényi Miklós** tűnt ki („az árvízi hajós”).",
      "A reformkor kezdetét a kutatók **1825-re** (az első reformországgyűlés) vagy **1830-ra** (a *Hitel* megjelenése) teszik; vége 1848. március 15.",
-     "Gazdaság: gőzhajózás, Pest–Vác vasút (1846), bankok (Pesti Takarékpénztár 1840), gyáripar; kivitel: búza, szarvasmarha, bor."
+     "Gazdaság: gőzhajózás, Pest–Vác vasút, bankok (Pesti Takarékpénztár 1840), gyáripar; kivitel: búza, szarvasmarha, bor."
     ]
    },
    {
@@ -1578,12 +1549,12 @@
     "pontok": [
      "**1791-ben Bécsben** született; apja, Széchényi Ferenc alapította a **Nemzeti Múzeum** gyűjteményét, anyja a haladó szellemű Festetics családból származott.",
      "**Angliai útjai** során látta az ipari forradalom eredményeit, és döbbent rá Magyarország elmaradottságára.",
-     "Fő művei: **Hitel** (1830), **Világ** (1831), **Stádium** (1833). A *Hitel* szerint az **ősiség** a fejlődés gátja: a bank nem adhatott hitelt a nemesi birtokra, mert nem foglalhatta le (a kihalt család földje a koronára szállt vissza – **háramlás**).",
+     "Fő művei: **Hitel**, **Világ** (1831), **Stádium** (1833). A *Hitel* szerint az **ősiség** a fejlődés gátja: a bank nem adhatott hitelt a nemesi birtokra, mert nem foglalhatta le (a kihalt család földje a koronára szállt vissza – **háramlás**).",
      "A *Stádium* **12 pontja**: jogegyenlőség, a föld szabad adás-vétele (polgár is birtokolhasson), a **robot helyett bérmunka**, a céhek helyett gyárak, a közterhek közös viselése az infrastruktúra (utak, folyószabályozás) kiépítésére.",
      "Alkotásai közül: a **Lánchíd** – a hídpénzt a nemeseknek is fizetniük kellett, ezért a közteherviselés első lépésének tekintették (a hidat az angol **William Tierney Clark** tervezte, a skót **Clark Ádám** építette) –, a dunai és balatoni **gőzhajózás**, a pesti **hengermalom**, a **Nemzeti Kaszinó** és a lóversenyek (*Lovakrul*).",
      "1848 szeptemberében idegösszeroppanást kapott, a **döblingi** szanatóriumba került. Ott írt, névtelenül kiadott Bach-ellenes vitairata (*Ein Blick*, 1859) miatt a rendőrség zaklatta; 1860-ban öngyilkos lett.",
-     "**Széchenyi** tevékenysége: a pesti **kaszinó** (1827), lóversenyek, gőzhajózás, folyószabályozás, a Vaskapu hajózhatóvá tétele, a Lánchíd, az **Óbudai Hajógyár** kezdeményezése. Főnemesként saját vagyonát is befektette. Programja a gazdaság felől érvelt, és a Habsburgokkal jó viszonyra törekedett, mert félt a forradalomtól és Oroszországtól.",
-     "A *Hitel* (1830) szerint a fejlődés fő akadálya az ősiség és a hitelhiány. Széchenyi azt javasolta, hogy nem nemes is birtokolhasson földet (**jus proprietatis**, birtokbírhatás joga), mert a nemesi vámmentesség és kiváltságok gátolják a jövedelmező gazdálkodást."
+     "Széchenyi kezdeményezte a Vaskapu hajózhatóvá tételét és az **Óbudai Hajógyárat** is; főnemesként saját vagyonát is befektette. Programja a gazdaság felől érvelt, és a Habsburgokkal jó viszonyra törekedett, mert félt a forradalomtól és Oroszországtól.",
+     "Széchenyi szerint a nemesi kiváltságok, köztük a vámmentesség, gátolták a jövedelmező gazdálkodást, ezért a nem nemesek birtokszerzését (**jus proprietatis**) is támogatta."
     ]
    },
    {
@@ -1591,10 +1562,10 @@
     "pontok": [
      "Az udvar az ellenzék vezetőit perbe fogta: **Kossuthot 1837-ben** letartóztatták (a kéziratos országgyűlési és törvényhatósági tudósításai miatt), és **Wesselényit** is elítélték; 1840-ben amnesztiával szabadultak.",
      "V. Ferdinánd (1835–1848) idején **Metternich** határozottan fellépett a reformerekkel szemben, az 1830-as évek végén lelassult az átalakulás.",
-     "Szabadulása után Kossuth a **Pesti Hírlap** szerkesztője lett (1841) – az udvar egyes vélekedések szerint azért engedte, hogy így cenzúrázni tudja.",
+     "Szabadulása után Kossuth a **Pesti Hírlap** szerkesztője lett – az udvar egyes vélekedések szerint azért engedte, hogy így cenzúrázni tudja.",
      "Kossuth elképzelése szerint a jobbágy földjét **állami kárpótlással** váltják meg, amit a jobbágy később részletekben visszafizet; a földesúr a kapott pénzből korszerűsítheti birtokát.",
      "A konzervatívok közül a **fontolva haladók** (pl. Dessewffy Aurél) elfogadták a lassú reformokat, de a Habsburg-kapcsolatot a Pragmatica Sanctio keretei között akarták megőrizni.",
-     "**Kossuth** az 1832–36-os országgyűlésen a távollévő főrendek követeként vett részt, és **Országgyűlési Tudósításaival** lett ismert. **1841–1844** között a **Pesti Hírlapot** szerkesztette. A **Védegylet** (1844) tagjai vállalták, hogy 6 évig csak hazai iparcikket vesznek, ha az kapható. Céljuk a hazai ipar védelme és az örökös tartományoktól való függés csökkentése volt.",
+     "**Kossuth** az 1832–36-os országgyűlésen a távollévő főrendek követeként vett részt, és **Országgyűlési Tudósításaival** lett ismert. A **Védegylet** tagjai 6 évre vállalták, hogy csak hazai iparcikket vesznek, ha az kapható; céljuk az örökös tartományoktól való függés csökkentése volt.",
      "Kossuth célja azonos volt Széchenyiével (polgárosodó, erős Magyarország), de a politikai átalakítást, a szabadságjogokat (törvény előtti egyenlőség, sajtószabadság) és a parasztság bevonását (érdekegyesítés) is sürgette.",
      "Az **önkéntes örökváltság** alapján a jobbágy a földesúrral kötött szabad megállapodással megválthatta szolgáltatásait és telkét. 1840-ben törvény lett, de pénz híján csak nagyon kevesen éltek vele, és a jobbágyság nagy része addigra már zsellér volt.",
      "**Wesselényi Miklós** *Balítéletekről* (1833) című műve a nemesi előjogok feladását és a jobbágyság helyzetének javítását sürgette."
@@ -1898,21 +1869,14 @@
    {
     "hiba": "Az áprilisi törvények teljes függetlenséget hoztak.",
     "helyesen": "Magyarország a Habsburg Birodalom része maradt, közös uralkodóval; a hadügy és pénzügy viszonya rendezetlen volt. A függetlenséget csak 1849. április 14-én mondták ki."
-   },
-   {
-    "hiba": "Az áprilisi törvényeket tökéletesnek tekinteni.",
-    "helyesen": "Hiányosságaik: nem szabályozták pontosan Ausztria és Magyarország viszonyát (hadsereg, külképviselet), nem foglalkoztak a nemzetiségekkel, és a zsellérek, telkes jobbágyok követelései nem teljesültek."
    }
   ],
   "osszefoglalas": [
-   "1848: európai forradalmak; március 13. Bécs – Metternich bukása; március 3. Kossuth felirati javaslata Pozsonyban.",
-   "1848. március 15.: a márciusi ifjak (Petőfi, Jókai, Vasvári) vér nélküli pesti forradalma; 12 pont és *Nemzeti dal* cenzúra nélkül; Táncsics kiszabadítása.",
-   "Március 17.: Batthyány Lajos az első felelős magyar kormány miniszterelnöke.",
-   "1848. április 11.: V. Ferdinánd szentesíti az áprilisi törvényeket.",
-   "Fő törvények: felelős kormány, évenkénti népképviseleti országgyűlés Pesten (cenzusos választójog), közteherviselés, jobbágyfelszabadítás állami kárpótlással, ősiség eltörlése, sajtószabadság, nemzetőrség, vallási egyenlőség, unió Erdéllyel.",
-   "Jelentőség: a rendiség megszűnt, létrejött a polgári, alkotmányos Magyarország – törvényes úton.",
-   "Rendezetlen maradt: a nemzetiségek helyzete, a hadügy és a pénzügy viszonya a birodalomhoz.",
-   "A 12 pontban polgári (sajtószabadság, jogegyenlőség, közteherviselés) és nemzeti (felelős minisztérium, unió, évenkénti országgyűlés) célok keverednek; a Batthyány-kormányban a reformkor vezetői ültek együtt."
+   "Kossuth felirati javaslata után az európai forradalmi hullám és Metternich bukása nyomán Pesten a márciusi ifjak (Petőfi, Jókai, Vasvári) vér nélküli forradalmat vittek véghez: 12 pont és *Nemzeti dal* cenzúra nélkül, Táncsics kiszabadítása.",
+   "A 12 pontban polgári (sajtószabadság, jogegyenlőség, közteherviselés) és nemzeti (felelős minisztérium, unió, évenkénti országgyűlés) célok keverednek.",
+   "Az uralkodó Batthyány Lajost nevezte ki az első felelős magyar kormány élére – ebben a reformkor vezetői ültek együtt –, és szentesítette a pozsonyi országgyűlés által elfogadott áprilisi törvényeket.",
+   "Fő törvények: felelős kormány, évenkénti népképviseleti országgyűlés Pesten (cenzusos választójog), közteherviselés, jobbágyfelszabadítás állami kárpótlással, ősiség eltörlése, sajtószabadság, nemzetőrség, vallási egyenlőség, unió Erdéllyel; a rendiség megszűnt, és törvényes úton létrejött a polgári, alkotmányos Magyarország.",
+   "Rendezetlen maradt a nemzetiségek helyzete, valamint a hadügy és a pénzügy viszonya a birodalomhoz."
   ],
   "onellenorzes": {
    "gyors": [
@@ -2038,7 +2002,6 @@
      "Önálló **külügyminisztérium nem** jött létre, mert a Pragmatica Sanctio alapján a külügy közös volt; helyette a **„király személye körüli” minisztérium** tartotta a kapcsolatot az udvarral.",
      "A választójog **vagyoni** (földbirtok, városi ház vagy műhely, jövedelem) vagy **műveltségi** cenzushoz kötődött; aki korábban szavazhatott (pl. a nemesek), megtarthatta jogát.",
      "Megszűnt az úrbéri viszony: a **robot, a kilenced és az úriszék**, eltörölték az ősiséget, és a nemesek is adófizetők lettek (**közteherviselés**).",
-     "A forradalom és szabadságharc időkerete: **1848. március 15. – 1849. augusztus 13.** A szabadságharc Jellasics támadásával kezdődött (1848. szeptember 11.).",
      "Az áprilisi törvények hiányosságai: nem rendezték pontosan Ausztria és Magyarország viszonyát (közös hadsereg, külügy, pénzügy); a nemzetiségi kérdéssel nem foglalkoztak; a jobbágyfelszabadítás nem terjedt ki a majorsági földeken élő zsellérekre."
     ]
    },
@@ -2199,7 +2162,7 @@
    },
    {
     "nev": "trónfosztás",
-    "def": "Az uralkodóház uralkodói jogának megszüntetése; 1849. április 14-én a Habsburgok trónfosztását mondták ki."
+    "def": "Az uralkodóház uralkodói jogának megszüntetése (detronizáció); 1849. április 14-én a Habsburgok trónfosztását mondták ki."
    },
    {
     "nev": "emigráció",
@@ -2303,11 +2266,7 @@
    },
    {
     "ev": "1849. január 5.",
-    "esemeny": "Windisch-Grätz bevonul Pestre; a kormány és az országgyűlés Debrecenbe költözik"
-   },
-   {
-    "ev": "1849. január 5.",
-    "esemeny": "Görgei Váci kiáltványa (az osztrák hadsereg bevonulása Pestre január 4–5.)"
+    "esemeny": "Windisch-Grätz bevonul Pestre (január 4–5.); a kormány és az országgyűlés Debrecenbe költözik; Görgei váci kiáltványa."
    },
    {
     "ev": "1849. február 26–27.",
@@ -2391,10 +2350,6 @@
     "helyesen": "Debrecenben, a református nagytemplomban ülésező országgyűlés fogadta el 1849. április 14-én, mert Pest ekkor még nem volt magyar kézen."
    },
    {
-    "hiba": "Görgei az osztrákok előtt tette le a fegyvert.",
-    "helyesen": "Világosnál az orosz csapatok előtt tette le a fegyvert (1849. augusztus 13.)."
-   },
-   {
     "hiba": "Batthyányt is Aradon végezték ki.",
     "helyesen": "Ugyanazon a napon (1849. október 6.), de Pesten végezték ki; Aradon a 13 honvédtisztet."
    },
@@ -2412,14 +2367,11 @@
    }
   ],
   "osszefoglalas": [
-   "Okok: az udvar vissza akarta venni az áprilisi engedményeket; a nemzetiségek kollektív jogokat követeltek, a magyar vezetés a politikai nemzet elvét vallotta.",
-   "1848. szeptember 11.: Jelačić támadása; szeptember 29.: pákozdi győzelem; Kossuth vezetésével az OHB irányít.",
-   "Tél: Windisch-Grätz bevonul Pestre (1849. január 5.), a kormány Debrecenbe költözik; 1849. március 4.: olmützi alkotmány.",
-   "Tavaszi hadjárat (1849. április–május, Görgei): Isaszeg, Vác, Nagysalló, Komárom felmentése; május 21.: Buda visszafoglalása; Erdélyben Bem József győzelmei.",
-   "1849. április 14.: Függetlenségi nyilatkozat Debrecenben – a Habsburg-ház trónfosztása, Kossuth kormányzó-elnök.",
-   "Orosz beavatkozás (június, kb. 200 ezer katona) → Segesvár (július 31., Petőfi halála) → világosi fegyverletétel (augusztus 13.) → Komárom feladása (október eleje).",
-   "Megtorlás: 1849. október 6. – aradi vértanúk, Batthyány kivégzése Pesten; Haynau rémuralma; emigráció; neoabszolutizmus.",
-   "Katonai fordulók: Pákozd (1848. szept. 29.), Schwechat (okt. 30.), Kápolna (1849. febr. 26–27.), tavaszi hadjárat, Segesvár (júl. 31.), Temesvár (aug. 9.), Világos (aug. 13.)."
+   "Az udvar vissza akarta venni az áprilisi engedményeket, a nemzetiségek kollektív jogokat követeltek, a magyar vezetés viszont a politikai nemzet elvét vallotta; Jelačić támadását Pákozdnál megállították, az irányítást Kossuth vezetésével az OHB vette át.",
+   "A téli visszavonulás és az olmützi alkotmány után a tavaszi hadjárat (Görgei; Erdélyben Bem) sorra hozta a győzelmeket, és a honvédek visszafoglalták Budát.",
+   "A debreceni országgyűlés kimondta a függetlenséget és a Habsburg-ház trónfosztását, Kossuth kormányzó-elnök lett.",
+   "Az orosz beavatkozás eldöntötte a háborút: Segesvár (Petőfi halála) és Temesvár után Görgei Világosnál letette a fegyvert, Komárom utolsóként adta fel.",
+   "Megtorlás következett: aradi vértanúk és Batthyány kivégzése, Haynau rémuralma, emigráció, neoabszolutizmus."
   ],
   "onellenorzes": {
    "gyors": [
@@ -2568,8 +2520,7 @@
     "pontok": [
      "A jobbágyfelszabadítás és az állami kárpótlás **csak az úrbéres (jobbágy-) telkekre** vonatkozott; a **zsellérek** – akik közül sokan nemzetiségiek voltak – nem jutottak földhöz, ez is élezte a nemzetiségi ellentéteket.",
      "A nemzetiségek az 1844-es nyelvtörvényt is sérelmezték, és hiányolták az áprilisi törvényekből a rájuk vonatkozó pontokat.",
-     "**1848 júliusában** az országgyűlés Kossuth kérésére **200 ezer fős** honvédsereg felállítását szavazta meg.",
-     "1848 júliusában Pesten összeült az első népképviseleti országgyűlés, és Kossuth javaslatára megszavazta 200 ezer újonc kiállítását (július 11.)."
+     "1848 júliusában Pesten összeült az első népképviseleti országgyűlés, és Kossuth javaslatára megszavazta 200 ezer újonc kiállítását."
     ]
    },
    {
@@ -2578,11 +2529,9 @@
      "Pákozd után a magyar sereg sokáig habozott **átlépni a határt** Jellasics után, mert attól tartottak, hogy ez a királlyal szembeni felségárulás lenne; a Bécsben **október 6-án** kitört forradalom megsegítése végül a schwechati vereséggel végződött.",
      "**Görgei Artúr** egyik legnagyobb érdeme, hogy fegyelmezett, reguláris hadsereggé szervezte a csapatait. **Guyon Richárd** 1849 februárjában áttört a **Branyiszkói-hágón**, így a felvidéki hadtest egyesülhetett a fősereggel.",
      "A Függetlenségi Nyilatkozat után **Szemere Bertalan** vezetésével új kormány alakult. A köztársaságot nem mondták ki, mert attól tartottak, hogy az európai monarchiák közösen lépnének fel ellenük.",
-     "A szabadságharc végén Kossuth **Szegednél** akarta összevonni a seregeket. A **nemzetiségi törvény** (1849. július 28.) – amely széles nyelvhasználati jogokat adott – már nem tudta megfordítani a helyzetet.",
+     "A szabadságharc végén Kossuth **Szegednél** akarta összevonni a seregeket. A **nemzetiségi törvény** – amely széles nyelvhasználati jogokat adott – már nem tudta megfordítani a helyzetet.",
      "A megtorlás („**Haynau rémuralma**”) során mintegy 120 embert végeztek ki, és sokakat várfogságra ítéltek vagy besoroztak a császári hadseregbe.",
-     "Ferenc Józsefet (1848. december 2.) nem koronázták meg magyar királlyá, ezért a magyar országgyűlés nem ismerte el törvényes uralkodónak.",
-     "A Debrecenben ülésező országgyűlés 1849. április 14-én kimondta a Habsburg-ház **trónfosztását** (**detronizáció**), és kiadta a Függetlenségi nyilatkozatot.",
-     "Az orosz beavatkozó sereget **Paszkevics** herceg, tábornagy vezette."
+     "Ferenc Józsefet nem koronázták meg magyar királlyá, ezért a magyar országgyűlés nem ismerte el törvényes uralkodónak."
     ]
    },
    {
@@ -2829,11 +2778,6 @@
     "szerep": "Marx munkatársa, a *Kommunista kiáltvány* társszerzője; 1845-ben jelent meg *A munkásosztály helyzete Angliában* című műve."
    },
    {
-    "nev": "I. Vilmos",
-    "evek": "német császár 1871–1888",
-    "szerep": "Porosz király, 1871. január 18-tól német császár; ő nevezte ki és tartotta meg Bismarckot."
-   },
-   {
     "nev": "III. Napóleon",
     "evek": "1808–1873",
     "szerep": "A második köztársaság elnöke, majd 1852–1870 között francia császár; aktív külpolitikát folytatott (krími háború, Itália), a Sedannál elszenvedett vereség buktatta meg."
@@ -2851,7 +2795,7 @@
    {
     "nev": "I. Vilmos",
     "evek": "1797–1888",
-    "szerep": "Porosz király, 1871-től német császár; Bismarck kancellárral együtt vezette Németország egyesítését."
+    "szerep": "Porosz király, 1871. január 18-tól német császár; Bismarck kancellárral együtt vezette Németország egyesítését, ő nevezte ki és tartotta meg Bismarckot."
    },
    {
     "nev": "XIII. Leó",
@@ -2981,22 +2925,14 @@
    {
     "hiba": "Az Olasz Királyságot 1861-ben Firenzében kiáltották ki.",
     "helyesen": "Torinóban hirdették ki; Firenze 1865-től, Róma 1871-től volt a főváros."
-   },
-   {
-    "hiba": "A kisnémet és a nagynémet egység összekeverése.",
-    "helyesen": "Kisnémet = Ausztria nélkül, porosz vezetéssel (ez valósult meg); nagynémet = Ausztriával, osztrák vezetéssel."
    }
   ],
   "osszefoglalas": [
-   "Polgári nemzetállam: alkotmány, hatalmi ágak megosztása, népképviselet, jogegyenlőség, szabadságjogok, az állam bővülő szerepe (oktatás, anyakönyvezés, közigazgatás, társadalombiztosítás).",
-   "Németország: 1871. január 18-án egyesült porosz vezetéssel; Bismarck kancellár (1871–1890); szocialistaellenes törvény (1878) és társadalombiztosítás (1883–1889).",
-   "USA: szövetségi köztársaság; 1861–1865 polgárháború Észak és Dél között; Lincoln; a rabszolgaság eltörlése; a Délen szegregáció maradt.",
-   "Magyarország: 1867 után alkotmányos monarchia, felelős kormány, cenzusos választójog, zsidó emancipáció (1867), népiskolai és nemzetiségi törvény (1868).",
-   "Meidzsi-restauráció (1868): Japán nyugati mintájú modernizációja.",
-   "Marxizmus: *Kommunista kiáltvány* (1848, Marx és Engels) – osztályharc, magántulajdon megszüntetése, proletárdiktatúra, kommunizmus.",
-   "A munkásmozgalom irányzatai: szociáldemokrácia (reform), kommunizmus (forradalom), keresztényszocializmus (osztálybéke); eszközeik: szakszervezet, párt, sztrájk.",
-   "Középszinten fontos adatok: Bismarck, III. Napóleon, Garibaldi, Mazzini, I. Vilmos; kis- és nagynémet egység, revans, emancipáció, gondoskodó állam; Solferino (1859), Königgrätz (1866), Sedan (1870), Versailles (1871. jan. 18.), Elzász és Lotaringia.",
-   "A Német Császárságot 1871. január 18-án Versailles-ban kiáltották ki; Elzász–Lotaringia elvesztése a francia revansvágy forrása lett."
+   "Polgári nemzetállam: alkotmány, hatalmi ágak megosztása, népképviselet, jogegyenlőség, szabadságjogok; az állam szerepe bővült (oktatás, anyakönyvezés, közigazgatás, társadalombiztosítás).",
+   "Az egyesítések felülről történtek: Németországot Bismarck háborúkkal, porosz vezetéssel, kisnémet úton egyesítette – Elzász–Lotaringia elvesztése a francia revansvágy forrása lett –, Itáliát Piemont (Cavour) egyesítette, Garibaldi déli hadjáratával kiegészítve.",
+   "Az USA a polgárháborúban megőrizte egységét és eltörölte a rabszolgaságot, de a Délen szegregáció maradt; Magyarország a kiegyezés után alkotmányos monarchia lett (felelős kormány, cenzusos választójog, zsidó emancipáció, népiskolai és nemzetiségi törvény), Japán a Meidzsi-restaurációval modernizált.",
+   "A marxizmus az osztályharcot, a magántulajdon megszüntetését, a proletárdiktatúrát és a kommunizmust hirdette.",
+   "A munkásmozgalom irányzatai: szociáldemokrácia (reform), kommunizmus (forradalom), keresztényszocializmus (osztálybéke); eszközeik a szakszervezet, a párt és a sztrájk. Bismarck a szocialistaellenes törvény mellett társadalombiztosítással akarta a munkásokat az államhoz kötni."
   ],
   "onellenorzes": {
    "gyors": [
@@ -3154,11 +3090,11 @@
    {
     "cim": "Az egyesítések részletei",
     "pontok": [
-     "A **solferinói csata** (1859) borzalmai láttán a svájci **Henri Dunant** kezdeményezte a sebesültek semleges ellátását – ebből született a **Nemzetközi Vöröskereszt** (1863). *(A Sárgakönyv orvosnak írja, valójában üzletember volt.)*",
+     "A **solferinói csata** borzalmai láttán a svájci **Henri Dunant** kezdeményezte a sebesültek semleges ellátását – ebből született a **Nemzetközi Vöröskereszt** (1863). *(A Sárgakönyv orvosnak írja, valójában üzletember volt.)*",
      "**Garibaldi** 1860-ban „vörösinges” önkénteseivel partra szállt Szicíliában, és megdöntötte a **Nápolyi Királyság** (a Bourbonok) uralmát; Róma viszont 1870-ig **francia védelem** alatt maradt.",
      "Poroszország **1701-től** királyság volt; **II. (Nagy) Frigyes** (1740–1786) felvilágosult abszolutizmusa alatt korszerűsítették a hadsereget, a közigazgatást és az oktatást.",
-     "**Bismarck**, a „vaskancellár” a parlament ellenállása ellenére is végrehajtotta a hadsereg fejlesztését. **1870-ben Sedannál** a poroszok fogságba ejtették III. Napóleon francia császárt.",
-     "A **krími háborúban** (1853–1856) Oroszország a török tengerszorosokon (**Boszporusz**, **Dardanellák**) át a Földközi-tengerre akart kijutni. Nagy-Britannia és Franciaország az európai egyensúly védelmében Törökország mellé állt, és Oroszország vereséget szenvedett. Ausztria nem segítette Oroszországot, ezért elszigetelődött.",
+     "**Bismarck**, a „vaskancellár” a parlament ellenállása ellenére is végrehajtotta a hadsereg fejlesztését. **Sedannál** a poroszok fogságba ejtették III. Napóleon francia császárt.",
+     "A **krími háborúban** Oroszország a török tengerszorosokon (**Boszporusz**, **Dardanellák**) át a Földközi-tengerre akart kijutni. Nagy-Britannia és Franciaország az európai egyensúly védelmében Törökország mellé állt, és Oroszország vereséget szenvedett. Ausztria nem segítette Oroszországot, ezért elszigetelődött.",
      "Itália egyesítése: az „alulról jövő”, forradalmi út (Mazzini, Garibaldi) 1848–49-ben kudarcot vallott. A sikeres, „felülről jövő”, dinasztikus út a **Szárd–Piemonti Királyságé** volt (II. Viktor Emánuel király, Cavour miniszterelnök), francia segítséggel (Solferino, 1859), amit Garibaldi déli hadjárata (1860) egészített ki.",
      "A porosz győzelmek okai: gyorsabb mozgósítás (vasút), nagyobb létszám (**általános hadkötelezettség**), modern **hátultöltős** puskák és jobb hadvezetés."
     ]
@@ -3168,7 +3104,7 @@
     "pontok": [
      "Az USA északi részén farmergazdaságok és gyorsan fejlődő ipar, délen **rabszolgamunkára épülő ültetvények** voltak. Az északiak **védővámokkal** óvták iparukat, a gyapotot exportáló Dél ezt sérelmezte.",
      "Az **1820-as missouri kompromisszum** szerint az északi szélesség **36°30′**-tól északra nem lehetett rabszolgaság. A rabszolgaság eltörlését követelő mozgalmat **abolicionizmusnak** nevezik; az új területek (pl. Kansas) hovatartozása körüli vita kiélezte az ellentétet.",
-     "**Lincoln** 1860-as megválasztása után a déli államok kiváltak az Unióból, és 1861-ben kitört a háború. A Délnek jó tisztjei voltak, de Északnak több lakosa, fegyvere és ipara volt; **Grant** tábornok 1865-ben megadásra kényszerítette a déli **Lee** tábornokot.",
+     "A Délnek jó tisztjei voltak, de Északnak több lakosa, fegyvere és ipara volt; **Grant** tábornok 1865-ben megadásra kényszerítette a déli **Lee** tábornokot.",
      "Az USA 1854-ben hadihajókkal kényszerítette **Japánt** kikötői megnyitására."
     ]
    },
@@ -3338,7 +3274,7 @@
    },
    {
     "nev": "delegáció",
-    "def": "A két parlament által választott 60–60 tagú bizottság, amely a közös ügyek költségvetéséről döntött; felváltva Bécsben és Pesten ült össze."
+    "def": "A két parlament által választott 60–60 tagú bizottság, amely a közös ügyek költségvetéséről döntött (vitázni nem, csak szavazni lehetett); felváltva Bécsben és Pesten ült össze."
    },
    {
     "nev": "dualizmus",
@@ -3375,10 +3311,6 @@
    {
     "nev": "kvóta",
     "def": "A közös költségek két állam közötti megosztásának aránya; a gazdasági kiegyezés része volt."
-   },
-   {
-    "nev": "delegáció",
-    "def": "A két parlament 60–60 tagú küldöttsége, amely a közös ügyek költségvetését szavazta meg; vitázni nem, csak szavazni lehetett."
    },
    {
     "nev": "Cassandra-levél",
@@ -3462,7 +3394,7 @@
    },
    {
     "ev": "1867",
-    "esemeny": "A kiegyezés; Ferenc József koronázása (június 8.); Andrássy-kormány; Kossuth Kasszandra-levele"
+    "esemeny": "A kiegyezés; Ferenc József koronázása (június 8.); Andrássy-kormány"
    },
    {
     "ev": "1867. május 22.",
@@ -3527,27 +3459,16 @@
     "helyesen": "Kossuth a Kasszandra-levélben élesen elutasította; a kiegyezés fő formálója Deák Ferenc volt."
    },
    {
-    "hiba": "A delegációk a két ország közös parlamentje.",
-    "helyesen": "Közös parlament nem volt; a delegációk a két parlament által választott bizottságok, amelyek a közös ügyek költségvetéséről döntöttek."
-   },
-   {
     "hiba": "A dualista Magyarországon általános és titkos választójog volt.",
     "helyesen": "A választójog cenzusos volt, és túlnyomórészt nyílt szavazással választottak; az általános, titkos választójogért a szociáldemokraták és mások küzdöttek."
-   },
-   {
-    "hiba": "Azt hinni, hogy a delegációk a két ország közös parlamentje.",
-    "helyesen": "A két parlament 60–60 tagú küldöttsége volt, amely csak szavazott a közös költségvetésről."
    }
   ],
   "osszefoglalas": [
-   "1849 után: katonai diktatúra, Bach-korszak (1851–1859), passzív ellenállás, emigráció.",
-   "Birodalmi okok: 1859-es itáliai és 1866-os königgrätzi vereség, pénzügyi válság; magyar okok: a passzív ellenállás eredménytelensége, nagyhatalmi fenyegetés, gazdasági érdek.",
-   "Deák húsvéti cikke (1865. április 16., Pesti Napló) – jogfolytonosság, megegyezési szándék.",
-   "1867: kiegyezés, Osztrák–Magyar Monarchia; közös ügyek: külügy, hadügy és ezek pénzügye; delegációk; gazdasági kiegyezés tízévente.",
-   "Ferenc József koronázása (1867. június 8.); első miniszterelnök Andrássy Gyula; 1868: horvát–magyar kiegyezés.",
+   "1849 után katonai diktatúra, majd a Bach-korszak neoabszolutizmusa következett; a magyar társadalom passzív ellenállással válaszolt, az emigráció külföldi segítséget keresett.",
+   "A birodalmat külpolitikai vereségei és pénzügyi válsága, a magyar elitet a passzív ellenállás eredménytelensége, a nagyhatalmi fenyegetés és a gazdasági érdek késztette megegyezésre; az Októberi diploma és a Februári pátens kudarca után Deák húsvéti cikke jelezte a megegyezési szándékot (jogfolytonosság).",
+   "A kiegyezés létrehozta az Osztrák–Magyar Monarchiát: közös ügy a külügy, a hadügy és ezek pénzügye, a költségekről a delegációk döntöttek, a gazdasági kiegyezést tízévente újratárgyalták. Ferenc Józsefet megkoronázták, az első miniszterelnök Andrássy Gyula lett, majd megszületett a horvát–magyar kiegyezés.",
    "Államszervezet: király széles jogkörrel, felelős kormány, kétkamarás országgyűlés, cenzusos választójog, nyílt szavazás.",
-   "Közjogi kérdés: 67-es kormánypárt (1875-től Szabadelvű Párt, Tisza Kálmán 1875–1890) kontra 48-as Függetlenségi Párt; Magyarországi Szociáldemokrata Párt.",
-   "A kiegyezés útján: Októberi diploma (1860), Februári pátens (1861), húsvéti cikk (1865), Königgrätz (1866), kiegyezés (1867). A gazdasági kiegyezést tízévente újra kellett tárgyalni."
+   "A pártrendszert a közjogi kérdés osztotta meg: 67-es kormánypárt (Szabadelvű Párt, Tisza Kálmán) kontra 48-as Függetlenségi Párt; mellettük megjelent a Magyarországi Szociáldemokrata Párt."
   ],
   "onellenorzes": {
    "gyors": [
@@ -3685,7 +3606,7 @@
      "A központosított hivatalokat főleg **idegen (német, cseh) hivatalnokok** vezették. Kiépült a rendőrség és a besúgóhálózat, de az oktatás és az egészségügy is fejlődött.",
      "Az **1853-as úrbéri pátens** lezárta a jobbágyfelszabadítást: rendezte a földesurak állami kárpótlását, de a **szőlődézsma** megmaradt (később meg kellett váltani).",
      "Az **emigráció** (Kossuth vezetésével) Angliában és az USA-ban keresett pénzt és támogatást a szabadságharc újraindításához.",
-     "A szabadságharc után Haynau irányította a **megtorlást** (1849–50). A Bach-korszakban (1851–1859) a központosított önkényuralmat a katonaság, a titkosrendőrség és a vidéki csendőrség (zsandárság) tartotta fenn. A hivatalokban gyakran magyarul sem tudó idegen tisztviselők, a „**Bach-huszárok**” dolgoztak."
+     "A szabadságharc után Haynau irányította a **megtorlást** (1849–50). A központosított önkényuralmat a katonaság, a titkosrendőrség és a vidéki csendőrség (zsandárság) tartotta fenn."
     ]
    },
    {
@@ -3693,8 +3614,8 @@
     "pontok": [
      "A **solferinói vereség** (1859) után a birodalom elvesztette Lombardiát; az udvar a magyarok felé közeledett, **Bach-ot menesztették**.",
      "Deák azért is vállalta a tárgyalást, mert látta, hogy a hosszú ellenállás **tönkreteszi a birtokokat** és megakasztja a gazdasági fejlődést.",
-     "A kiegyezés gazdasági része: **közös pénz és mértékrendszer**, **vámunió** (a belső vámok nélkül), amelyet tízévente újratárgyaltak.",
-     "A **krími háborúban** (1853–1856) Ausztria nem támogatta Oroszországot, így elvesztette fontos szövetségesét. Ezután jöttek a vereségek: **Solferino** (1859) és **Königgrätz** (1866). A **Schmerling-provizórium** (1861–1865) idején ismét önkényuralom volt.",
+     "A gazdasági kiegyezés része volt a közös **mértékrendszer** is; a vámunióban nem voltak belső vámok.",
+     "A **Schmerling-provizórium** (1861–1865) idején ismét önkényuralom volt.",
      "A Monarchia közös uralkodója Ferenc József (1867–1916), majd IV. Károly (1916–1918) volt. 1892-től a közös pénz a **korona** lett (Magyarországon 1927-ig volt használatban)."
     ]
    },
@@ -3707,8 +3628,7 @@
      "A századfordulón az ellenzék a parlamentben **obstrukcióval** (szándékos húzással, „túlbeszéléssel”) akasztotta meg a törvényalkotást. **Tisza István** a Szabadelvű Pártot **Nemzeti Munkapárt** néven szervezte újjá, és **1912-ben** keresztülvitte a hadsereg fejlesztését szolgáló véderőtörvényt.",
      "A kiegyezés után folytatódott a polgári átalakulás: a hatalmi ágak szétválasztása, független bíróságok (sajtóperekben esküdtszék), szabadabb sajtó. Az 1868-as népiskolai törvény (Eötvös József) a 6–12 évesek számára **tankötelezettséget** írt elő.",
      "**Apponyi Albert** az ellenzék egyik vezetője volt, kultuszminiszterként pedig kötelezővé tette a magyar nyelv oktatását a nemzetiségi és egyházi népiskolákban (**Lex Apponyi**, 1907).",
-     "A Függetlenségi Párt jelszava: „**Nem engedünk 48-ból!**”, vagyis az 1848-as önállóság helyreállítását követelték. Az ellenzék fő parlamenti eszköze az **obstrukció** volt (a döntés elodázása végtelen beszédekkel).",
-     "A **véderővita** (1889) a közös hadsereg ügyében tört ki. A nemzeti sérelmek miatt Tisza Kálmán 1890-ben lemondott."
+     "A Függetlenségi Párt jelszava: „**Nem engedünk 48-ból!**”, vagyis az 1848-as önállóság helyreállítását követelték."
     ]
    },
    {
@@ -3867,7 +3787,7 @@
    },
    {
     "nev": "dzsentri",
-    "def": "Az elszegényedett, birtokát vesztett köznemesség, amely a megyei és állami hivatalokban, a hadseregben keresett megélhetést, és ragaszkodott úri életmódjához."
+    "def": "Az elszegényedett, birtokát vesztett köznemesség, amely a megyei és állami hivatalokban, értelmiségi pályákon, a hadseregben keresett megélhetést, az úri középosztály része lett, és ragaszkodott úri életmódjához."
    },
    {
     "nev": "népoktatás",
@@ -3904,10 +3824,6 @@
    {
     "nev": "torlódó társadalom",
     "def": "A gyors gazdasági fejlődés nyomán kialakult polgári-ipari társadalom nem váltotta fel a régi agrár társadalmat, hanem rátorlódott; ezért a két réteg együtt és merevvé vált."
-   },
-   {
-    "nev": "dzsentri",
-    "def": "Elszegényedett, birtokát elvesztett nemesség; állami hivatalokba, értelmiségi pályákra ment, és az úri középosztály tagja lett."
    },
    {
     "nev": "hitbizomány",
@@ -3961,19 +3877,11 @@
    },
    {
     "ev": "1868",
-    "esemeny": "A népiskolai törvény; a nemzetiségi törvény; a horvát–magyar kiegyezés"
-   },
-   {
-    "ev": "1868",
-    "esemeny": "Nemzetiségi törvény (Eötvös), népiskolai törvény, horvát–magyar kiegyezés"
+    "esemeny": "A népiskolai törvény; a nemzetiségi törvény (Eötvös); a horvát–magyar kiegyezés"
    },
    {
     "ev": "1873",
     "esemeny": "Budapest egyesítése (Pest, Buda, Óbuda)"
-   },
-   {
-    "ev": "1873",
-    "esemeny": "Buda, Pest és Óbuda egyesítése: Budapest"
    },
    {
     "ev": "1883",
@@ -4056,21 +3964,14 @@
    {
     "hiba": "A dualizmus kori Magyarországot fejlett ipari országnak tekinteni.",
     "helyesen": "Agrár-ipari ország maradt: gyors iparosodás (malomipar, gépipar), de a mezőgazdaság dominált, és sokan kivándoroltak."
-   },
-   {
-    "hiba": "A dzsentrit az arisztokráciával azonosítani.",
-    "helyesen": "A dzsentri az elszegényedett, földjét vesztett köznemesség volt, amely hivatalnoki pályára ment; az arisztokrácia a nagybirtokos főnemesség."
    }
   ],
   "osszefoglalas": [
-   "Gazdasági kiegyezés: vám- és pénzközösség Ausztriával, tízévente megújítva; a mezőgazdaság és a malomipar fellendült.",
-   "Állami gazdaságpolitika: vasútépítés és -államosítás (MÁV), Baross zónatarifája, Fiume kikötő, iparfejlesztés, Wekerle aranyvalutája (1892).",
-   "Budapest egyesítése (1873), Millennium (1896) – Budapest a Monarchia második központja.",
-   "Társadalom: népességrobbanás, urbanizáció, kivándorlás (Amerikába), dzsentri, nagypolgárság, munkásság, agrárszegénység; népoktatás (1868).",
-   "Etnikai viszonyok: 1910-ben 54,5% magyar (Horvátország nélkül), mellette román, szlovák, német, szerb, ruszin, horvát; nemzetiségi törvény (1868) egyéni jogokkal; horvát autonómia (1868).",
-   "Zsidóság: emancipáció (1867), recepció (1895); szerepük a polgárosodásban, asszimiláció; a század végén cionizmus.",
-   "Cigányok/romák: a társadalom peremén, részben vándorló, részben letelepedett csoportokban, többnyire mélyszegénységben.",
-   "A dualizmus torlódó társadalma: az arisztokrácia, a dzsentri, a parasztság és az új polgárság, munkásság egymás mellett, merev rétegekben élt."
+   "A gazdasági kiegyezés közös vám- és pénzterületet teremtett; az állam tudatos gazdaságpolitikával (MÁV, Baross zónatarifája, Fiume, iparfejlesztés, Wekerle aranyvalutája) segítette a felzárkózást, a mezőgazdaság és a malomipar fellendült.",
+   "Budapest egyesítése után a főváros a Monarchia második központja lett, a Millennium a fejlődést ünnepelte.",
+   "A torlódó társadalomban az arisztokrácia, a dzsentri, a parasztság és az új polgárság, munkásság merev rétegekben élt egymás mellett; népességrobbanás, urbanizáció és tömeges kivándorlás jellemezte, kiépült a népoktatás, a romák többnyire mélyszegénységben éltek.",
+   "A magyar anyanyelvűek kis többsége mellett románok, szlovákok, németek, szerbek, ruszinok és horvátok éltek; a nemzetiségi törvény csak egyéni jogokat adott, területi autonómiát csak Horvátország kapott.",
+   "Az emancipáció és a recepció után a zsidóság kulcsszerepet játszott a polgárosodásban, sokan asszimilálódtak, a század végén megjelent a cionizmus."
   ],
   "onellenorzes": {
    "gyors": [
@@ -4220,8 +4121,8 @@
      "A vasúthálózat 1848-ban még alig 200 km volt, a világháború előttre kb. **22 ezer km**-re nőtt.",
      "Kezdetben külföldi (pl. a **Rothschild**-féle) bankok hitelei finanszírozták a fejlődést, később megerősödött a hazai bankrendszer. **Puskás Tivadar** nevéhez a budapesti telefonközpont és a **Telefonhírmondó** kötődik.",
      "Ipar: az **élelmiszeripar** vezetett (malomipar, ebben Budapest a világ egyik legnagyobb központja volt; cukor-, szesz-, húsipar). A vasútépítés fellendítette a **szénbányászatot**, a vaskohászatot és a gépgyártást (Budapest, **Borsod**). Megjelentek a nagybankok és a budapesti **tőzsde**. A magyar ipar erősen Budapestre koncentrálódott.",
-     "A fejlődés feltételei: a gazdasági kiegyezés (közös vámterület, biztos felvevőpiac a Monarchiában), az állami támogatás, az olcsó munkaerő, a külföldi tőke beáramlása és a valutareform (1892: aranyalapú **korona**).",
-     "Mezőgazdaság: a mocsarak **lecsapolása** és a folyószabályozás növelte a szántóterületet. Terjedt a **kukorica**, a burgonya és a cukorrépa, a termelés főleg a Monarchián belüli exportra irányult."
+     "A fejlődés feltételei közé tartozott az olcsó munkaerő is; a valutareform aranyalapú pénze a **korona** lett.",
+     "A mocsarak **lecsapolása** is növelte a szántóterületet; terjedt a **kukorica** és a burgonya, a termelés főleg a Monarchián belüli exportra irányult."
     ]
    },
    {
@@ -4230,7 +4131,7 @@
      "Az ország népessége (Horvátország nélkül) kb. **18 millióra** nőtt a jobb egészségügyi viszonyoknak köszönhetően – mégis sokan **kivándoroltak** az USA-ba.",
      "Budapest lakossága a századfordulóra **700 ezer fölé** nőtt. A **lóvasút, a villamos, a földalatti** és az új dunai hidak megteremtették a tömegközlekedést.",
      "A belvárost széles sugárutak és reprezentatív épületek jellemezték (**Andrássy út, Operaház, Országház, Hősök tere, Vajdahunyad vára, Keleti és Nyugati pályaudvar**), a külső kerületekben viszont komfort nélküli munkáslakások épültek. A századforduló évtizedeit „**boldog békeidőknek**” is nevezik.",
-     "A millenniumi Budapest: sugaras vasúthálózat (Keleti, Nyugati pályaudvar), új hidak (**Margit híd**, Ferenc József híd, **Erzsébet híd**), Vajdahunyad vára, **Halászbástya**, **Országház**, **Vígszínház**, **Szépművészeti Múzeum**, földalatti (1896), kávéházak, kiadók."
+     "A millenniumi Budapest további jelképei: új hidak (**Margit híd**, Ferenc József híd, **Erzsébet híd**), **Halászbástya**, **Vígszínház**, **Szépművészeti Múzeum**, földalatti (1896), kávéházak, kiadók."
     ]
    },
    {
@@ -4240,7 +4141,7 @@
      "A nagypolgárság (terménykereskedők, gyárosok, bankárok) jelentős része zsidó vallású volt; a zsidóság beilleszkedésének egyik ismert alakja **Löw Immánuel** szegedi rabbi.",
      "A zenei életet a **Zeneakadémia** (Liszt Ferenc), az operett és a **népzenegyűjtés** gazdagította. Az építészetben előbb a régi stílusokat felelevenítő **historizmus**, majd a keleti és népi motívumokat használó magyaros **szecesszió** (Lechner Ödön) hódított.",
      "A nemzetiségek **Eötvös József** nemzetiségi törvénye alapján az alsó- és középfokú közigazgatásban használhatták anyanyelvüket, de a magyar politika az egységes **politikai nemzet** elvét hangsúlyozta, ezért a nemzetiségi követelések újra és újra fellángoltak.",
-     "A horvát–magyar kiegyezés (1868): Horvátország megtartotta területi autonómiáját és saját országgyűlését (**szábor**), amely képviselőket küldött a magyar országgyűlésbe is. A **bánt** a magyar miniszterelnök javaslatára az uralkodó nevezte ki. 1881-ben a **Határőrvidéket** is Horvát–Szlavónországhoz csatolták.",
+     "A horvát–magyar kiegyezés értelmében Horvátország megtartotta területi autonómiáját és saját országgyűlését (**szábor**), amely képviselőket küldött a magyar országgyűlésbe is. A **bánt** a magyar miniszterelnök javaslatára az uralkodó nevezte ki. 1881-ben a **Határőrvidéket** is Horvát–Szlavónországhoz csatolták.",
      "Nemzetiségpolitika: a kormányok célja a magyar nemzetállam volt, a nemzetiségek lassú asszimilációjával, főleg az oktatáson keresztül. Az 1868-as nemzetiségi törvény többszöri megsértése rontotta a viszonyt.",
      "Cigányok/romák: a társadalom peremén, részben vándorló, részben letelepedett csoportokban, többnyire mélyszegénységben."
     ]

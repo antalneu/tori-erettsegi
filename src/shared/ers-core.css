@@ -141,14 +141,18 @@ button.ers-subj-b:hover{background:var(--fill)}
 .ers-spin{width:22px;height:22px;border-radius:50%;border:2.5px solid var(--line,#ccc);border-top-color:var(--accent,#333);animation:ers-rot .8s linear infinite}
 @keyframes ers-rot{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.ers-spin{animation-duration:2.4s}}
-.ers-chbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin:0 0 18px}
+.ers-chbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin:8px 0 0}
 .ers-chpos{margin:0;font-size:14px;color:var(--muted,#666);font-variant-numeric:tabular-nums}
-.ers-chtog[aria-pressed="true"]{border-color:var(--ink,#000)}
 .ers-chn{display:none}
 .ers-ch-one .ers-chn{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:28px 0 6px;padding-top:18px;border-top:1px solid var(--line,#e6e6e6)}
 .ers-ch-one .ers-chn [data-ch="next"]{margin-left:auto;max-width:100%;white-space:normal;text-align:left;padding-top:8px;padding-bottom:8px}
 .ers-ch-one .lxc[hidden],.ers-ch-one .lx-phase[hidden],.ers-ch-one .ers-ch-end[hidden]{display:none!important}
 .ers-more{margin:16px 0;border:1px solid var(--line,#e6e6e6);border-radius:14px;background:var(--card,#fff)}
+/* lenyíló sorok jelölése: ugyanaz a nyíl mindhárom tárgyban */
+.hl-dd>summary{list-style:none}
+.hl-dd>summary::-webkit-details-marker{display:none}
+.hl-dd>summary::after{content:"";flex:none;margin:0 0 0 2px;width:6px;height:6px;border:solid currentColor;border-width:0 1.25px 1.25px 0;transform:translateY(-2px) rotate(45deg)}
+.hl-dd[open]>summary::after{transform:translateY(1px) rotate(-135deg)}
 .ers-more>summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 16px;cursor:pointer;font-weight:500;list-style:none}
 .ers-more>summary::-webkit-details-marker{display:none}
 .ers-more>summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);flex:none}

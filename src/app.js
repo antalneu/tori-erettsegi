@@ -713,8 +713,7 @@ function viewLesson(main, id, slug) {
   <nav class="crumbs" aria-label="Morzsamenü"><a href="#/tananyag">Tananyag</a> › <a href="#/tananyag/tema/${l.temakor}">${esc(tk ? tk.sorszam + '. ' + tk.cim : '')}</a></nav>
   <h1 class="lesson-h1">${esc(l.cim)}</h1><p class="lx-meta">${left ? `Kb. ${left} perc van hátra.` : 'A lecke kész.'}${sets ? ` ${sets} / ${SETS.length} érettségin volt belőle feladat.` : ''}</p></header>
   <nav class="lx-map" aria-label="A lecke részei"><button type="button" class="lx-mt" aria-expanded="false" aria-controls="lx-ml"><span class="lx-mt-t" data-curt>${esc(C[0].t)}</span><span class="lx-mt-c">Tartalom</span></button><div class="lx-ml" id="lx-ml">
-  <ol>${C.map(c => `<li><a href="#/tananyag/${id}/${c.id}" data-scroll="sec-${c.id}" data-sec="${c.id}"${seen.includes(c.id) ? ' class="seen"' : ''}><span class="lx-t">${esc(c.t)}</span><span class="lx-ck" aria-hidden="true">${SV('tick')}</span>${seen.includes(c.id) ? '<span class="sr-only"> (kész)</span>' : ''}</a></li>`).join('')}</ol>
-  <p class="lx-pl"><b data-lxn>${seen.length}</b> / ${C.length} rész kész</p><div class="lx-bar" aria-hidden="true"><span style="width:${pct(seen.length, C.length)}%"></span></div></div></nav>
+  <ol>${C.map(c => `<li><a href="#/tananyag/${id}/${c.id}" data-scroll="sec-${c.id}" data-sec="${c.id}"${seen.includes(c.id) ? ' class="seen"' : ''}><span class="lx-t">${esc(c.t)}</span><span class="lx-ck" aria-hidden="true">${SV('tick')}</span>${seen.includes(c.id) ? '<span class="sr-only"> (kész)</span>' : ''}</a></li>`).join('')}</ol></div></nav>
   <div class="lx-main">${hlBarHTML(HL_LAB)}${C.map(c => `<section class="lxc" id="sec-${c.id}" data-sec="${c.id}" tabindex="-1" aria-labelledby="h-${c.id}"><h2 id="h-${c.id}">${esc(c.t)}</h2>${LX_BODY[c.id](l)}<span class="lxc-end" aria-hidden="true"></span></section>`).join('')}
   <section class="lx-end" aria-labelledby="end-h"><h2 id="end-h">Végeztél a leckével?</h2><p id="end-p">${done ? 'Ezt a leckét már késznek jelölted.' : 'Ha végigértél a részeken, jelöld késznek: így számít a haladásodba és a napi tervbe.'}</p>
     <div class="row">${done ? '' : '<button class="btn primary" id="lesson-done">Lecke kész</button>'}${next ? `<a class="btn" id="next-lesson" href="#/tananyag/${next.id}">Következő lecke: ${esc(next.cim)}</a>` : ''}</div></section></div></div>`;
@@ -741,7 +740,6 @@ function viewLesson(main, id, slug) {
     s0.steps = [...new Set(s0.steps.concat(c.steps))].sort((x, y) => x - y);
     s0.ch = ch; s0.last = Date.now(); save('lessons', Object.assign({}, S.lessons, { [id]: s0 }));
     links.forEach(a => { if (a.dataset.sec === sid && !a.classList.contains('seen')) { a.classList.add('seen'); a.insertAdjacentHTML('beforeend', '<span class="sr-only"> (kész)</span>'); } });
-    const nn = lxSeen(s0, l).filter(x => ids.includes(x)).length, b = $('.lx-bar>span', main), lb = $('[data-lxn]', main); if (b) b.style.width = pct(nn, C.length) + '%'; if (lb) lb.textContent = nn;
   };
   /* fejezetenkénti nézet (ERS.chapters): egyszerre egy szakasz, „Kész, következő” gombbal; cím nélkül az első még nem kész szakasz */
   ERS.chapters.mount($('.lx', main), { seen, start: slug || '', end: '.lx-end', onFinish: finish, href: (sid) => `#/tananyag/${id}/${sid}`, onShow: () => { lastRouteKey = parseHash().parts.join('/'); } });

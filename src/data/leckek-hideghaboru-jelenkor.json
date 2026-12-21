@@ -131,7 +131,7 @@
       "Németország 1949-től 1990-ig két államra oszlott; Berlin a hidegháború jelképes frontvonala lett.",
       "Magyarország a szovjet tömb része lett: KGST-tag (1949), a Varsói Szerződés alapító tagja (1955) – ez meghatározta a Rákosi- és a Kádár-korszak mozgásterét.",
       "A gyarmati világ felbomlása is a hidegháború árnyékában zajlott (India függetlensége 1947, kommunista fordulat Kínában 1949), a „harmadik világ” országaiért mindkét tömb versengett.",
-      "Az űrverseny a technikai erőpróba színtere lett: a szovjetek küldték fel az első műholdat (Szputnyik, 1957) és az első embert az űrbe (Gagarin, 1961), az USA pedig 1969-ben (Apollo–11) embert juttatott a Holdra.",
+      "Az űrverseny a technikai erőpróba színtere lett: a szovjetek küldték fel az első műholdat (Szputnyik, 1957) és az első embert az űrbe (Gagarin, 1961), az USA pedig 1969-ben (Apollo–11, Neil Armstrong) embert juttatott a Holdra.",
       "A „harmadik világ” országai közül sok egyik tömbhöz sem csatlakozott; az 1955-ös bandungi konferencia a nem kötelezett országok együttműködésének egyik első lépése volt."
     ],
     "osszefuggesek": {
@@ -284,11 +284,7 @@
       },
       {
         "ev": "1948",
-        "esemeny": "Izrael Állam megalapítása; a berlini blokád kezdete (1948–1949)"
-      },
-      {
-        "ev": "1948",
-        "esemeny": "A szovjet–jugoszláv szakítás"
+        "esemeny": "Izrael Állam megalapítása; a berlini blokád kezdete (1948–1949); a szovjet–jugoszláv szakítás"
       },
       {
         "ev": "1949",
@@ -304,11 +300,7 @@
       },
       {
         "ev": "1955",
-        "esemeny": "A Varsói Szerződés létrehozása"
-      },
-      {
-        "ev": "1955",
-        "esemeny": "Az osztrák államszerződés (május 15.): Ausztria függetlensége, tilos az Anschluss"
+        "esemeny": "A Varsói Szerződés létrehozása; az osztrák államszerződés (május 15.): Ausztria függetlensége, tilos az Anschluss"
       },
       {
         "ev": "1956",
@@ -401,15 +393,11 @@
       }
     ],
     "osszefoglalas": [
-      "A hidegháború (kb. 1947–1991) az USA és a Szovjetunió vezette két tömb szembenállása volt közvetlen háború nélkül.",
-      "Kezdete 1947: Truman-doktrína és Marshall-terv; a kommunizmus feltartóztatása lett az amerikai politika célja.",
-      "A szovjet tömb szervezetei: KGST (1949, gazdasági), Varsói Szerződés (1955, katonai); a nyugati katonai szövetség a NATO (1949).",
-      "A berlini blokád (1948–1949) után 1949-ben két német állam jött létre: a nyugati NSZK és a keleti NDK.",
-      "A két világrend: nyugaton többpártrendszer, piacgazdaság, jogállam; keleten pártállam, tervgazdaság, diktatúra.",
-      "A szembenállás „forró” pontjai: Korea (1950–1953), Berlin (fal: 1961), Kuba (1962), Vietnam, Afganisztán.",
-      "Magyarország a szovjet tömb része volt (KGST, Varsói Szerződés), ez határozta meg 1945 utáni sorsát.",
-      "Sztálin halála (1953) után enyhülés és desztalinizáció indult, de a szovjet tömbben a lazulás 1956-ban lengyel és magyar elégedetlenséghez vezetett.",
-      "A helyi háborúk (Korea, Vietnam) és válságok (Szuez, Kuba) a két tömb ütközőpontjai voltak; az atomháborút a kölcsönös elrettentés tartotta vissza."
+      "A hidegháborúban az USA és a Szovjetunió vezette két tömb közvetlen háború nélkül állt szemben: az atomfegyverek miatt a kölcsönös elrettentés visszatartotta őket.",
+      "A Truman-doktrína és a Marshall-terv a kommunizmus feltartóztatását hirdette; a Nyugat a NATO-ban, a szovjet tömb a KGST-ben és a Varsói Szerződésben szerveződött, a berlini blokád után pedig két német állam (NSZK, NDK) jött létre.",
+      "Nyugaton többpártrendszer, piacgazdaság és jogállam működött, keleten pártállam, tervgazdaság és diktatúra; Magyarország a szovjet tömbhöz tartozott, ez szabta meg 1945 utáni sorsát.",
+      "A szembenállás „forró” pontjain helyi háborúk (Korea, Vietnam, Afganisztán) és válságok (Berlin, Szuez, Kuba) robbantak ki.",
+      "Sztálin halála után desztalinizáció és enyhülés kezdődött, de a lazulás a szovjet tömbben lengyel és magyar elégedetlenséghez vezetett."
     ],
     "onellenorzes": {
       "gyors": [
@@ -628,16 +616,15 @@
           "Koreát a japánok kiűzése után kettéosztották: **északon kommunista**, délen nyugati típusú állam jött létre. Az **1959-es kubai forradalom** után Kuba kikerült az USA befolyása alól.",
           "A **nyugati tömb** a vasfüggönytől nyugatra fekvő demokratikus államok és az USA szövetsége volt (1947–1991). Közös vonásaik: köztársaság vagy alkotmányos monarchia, a **hatalmi ágak szétválasztása**, érvényesülő szabadságjogok, **piacgazdaság** bő árukínálattal, és széles **középosztály**.",
           "A **keleti (szovjet) tömb** országaiban 1945 után előbb koalíciós „látszatdemokrácia” működött. A kommunisták **földosztással** nyerték meg a parasztságot, aztán lépésről lépésre felszámolták a többi pártot.",
-          "**Jugoszlávia** kivétel volt. **Tito** nem tűrte a szovjet irányítást, ezért **1948-ban** Sztálin szakított vele, és a keleti propaganda árulóként, az „imperialisták láncos kutyájaként” támadta. Jugoszlávia kommunista diktatúra maradt, de Moszkvától függetlenül.",
-          "A hidegháború első válságai közül kettő: **Irán** (1946), ahol a szovjet csapatok a megállapodás ellenére sem vonultak ki, és csak az USA és az ENSZ nyomására távoztak; és **Görögország**, ahol a kommunisták és a kormány polgárháborújában (1946–1949) az USA a **Truman-elv** alapján a kormányt segítette.",
-          "Az USA-ban a feketék egyenjogúságáért harcoló **polgárjogi mozgalmat** **Martin Luther King** vezette, erőszakmentes eszközökkel (1968-ban meggyilkolták)."
+          "A keleti propaganda Titót árulóként, az „imperialisták láncos kutyájaként” támadta; Jugoszlávia kommunista diktatúra maradt, de Moszkvától függetlenül.",
+          "A hidegháború első válságai közül kettő: **Irán** (1946), ahol a szovjet csapatok a megállapodás ellenére sem vonultak ki, és csak az USA és az ENSZ nyomására távoztak; és **Görögország**, ahol a kommunisták és a kormány polgárháborújában (1946–1949) az USA a **Truman-elv** alapján a kormányt segítette."
         ]
       },
       {
         "cim": "Közel-Kelet és Vietnám",
         "pontok": [
-          "A zsidó állam megteremtését célzó **cionizmus** megalapozója a pesti születésű **Herzl Tivadar** volt; Izrael állam 1948-ban jött létre, és arab szomszédaival sorozatos háborúkat vívott. Az **1967-es hatnapos háborúban** Izrael győzött, és jelentős területeket foglalt el.",
-          "Az USA **1964-től** egyre nagyobb erővel avatkozott be a **vietnámi háborúba**; a dzsungelben technikai fölényét nem tudta kihasználni. A veszteségek és a hazai háborúellenes mozgalom (pl. hippik) miatt 1973-ban kivonult, a háború 1975-ben északi győzelemmel ért véget.",
+          "A zsidó állam megteremtését célzó **cionizmus** megalapozója a pesti születésű **Herzl Tivadar** volt; Izrael arab szomszédaival sorozatos háborúkat vívott, az **1967-es hatnapos háborúban** győzött, és jelentős területeket foglalt el.",
+          "Az USA **1964-től** egyre nagyobb erővel avatkozott be a **vietnámi háborúba**; a dzsungelben technikai fölényét nem tudta kihasználni. A veszteségek és a hazai háborúellenes mozgalom (pl. hippik) miatt kivonult, a háború északi győzelemmel ért véget.",
           "A volt gyarmatok politikailag függetlenné váltak, de gazdaságilag sokszor függő helyzetben maradtak – ezt **neokolonializmusnak (újgyarmatosításnak)** nevezik."
         ]
       },
@@ -800,7 +787,7 @@
       },
       {
         "nev": "koncepciós per",
-        "def": "Előre megírt forgatókönyv (koncepció) alapján, kicsikart vallomásokra épülő, koholt vádas politikai per (pl. Rajk-per, Mindszenty-per)."
+        "def": "Előre megírt forgatókönyv (koncepció) szerint lefolytatott, kínzással kicsikart vallomásokra épülő, koholt vádas politikai per, más néven **kirakatper** (pl. Rajk-per, Mindszenty-per, 1949)."
       },
       {
         "nev": "internálás",
@@ -852,7 +839,7 @@
       },
       {
         "nev": "személyi kultusz",
-        "def": "A vezető túlzó, isteníteni próbáló dicsőítése a propagandában. Rákosit „Sztálin legjobb magyar tanítványának” nevezték."
+        "def": "A vezető túlzó, isteníteni próbáló dicsőítése a propagandában (más néven **személykultusz**): képek, szobrok, ünnepségek, róla elnevezett intézmények. Rákosit „Sztálin legjobb magyar tanítványának” nevezték."
       },
       {
         "nev": "munkaverseny (sztahanovizmus)",
@@ -879,20 +866,12 @@
         "def": "Az egypártrendszer egyetlen legális pártja, amely összefonódik az állammal, és minden fontos döntést maga hoz. Magyarországon 1948/49-től az MDP, 1956-tól az MSZMP."
       },
       {
-        "nev": "személykultusz",
-        "def": "A diktátor emberfeletti, tévedhetetlen vezérként való dicsőítése a propagandában: képek, szobrok, ünnepségek, róla elnevezett intézmények."
-      },
-      {
         "nev": "kommunizmus",
         "def": "Marx tanításán alapuló eszme és mozgalom, amely magántulajdon és osztályok nélküli társadalmat ígért."
       },
       {
         "nev": "Baloldali Blokk",
         "def": "Az MKP, az SZDP, a Nemzeti Parasztpárt és a szakszervezetek szövetsége (1946. március), amely a kisgazdapárt ellen lépett fel, és a szalámitaktika fontos eszköze volt."
-      },
-      {
-        "nev": "kirakatper",
-        "def": "Előre megírt forgatókönyv szerint lefolytatott, koholt vádakon alapuló politikai per, amelyben a vádlottakat kínzással vallomásra kényszerítik. Példa: a Rajk-per (1949) és a Mindszenty-per (1949)."
       },
       {
         "nev": "teljes foglalkoztatottság",
@@ -962,11 +941,7 @@
       },
       {
         "ev": "1947",
-        "esemeny": "A párizsi béke (lényegében a trianoni határok visszaállítása)"
-      },
-      {
-        "ev": "1947",
-        "esemeny": "Kovács Béla letartóztatása (február 25.); kékcédulás választás"
+        "esemeny": "A párizsi béke (lényegében a trianoni határok visszaállítása); Kovács Béla letartóztatása (február 25.)"
       },
       {
         "ev": "1947. augusztus 31.",
@@ -974,7 +949,7 @@
       },
       {
         "ev": "1948",
-        "esemeny": "Az MDP megalakulása; a fordulat éve; Mindszenty letartóztatása (december 26.)"
+        "esemeny": "A fordulat éve; Mindszenty letartóztatása (december 26.)"
       },
       {
         "ev": "1948–1956",
@@ -1073,15 +1048,11 @@
       }
     ],
     "osszefoglalas": [
-      "1945-ben a Kisgazdapárt nyert, de a kommunisták szovjet támogatással, szalámitaktikával 1947–1949 között megszerezték a teljes hatalmat.",
-      "Fordulópontok: Kovács Béla letartóztatása (1947), kékcédulás választás (1947), MDP (1948), népköztársasági alkotmány (1949).",
-      "A pártállamban az MDP irányított mindent; az ÁVH terrorja, internálás, kitelepítések (Hortobágy, Budapest 1951), Recsk.",
-      "Koncepciós perek: Mindszenty (1949. február), Rajk (1949. szeptember); egyházüldözés: egyházi iskolák államosítása, szerzetesrendek feloszlatása.",
-      "Gazdaság: államosítás, tervgazdaság, erőltetett nehézipari iparosítás (Sztálinváros), kollektivizálás, beszolgáltatás → hiány, jegyrendszer.",
-      "Propaganda és mindennapok: személyi kultusz, munkaverseny, kötelező lelkesedés; a sportsikerek (aranycsapat) a rendszer dicsőségét is szolgálták.",
-      "Sztálin halála után Nagy Imre (1953) enyhített; Rákosit 1956 júliusában menesztették – a feszültségek 1956 októberében robbantak ki.",
-      "A Rákosi-korszak hatalmi szerkezete: egypárt (MDP), személyi kultusz, a politikai rendőrség (ÁVH) terrorja; a gazdaságban erőltetett iparosítás és kollektivizálás a parasztság terhére.",
-      "1953-ban Nagy Imre „új szakasza” enyhített a rendszeren, de 1955-ben leváltották; Rákosi 1956 júliusában bukott meg."
+      "1945-ben a Kisgazdapárt nyert, de a kommunisták szovjet támogatással, a rendőrség birtokában, szalámitaktikával szorították ki a többi pártot; a fordulatot Kovács Béla letartóztatása, a kékcédulás választás, az MDP létrejötte és a népköztársasági alkotmány jelezte.",
+      "A pártállamban az MDP irányított mindent; az ÁVH terrorja, az internálás (Recsk), a kitelepítések, a koncepciós perek (Mindszenty, Rajk) és az egyházüldözés félelemben tartotta a társadalmat.",
+      "A gazdaságot államosították és tervutasításokkal irányították; az erőltetett nehézipari iparosítás (Sztálinváros) a parasztság terhére, kollektivizálással és beszolgáltatással folyt, ára hiány és jegyrendszer lett.",
+      "A propaganda Rákosi személyi kultuszát, a munkaversenyt és a kötelező lelkesedést hirdette; a sportsikerek (aranycsapat) a rendszer dicsőségét is szolgálták.",
+      "Sztálin halála után Nagy Imre „új szakasza” enyhített a rendszeren, de Rákosi visszaszorította; Rákosi bukása után sem oldódtak a feszültségek, és 1956 októberében forradalomban robbantak ki."
     ],
     "onellenorzes": {
       "gyors": [
@@ -1265,9 +1236,8 @@
           "A háború után súlyos élelmiszerhiány volt; elterjedt a „**batyuzás**”: a városiak vidékre jártak, és értéktárgyaikat élelemre cserélték. A pengő a világtörténelem egyik legnagyobb **hiperinflációjában** omlott össze; a forint stabilitását az USA által visszaadott jegybanki aranykészlet is segítette.",
           "A kommunisták a szociáldemokratákon belül is támadták a nyugati típusú demokráciát hirdető **Kéthly Annát**. **Nagy Ferenc** miniszterelnököt 1947-ben külföldi tartózkodása alatt összeesküvéssel vádolták, és – fiát túszként használva – lemondásra kényszerítették.",
           "A kommunista vezetők két csoportja: a **moszkoviták** (Rákosi, Gerő, Révai, Farkas Mihály) a Szovjetunióban töltötték a Horthy-korszakot, és élvezték Moszkva bizalmát; a **hazai kommunisták** (pl. Rajk László, Kádár János) illegalitásban szervezkedtek.",
-          "**1948 júniusában** a kommunista és a szociáldemokrata párt egyesüléséből létrejött a **Magyar Dolgozók Pártja (MDP)** Rákosi vezetésével. Ez lett az **állampárt**: az egyetlen ténylegesen működő párt, amely minden hatalmat a kezében tartott.",
           "Az **1945. novemberi** választást a **Független Kisgazdapárt** nyerte (57%), de a **Szövetséges Ellenőrző Bizottság (SZEB)** szovjet elnöke, **Vorosilov** marsall nyomására koalíciós kormány alakult, és a kommunisták megkapták a belügyminisztériumot (a rendőrséget).",
-          "A **szalámitaktika** eszközei a vezetők elleni lejárató kampány, a beépített emberek és a koholt vádak voltak. Az 1946 márciusában alakult **Baloldali Blokk** (MKP, SZDP, Nemzeti Parasztpárt és a szakszervezetek) kikényszerítette a jobboldali kisgazda képviselők kizárását. 1947 elején „köztársaság-ellenes összeesküvés” vádjával kisgazda politikusokat tartóztattak le.",
+          "A **szalámitaktika** eszközei a vezetők elleni lejárató kampány, a beépített emberek és a koholt vádak voltak. A **Baloldali Blokk** kikényszerítette a jobboldali kisgazda képviselők kizárását; 1947 elején „köztársaság-ellenes összeesküvés” vádjával kisgazda politikusokat tartóztattak le.",
           "Az **MKP** a kékcédulás csalással is csak kb. 22%-ot ért el 1947-ben, a demokratikus pártok együtt többségben maradtak: a kommunista hatalomátvétel tehát nem a választók döntése volt.",
           "Gazdaság: a hároméves terv (1947–1949) után az első **ötéves terv** (1950–1954) az erőltetett nehézipart fejlesztette. Szocialista iparvárosok épültek: **Sztálinváros** (ma Dunaújváros), és ide sorolják **Leninvárost** (ma Tiszaújváros) is, bár ez a nevet csak 1970-ben kapta."
         ]
@@ -1280,7 +1250,7 @@
           "Az önellátás jegyében az éghajlatnak nem megfelelő növényeket (pl. **gyapotot**, citrusféléket) is próbáltak termeszteni.",
           "Általánossá vált a **kétkeresős családmodell**. Kialakult egy kiváltságos **pártelit** (lakás, autó, utazás), miközben a régi középosztály tönkrement.",
           "A „**Ratkó-korszakban**” (az 1950-es évek első fele) az abortusz tilalmával és a gyermektelenségi adóval akarták növelni a születésszámot.",
-          "A diktatúra eszközei: Rákosi **személykultusza**, állandó **ellenségkeresés** („kulák”, „klerikális reakció”, „imperialista ügynök”), az **ifjúság ideológiai átnevelése** (úttörőmozgalom, DISZ), a **teljes foglalkoztatottság** (mindenkinek kötelező volt dolgozni, de alacsony bérért)."
+          "A diktatúra eszköze volt az állandó **ellenségkeresés** („kulák”, „klerikális reakció”, „imperialista ügynök”) és az **ifjúság ideológiai átnevelése** (úttörőmozgalom, DISZ)."
         ]
       },
       {
@@ -1407,7 +1377,7 @@
     "kovetkezmenyek": [
       "A harcokban kb. 2500–3000 magyar halt meg (egy statisztika 2652 főt ad), kb. 13 000-en sebesültek meg; a szovjet veszteség kb. 720 halott.",
       "Kb. 176–200 ezer ember menekült el az országból, főleg Ausztrián keresztül nyugatra.",
-      "Megtorlás: tömeges letartóztatások, internálás, sok tízezer elítélt; mintegy 230 embert végeztek ki (a pontos szám forrásonként eltér) – köztük Nagy Imrét, Maléter Pált és Gimes Miklóst 1958. június 16-án.",
+      "Megtorlás: tömeges letartóztatások, internálás, sok tízezer elítélt; mintegy 230 embert végeztek ki (a pontos szám forrásonként eltér, egyes összesítések – köztük a tankönyv – 300 felettit adnak) – köztük Nagy Imrét, Maléter Pált és Gimes Miklóst 1958. június 16-án.",
       "Hosszú távon a kádári vezetés a terror után engedményekre kényszerült (kádári alku): a rendszer nem térhetett vissza a Rákosi-féle módszerekhez.",
       "Nemzetközileg megmutatta, hogy a szovjet tömb csak katonai erővel tartható egyben, és hogy a Nyugat nem avatkozik be a szovjet érdekszférában – ez hiteltelenítette a kommunista eszmét sokak szemében.",
       "A forradalom emléke a rendszerváltoztatás egyik alapja lett: Nagy Imre és társai újratemetése (1989. június 16.), a köztársaság kikiáltása október 23-án (1989); október 23. nemzeti ünnep."
@@ -1564,11 +1534,7 @@
       },
       {
         "ev": "1956. október 30.",
-        "esemeny": "A többpártrendszer bejelentése"
-      },
-      {
-        "ev": "1956. október 30.",
-        "esemeny": "A Köztársaság téri ostrom"
+        "esemeny": "A többpártrendszer bejelentése; a Köztársaság téri ostrom"
       },
       {
         "ev": "1956. november 1.",
@@ -1655,14 +1621,11 @@
       }
     ],
     "osszefoglalas": [
-      "Okok: Rákosi-terror, gazdasági nyomor, nemzeti sérelmek, a desztalinizáció és a rendszer hitelvesztése.",
-      "Október 23.: diáktüntetés (16 pont, MEFESZ) → Sztálin-szobor ledöntése → harc a Rádiónál → fegyveres felkelés; a főbb helyszínek: Kossuth tér és Corvin köz (Budapest).",
-      "A szovjet beavatkozás (október 24.) és a sortüzek (Kossuth tér, október 25.; Mosonmagyaróvár) radikalizálták a felkelést.",
-      "Nagy Imre fordulata: október 28. tűzszünet, a forradalom elismerése; október 30. többpártrendszer; november 1. semlegesség, kilépés a Varsói Szerződésből.",
-      "November 4.: szovjet támadás, Kádár-kormány; a fegyveres ellenállás (Corvin köz, Csepel) és a munkástanácsok még hetekig küzdöttek.",
-      "Megtorlás: kb. 230 kivégzett – egyes összesítések, köztük a tankönyv, 300 felettit adnak – (Nagy Imre, Maléter Pál 1958. június 16.), sok tízezer elítélt, internálás; kb. 200 ezer menekült.",
-      "1956 emléke a rendszerváltoztatás alapja: 1989. június 16. újratemetés, 1989. október 23. a köztársaság kikiáltása.",
-      "A forradalom előzményei: a XX. kongresszus (1956. február), a poznani felkelés (1956. június), Rákosi leváltása (július) és a diákság szerveződése (MEFESZ, 16 pont, október 22.)."
+      "Az elégedetlenség okai a Rákosi-terror, a gazdasági nyomor és a nemzeti sérelmek voltak; a desztalinizáció (XX. kongresszus, poznani felkelés, Rákosi bukása) megrendítette a rendszer hitelét.",
+      "A diákok szerveződéséből (MEFESZ, 16 pont) békés tüntetés lett, amely a Sztálin-szobor ledöntése és a Rádiónál eldördült ÁVH-lövések után fegyveres felkeléssé vált; a szovjet beavatkozás és a sortüzek tovább radikalizálták.",
+      "Nagy Imre fokozatosan a forradalom oldalára állt: tűzszünet és a forradalom elismerése, majd többpártrendszer, végül a semlegesség kimondása és a Varsói Szerződésből való kilépés.",
+      "A szovjet hadsereg túlerővel leverte a forradalmat, Kádár János kormányt alakított; a fegyveres ellenállás (Corvin köz, Csepel) és a munkástanácsok még hetekig kitartottak, utána kemény megtorlás és tömeges menekülés következett.",
+      "1956 emléke a rendszerváltoztatás egyik alapja lett: Nagy Imre és mártírtársai újratemetése, a köztársaság kikiáltása a forradalom évfordulóján."
     ],
     "onellenorzes": {
       "gyors": [
@@ -1797,9 +1760,7 @@
           "Nagy Imre első miniszterelnöksége idején (1953–1955) felszámolták az internálótáborokat, köztük a **recski** kényszermunkatábort. Leváltása után **Hegedűs András** lett a kormányfő.",
           "A **Varsói Szerződés** (1955) jogalapot adott arra, hogy szovjet csapatok állomásozzanak a tagállamokban.",
           "Az ENSZ közgyűlése napirendre tűzte és elítélte a szovjet beavatkozást, de tényleges lépést nem tett. *(A Sárgakönyv szerint az ENSZ „belügynek” minősítette – ez pontatlan.)*",
-          "1956 tavaszán hivatalosan is elismerték, hogy a **Rajk-per** koholt vádakon alapuló **kirakatper** volt. Júliusban Rákosit leváltották, utóda **Gerő Ernő** lett. **Rajk László újratemetése** (1956. október 6.) százezres néma tüntetéssé vált.",
-          "Nemzetközi háttér: 1955-ben az **NSZK** a **NATO** tagja lett, erre válaszul alakult meg a **Varsói Szerződés**. 1956 februárjában az SZKP **XX. kongresszusán** **Hruscsov** titkos beszédben leleplezte Sztálin bűneit.",
-          "Megtorlás: kb. 230 kivégzett – egyes összesítések, köztük a tankönyv, 300 felettit adnak – (Nagy Imre, Maléter Pál 1958. június 16.), sok tízezer elítélt, internálás; kb. 200 ezer menekült."
+          "1956 tavaszán hivatalosan is elismerték, hogy a **Rajk-per** koholt vádakon alapuló koncepciós per volt; a júliusban leváltott Rákosi utóda **Gerő Ernő** lett."
         ]
       },
       {
@@ -2106,7 +2067,7 @@
       },
       {
         "ev": "1973",
-        "esemeny": "Az első olajválság; a reform visszafogása"
+        "esemeny": "Az első olajválság"
       },
       {
         "ev": "1975",
@@ -2119,10 +2080,6 @@
       {
         "ev": "1987. szeptember 27.",
         "esemeny": "A lakiteleki találkozó"
-      },
-      {
-        "ev": "1988",
-        "esemeny": "Kádár János leváltása a párt éléről"
       },
       {
         "ev": "1988. május 22.",
@@ -2201,14 +2158,11 @@
       }
     ],
     "osszefoglalas": [
-      "A Kádár-rendszer (1956–1989) a forradalom leverésével született; 1957–1958-ban kemény megtorlás (Nagy Imre kivégzése 1958).",
-      "A pártállam pillérei: MSZMP, munkásőrség (1957), KISZ, szovjet csapatok; az elnyomás az 1960-as évektől „puhább” lett (amnesztia 1963).",
-      "Kádári alku: politikai hallgatás és 1956 elhallgatása fejében viszonylagos jólét és magánszféra – „aki nincs ellenünk, az velünk van”.",
-      "Téeszesítés 1959-től, háztáji; az új gazdasági mechanizmus (1968) korlátozott piaci elemeket hozott a tervgazdaságba.",
-      "Kultúrpolitika: „három T” (támogatott, tűrt, tiltott) – Aczél György.",
-      "Gulyáskommunizmus, de hiánygazdaság és nyugati hitelekből finanszírozott jólét → adósságspirál, IMF-tagság (1982).",
-      "Az 1980-as évek válsága, Gorbacsov reformjai és az ellenzék szerveződése (1987) vezettek Kádár bukásához (1988) és a rendszerváltoztatáshoz.",
-      "A válság jelei az 1980-as években: eladósodás, a reformellenzék és a demokratikus ellenzék megjelenése (lakiteleki találkozó 1987), Kádár leváltása (1988. május) – ez vezetett a rendszerváltáshoz."
+      "A Kádár-rendszer a forradalom leverésével született és kemény megtorlással (Nagy Imre kivégzése) indult; pillérei az MSZMP, a munkásőrség, a KISZ és a szovjet csapatok voltak, az elnyomás az 1960-as évektől „puhább” lett.",
+      "A kádári alku lényege: a társadalom hallgat a politikáról és 1956-ról, cserébe viszonylagos jólétet és magánszférát kap – „aki nincs ellenünk, az velünk van”.",
+      "A rendszer befejezte a téeszesítést, de engedte a háztájit; az új gazdasági mechanizmus korlátozott piaci elemeket vitt a tervgazdaságba, a kultúrát a „három T” elve szerint irányították.",
+      "A gulyáskommunizmus jólétét egyre inkább nyugati hitelekből finanszírozták: hiánygazdaság, adósságspirál és IMF-tagság lett az ára.",
+      "Az 1980-as évek válsága, Gorbacsov reformjai, a reformellenzék és a demokratikus ellenzék szerveződése (lakiteleki találkozó) Kádár bukásához és a rendszerváltoztatáshoz vezetett."
     ],
     "onellenorzes": {
       "gyors": [
@@ -2374,8 +2328,7 @@
         "cim": "A megtorlás",
         "pontok": [
           "Az MSZMP 1956 decemberi határozata a forradalmat **ellenforradalomnak** minősítette. **1956. december 8-án Salgótarjánban** a tüntetőkbe lőttek, több tucat ember meghalt.",
-          "A megtorlásban a „**pufajkások**” (karhatalom) és a munkásőrség vett részt. Mintegy **200 ezer** ember hagyta el az országot (disszidált).",
-          "Nagy Imrével együtt **Maléter Pált** és **Gimes Miklóst** is kivégezték (1958)."
+          "A megtorlásban a „**pufajkások**” (karhatalom) és a munkásőrség vett részt. Mintegy **200 ezer** ember hagyta el az országot (disszidált)."
         ]
       },
       {
@@ -2385,11 +2338,11 @@
           "Sokan munkaidő után háztájiban termeltek, **fusiztak** vagy maszekoltak (néha a gyár gépeit is használva) – ezt a hatalom gyakran eltűrte.",
           "Az iparosítás urbanizációval járt: **lakótelepek** épültek házgyári panelekből, sokan faluról jártak be dolgozni (**ingázók**), falun pedig rokoni segítséggel (kalákában) épültek a „**Kádár-kockák**”.",
           "Az **osztályidegennek** tekintett családok gyermekei hátrányba kerültek a továbbtanulásban.",
-          "Az **új gazdasági mechanizmus** (1968) fő kidolgozója **Nyers Rezső** volt, a bevezetéskor **Fock Jenő** volt a miniszterelnök. A merev tervutasítás helyett a vállalatok és a téeszek nagyobb önállóságot kaptak, és reálisabb terveket készítettek. Az ellátás javult, de **Brezsnyev** és a hazai keményvonalasok nyomására a reformot 1972–73-tól visszafogták.",
-          "Az **olajválságok** (1973, 1979) után a nyugati országok korszerűsítették gazdaságukat, a szocialista tömb azonban nem. Magyarország nyugati hitelekből tartotta fenn az életszínvonalat, ahelyett hogy fejlesztett volna. Az adósság gyorsan nőtt, a kamatokra is új hitel kellett (**adósságspirál**). 1982-ben az ország belépett az **IMF**-be (Nemzetközi Valutaalap).",
-          "Társadalom: a **GYES** (gyermekgondozási segély, 1967) a gyermekvállalást ösztönözte, és bővült a bölcsőde- és óvodahálózat. Közben nőtt a válások, az **alkoholizmus** és az **öngyilkosságok** száma, 1981-től pedig csökkent az ország népessége.",
+          "Az **új gazdasági mechanizmusban** a merev tervutasítás helyett a vállalatok és a téeszek nagyobb önállóságot kaptak, és reálisabb terveket készítettek; az ellátás javult.",
+          "Az **olajválságok** (a második 1979-ben) után a nyugati országok korszerűsítették gazdaságukat, a szocialista tömb azonban nem: Magyarország a hitelekből fogyasztott, ahelyett hogy fejlesztett volna.",
+          "Társadalom: a GYES mellett bővült a bölcsőde- és óvodahálózat. Közben nőtt a válások, az **alkoholizmus** és az **öngyilkosságok** száma, 1981-től pedig csökkent az ország népessége.",
           "Életmód: **panellakások** a lakótelepeken, háztartási gépek (hűtő, mosógép, tévé), nyári üdülés, úttörőtáborok. Ekkor épültek az első **autópálya**-szakaszok is.",
-          "A rendszer bukása (részletesen a Rendszerváltoztatás leckében): Kádárt 1988 májusában leváltották. 1989 januárjában **Pozsgay Imre** népfelkelésnek nevezte 1956-ot. **Június 16-án** a **Hősök terén** újratemették Nagy Imrét és társait, itt mondott beszédet **Orbán Viktor**. Júliusban a Legfelsőbb Bíróság hatályon kívül helyezte az ítéleteket, ugyanazon a napon halt meg Kádár János. **1989. október 23-án** a **Kossuth téren** kikiáltották a Magyar Köztársaságot."
+          "A Legfelsőbb Bíróság azon a napon helyezte hatályon kívül Nagy Imréék ítéletét, amelyen Kádár János meghalt."
         ]
       },
       {
@@ -2564,10 +2517,6 @@
       {
         "nev": "bársonyos forradalom",
         "def": "A csehszlovák kommunista rendszer békés, tömegtüntetésekkel kikényszerített bukása 1989 novemberében–decemberében."
-      },
-      {
-        "nev": "Független Államok Közössége (FÁK)",
-        "def": "A Szovjetunió utódállamainak laza szövetsége, 1991 decemberében hozták létre."
       },
       {
         "nev": "rendszerváltoztatás",
@@ -2813,14 +2762,11 @@
       }
     ],
     "osszefoglalas": [
-      "Okok: a tervgazdaság kudarca, fegyverkezési verseny, afganisztáni háború, Gorbacsov reformjai és a beavatkozásról való lemondás.",
-      "Lengyelország: II. János Pál (1978), Szolidaritás (1980, Wałęsa), kerekasztal és választás (1989. június 4.).",
-      "Magyarország: tárgyalásos átmenet, határnyitás (1989. szeptember 11.), a köztársaság kikiáltása (1989. október 23.).",
-      "NDK: menekülthullám, tüntetések, a berlini fal megnyitása (1989. november 9.); Németország újraegyesítése 1990. október 3. (Helmut Kohl).",
-      "Csehszlovákia: bársonyos forradalom (Havel); Románia: véres felkelés, Ceaușescu kivégzése (1989. december 25.).",
-      "1991: megszűnt a KGST és a Varsói Szerződés; augusztusi puccs, majd decemberben a Szovjetunió felbomlása (FÁK).",
-      "Következmény: véget ért a hidegháború; Közép-Európa a demokrácia, a piacgazdaság és a nyugati integráció útjára lépett.",
-      "A tömb repedései: az 1953-as, 1956-os, 1968-as és 1980-as lázadások, a kis hidegháború és a szovjet afganisztáni háború; a rendszerváltások 1989–1991-ben a Szovjetunió és Jugoszlávia felbomlásával zárultak."
+      "Okai a tervgazdaság kudarca, a fegyverkezési verseny és az afganisztáni háború terhei, valamint Gorbacsov reformjai és lemondása a katonai beavatkozásról; a tömb már korábban is többször megrepedt.",
+      "A kommunista diktatúrák sorra buktak meg: Lengyelországban a Szolidaritás és a kerekasztal-tárgyalások, Magyarországon a tárgyalásos átmenet és a határnyitás, Csehszlovákiában a bársonyos forradalom (Havel), Romániában véres felkelés és Ceaușescu kivégzése hozta el a fordulatot.",
+      "Az NDK-ban a menekülthullám és a tüntetések a berlini fal megnyitásához vezettek, majd Helmut Kohl programja nyomán Németország újraegyesült.",
+      "A KGST és a Varsói Szerződés megszűnt, a sikertelen keményvonalas puccs után a Szovjetunió felbomlott, helyén létrejött a FÁK; Jugoszlávia felbomlása háborúba torkollt.",
+      "Véget ért a hidegháború, az USA egyedüli szuperhatalom maradt, Közép-Európa pedig a demokrácia, a piacgazdaság és a nyugati integráció útjára lépett."
     ],
     "onellenorzes": {
       "gyors": [
@@ -3006,33 +2952,28 @@
       {
         "cim": "A Szovjetunió és az enyhülés",
         "pontok": [
-          "Hruscsov az SZKP **XX. kongresszusán** (1956) elítélte Sztálin személyi kultuszát, és meghirdette a **békés egymás mellett élést**. Reformjai miatt 1964-ben leváltották, utódja **Brezsnyev** lett.",
-          "Az űrversenyben a Szovjetunió vezetett: **1961-ben Jurij Gagarin** volt az első ember a világűrben; **1969-ben** viszont az amerikai **Neil Armstrong** lépett elsőként a Holdra.",
+          "Hruscsov a **békés egymás mellett élést** hirdette meg; reformjai miatt 1964-ben leváltották, utódja **Brezsnyev** lett.",
           "**1972-ben** az USA és a Szovjetunió aláírta a fegyverkezést korlátozó **SALT-szerződést**.",
-          "Brezsnyev halála után (1982) **Andropov** és **Csernyenko** következett, 1985-től Gorbacsov. A glasznoszty ellenére az **1986-os csernobili** atomkatasztrófát napokig eltitkolták.",
-          "**Brezsnyev** korszaka (1964–1982) a „**pangás**” időszaka volt: a vezetés elutasította a reformokat, és részben visszatértek a sztálini vonások.",
-          "Lengyelországban **Gdańskban** 1970-ben véresen leverték a munkások sztrájkját. 1980-ban itt alakult meg a **Szolidaritás** független szakszervezet, vezetője **Lech Wałęsa** volt.",
-          "**Kína** 1949-től **Mao Ce-tung** vezetésével kommunista állam lett, de az 1960-as évektől szembefordult a Szovjetunióval, így a keleti tábor sem volt egységes."
+          "Brezsnyev halála után (1982) **Andropov** és **Csernyenko** következett, majd Gorbacsov. A glasznoszty ellenére az **1986-os csernobili** atomkatasztrófát napokig eltitkolták.",
+          "A Brezsnyev-korszakban részben visszatértek a sztálini vonások.",
+          "Lengyelországban **Gdańskban** 1970-ben véresen leverték a munkások sztrájkját; a Szolidaritás is itt alakult meg."
         ]
       },
       {
         "cim": "A Nyugat átalakulása",
         "pontok": [
           "1950 és 1973 között a nyugati piacgazdaságokban tartós fellendülés zajlott: kialakult a **jóléti állam** és a **fogyasztói társadalom** – de megjelent a hulladék és a környezetszennyezés gondja is. Gyorsan fejlődtek az „**ázsiai kistigrisek**” (pl. Dél-Korea, Tajvan) is.",
-          "Az USA-ban **Martin Luther King** baptista lelkész erőszakmentes harcot vezetett a feketék jogaiért; merénylet áldozata lett (1968).",
           "**1968-ban** Franciaországban diáklázadás tört ki: a fiatalok a fogyasztói társadalmat, a konzervatív normákat bírálták, és a vietnámi háború végét követelték. A szabadabb szellemet a könnyűzene (pl. a **Beatles**) is kifejezte.",
-          "Az **1973-as és 1979-es olajárrobbanás** világgazdasági válságot okozott. **1979-ben** Iránban **Khomeini ajatollah** vezetésével iszlám forradalom győzött.",
-          "Az **olajválságok** (1973, 1979) idején az arab olajtermelő országok drasztikusan emelték az árakat. A nyugati országok takarékossággal és korszerűsítéssel alkalmazkodtak, a keleti tömbben elmaradtak a reformok, és az országok eladósodtak.",
-          "A nyugati politikát az 1980-as években **Ronald Reagan** és **Margaret Thatcher** brit miniszterelnök kemény szovjetellenes, piacpárti irányvonala jellemezte. A hidegháború **George Bush** (id.) amerikai elnök idején ért véget (máltai csúcstalálkozó, 1989).",
+          "**1979-ben** Iránban **Khomeini ajatollah** vezetésével iszlám forradalom győzött.",
+          "Az olajválságokhoz a nyugati országok takarékossággal és korszerűsítéssel alkalmazkodtak, a keleti tömbben viszont elmaradtak a reformok, és az országok eladósodtak.",
           "A **hippimozgalom** (1960-as évek) fiataljai elutasították a fogyasztói társadalom értékeit, békét és szabadságot hirdettek, és tiltakoztak a vietnami háború ellen."
         ]
       },
       {
         "cim": "A kelet-európai rendszerváltások",
         "pontok": [
-          "**Csehszlovákia** 1993. január 1-jén békésen kettévált **Csehországra** és **Szlovákiára**.",
-          "Jugoszlávia sokszínű ország volt etnikailag, vallásilag (ortodox, katolikus, muszlim) és kulturálisan (cirill és latin betű). 1991-ben kivált **Szlovénia** és **Horvátország**, majd **Macedónia** és **Bosznia-Hercegovina**, Szerbia és **Montenegró** együtt maradt. A **délszláv háború** (1991–1995) volt a felbomlás legvéresebb része.",
-          "A tömb repedései: az 1953-as, 1956-os, 1968-as és 1980-as lázadások, a kis hidegháború és a szovjet afganisztáni háború; a rendszerváltások 1989–1991-ben a Szovjetunió és Jugoszlávia felbomlásával zárultak."
+          "Jugoszlávia sokszínű ország volt etnikailag, vallásilag (ortodox, katolikus, muszlim) és kulturálisan (cirill és latin betű). 1991-ben kivált **Szlovénia** és **Horvátország**, majd **Macedónia** és **Bosznia-Hercegovina**, Szerbia és **Montenegró** együtt maradt.",
+          "A tömb repedései: az 1953-as, 1956-os, 1968-as és 1980-as lázadások, a kis hidegháború és a szovjet afganisztáni háború."
         ]
       },
       {
@@ -3333,7 +3274,7 @@
       },
       {
         "ev": "1990",
-        "esemeny": "Az első szabad választások (március 25., április 8.); Antall-kormány (május 23.)"
+        "esemeny": "Az első szabad választások (március 25., április 8.)"
       },
       {
         "ev": "1990. május 23.",
@@ -3345,7 +3286,7 @@
       },
       {
         "ev": "1991",
-        "esemeny": "A szovjet csapatok kivonulása Magyarországról; a visegrádi együttműködés (február 15.)"
+        "esemeny": "A szovjet csapatok kivonulása Magyarországról"
       },
       {
         "ev": "1991. február 15.",
@@ -3428,14 +3369,11 @@
       }
     ],
     "osszefoglalas": [
-      "Előzmények: a Kádár-rendszer válsága, Gorbacsov reformjai; ellenzéki pártok: MDF (1987, Lakitelek), Fidesz és SZDSZ (1988).",
-      "1989: Pozsgay „népfelkelés”-kijelentése, Ellenzéki Kerekasztal, Nemzeti Kerekasztal (június 13. – szeptember 18.), Nagy Imre újratemetése (június 16.).",
-      "1989. október 23.: a Magyar Köztársaság kikiáltása; az MSZMP-ből MSZP lett; megszűnt a munkásőrség.",
-      "1990: első szabad választások (március 25., április 8.) – MDF-győzelem; Antall-kormány (MDF–FKgP–KDNP); Göncz Árpád köztársasági elnök.",
-      "1991: a szovjet csapatok kivonulása, a KGST és a Varsói Szerződés megszűnése – a teljes szuverenitás visszanyerése.",
-      "Gazdaság: piacgazdaság, privatizáció (bevételek csúcsa 1994–1998), kárpótlás (kárpótlási jegy), külföldi tőke, a külkereskedelem nyugatra fordulása.",
-      "Nehézségek: infláció, munkanélküliség, üzembezárások, életszínvonal-csökkenés, növekvő társadalmi különbségek.",
-      "A rendszerváltás utáni kormányok: Antall (1990–1993), Boross (1993–1994), Horn (1994–1998), Orbán (1998–2002), Medgyessy (2002–2004), Gyurcsány (2004–2009), Bajnai (2009–2010), Orbán (2010–2026), majd a 2026. áprilisi választás után, május 9-től Magyar Péter (Tisza Párt); a Bokros-csomag (1995) a gazdasági stabilizáció egyik mérföldköve volt."
+      "A Kádár-rendszer válsága és Gorbacsov reformjai nyomán megszerveződött a nyílt ellenzék (MDF, Fidesz, SZDSZ); Pozsgay „népfelkelés”-kijelentése és Nagy Imre újratemetése megdöntötte a rendszer alapító mítoszát.",
+      "Az Ellenzéki Kerekasztal és az MSZMP a Nemzeti Kerekasztalnál megállapodott a békés átmenet törvényeiről; kikiáltották a Magyar Köztársaságot, az MSZMP-ből MSZP lett, és megszűnt a munkásőrség.",
+      "Az első szabad választást az MDF nyerte: Antall József koalíciós kormányt alakított (MDF–FKgP–KDNP), Göncz Árpád lett a köztársasági elnök.",
+      "A szovjet csapatok kivonulásával, a KGST és a Varsói Szerződés megszűnésével az ország visszanyerte teljes szuverenitását.",
+      "A piacgazdaság felé privatizáció, kárpótlás, külföldi tőke és nyugatra forduló külkereskedelem vezetett; ára infláció, munkanélküliség, üzembezárások és növekvő társadalmi különbségek lettek."
     ],
     "onellenorzes": {
       "gyors": [
@@ -3612,12 +3550,10 @@
       {
         "cim": "A Kádár-rendszer válsága",
         "pontok": [
-          "Az olajválságok után felvett nyugati hiteleket nagyrészt az **életszínvonal fenntartására** költötték; később az új hitelekből már a régieket törlesztették (**adósságspirál**).",
           "Sokan **másodállást** vállaltak, hogy megőrizzék életszínvonalukat; ez a túlterhelés rontotta az egészségi állapotot.",
           "Az ellenzék engedély nélküli kiadványokban (**szamizdat**, pl. a *Beszélő*) bírálta a rendszert. A **március 15-i** megemlékezések tüntetésekké alakultak; **1988-ban** nagy tüntetés volt a romániai **falurombolás** ellen.",
-          "1988-ban Kádár Jánost leváltották a párt éléről, utóda **Grósz Károly** lett; a kormány élére **Németh Miklós** került.",
-          "Nagy Imre és társai újratemetése (1989. június 16.) a **Hősök terén** volt. A köztársaságot **1989. október 23-án** a Parlament erkélyéről, a **Kossuth térre** kiáltották ki.",
-          "A rendszerváltás utáni kormányok: Antall (1990–1993), Boross (1993–1994), Horn (1994–1998), Orbán (1998–2002), Medgyessy (2002–2004), Gyurcsány (2004–2009), Bajnai (2009–2010), Orbán (2010–2026), majd a 2026. áprilisi választás után, május 9-től Magyar Péter (Tisza Párt); a Bokros-csomag (1995) a gazdasági stabilizáció egyik mérföldköve volt."
+          "Nagy Imréék újratemetése a **Hősök terén** volt, a köztársaságot pedig a Parlament erkélyéről, a **Kossuth térre** kiáltották ki.",
+          "A 2026. áprilisi választás után, május 9-től **Magyar Péter** (Tisza Párt) lett a miniszterelnök; a Bokros-csomag a gazdasági stabilizáció egyik mérföldköve volt."
         ]
       },
       {
@@ -3629,8 +3565,8 @@
           "Az ország **1996-ban** a honfoglalás 1100., **2000-ben** az államalapítás 1000. évfordulóját ünnepelte.",
           "A rendszerváltás után a **népszuverenitás** kétféleképpen érvényesül: közvetlenül **népszavazással**, közvetve a választott képviselők által.",
           "Társadalom: a pártszervezetek kiszorultak a munkahelyekről, az egyházak szabadon működhettek, és sok civil szervezet alakult.",
-          "A „**négyigenes népszavazást**” (1989. november 26.) az SZDSZ és a Fidesz kezdeményezte. Eredménye szerint a köztársasági elnököt csak a parlamenti választások után választják meg, így elmaradt Pozsgay Imre közvetlen megválasztása.",
-          "Gazdasági következmények: a **KGST** felbomlásával (1991) a kivitel Nyugat felé fordult, és Németország lett a legfontosabb partner. A **privatizáció** sok visszaéléssel járt. A kötött árak megszűnésével megjelent az **infláció** és a **munkanélküliség**, ez főleg az idősebb és a képzetlen munkavállalókat sújtotta. Beáramlott a külföldi tőke (bankok, üzemek), a téeszek többsége felbomlott."
+          "A „**négyigenes népszavazást**” az SZDSZ és a Fidesz kezdeményezte. Eredménye szerint a köztársasági elnököt csak a parlamenti választások után választják meg, így elmaradt Pozsgay Imre közvetlen megválasztása.",
+          "Gazdasági következmények: Németország lett a legfontosabb külkereskedelmi partner, a **privatizáció** sok visszaéléssel járt, a munkanélküliség főleg az idősebb és a képzetlen munkavállalókat sújtotta, a téeszek többsége felbomlott."
         ]
       },
       {
@@ -3989,14 +3925,11 @@
       }
     ],
     "osszefoglalas": [
-      "Az Alaptörvényt 2011. április 18-án fogadták el, 2012. január 1-jén lépett hatályba; részei: Alapvetés, Szabadság és felelősség, Az állam. Azóta többször módosították.",
-      "Hatalmi ágak: törvényhozó – Országgyűlés (199 képviselő, négyévente választják); végrehajtó – Kormány (a miniszterelnököt az Országgyűlés választja); bírói – bíróságok, élükön a Kúria.",
-      "Független szervek: köztársasági elnök (az Országgyűlés választja 5 évre), Alkotmánybíróság (15 tag), alapvető jogok biztosa, Állami Számvevőszék, ügyészség.",
-      "Sarkalatos törvény: a jelen lévő képviselők kétharmada kell hozzá; népszavazás: 200 000 aláírás esetén kötelező elrendelni.",
-      "Választási rendszer: vegyes, két szavazat (egyéni jelölt + lista), 106 egyéni és 93 listás mandátum, 5%-os küszöb, nemzetiségi listák; önkormányzati választás ötévente.",
-      "EU (27 tagállam): Európai Tanács (irány), EU Tanácsa és Európai Parlament (jogalkotás), Európai Bizottság (javaslat, végrehajtás, Brüsszel), EU Bírósága.",
-      "Integrációs évszámok: római szerződés 1957, maastrichti szerződés 1992, NATO 1999, EU 2004, schengeni övezet 2007.",
-      "Az európai integráció lépései: Schuman-terv (1950) → ESZAK (1951) → EGK/Euratom (1957) → egyesítő szerződés (1967) → maastrichti szerződés (EU, 1992/1993) → euró (2002) → lisszaboni szerződés (2009)."
+      "Az Alaptörvény három fő része az Alapvetés, a Szabadság és felelősség, valamint Az állam; elfogadása óta többször módosították.",
+      "A hatalmi ágak: a törvényhozó Országgyűlés (199 képviselő, négyévente választják), a végrehajtó Kormány (a miniszterelnököt az Országgyűlés választja) és a bírói hatalom (bíróságok, élükön a Kúria); mellettük független szervek működnek: köztársasági elnök (az Országgyűlés választja 5 évre), Alkotmánybíróság (15 tag), alapvető jogok biztosa, Állami Számvevőszék, ügyészség.",
+      "Sarkalatos törvényhez a jelen lévő képviselők kétharmada kell, népszavazást 200 000 aláírás esetén kötelező elrendelni; a választási rendszer vegyes (két szavazat, 106 egyéni és 93 listás mandátum, 5%-os küszöb, nemzetiségi listák), az önkormányzatokat ötévente választják.",
+      "Az EU-ban (27 tagállam) az Európai Tanács szabja meg az irányt, az EU Tanácsa és az Európai Parlament együtt alkot jogot, az Európai Bizottság (Brüsszel) javasol és végrehajt, mellettük az EU Bírósága működik.",
+      "Az integráció a római és a maastrichti szerződésen át vezetett a mai EU-ig; Magyarország előbb a NATO-nak, majd az EU-nak és a schengeni övezetnek lett a tagja."
     ],
     "onellenorzes": {
       "gyors": [
@@ -4193,12 +4126,9 @@
       {
         "cim": "Az Európai Unió",
         "pontok": [
-          "A nyugat-európai újjáépítést az amerikai **Marshall-segély** támogatta; a keleti blokk országainak Sztálin megtiltotta az elfogadását.",
           "Az **Európai Parlament** képviselői nem országonként, hanem pártcsaládok szerinti **frakciókban** dolgoznak; az egyes országok képviselőinek száma a lakosságszámtól függ.",
-          "Az uniós költségvetésből a **regionális** és **kohéziós** támogatások a fejletlenebb térségek felzárkózását segítik (pl. utak, környezetvédelem, munkahelyteremtés), a **közös agrárpolitika** a vidéki életforma megtartását szolgálja. A fejlettebb országok **nettó befizetők** (a legnagyobb Németország), a kevésbé fejlettek nettó haszonélvezők, de a befizetők cégei az ő piacaikon is terjeszkednek.",
-          "Az **Európai Tanács** (a tagállamok állam- vagy kormányfői) az EU csúcsszerve, amely a fő politikai irányokat jelöli ki. Az **Európai Unió Tanácsa** (a szakminiszterek, témánként változó összetételben) az Európai Parlamenttel együtt fogadja el a jogszabályokat.",
-          "A Tanács gyakran **minősített többséggel** dönt: a tagállamok legalább 55%-ának (27-ből 15-nek) kell támogatnia a javaslatot, **és** ezeknek együtt az EU népességének legalább 65%-át kell képviselniük.",
-          "Az európai integráció lépései: Schuman-terv (1950) → ESZAK (1951) → EGK/Euratom (1957) → egyesítő szerződés (1967) → maastrichti szerződés (EU, 1992/1993) → euró (2002) → lisszaboni szerződés (2009)."
+          "A regionális és kohéziós támogatásokból pl. utak, környezetvédelmi beruházások és munkahelyek létesülnek, a közös agrárpolitika a vidéki életforma megtartását is szolgálja. A kevésbé fejlett országok nettó haszonélvezők, de a befizetők cégei az ő piacaikon is terjeszkednek.",
+          "A Tanács gyakran minősített többséggel dönt; 27 tagállam esetén ez legalább 15 ország támogatását jelenti."
         ]
       },
       {
@@ -4543,14 +4473,11 @@
       }
     ],
     "osszefoglalas": [
-      "A világ népessége 1950 és 2022 között 2,5 milliárdról 8 milliárdra nőtt; a növekedés üteme az 1960-as években tetőzött, azóta lassul.",
-      "Népességrobbanás Ázsiában és Afrikában (csökkenő halandóság, magas születésszám); öregedés és stagnálás/fogyás Európában (alacsony termékenység, hosszabb élettartam).",
-      "Magyarország: népességcsúcs 1980-ban (kb. 10,7 millió), természetes fogyás 1981 óta; 2022-es népszámlálás: 9 603 634 fő.",
-      "Magyar demográfiai hullámok: Ratkó-korszak (abortusztilalom, gyermektelenségi adó; csúcs 1954), „Ratkó-unokák” az 1970-es években.",
-      "Népmozgások 1945 után: kitelepítések, lakosságcsere, Beneš-dekrétumok; 1956-os menekülthullám; az EU-csatlakozás (2004) után nyugatra irányuló munkaerő-migráció.",
-      "A világban a migráció fő iránya a fejlődő országokból a fejlett országok felé mutat; kulcsfogalmak: multikulturalizmus, integráció, párhuzamos társadalom, globalizáció.",
-      "Demográfiai adatok elemzésekor mindig nézd a mértékegységet, a fordulópontokat, és írj okot és következményt.",
-      "A 21. századi világ jellemzői: a globalizáció (multinacionális vállalatok, információs társadalom), a terrorizmus és az ebből fakadó háborúk (Afganisztán, Irak), az arab tavasz és a nagyhatalmi súlypontok eltolódása (Kína, India)."
+      "A világ népessége gyorsabban nőtt, mint valaha, bár a növekedés üteme az 1960-as évek óta lassul; a népességrobbanás Ázsiában és Afrikában zajlott (csökkenő halandóság, magas születésszám), Európa viszont öregszik, népessége stagnál vagy fogy.",
+      "Magyarország népessége a csúcs óta fogy, főként a természetes fogyás miatt; a demográfiai hullámokat a Ratkó-korszak (abortusztilalom, gyermektelenségi adó) és a „Ratkó-unokák” nemzedéke formálta.",
+      "A népmozgások 1945 után előbb kényszerjellegűek voltak (kitelepítések, lakosságcsere, Beneš-dekrétumok, az 1956-os menekülthullám), később a gazdasági migráció vált meghatározóvá – Magyarországról az EU-csatlakozás után nyugat felé.",
+      "A világban a migráció fő iránya a fejlődő országokból a fejlett országok felé mutat; kulcsfogalmai a multikulturalizmus, az integráció és a párhuzamos társadalom.",
+      "A 21. századot a globalizáció (multinacionális vállalatok, információs társadalom), a terrorizmus és a nyomában kitört háborúk (Afganisztán, Irak), az arab tavasz és a hatalmi súlypontok Ázsia felé tolódása (Kína, India) jellemzi."
     ],
     "onellenorzes": {
       "gyors": [
@@ -4736,7 +4663,7 @@
       {
         "cim": "A mai világ hatalmi viszonyai",
         "pontok": [
-          "Kínában **1949-ben** Mao Ce-tung vezetésével kommunista diktatúra épült ki. Halála után a párt megtartotta a politikai monopóliumát, de a gazdaságban **piaci elemeket** vezetett be; az olcsó munkaerő sok külföldi befektetőt vonzott. **1997-ben Hongkong**, **1999-ben Makaó** került vissza Kínához („**egy ország, két rendszer**”).",
+          "Kínában Mao halála után a párt megtartotta a politikai monopóliumát, de a gazdaságban **piaci elemeket** vezetett be; az olcsó munkaerő sok külföldi befektetőt vonzott. **1997-ben Hongkong**, **1999-ben Makaó** került vissza Kínához („**egy ország, két rendszer**”).",
           "Oroszország a nyersanyagexportból megerősödve újra fegyverkezett: **2014-ben** annektálta a **Krím-félszigetet**, **2022-ben** pedig háborút indított Ukrajna ellen.",
           "A volt gyarmatok közül sok ország a korábbi anyaországi támogatás helyett hitelekre szorult, és **eladósodott** – ez is mélyíti a gazdag „Észak” és a szegény „Dél” közti szakadékot.",
           "A 21. században a média – közte a közösségi oldalak – hírekkel és **álhírekkel** is formálja a közvéleményt; az internet és az okostelefon az információhoz jutást segíti, de a személyes adatok felelőtlen megosztása veszélyes lehet."
@@ -5041,14 +4968,11 @@
       }
     ],
     "osszefoglalas": [
-      "A határon túli magyarok a szomszédos hét országban élnek; a legnagyobb közösség Romániában (Erdély), majd Szlovákiában, Szerbiában.",
-      "Létszámuk 2001 és 2022 között mindenhol csökkent: okai a természetes fogyás, a kivándorlás és az asszimiláció.",
-      "Fő kérdések: anyanyelvű oktatás, nyelvhasználat, autonómiatörekvések (pl. Székelyföld); történelmi sérelmek: Beneš-dekrétumok, délvidéki megtorlások (Csúrog, Járek), falurombolás terve, fekete március (1990).",
-      "Személyek: Esterházy János, Márton Áron, Tőkés László; Magyarország az Alaptörvény D) cikke alapján felelősséget visel értük; kettős állampolgárság 2011-től.",
-      "Magyarországon 13 elismert nemzetiség él; az Alaptörvény szerint államalkotó tényezők, jogaikat a 2011. évi CLXXIX. törvény részletezi.",
-      "Nemzetiségi jogok: anyanyelvhasználat, nemzetiségi oktatás, helyi és országos nemzetiségi önkormányzatok, nemzetiségi lista és szószóló, diszkrimináció tilalma.",
-      "2022: a két legnépesebb nemzetiség a cigány (209 909 fő) és a német (142 551 fő); a cigányság az egyetlen anyaország nélküli nemzetiség.",
-      "A csehszlovák–magyar lakosságcsere-egyezményt 1946. február 27-én írták alá; a magyarok számára kényszerkitelepítés is volt, a szlovákok önként mentek. Az RMDSZ 1989 végén alakult a romániai magyarság érdekképviseletére."
+      "A határon túli magyarok hét szomszédos országban élnek (a legtöbben Romániában, majd Szlovákiában és Szerbiában); létszámuk a természetes fogyás, a kivándorlás és az asszimiláció miatt mindenhol csökken.",
+      "Fő kérdéseik az anyanyelvű oktatás, a nyelvhasználat és az autonómiatörekvések (pl. Székelyföld); történelmi sérelmeik: Beneš-dekrétumok, a kényszerjellegű lakosságcsere, a délvidéki megtorlások (Csúrog, Járek), a falurombolás terve, a fekete március.",
+      "Meghatározó személyiségeik Esterházy János, Márton Áron és Tőkés László; érdekképviseletükre pártok (pl. RMDSZ) alakultak, Magyarország az Alaptörvény szerint felelősséget visel értük, és egyszerűsített honosítással kettős állampolgárságot kínál.",
+      "Magyarországon 13 elismert nemzetiség él, az Alaptörvény szerint államalkotó tényezők; jogaik: anyanyelvhasználat, nemzetiségi oktatás, nemzetiségi önkormányzat, nemzetiségi lista és szószóló, a diszkrimináció tilalma.",
+      "A két legnépesebb nemzetiség a cigány és a német; a cigányság az egyetlen anyaország nélküli nemzetiség, felzárkózása (oktatás, foglalkoztatás, lakhatás) tartós feladat."
     ],
     "onellenorzes": {
       "gyors": [
@@ -5239,11 +5163,11 @@
       {
         "cim": "A határon túli magyarság",
         "pontok": [
-          "Az 1947-es párizsi béke **nem tartalmazott kisebbségvédelmi** pontokat, ez is lehetővé tette a felvidéki magyarok jogfosztását. **Esterházy János** felvidéki politikus hiába tiltakozott; a kommunista hatóságok elítélték, börtönben halt meg.",
+          "Az 1947-es párizsi béke **nem tartalmazott kisebbségvédelmi** pontokat, ez is lehetővé tette a felvidéki magyarok jogfosztását; Esterházy János hiába tiltakozott.",
           "Romániában **1952 és 1968** között a Székelyföldön (a Magyar, később Maros-Magyar) **Autonóm Tartomány** működött – valódi önkormányzat nélkül. Az 1970-es évektől Ceaușescu nyílt beolvasztó politikát folytatott.",
           "Jugoszláviában az 1970-es évektől javult a magyarok helyzete; **1974-ben** a **Vajdaság** széles autonómiát kapott.",
           "Kárpátalján a magyarság önszerveződésével kulturális intézmények (pl. **főiskola, magyar színház**) jöttek létre.",
-          "Csehszlovákiában a **reszlovakizáció** során (1946–1948) sok magyar szlováknak vallotta magát, hogy elkerülje a kitelepítést és a jogfosztást. A kitelepítetteknek ingóságaik nagy részét hátra kellett hagyniuk.",
+          "A kitelepített felvidéki magyaroknak ingóságaik nagy részét hátra kellett hagyniuk.",
           "A szovjet típusú diktatúrák kiépülése után a nyílt üldözés enyhült, de a határon túli magyarok kiszolgáltatottak maradtak.",
           "A **délszláv háború** (1991–1995) idején sok vajdasági magyar Magyarországra költözött. A vajdasági magyarság száma azóta is erősen csökken."
         ]

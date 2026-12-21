@@ -293,10 +293,6 @@
         "helyesen": "Csak a nagykorú, athéni származású férfi polgárok; a nők, a rabszolgák és a letelepedett idegenek nem."
       },
       {
-        "hiba": "„A sztratégoszokat is sorsolták.”",
-        "helyesen": "A sztratégoszokat választották, és újraválaszthatók voltak – ezért lehetett Periklész sokáig vezető."
-      },
-      {
         "hiba": "„Az athéni demokrácia képviseleti demokrácia volt.”",
         "helyesen": "Közvetlen demokrácia volt: a polgárok személyesen döntöttek a népgyűlésen."
       },
@@ -318,12 +314,10 @@
       }
     ],
     "osszefoglalas": [
-      "Athén a Kr. e. 6–5. században jutott el az arisztokráciától a demokráciáig (Szolón Kr. e. 594, Kleiszthenész Kr. e. 508).",
-      "A virágkor a Kr. e. 5. század közepe, Periklész kora.",
-      "Legfőbb szerv a népgyűlés; az ügyeket az ötszázak tanácsa készítette elő; ítélkezett az esküdtbíróság; a hadsereget a tíz választott sztratégosz vezette.",
-      "A tisztségek többségét sorsolták, a napidíj a szegényeknek is lehetővé tette a részvételt.",
-      "A cserépszavazással tíz évre száműzhették a zsarnokságra törőnek tartott polgárt.",
-      "Politikai joga csak a felnőtt athéni férfi polgároknak volt; nők, rabszolgák, idegenek kimaradtak.",
+      "Athén az arisztokrácia uralmától több lépésben jutott el a démosz uralmáig, a demokráciáig; a virágkor Periklész kora volt.",
+      "Közvetlen demokrácia volt: a legfőbb szerv a népgyűlés, az ügyeket az ötszázak tanácsa készítette elő, az esküdtbíróság ítélkezett, a hadsereget a tíz választott sztratégosz vezette.",
+      "A tisztségek többségét sorsolták, a napidíj a szegényeknek is lehetővé tette a részvételt, a cserépszavazással pedig tíz évre száműzhették a zsarnokságra törőnek tartott polgárt.",
+      "A politikai jog szűk körre terjedt ki: a nők, a rabszolgák és a letelepedett idegenek kimaradtak.",
       "A demokrácia a tengeri hatalomra és a déloszi szövetség jövedelmeire is támaszkodott."
     ],
     "onellenorzes": {
@@ -472,15 +466,13 @@
           "Szolón a polgárokat **vagyonuk szerint négy osztályba** sorolta (ötszáz-, háromszáz- és kétszázmérősök, valamint a napszámosok). A vagyont a gabonatermés mennyiségében mérték, mert Athénban kevés volt a szántóföld.",
           "Szolón létrehozta a **négyszázak tanácsát**, Kleiszthenész ezt alakította át ötszázak tanácsává – itt került először túlsúlyba a démosz.",
           "A cserépszavazás csak akkor volt érvényes, ha legalább **6000 polgár** vett részt rajta.",
-          "Az **Areioszpagosz** tagja lett minden arkhón, miután letelt az egyéves hivatali ideje.",
-          "**Szolón** (Kr. e. 594) eltörölte az adósrabszolgaságot, és a polgárokat vagyonuk szerint négy osztályba sorolta. A jogok és kötelességek a vagyontól függtek: ez a **timokrácia**.",
-          "A demokrácia virágkora a **Kr. e. 5. század**, Periklész kora. Bírálói szerint Periklész befolyása olyan nagy volt, hogy szinte egyedül irányította Athént."
+          "Bírálói szerint Periklész befolyása olyan nagy volt, hogy szinte egyedül irányította Athént."
         ]
       },
       {
         "cim": "Háborúk és a poliszvilág válsága",
         "pontok": [
-          "A görög–perzsa háborúk fő csatái: **Kr. e. 490 Marathón** (Miltiadész), **Kr. e. 480 Szalamisz** (tengeri csata, Themisztoklész), **Kr. e. 479 Plataiai** – itt verték le végleg a perzsa szárazföldi sereget.",
+          "A görög–perzsa háborúk fő csatái Marathón (Miltiadész) mellett: **Kr. e. 480 Szalamisz** (tengeri csata, Themisztoklész) és **Kr. e. 479 Plataiai** – itt verték le végleg a perzsa szárazföldi sereget.",
           "A **peloponnészoszi háborúban** (Kr. e. 431–404) Spárta legyőzte Athént. A háború mindkét felet kimerítette, a poliszrendszer válságba került.",
           "A meggyengült görög poliszokat **II. Philipposz** makedón király vonta uralma alá (Kr. e. 338, Khairóneia), fia pedig Nagy Sándor volt.",
           "Periklész korában a rabszolgák már a termelésben is meghatározók lettek (**klasszikus rabszolgaság**), szemben a korábbi, csak háztartási (patriarchális) rabszolgasággal."
@@ -790,10 +782,6 @@
         "helyesen": "Az oszloprendek görög eredetűek; a rómaiak átvették, és gyakran csak díszítőelemként használták."
       },
       {
-        "hiba": "A színház és az amfiteátrum összekeverése.",
-        "helyesen": "Görög színház: félkör alakú, domboldalban, drámák előadására. Római amfiteátrum: körbezárt, ellipszis alakú, szabadon álló, gladiátorjátékokra."
-      },
-      {
         "hiba": "„A bazilika eredetileg templom volt.”",
         "helyesen": "A római bazilika kereskedelmi és bírósági csarnok volt; a keresztények vették át templomformának."
       },
@@ -811,13 +799,11 @@
       }
     ],
     "osszefoglalas": [
-      "Görög építészet: oszlop és gerenda, lépcsős talapzat, oszlopsor, timpanon, harmónia és arányosság.",
-      "Három oszloprend: dór, ión, korinthoszi – az oszlopfőről ismerhető fel.",
-      "Görög példák: Akropolisz, Parthenón (dór), Erekhtheion (ión), színházak.",
-      "Római újítások: boltív, boltozat, kupola, beton → nagy belső terek és közhasznú építmények.",
-      "Római épülettípusok: amfiteátrum (Colosseum), Pantheon, bazilika, vízvezeték, fürdő, diadalív, fórum, utak.",
-      "A keresztény templomok a római bazilikát követték.",
-      "Pannóniai emlékek: Aquincum (amfiteátrumok, vízvezeték, fürdők), Savaria."
+      "A görög építészet oszlopra és gerendára épült, és harmóniára, arányosságra törekedett; a három oszloprend (dór, ión, korinthoszi) az oszlopfőről ismerhető fel.",
+      "Görög példák: az Akropolisz a Parthenónnal (dór) és az Erekhtheionnal (ión), valamint a színházak.",
+      "A rómaiak újítása a boltív, a boltozat, a kupola és a beton: ezekkel nagy belső tereket és közhasznú építményeket emeltek.",
+      "Római épülettípusok: amfiteátrum (Colosseum), Pantheon, bazilika, vízvezeték, fürdő, diadalív, fórum, út; a keresztény templomok a bazilikát követték.",
+      "Pannóniai emlékek: Aquincum (amfiteátrumok, vízvezeték, fürdők) és Savaria."
     ],
     "onellenorzes": {
       "gyors": [
@@ -975,7 +961,7 @@
           "Az olümpiai játékok idejére az egymással háborúzó poliszok is fegyverszünetet kötöttek; a **delphoi jósdát** csaták előtt is felkeresték.",
           "Történetírók: **Hérodotosz** a görög–perzsa háborúkról írt (Cicero a „történetírás atyjának” nevezte), **Thuküdidész** a peloponnészoszi háborúról.",
           "Filozófusok: **Szókratész** az erkölcsi értékeket állította középpontba, **Platón** az ideális államról írt, **Arisztotelész** rendszerezte a tudományokat.",
-          "A **hellenizmus** Nagy Sándor hódításai után a görög, makedón és keleti kultúra keveredése volt. Központja **Alexandria**, híres világítótornya (Pharosz) a világ hét csodájának egyike; hellenisztikus alkotás a **Laokoón-szoborcsoport** is."
+          "**Alexandria** híres világítótornya (Pharosz) a világ hét csodájának egyike volt."
         ]
       },
       {
@@ -983,9 +969,9 @@
         "pontok": [
           "A római jog alapja a **XII táblás törvény** (Kr. e. 5. sz. közepe): védte a magántulajdont, szabályozta az öröklést és a családi viszonyokat; a római gyerekek ezen tanultak olvasni.",
           "A nagyvárosok miatt az államnak **közműveket** kellett építenie: vízvezetéket, csatornát, utakat – ezek a római mérnöki tudás legismertebb emlékei.",
-          "A hunok (Attila, **451**: catalaunumi csata) és a germánok támadásai gyengítették a birodalmat; **476**-ban megszűnt a Nyugatrómai Birodalom, ehhez kötjük az ókor végét.",
-          "**Pannónia** határát a Duna menti **limes** védte. Városai: Aquincum (Óbuda), Savaria (Szombathely), **Scarbantia** (Sopron), **Arrabona** (Győr), **Sopianae** (Pécs). A **romanizáció** során a meghódított népek átvették a latin nyelvet, a római szokásokat és kultúrát.",
-          "A római szórakozás helyszínei: a **Colosseum** (amfiteátrum, gladiátorjátékok) és a **Circus Maximus**, Róma legnagyobb kocsiversenypályája."
+          "A hunok (Attila, **451**: catalaunumi csata) és a germánok támadásai gyengítették a Nyugatrómai Birodalmat.",
+          "**Pannónia** határát a Duna menti **limes** védte. Városai: Aquincum (Óbuda), Savaria (Szombathely), **Scarbantia** (Sopron), **Arrabona** (Győr), **Sopianae** (Pécs).",
+          "A Colosseum mellett a római szórakozás másik nagy helyszíne a **Circus Maximus**, Róma legnagyobb kocsiversenypályája."
         ]
       },
       {
@@ -1079,7 +1065,7 @@
         "Róma"
       ]
     },
-    "jellemzes": "Az ókori Kelet és a görög–római világ népei többségében **többistenhívők (politeisták)** voltak. ==A zsidó nép vallása ebből a környezetből emelkedett ki: a **monoteizmus (egyistenhit)** szerint egyetlen, láthatatlan, mindenható Isten van (Jahve), aki **szövetséget** kötött választott népével.== A hagyomány szerint az ősatya **Ábrahám** Mezopotámiából **Kánaánba** vándorolt, **Mózes** kivezette a népet az egyiptomi szolgaságból, és a Sínai-hegyen megkapta a **Tízparancsolatot**. **Dávid** király **Jeruzsálemet** tette fővárossá, fia, **Salamon** felépítette a **jeruzsálemi templomot**. A szent iratokat a **Héber Biblia (Ószövetség)** tartalmazza; a **próféták** a **Messiás** (felkent szabadító) eljövetelét hirdették.\n\nA zsidó nép története hullámzó volt. **Saul** és **Dávid** idején egységes királyság jött létre, **Salamon** halála után azonban két részre szakadt: északon **Izrael**, délen **Júdea** állt. Az országot később az **asszírok**, az **újbabiloniak** (**babiloni fogság**), a perzsák, Nagy Sándor, végül a rómaiak hódították meg. A római elnyomás idején erősödött a **Messiás** várása.\n\n==A **kereszténység** a Kr. u. 1. században, a római uralom alatti **Júdeában** született a zsidó vallásból.== **Jézus** (születése **Betlehemben**) Isten országát, a feltétel nélküli szeretetet (az ellenség szeretetét is), a megbocsátást hirdette. Tanítványai, az **apostolok** – főként **Péter** és **Pál** – a zsidókon túl a „pogányok” között is terjesztették a hitet (**misszió**). Az üldözések ellenére a vallás elterjedt a birodalomban; **Constantinus** császár **313-ban** a **milánói rendelettel** szabad vallásgyakorlást biztosított, **325-ben** a **niceai zsinat** rögzítette a hitvallást.\n\nA Kr. u. 1. században a zsidóságon belül több irányzat élt (pl. **farizeusok**, **esszénusok**). **Jézus** tanításának lényege a bűnbocsánat, a szeretet Isten és ember iránt, a gyűlölet, az erőszak és a vagyonszerzés elutasítása, valamint a végítélet és a túlvilági élet hite. Kereszthalálához kötődik az **úrvacsora**, a feltámadás hite pedig a **húsvét** alapja.",
+    "jellemzes": "Az ókori Kelet és a görög–római világ népei többségében **többistenhívők (politeisták)** voltak. ==A zsidó nép vallása ebből a környezetből emelkedett ki: a **monoteizmus (egyistenhit)** szerint egyetlen, láthatatlan, mindenható Isten van (Jahve), aki **szövetséget** kötött választott népével.== A hagyomány szerint az ősatya **Ábrahám** Mezopotámiából **Kánaánba** vándorolt, **Mózes** kivezette a népet az egyiptomi szolgaságból, és a Sínai-hegyen megkapta a **Tízparancsolatot**. **Dávid** király **Jeruzsálemet** tette fővárossá, fia, **Salamon** felépítette a **jeruzsálemi templomot**. A szent iratokat a **Héber Biblia (Ószövetség)** tartalmazza; a **próféták** a **Messiás** (felkent szabadító) eljövetelét hirdették.\n\nA zsidó nép története hullámzó volt. **Saul** és **Dávid** idején egységes királyság jött létre, **Salamon** halála után azonban két részre szakadt: északon **Izrael**, délen **Júdea** állt. Az országot később az **asszírok**, az **újbabiloniak** (**babiloni fogság**), a perzsák, Nagy Sándor, végül a rómaiak hódították meg. A római elnyomás idején erősödött a **Messiás** várása.\n\n==A **kereszténység** a Kr. u. 1. században, a római uralom alatti **Júdeában** született a zsidó vallásból.== **Jézus** (születése **Betlehemben**) Isten országát, a feltétel nélküli szeretetet (az ellenség szeretetét is), a megbocsátást hirdette. Tanítványai, az **apostolok** – főként **Péter** és **Pál** – a zsidókon túl a „pogányok” között is terjesztették a hitet (**misszió**). Az üldözések ellenére a vallás elterjedt a birodalomban; **Constantinus** császár **313-ban** a **milánói rendelettel** szabad vallásgyakorlást biztosított, **325-ben** a **niceai zsinat** rögzítette a hitvallást.\n\nA Kr. u. 1. században a zsidóságon belül több irányzat élt (pl. **farizeusok**, **esszénusok**). **Jézus** tanításának lényege a bűnbocsánat, a szeretet Isten és ember iránt, a gyűlölet, a bosszúállás, az erőszak és a vagyonszerzés elutasítása, a szenvedés vállalása, valamint a végítélet, az üdvözülés és a túlvilági élet hite. Kereszthalálához kötődik az **úrvacsora**, a feltámadás hite pedig a **húsvét** alapja.",
     "miert": [
       {
         "ok": "A zsidók a babiloni fogság (Kr. e. 6. sz.) és a későbbi szétszóródás idején templom és állam nélkül maradtak.",
@@ -1329,20 +1315,12 @@
         "helyesen": "A zsidó vallásból alakult ki; Jézus és az első tanítványok zsidók voltak."
       },
       {
-        "hiba": "„A milánói rendelettel a kereszténység államvallás lett.”",
-        "helyesen": "313-ban csak szabad vallásgyakorlást kapott; államvallás 380-ban, Theodosius alatt lett."
-      },
-      {
         "hiba": "Pál és Péter felcserélése.",
         "helyesen": "Péter: Jézus első tanítványa, Róma első püspöke a hagyomány szerint. Pál: a pogányok apostola, térítőutak, levelek."
       },
       {
         "hiba": "„Messiás = próféta.”",
         "helyesen": "A próféták a Messiás eljövetelét hirdették; a Messiás a várt szabadító (a keresztények szerint Jézus)."
-      },
-      {
-        "hiba": "Betlehem és Jeruzsálem összekeverése.",
-        "helyesen": "Betlehem: Jézus születése; Jeruzsálem: a templom, Jézus kereszthalála és az első keresztény közösség."
       },
       {
         "hiba": "„A nikaiai zsinat vagy Constantinus tette államvallássá a kereszténységet.”",
@@ -1354,13 +1332,11 @@
       }
     ],
     "osszefoglalas": [
-      "A zsidó vallás monoteista: egy Isten, aki szövetséget kötött választott népével.",
-      "Ábrahám (ősatya), Mózes (Tízparancsolat), Dávid (Jeruzsálem), Salamon (templom); szent irat: Héber Biblia/Ószövetség.",
-      "A próféták a Messiást várták; a templom lerombolásai (Kr. e. 587, Kr. u. 70) után erősödött a diaszpóra.",
-      "A kereszténység a Kr. u. 1. században, Júdeában született; Jézus a szeretetet, a megbocsátást, Isten országát hirdette.",
-      "Péter és Pál apostol terjesztette a hitet; Pál a nem zsidók felé is megnyitotta a vallást.",
-      "Üldözések után 313-ban a milánói rendelet szabad vallásgyakorlást adott; 325: niceai zsinat; 380: államvallás.",
-      "Szent iratok: Biblia = Ószövetség + Újszövetség (evangéliumok, levelek)."
+      "A zsidó vallás az első tartós egyistenhit: egyetlen Isten szövetséget kötött választott népével; szent irata a Héber Biblia (Ószövetség).",
+      "Nagy alakjai Ábrahám (ősatya), Mózes (Tízparancsolat), Dávid (Jeruzsálem) és Salamon (templom); a próféták a Messiást várták, a templom lerombolásai után pedig erősödött a diaszpóra.",
+      "A kereszténység a római uralom alatti Júdeában, a zsidó vallásból nőtt ki; Jézus Isten országát, a szeretetet és a megbocsátást hirdette.",
+      "Péter és Pál apostol terjesztette a hitet; Pál a nem zsidók felé is megnyitotta, így egyetemes vallás lett.",
+      "Az üldözések után a kereszténység előbb szabadon gyakorolható, majd a Római Birodalom államvallása lett; a keresztény Biblia az Ószövetségből és az Újszövetségből (evangéliumok, levelek) áll."
     ],
     "onellenorzes": {
       "gyors": [
@@ -1533,10 +1509,10 @@
       {
         "cim": "A zsidó nép története",
         "pontok": [
-          "A hagyomány szerint **Mózes** a Kr. e. 13. században vezette ki a zsidókat Egyiptomból; a Sínai-hegyen kapta meg a **Tízparancsolatot**, amelyet a frigyládában őriztek.",
-          "Salamon halála után az ország kettévált (Izrael és Júdea). Júdeát az **Újbabiloni Birodalom** hódította meg, lakóinak nagy részét Mezopotámiába hurcolta (**babiloni fogság**).",
+          "A hagyomány a kivonulást Egyiptomból a Kr. e. 13. századra teszi; a **Tízparancsolatot** a frigyládában őrizték.",
+          "A **babiloni fogság** idején Júdea lakóinak nagy részét Mezopotámiába hurcolták.",
           "A külső fenyegetés idején az **egyistenhit** erősítette a nép összetartozását.",
-          "A zsidó vallás (**judaizmus**) szent iratai: a **Tóra** (Mózes öt könyve), a próféták könyvei és a **zsoltárok**. A próféták szerint az idegen istenek tisztelete bűnhődést hoz; a Jahvéhoz való visszatérés megszilárdította a szigorú egyistenhitet."
+          "A szent iratokhoz a Tórán és a próféták könyvein kívül a **zsoltárok** is hozzátartoznak. A próféták szerint az idegen istenek tisztelete bűnhődést hoz; a Jahvéhoz való visszatérés megszilárdította a szigorú egyistenhitet."
         ]
       },
       {
@@ -1545,11 +1521,9 @@
           "A Római Birodalom válsága idején (romló életkörülmények, magas adók) sokan a keleti misztériumvallásokban, majd a **kereszténységben** kerestek vigaszt.",
           "Az üldözések idején a keresztények a föld alatti temetkezési helyeken, a **katakombákban** is tartottak szertartásokat.",
           "A nagyvárosok gyülekezeteinek élén álló püspököket **metropolitáknak** nevezték; belőlük alakult ki az egyházi hierarchia felső szintje.",
-          "Jézus tanításai, amelyek a feladatokban folyton visszatérnek: a bosszúállás és az erőszak tilalma; a megbocsátás és a szenvedés vállalása; Isten és az ember (még az ellenség) szeretete; az üdvözülés és a bűnbocsánat; a végítélet.",
           "Az Újszövetség utolsó könyve a **Jelenések könyve** (Apokalipszis), a végítélet látomása.",
-          "A legnagyobb **keresztényüldözést** Diocletianus császár indította (303-tól); Constantinus 313-ban a milánói rendelettel engedélyezte a keresztény vallás szabad gyakorlását.",
-          "Jézus életének eseményeit szövegből vagy festményekről is fel kell ismerni: születés (**Szűz Mária**), utolsó vacsora, keresztre feszítés, feltámadás, mennybemenetel.",
-          "A „**pálfordulás**”: a keresztényüldöző Saul a damaszkuszi úton megtért, és Pál apostolként a pogányok térítője lett."
+          "A legnagyobb **keresztényüldözést** Diocletianus császár indította (303-tól).",
+          "Jézus életének felismerendő eseményei: születés (**Szűz Mária**), utolsó vacsora, keresztre feszítés, feltámadás, mennybemenetel."
         ]
       },
       {
@@ -1834,16 +1808,8 @@
     ],
     "hibak": [
       {
-        "hiba": "„A hidzsra Mohamed Mekkába vonulása.”",
-        "helyesen": "A hidzsra 622-ben a Mekkából Medinába költözés; Mekkát 630-ban foglalta el."
-      },
-      {
         "hiba": "„Az arabokat Poitiers-nél a bizánciak győzték le.”",
         "helyesen": "Poitiers-nél (732) a frankok (Martell Károly); a bizánciak Konstantinápolynál (717–718) állították meg őket."
-      },
-      {
-        "hiba": "„Az iszlám elutasítja Ábrahámot, Mózest és Jézust.”",
-        "helyesen": "Az iszlám prófétaként tiszteli őket; Mohamedet tartja az utolsó prófétának. Jézust viszont nem tartja Isten fiának."
       },
       {
         "hiba": "A kalifa és a szultán összekeverése.",
@@ -1863,13 +1829,11 @@
       }
     ],
     "osszefoglalas": [
-      "Mohamed (kb. 570–632) Mekkában született, 610-től kapott kinyilatkoztatásokat, egyistenhitet hirdetett.",
-      "622: hidzsra Medinába – az iszlám időszámítás kezdete; 630: Mekka elfoglalása.",
-      "A Korán az iszlám szent könyve; az iszlám épít a zsidó és keresztény hagyományra (Ábrahám).",
-      "Öt pillér: hitvallás, napi ötszöri ima, alamizsna, böjt (ramadán), zarándoklat Mekkába.",
-      "A kalifák vezetésével az arabok hatalmas birodalmat hódítottak (Szíria, Jeruzsálem, Egyiptom, Perzsia, Észak-Afrika, Ibéria).",
-      "Siker okai: Bizánc és Perzsia kimerülése, vallási lelkesedés, a meghódítottak megtűrése.",
-      "Megállítás: Konstantinápoly (717–718, Bizánc) és Poitiers (732, Martell Károly)."
+      "Mohamed Mekkában az egyistenhitet hirdette; Medinába költözése (hidzsra) az iszlám időszámítás kezdete, később Mekkát is elfoglalta.",
+      "Az iszlám szent könyve a Korán; a vallás a zsidó és a keresztény hagyományra épül (Ábrahám).",
+      "Öt pillére: hitvallás, napi ötszöri ima, alamizsna, böjt (ramadán), zarándoklat Mekkába.",
+      "A kalifák vezetésével az arabok hatalmas birodalmat hódítottak; sikerük oka Bizánc és Perzsia kimerülése, a vallási lelkesedés és a meghódítottak megtűrése.",
+      "Európában Konstantinápoly bizánci védelme és Martell Károly frank serege (Poitiers) állította meg őket."
     ],
     "onellenorzes": {
       "gyors": [
@@ -2035,12 +1999,12 @@
         "cim": "A kora középkor többi nagy birodalma",
         "pontok": [
           "A **hunok** a 4. században Kelet-Európát hódították meg, birodalmuk központja a Kárpát-medence lett. **Attila** („Isten ostora”) **451**-ben nyugatra támadt, de a catalaunumi csatában nem tudta legyőzni a római–germán sereget.",
-          "A **Bizánci (Keletrómai) Birodalom** túlélte a Nyugatrómai Birodalom bukását: erős állam, fejlett pénzgazdálkodás és kereskedelem jellemezte. Fénykora **Justinianus** császárhoz (6. sz.) kötődik. Konstantinápolyt az arabok is ostromolták, de nem tudták bevenni.",
-          "A frankok királya, **Klodvig** az 5. század végén a római egyházhoz csatlakozott. Később az udvarnagyok (majordomusok) kezébe került a hatalom: közülük **Martell Károly** 732-ben Poitiers-nél megállította az arabokat.",
-          "Fia, **Kis Pippin** 751-ben a pápa támogatásával király lett, cserébe 756-ban földet adományozott az egyháznak – így jött létre a **Pápai Állam**.",
+          "A **Bizánci (Keletrómai) Birodalom** túlélte a Nyugatrómai Birodalom bukását: erős állam, fejlett pénzgazdálkodás és kereskedelem jellemezte. Fénykora **Justinianus** császárhoz (6. sz.) kötődik.",
+          "A frankok királya, **Klodvig** az 5. század végén a római egyházhoz csatlakozott. Később az udvarnagyok (majordomusok) kezébe került a hatalom; közéjük tartozott Martell Károly is.",
+          "Fia, **Kis Pippin** 751-ben a pápa támogatásával király lett.",
           "**Nagy Károlyt** 800-ban a pápa császárrá koronázta. Birodalmát **grófságokra** és a határvidékeken **őrgrófságokra** osztotta; a grófok kormányoztak, bíráskodtak, vezették a hadat és beszedték az adót.",
           "A **verduni szerződés** (843) három részre osztotta a birodalmat; a keleti, német részből jött létre később a **Német-római Császárság** (I. Ottó császárrá koronázása, 962).",
-          "Az iszlám keresztény, zsidó és beduin hagyományokat ötvöz: a **Bibliát** is szent könyvnek tekinti, de elveti a Szentháromságot, Jézust pedig prófétának tartja. A hagyomány szerint a Korán kinyilatkoztatásait Gábriel arkangyal adta át Mohamednek."
+          "Az iszlám a zsidó és a keresztény mellett beduin hagyományokat is ötvöz, és a **Bibliát** is szent könyvnek tekinti."
         ]
       },
       {
@@ -2301,10 +2265,6 @@
         "helyesen": "A majorság a földesúr saját kezelésű földje; a jobbágyok a jobbágytelkeken gazdálkodtak."
       },
       {
-        "hiba": "A tized és a kilenced összekeverése.",
-        "helyesen": "A tized az egyháznak, a kilenced a földesúrnak járt."
-      },
-      {
         "hiba": "„A céhek gyárakban termeltek.”",
         "helyesen": "A céhes mester saját műhelyében, maga is dolgozva, néhány legénnyel és inassal termelt; a munkafolyamatot nem bontották részekre."
       },
@@ -2326,13 +2286,11 @@
       }
     ],
     "osszefoglalas": [
-      "Az uradalom két része: a majorság (földesúri föld, robottal művelve) és a jobbágytelkek.",
-      "A jobbágy kötelességei: robot, terményjáradék (később pénzjáradék), tized az egyháznak, ajándék; Magyarországon kilenced (1351) és kapuadó.",
-      "A jobbágy jogai: földhasználat és annak öröklése, saját gazdaság, (sok helyen) szabad költözés; a földesúr védelmet adott és bíráskodott.",
-      "A 11–13. században a többlettermék és a kereskedelem fellendülése nyomán újjáéledtek a városok.",
-      "Városi kiváltságok: önkormányzat, saját bíróság, vásártartási jog, egy összegben fizetett adó; „a városi levegő szabaddá tesz”.",
-      "A céhek az azonos mesterséget űzők szervezetei: minőség, árak, létszám szabályozása, kontárok üldözése, segélyezés.",
-      "Távolsági kereskedelem: levantei (Velence, Genova – keleti áruk) és Hanza (Lübeck – északi nyersanyagok)."
+      "Az uradalom a földesúr birtoka: a majorságot a jobbágyok robottal művelték, a jobbágytelkeken a saját gazdaságukat vitték.",
+      "A jobbágy kötelességei: robot, terményjáradék (később pénzjáradék), tized az egyháznak, ajándék, Magyarországon kilenced és kapuadó; jogai: földhasználat és annak öröklése, saját gazdaság, sok helyen szabad költözés.",
+      "A többlettermék és a kereskedelem fellendülése nyomán újjáéledtek a városok; polgáraik kiváltságokat kaptak (önkormányzat, saját bíróság, vásártartás, egy összegben fizetett adó), és „a városi levegő szabaddá tesz”.",
+      "A céhek az azonos mesterséget űzők szervezetei: szabályozták a minőséget, az árakat és a létszámot, üldözték a kontárokat és segélyezték tagjaikat.",
+      "Távolsági kereskedelem: a levantei (Velence, Genova – keleti áruk) és a Hanza (Lübeck – északi nyersanyagok)."
     ],
     "onellenorzes": {
       "gyors": [
@@ -2497,10 +2455,8 @@
         "pontok": [
           "A **feudalizmus** neve a hűbérbirtok (*feudum*) szóból ered. A korszakot négy szempont szerint szokás jellemezni: gazdaság, társadalom, államforma, ideológia.",
           "Az államforma a középkor során változott: a kora középkorban **keresztény (hűbéri) monarchia**, a 13–15. században **rendi monarchia**, a kora újkorban sok helyen **abszolút monarchia**.",
-          "Az uradalom három részből állt: a földesúr saját kezelésű **majorsága**, a **jobbágytelkek** és a közösen használt erdő, rét, legelő.",
-          "A nehéz **fordítós eke**, a lovak **szügyhám**a és a háromnyomásos gazdálkodás növelte a termést; erdőirtással és mocsárlecsapolással új földeket törtek fel.",
-          "Gazdálkodás: a kora középkorban (5–11. sz.) az uradalmak **önellátók** voltak. A késő középkorban (12–15. sz.) a felesleget piacra vitték, így erősödött az árutermelés. A **nehézeke** a kemény talajt is mélyen feltörte.",
-          "Hűbériség: a király vagy egy nagyúr földet és kiváltságot adományozott, cserébe katonai szolgálatot és hivatalviselést várt. A kezdetben csak élethosszig vagy a szolgálat idejére szóló birtok (**benefícium**) később örökölhetővé vált (**feudum**). A **hűbéreskü** során a hűbérúr (senior) és a **vazallus** kölcsönös hűséget fogadott. A nagyhűbéresek maguk is adományoztak: így jött létre a **hűbéri lánc**."
+          "Erdőirtással és mocsárlecsapolással új földeket törtek fel; a nehéz **fordítós eke** a kemény talajt is mélyen feltörte.",
+          "Hűbériség: a király vagy egy nagyúr földet és kiváltságot adományozott, cserébe katonai szolgálatot és hivatalviselést várt. A kezdetben csak élethosszig vagy a szolgálat idejére szóló birtok (**benefícium**) később örökölhetővé vált (**feudum**). A hűbérurat **senior**nak is nevezték. A nagyhűbéresek maguk is adományoztak: így jött létre a **hűbéri lánc**."
         ]
       },
       {
@@ -2510,16 +2466,14 @@
           "A **pénz** (nemesfém tartalmú érme) vette át az árupénz (gabona, só, állat) helyét; a cserekereskedelmet felváltotta a pénzgazdálkodás.",
           "A városi kiváltságok közé tartozott az **árumegállító jog** (az átutazó kereskedőnek egy ideig a városban kellett árulnia), egyes városokban a **pallosjog** (halálbüntetés kiszabása) is.",
           "A céhben a mester tanítványa az **inas** volt, a kitanult szakember **céhlegény** lett, aki vándorútra ment, majd mesterremekkel lehetett **céhmester**. A céh szabályai a versenyt akarták kizárni (rögzített ár és minőség, a reklám tilalma).",
-          "A városokat a gazdag kereskedőkből és iparosokból álló **patríciusok** vezették; a lakosság zöme a bérből élő városi szegénység (**plebejusok**) volt. A gyakori tűzvészeket a fából épült házak okozták.",
-          "A középkori város hét kiváltsága: **egyösszegű adózás**, **árumegállító jog**, **önigazgatás**, **vásártartás**, **szabad plébánosválasztás**, **szabad bíróválasztás** és **városfal** emelése.",
-          "A céhek az azonos mesterséget űzők szervezetei: minőség, árak, létszám szabályozása, kontárok üldözése, segélyezés."
+          "A városi házak többnyire fából épültek, ezért gyakoriak voltak a tűzvészek.",
+          "A középkori város hét kiváltsága: **egyösszegű adózás**, **árumegállító jog**, **önigazgatás**, **vásártartás**, **szabad plébánosválasztás**, **szabad bíróválasztás** és **városfal** emelése."
         ]
       },
       {
         "cim": "A kereskedelem nagy útvonalai",
         "pontok": [
           "A **Hanza** az északi-tengeri és balti városok (pl. Hamburg, Lübeck) szövetsége volt: Londontól Novgorodig készterméket (posztót, fegyvert) vittek, és nyersanyagot (fát, prémet) hoztak.",
-          "A **levantei kereskedelem** a Földközi-tenger keleti partjáról hozott luxuscikkeket (fűszer, selyem); fő haszonélvezői az itáliai városok, **Velence** és Genova voltak.",
           "A harmadik fő útvonal a Rajna menti városokat kötötte össze szárazföldön."
         ]
       },
@@ -2845,10 +2799,6 @@
     ],
     "hibak": [
       {
-        "hiba": "Az érsek és a püspök felcserélése.",
-        "helyesen": "Az érsek több egyházmegyét összefogó egyháztartomány (érsekség) vezetője, a püspök egy egyházmegyéé."
-      },
-      {
         "hiba": "„A pálos rendet Szent Pál alapította.”",
         "helyesen": "A pálos rend a 13. században Magyarországon alakult (Boldog Özséb), Remete Szent Pált tekinti példaképének."
       },
@@ -2874,13 +2824,11 @@
       }
     ],
     "osszefoglalas": [
-      "Egyházi hierarchia: pápa – érsek (érsekség) – püspök (egyházmegye) – plébános (plébánia).",
-      "Az egyház anyagi alapja a birtokok és a tized; papjai cölibátusban élnek; övé az oktatás és az írásbeliség.",
-      "A szerzetesség alapja Szent Benedek regulája (bencések); reformok: Cluny (910), ciszterciek (1098).",
+      "Az egyház hierarchiája: pápa – érsek – püspök – plébános; anyagi alapja a birtok és a tized, papjai cölibátusban éltek, és övé volt az oktatás és az írásbeliség.",
+      "A szerzetesség alapja Szent Benedek regulája (bencések); az elvilágiasodás ellen reformmozgalmak indultak (Cluny, ciszterciek).",
       "A 13. századi kolduló rendek: ferencesek (Assisi Szent Ferenc) és domonkosok (eretnekek elleni prédikáció, inkvizíció, Aquinói Szent Tamás).",
-      "VII. Gergely reformjai és az invesztitúraharc a pápaság erejét növelték; 1054-ben a katolikus és az ortodox egyház szétvált.",
-      "Magyarország: Pannonhalma (996, Géza), István – két érsekség (Esztergom, Kalocsa), tíz püspökség, tized, templom tíz falvanként.",
-      "Magyar vonatkozások: Szent Gellért, 1083-as szentté avatások, ciszterci apátságok (Zirc), pálos rend, Szent Margit, Szent Erzsébet."
+      "VII. Gergely reformjai és az invesztitúraharc a pápaság erejét növelték; a keresztény egyház katolikus és ortodox ágra szakadt.",
+      "Magyarországon Géza alapította Pannonhalmát, István két érsekséget (Esztergom, Kalocsa) és tíz püspökséget szervezett, tizedet és templomépítést rendelt el; magyar vonatkozás még Szent Gellért, a ciszterci Zirc, a pálos rend, Szent Margit és Szent Erzsébet."
     ],
     "onellenorzes": {
       "gyors": [
@@ -3061,8 +3009,8 @@
       {
         "cim": "Egyházszakadás és invesztitúraharc",
         "pontok": [
-          "Az **1054-es egyházszakadás** mögött hatalmi vetélkedés állt (a pápa és a konstantinápolyi pátriárka között), de a szertartások is különböztek: a görögkeleti (ortodox) hívek kovászos kenyérrel és borral, két szín alatt áldoztak, a katolikusok kovásztalan ostyával; eltért az igehirdetés nyelve is.",
-          "Az invesztitúraharcban VII. Gergely kimondta, hogy a pápa leteheti a császárt. IV. Henrik ezért járult **Canossában** (1077) a pápa elé bűnbocsánatért.",
+          "Az **egyházszakadás** mögött hatalmi vetélkedés állt (a pápa és a konstantinápolyi pátriárka között), de a szertartások is különböztek: a görögkeleti (ortodox) hívek kovászos kenyérrel és borral, két szín alatt áldoztak, a katolikusok kovásztalan ostyával; eltért az igehirdetés nyelve is.",
+          "Az invesztitúraharcban VII. Gergely kimondta, hogy a pápa leteheti a császárt. IV. Henrik ezért járult **Canossában** a pápa elé bűnbocsánatért.",
           "A vitát a **wormsi konkordátum** (1122) zárta le kompromisszummal: a püspököt az egyház választja és az egyházi jelvényeket (gyűrű, pásztorbot) egyházi kéz adja át, a világi hatalom jelképét (jogar) pedig az uralkodó.",
           "Barbarossa Frigyes császárt az észak-itáliai városok a pápa segítségével **Legnanónál** (1176) legyőzték; ezután erősödtek meg az önálló itáliai városállamok (Velence, Firenze).",
           "Az **1356-os német Aranybulla** hét **választófejedelemre** bízta a német király megválasztását, és elismerte a fejedelmek önállóságát.",
@@ -3074,7 +3022,6 @@
         "pontok": [
           "A szerzetesek térítettek, kódexeket másoltak, és új mezőgazdasági módszereket adtak át a környező falvak népének.",
           "A 14. században a fejlődés megtorpant: a **pestisjárvány** (1347) és a romló életkörülmények parasztfelkelésekhez vezettek Nyugat-Európában és Magyarországon is.",
-          "A **Dózsa György** vezette **1514-es** parasztháborút leverték; büntetésül a parasztokat **röghöz kötötték** (megtiltották a szabad költözést).",
           "Az Árpád-kori Magyarországon megtelepedett szerzetesrendek között a bencések, ciszterciek és pálosok mellett ott voltak a **premontreiek** is (pl. Ócsa), később a ferencesek és a domonkosok."
         ]
       },

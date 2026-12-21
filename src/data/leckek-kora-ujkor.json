@@ -235,11 +235,7 @@
       },
       {
         "ev": "1492",
-        "esemeny": "Kolumbusz eléri Amerikát – Amerika felfedezése; a magyar periodizációban az újkor kezdete."
-      },
-      {
-        "ev": "1492",
-        "esemeny": "Granada eleste: a spanyol uralkodók befejezik a mórok kiűzését az Ibériai-félszigetről."
+        "esemeny": "Kolumbusz eléri Amerikát – Amerika felfedezése; a magyar periodizációban az újkor kezdete. Ugyanebben az évben Granada eleste: a spanyol uralkodók befejezik a mórok kiűzését az Ibériai-félszigetről."
       },
       {
         "ev": "1494",
@@ -320,23 +316,14 @@
       {
         "hiba": "„A felfedezések hatására egész Európában a kapitalizmus terjedt el.”",
         "helyesen": "Nyugaton a korai kapitalizmus, Kelet-Közép-Európában (Magyarországon is) viszont az örökös jobbágyság erősödött meg."
-      },
-      {
-        "hiba": "„Az atlanti kereskedelmi háromszög Európa és Amerika között zajlott.”",
-        "helyesen": "A háromszög három csúcsa Európa, Afrika és Amerika: Afrika az ültetvények rabszolgamunka-forrása volt."
       }
     ],
     "osszefoglalas": [
-      "Ok: drága keleti áruk, nemesfémhiány, oszmán–arab közvetítő kereskedelem + új hajózási technika.",
-      "Új eszközök és feltételek: karavella, iránytű, asztrolábium, Tengerész Henrik hajózási vállalkozásai; 1453 (Konstantinápoly eleste) és az egységes Spanyolország (1492: Granada).",
-      "Portugálok kelet felé: Dias (1488), Vasco da Gama (1498, India). Spanyolok nyugat felé: Kolumbusz (1492, Amerika), Magellán–Elcano (1519–1522, Föld körüli út).",
-      "1492-től számítjuk az újkort; 1494 tordesillasi szerződés: spanyol–portugál érdekszféra-felosztás.",
-      "Gyarmatosítás: azték és inka birodalom bukása, őslakosság pusztulása, afrikai rabszolga-kereskedelem.",
-      "Atlanti háromszög: Európa (iparcikk) – Afrika (rabszolgák) – Amerika (ültetvényi termékek: cukor, dohány, gyapot).",
-      "Világkereskedelem: a súlypont a Földközi-tengerről az Atlanti-óceánra kerül (Antwerpen, Amszterdam, London).",
-      "Árforradalom: amerikai ezüst → infláció → nyernek a vállalkozók, vesztenek a fix jövedelműek.",
-      "Nyugat-Európa: korai kapitalizmus – tőke, tőkés, bérmunkás, manufaktúra, bank, tőzsde, részvénytársaság, bekerítés.",
-      "Kelet-Közép-Európa (Magyarország is): majorság, robot, röghöz kötés – örökös jobbágyság."
+      "Okok: drága keleti áruk, nemesfémhiány, oszmán–arab közvetítő kereskedelem; feltételek: új hajózási technika (karavella, iránytű, asztrolábium) és az egységes Spanyolország.",
+      "A portugálok kelet felé, Afrikát megkerülve jutottak Indiába, a spanyolok nyugat felé Amerikába; Magellán és Elcano expedíciója megkerülte a Földet, a tordesillasi szerződés pedig felosztotta az érdekszférákat.",
+      "Gyarmatosítás: az azték és az inka birodalom bukása, az őslakosság pusztulása, afrikai rabszolga-kereskedelem az atlanti háromszögben (iparcikk – rabszolga – ültetvényi termék: cukor, dohány, gyapot).",
+      "A világkereskedelem súlypontja az Atlanti-óceánra került (Antwerpen, Amszterdam, London); az amerikai ezüst árforradalmat okozott, amelyen a vállalkozók nyertek, a fix jövedelműek vesztettek.",
+      "Európa kettévált: nyugaton korai kapitalizmus (tőkés, bérmunkás, manufaktúra, bank, tőzsde, részvénytársaság, bekerítés), Kelet-Közép-Európában – Magyarországon is – majorság, robot, röghöz kötés: örökös jobbágyság."
     ],
     "onellenorzes": {
       "gyors": [
@@ -482,16 +469,15 @@
         "pontok": [
           "A felfedezések egyik gazdasági oka a **nemesfémhiány** volt: a közép-európai (köztük a magyar és a cseh) bányák hozama csökkent, a kereskedelem bővüléséhez viszont egyre több pénz kellett.",
           "Az óceáni utakhoz **új, több árbocos hajók** és pontosabb tájékozódási eszközök kellettek; a portugál király hajósiskolát és térképészeket támogatott.",
-          "A felfedezések után a kereskedelem súlypontja a Földközi-tengerről az Atlanti-óceán partjára került. Nyugat-Európa iparcikkeket adott Közép-Európának, onnan mezőgazdasági termékeket kapott: ez a nemzetközi munkamegosztás."
+          "Nyugat-Európa iparcikkeket adott Közép-Európának, onnan mezőgazdasági termékeket kapott: ez a nemzetközi munkamegosztás."
         ]
       },
       {
         "cim": "A nagy utak részletei",
         "pontok": [
-          "**Bartolomeu Diaz** 1488-ban jutott el Afrika déli csücskéig, a **Jóreménység fokáig** – ezzel megnyílt a tengeri út India felé.",
           "**Kolumbusz** első útján a **Bahama-szigetek** egyikén ért partot, majd Kubát és Hispaniolát (a mai Haiti és Dominika szigetét) érte el – haláláig azt hitte, hogy Ázsiába jutott.",
           "**Amerigo Vespucci** ismerte fel, hogy a felfedezett földek egy **új kontinenst** alkotnak; róla nevezte el egy német térképész (1507) Amerikát.",
-          "**Magellán** útközben, a Fülöp-szigeteken a helyiekkel vívott harcban meghalt, de egyik hajója 1522-ben visszaért Spanyolországba – ez gyakorlatban igazolta, hogy a Föld gömb alakú.",
+          "**Magellán** expedíciójának hazatérése a gyakorlatban igazolta, hogy a Föld gömb alakú.",
           "Amerikában három fejlett, államszervezetben élő civilizáció volt: a **maja**, az **azték** és az **inka**; a többi őslakos nép törzsi keretek között élt."
         ]
       },
@@ -500,8 +486,7 @@
         "pontok": [
           "**Eredeti tőkefelhalmozás**: az a folyamat, amelyben a termelő (pl. a paraszt) elveszíti a termelőeszközét (a földet), ezért bérmunkára kényszerül, a tőke pedig kevesek kezében gyűlik össze.",
           "A **kiadási (Verlag-) rendszerben** a kereskedő kiadta a nyersanyagot (pl. gyapjút) a falusi háziiparosoknak, majd átvette és eladta a kész terméket – így megkerülte a céhek korlátait. Ennek továbbfejlődése lett a **manufaktúra**.",
-          "A tőkés gazdálkodás célja a **haszon növelése** volt; a vállalkozók egyre gyakrabban vettek fel hitelt. Ekkor emelkedtek fel a nagy bankárcsaládok, mint az augsburgi **Fuggerek** (ők pénzelték V. Károly császárrá választását, és a felvidéki rézbányászatban is érdekeltek voltak).",
-          "A kapitalizmus = **piacgazdaság**: a piac (kereslet és kínálat) a gazdaság fő mozgatója, a hangsúly a termelésbe fektetett tőkén van."
+          "A tőkés gazdálkodás célja a **haszon növelése** volt; a vállalkozók egyre gyakrabban vettek fel hitelt. Ekkor emelkedtek fel a nagy bankárcsaládok, mint az augsburgi **Fuggerek** (ők pénzelték V. Károly császárrá választását, és a felvidéki rézbányászatban is érdekeltek voltak)."
         ]
       },
       {
@@ -872,10 +857,6 @@
         "helyesen": "Elsősorban politikai ok: VIII. Henrik házasságát a pápa nem bontotta fel, ezért 1534-ben a király lett az angol egyház feje."
       },
       {
-        "hiba": "„Az ellenreformáció és a katolikus megújulás ugyanaz.”",
-        "helyesen": "A katolikus megújulás az egyház belső reformja (tridenti zsinat, papképzés); az ellenreformáció a protestánsok visszaszorítása (akár kényszerrel). A vizsgán gyakran együtt fogadják el, de érdemes megkülönböztetni."
-      },
-      {
         "hiba": "„Magyarországon a reformáció kevés hívet szerzett.”",
         "helyesen": "A 16. század végére a lakosság nagy része protestáns lett; a katolikus megújulás csak a 17. században fordított ezen (Pázmány Péter)."
       },
@@ -893,15 +874,11 @@
       }
     ],
     "osszefoglalas": [
-      "Okok: egyházi visszaélések (búcsúcédula), könyvnyomtatás, a fejedelmek hatalmi és anyagi érdekei.",
-      "1517 Luther 95 tétele → evangélikus egyház: hit általi üdvözülés, Biblia tekintélye, anyanyelvű istentisztelet.",
-      "Kálvin (Genf) → református egyház: predesztináció, presbiterek; VIII. Henrik (1534) → anglikán egyház.",
-      "1555 augsburgi vallásbéke: a fejedelem dönt alattvalói vallásáról.",
-      "Katolikus válasz: tridenti zsinat (1545–1563), jezsuiták (1540), Index, barokk művészet.",
-      "Franciaország: hugenották és katolikusok harca (1572 Szent Bertalan-éj), 1598 nantesi ediktum – korlátozott vallásszabadság.",
-      "Magyarország: gyors protestáns térnyerés Mohács után; Károli-Biblia (1590); erdélyi vallási türelem (1568).",
-      "17. század: Pázmány Péter – katolikus megújulás, nagyszombati egyetem (1635), magyar irodalmi nyelv.",
-      "1648 vesztfáliai békék: a vallásháborúk korának lezárása."
+      "Okok: egyházi visszaélések (búcsúcédula), a könyvnyomtatás, a fejedelmek hatalmi és anyagi érdekei.",
+      "Luther fellépése nyomán létrejött az evangélikus, Kálvin tanításából a református, VIII. Henrik szakításából az anglikán egyház; az augsburgi vallásbéke után a fejedelmek dönthettek alattvalóik vallásáról.",
+      "A katolikus válasz: tridenti zsinat, jezsuiták, Index, barokk művészet.",
+      "Franciaországban a hugenották és a katolikusok harcát a nantesi ediktum csillapította; a vallásháborúk korát a vesztfáliai békék zárták le.",
+      "Magyarországon Mohács után gyors volt a protestáns térnyerés (Károli-Biblia, erdélyi vallási türelem), a 17. században Pázmány Péter vezette a katolikus megújulást (nagyszombati egyetem, magyar irodalmi nyelv)."
     ],
     "onellenorzes": {
       "gyors": [
@@ -1072,9 +1049,9 @@
           "A wormsi birodalmi gyűlés után Luthert a szász választófejedelem, **Bölcs Frigyes** vette védelmébe; **Wartburg várában** fordította le németre az Újszövetséget, ami a német irodalmi nyelv kialakulását is segítette.",
           "A reformáció radikális ága **Münzer Tamás** vezetésével az egyházi birtokok elvételét és közösségi tulajdont követelt. Ebből tört ki a **német parasztháború** (1524–1525), amelyet levertek – Luther a fejedelmek oldalára állt.",
           "A kereskedő-vállalkozó rétegnek kedvezett, hogy a reformált tanítás (főleg Kálvin) **nem ítélte el a mérsékelt kamatot**, a középkori egyház viszont tiltotta a kamatszedést.",
-          "Az **anabaptisták** (újrakeresztelők) csak a felnőttkori keresztséget fogadták el. Az antitrinitáriusokat (unitáriusokat) szinte mindenütt üldözték, kivéve Lengyelországot és Erdélyt.",
-          "Az **evangélikus** (lutheránus) tanítás: hit általi üdvözülés, a Biblia az egyetlen tekintély, anyanyelvű istentisztelet. Elveti a búcsúcédulákat, az egyház gazdagságát és a pápa hatalmát, az egyházi birtokok világi kézbe kerülnek (szekularizáció).",
-          "A **református** (kálvinista) tanítás: **predesztináció** (eleve elrendelés), dísztelen templomok, egyházi hierarchia nélkül; a gyülekezetet a választott **presbitérium** irányítja. Fontos az iskoláztatás és a dolgos, takarékos élet, és elismeri a zsarnokkal szembeni ellenállás jogát."
+          "Az antitrinitáriusokat (unitáriusokat) szinte mindenütt üldözték, kivéve Lengyelországot és Erdélyt.",
+          "Az **evangélikus** tanítás elveti a búcsúcédulákat, az egyház gazdagságát és a pápa hatalmát; az egyházi birtokok világi kézbe kerülnek (szekularizáció).",
+          "A **református** templomok dísztelenek, az egyházban nincs hierarchia; fontos az iskoláztatás és a dolgos, takarékos élet, és elismeri a zsarnokkal szembeni ellenállás jogát."
         ]
       },
       {
@@ -1083,7 +1060,7 @@
           "A **lutheri** tanokat elsősorban a német (szász) polgárság fogadta be a **felvidéki és erdélyi városokban**; a magyar mezővárosokban és a nemesség körében inkább a **kálvini (református)** irányzat terjedt – központja **Debrecen** lett.",
           "A protestáns iskolák és a sok új **nyomda** együtt terjesztették a tanokat és az anyanyelvű írásbeliséget.",
           "A Habsburg udvar a 17. század második felében gyakran **felségárulási pereket** indított protestáns főurak és lelkészek ellen; ilyenkor fej- és jószágvesztés (vagyonelkobzás) járt, ami a kiürült kincstárnak is jól jött.",
-          "Magyarországon **Dévai Bíró Mátyást** „magyar Lutherként” emlegették. **Sylvester János** 1541-ben Sárvár-Újszigeten kiadta az **Újtestamentum** első teljes magyar fordítását. Nyomdák alakultak (Sárvár, Sárospatak, Debrecen). A reformáció főleg Erdélyben, a hódoltságban, a Királyság keleti részén, valamint a szász és a felvidéki városokban terjedt el."
+          "Nyomdák alakultak (Sárvár, Sárospatak, Debrecen); Sylvester János Újtestamentuma Sárvár-Újszigeten jelent meg. A reformáció főleg Erdélyben, a hódoltságban, a Királyság keleti részén, valamint a szász és a felvidéki városokban terjedt el."
         ]
       },
       {
@@ -1093,9 +1070,7 @@
           "A **jezsuiták** katonás fegyelemben éltek, Krisztus katonáinak tekintették magukat; fő eszközük az oktatás és a hitvita volt.",
           "A **tiltott könyvek jegyzékét (Index)** IV. Pál pápa adta ki először (1559).",
           "XIV. Lajos **1685-ben visszavonta** a nantes-i ediktumot, sok hugenotta elhagyta Franciaországot.",
-          "A **harmincéves háború** (1618–1648) négy szakaszban zajlott (cseh–pfalzi, dán, svéd, francia–svéd); a császári hadvezérek közül **Wallenstein** és **Tilly** a legismertebb. A vesztfáliai béke elismerte a német fejedelemségek – kb. **300 állam** – önállóságát, ez meggyengítette a császári hatalmat.",
-          "Angliában **I. Erzsébet** (1558–1603) uralkodása alatt szilárdult meg az anglikán egyház.",
-          "1648 vesztfáliai békék: a vallásháborúk korának lezárása."
+          "A **harmincéves háború** (1618–1648) négy szakaszban zajlott (cseh–pfalzi, dán, svéd, francia–svéd); a császári hadvezérek közül **Wallenstein** és **Tilly** a legismertebb. A vesztfáliai béke elismerte a német fejedelemségek – kb. **300 állam** – önállóságát, ez meggyengítette a császári hatalmat."
         ]
       },
       {
@@ -1481,22 +1456,14 @@
       {
         "hiba": "„A szigetvári hős és a költő-hadvezér Zrínyi Miklós ugyanaz a személy.”",
         "helyesen": "Két külön ember: az 1566-os szigetvári kapitány és a 17. századi költő, hadvezér (Szigeti veszedelem, 1664-ben halt meg), aki a szigetvári hős dédunokája."
-      },
-      {
-        "hiba": "„A Habsburgok a Magyar Királyságot abszolutista módon, a rendek nélkül kormányozták.”",
-        "helyesen": "Rendi dualizmus működött: a király és a rendek (országgyűlés, megyék) együtt kormányoztak, bár a hadügyet, külügyet és pénzügyet Bécs irányította."
       }
     ],
     "osszefoglalas": [
-      "Jagelló-kor: II. Ulászló alatt gyenge királyi hatalom, 1505 rákosi végzés, 1514 Dózsa-felkelés, 1515 Habsburg–Jagelló házassági szerződés.",
-      "Előzmények: gyenge Jagelló-kori királyi hatalom, pártharcok, pénzhiány; 1521 Nándorfehérvár eleste.",
-      "1526. augusztus 29. Mohács: Tomori Pál vezette kis magyar sereg veresége I. Szulejmántól; II. Lajos halála.",
-      "Kettős királyválasztás 1526: Szapolyai János (Székesfehérvár) és I. Ferdinánd (Pozsony) → belháború.",
-      "1538 váradi béke; 1540 János halála, János Zsigmond születése.",
-      "1541 Buda eleste → három részre szakadás: királyi Magyarország, hódoltság, Erdélyi Fejedelemség.",
-      "Várháborúk: Kőszeg 1532 (Jurisics), Eger 1552 (Dobó), Szigetvár 1566 (Zrínyi); 1568 drinápolyi béke.",
-      "Következmény: végvárrendszer, elnéptelenedés, kettős adóztatás, Habsburg-uralom kezdete.",
-      "Királyi Magyarország: rendi dualizmus; Hódoltság: vilajet (pasa) – szandzsák (bég), szpáhi, haradzs; Erdély: török fennhatóság alatt belső önállósággal."
+      "A Jagelló-korban meggyengült a királyi hatalom: pártharcok, pénzhiány, a Dózsa-felkelés, és Nándorfehérvár elestével összeomlott a déli végvárrendszer.",
+      "Mohácsnál a Tomori Pál vezette kis magyar sereg vereséget szenvedett I. Szulejmántól, II. Lajos menekülés közben meghalt.",
+      "A kettős királyválasztás (Szapolyai János és I. Ferdinánd) belháborút hozott; Buda török megszállásával az ország három részre szakadt: királyi Magyarország, hódoltság, Erdélyi Fejedelemség.",
+      "A várháborúkban Kőszeg (Jurisics), Eger (Dobó) és Szigetvár (Zrínyi) védelme lassította a törököt; a drinápolyi béke rögzítette a határokat.",
+      "Következmény: végvárrendszer, elnéptelenedés, kettős adóztatás, a Habsburg-uralom kezdete; a királyi Magyarországon rendi dualizmus, Erdély török fennhatóság alatt, belső önállósággal."
     ],
     "onellenorzes": {
       "gyors": [
@@ -1658,7 +1625,7 @@
         "cim": "A Jagelló-kor gyengeségei",
         "pontok": [
           "A rendek azért választották királlyá **II. Ulászlót**, mert gyenge uralkodót akartak, aki nem korlátozza őket; ő **feloszlatta a fekete sereget**, a rendkívüli adót nem tudta behajtani, a tényleges hatalom a bárók kezébe került.",
-          "**Werbőczy István** 1514-ben elkészült **Hármaskönyvét** (*Tripartitum*) 1517-ben Bécsben nyomtatták ki. Bár törvényként sosem hirdették ki, a bíróságok szokásjogként egészen **1848-ig** használták; rögzítette a nemesek „egy és ugyanazon” szabadságát és az 1514 utáni szigorú jobbágytörvényeket.",
+          "**Werbőczy István** **Hármaskönyvét** (*Tripartitum*) 1517-ben Bécsben nyomtatták ki. Bár törvényként sosem hirdették ki, a bíróságok szokásjogként egészen **1848-ig** használták; rögzítette a nemesek „egy és ugyanazon” szabadságát és az 1514 utáni szigorú jobbágytörvényeket.",
           "Dózsa felkelése után a jobbágyokat **röghöz kötötték** (elvesztették szabad költözési jogukat), és megtiltották nekik a fegyverviselést."
         ]
       },
@@ -1666,8 +1633,7 @@
         "cim": "Mohács után",
         "pontok": [
           "A győzelem után **Szulejmán Budáig vonult**, kifosztotta a várost, de megtartani még nem tudta, ezért kivonult.",
-          "**1527-től** a két király (Szapolyai János és I. Ferdinánd) folyamatosan harcolt egymással: Ferdinándot a birodalmi (német) csapatok segítették, János a szultántól kért katonai támogatást.",
-          "Az **iszlám** öt alappillére: a hitvallás (egy Isten, Allah, és prófétája, Mohamed), a napi ötszöri ima Mekka felé fordulva, az alamizsna, a böjt a ramadán hónapjában és a zarándoklat Mekkába."
+          "**1527-től** a két király (Szapolyai János és I. Ferdinánd) folyamatosan harcolt egymással: Ferdinándot a birodalmi (német) csapatok segítették, János a szultántól kért katonai támogatást."
         ]
       },
       {
@@ -1675,9 +1641,8 @@
         "pontok": [
           "A végvárakat a kor új haditechnikájához igazították: **olasz rendszerű, előreugró bástyákkal** erősítették meg őket, hogy az ágyútűz ellen is védhetők legyenek.",
           "A végvárak építését és a katonák zsoldját nagyrészt a **bécsi udvar és a birodalom** fizette, mert a magyar adóbevétel (amelyet csak a jobbágyok fizettek) erre nem volt elég.",
-          "**1552-ben** elesett **Temesvár** is: védője, **Losonczy István** szabad elvonulás ígéretére feladta, de a törökök megszegték a megállapodást, és őt is megölték.",
-          "A végvárak jó része egyszerű **palánkvár** volt: földdel töltött, fából és cölöpökből épített fal.",
-          "A hódoltság közigazgatása: **vilajet** (élén a beglerbég vagy pasa), azon belül **szandzsák** (élén a bég). A nem muszlim alattvalók, a **ráják** fizették a **haradzsot** (állami fejadót). A török katonaság: **szpáhik** (lovasok, szolgálati birtokkal) és **janicsárok** (gyalogság)."
+          "**Temesvár** védője, **Losonczy István** szabad elvonulás ígéretére feladta a várat, de a törökök megszegték a megállapodást, és őt is megölték.",
+          "A hódoltság közigazgatása: **vilajet** (élén a beglerbég vagy pasa), azon belül **szandzsák** (élén a bég). A ráják fizették a **haradzsot** (állami fejadót)."
         ]
       },
       {
@@ -1987,14 +1952,6 @@
     ],
     "hibak": [
       {
-        "hiba": "„Erdélyben minden vallás egyenjogú volt.”",
-        "helyesen": "Csak a négy bevett vallás volt egyenjogú; az ortodox hit csak megtűrt volt."
-      },
-      {
-        "hiba": "„A három nemzet a magyarok, a németek és a románok.”",
-        "helyesen": "A három rendi nemzet a magyar nemesség, a székelyek és a szászok; a románok nem alkottak rendi nemzetet."
-      },
-      {
         "hiba": "„Erdély független állam volt.”",
         "helyesen": "Belügyeiben önálló, de a szultán fennhatósága alatt állt (adót fizetett, a fejedelmet a szultán megerősítette)."
       },
@@ -2012,14 +1969,11 @@
       }
     ],
     "osszefoglalas": [
-      "1541 után a keleti országrész János Zsigmondé; 1570 speyeri szerződés: erdélyi fejedelem; főváros Gyulafehérvár.",
-      "Török fennhatóság (adó, külpolitikai függés), de belső önállóság; része a Partium is.",
-      "Három rendi nemzet: magyar nemesség (vármegyék), székelyek (székek), szászok (Szászföld, városok).",
-      "Románok: Balkán felől betelepülők, jobbágyok/pásztorok, rendi jogok nélkül, ortodox (megtűrt) vallás.",
-      "1568 Torda: vallási türelem – négy bevett vallás (katolikus, evangélikus, református, unitárius).",
-      "Felekezet és etnikum összefonódik: szász = evangélikus, magyar nemes = jórészt református/unitárius, székely = sokan katolikus, román = ortodox.",
-      "Aranykor: Bocskai (1604–1606, hajdúk, bécsi béke) és Bethlen Gábor (1613–1629); Apáczai Csere János.",
-      "1691 Diploma Leopoldinum: Erdély a Habsburgoké, belső autonómiával."
+      "Buda eleste után a keleti országrészből (a Partiummal együtt) kialakult az Erdélyi Fejedelemség, fővárosa Gyulafehérvár: török fennhatóság alatt állt (adó, külpolitikai függés), de belügyeiben önálló volt.",
+      "A politikai jogok a három rendi nemzeté voltak: magyar nemesség (vármegyék), székelyek (székek), szászok (Szászföld, városok); a betelepülő románok jobbágyok, pásztorok voltak, rendi jogok nélkül.",
+      "A tordai országgyűlés vallási türelmet hirdetett: négy bevett vallás (katolikus, evangélikus, református, unitárius), az ortodox hit megtűrt maradt.",
+      "Felekezet és etnikum összefonódott: szász = evangélikus, magyar nemes = jórészt református vagy unitárius, székely = sokan katolikus, román = ortodox.",
+      "Bocskai és Bethlen Gábor korában Erdély aranykorát élte (Apáczai Csere János); a Diploma Leopoldinummal a Habsburgoké lett, belső autonómiával."
     ],
     "onellenorzes": {
       "gyors": [
@@ -2173,7 +2127,7 @@
         "pontok": [
           "A **tizenöt éves háború** (1591/1593–1606) a Habsburgok és az oszmánok között zajlott; a kezdeti keresztény sikerek után **1596-ban Eger elesett** (és a mezőkeresztesi csata is török győzelemmel végződött).",
           "Bocskai eredetileg a Habsburgok oldalán harcolt; amikor a bécsi udvar **felségárulási pert** indított ellene és el akarta fogatni, a hajdúkra támaszkodva fellázadt.",
-          "A **hajdúk** eredetileg a nyugati piacokra hajtott marhák kísérői voltak – ezért viselhettek fegyvert. Bocskai **kollektív (közösségi) nemességet** adott nekik: adómentesek voltak, amíg a kapott földön éltek és katonai szolgálatot vállaltak.",
+          "A **hajdúk** eredetileg a nyugati piacokra hajtott marhák kísérői voltak – ezért viselhettek fegyvert.",
           "A háborút a Habsburgok és az oszmánok között a **zsitvatoroki béke** (1606) zárta le."
         ]
       },
@@ -2182,16 +2136,15 @@
         "pontok": [
           "Bethlen **merkantilista** szellemben irányította a gazdaságot: a **só, a méz, a viasz és a nemesfém** kereskedelme a fejedelem kizárólagos joga (monopóliuma) volt.",
           "Védővámokkal óvta az erdélyi termékeket, és **külföldi mesterembereket** telepített le.",
-          "Külpolitikai célja az volt, hogy a Habsburgok ellen fellépve **egyesítse a Magyar Királyságot és Erdélyt**; ezért kapcsolódott be protestáns oldalon a harmincéves háborúba."
+          "Bethlen külpolitikai célja a Magyar Királyság és Erdély egyesítése volt."
         ]
       },
       {
         "cim": "Erdély rendjei és vallásai",
         "pontok": [
-          "Erdély rendjei, a „**három nemzet**”: a magyar nemesség, a székely előkelők (**lófők**) és a szász polgárság. Szövetségük a **kápolnai unióval** (1437) kezdődött a Budai Nagy Antal-féle parasztfelkelés idején. Csak nekik volt politikai joguk.",
-          "A **románok** nem alkottak rendet: nem volt saját területük (magyar vármegyékben és a szászok földjén éltek), sokan pásztorkodtak (juh, kecske), ortodox vallásúak voltak, és nem volt politikai képviseletük.",
-          "**Debrecen**, a „kálvinista Róma” a magyar reformátusság központja lett.",
-          "Az ellenreformáció vezéralakja, **Pázmány Péter** esztergomi érsek 1635-ben **Nagyszombatban** egyetemet alapított."
+          "A székely előkelőket **lófőknek** nevezték. A három nemzet szövetsége a **kápolnai unióval** kezdődött, a Budai Nagy Antal-féle parasztfelkelés idején.",
+          "A románoknak nem volt saját területük: a magyar vármegyékben és a szászok földjén éltek, sokan juhot, kecskét tartottak.",
+          "**Debrecen**, a „kálvinista Róma” a magyar reformátusság központja lett."
         ]
       },
       {
@@ -2286,7 +2239,7 @@
         "Szatmár"
       ]
     },
-    "jellemzes": "A 17. század második felében a Habsburgok a törökkel szemben óvatosak voltak (a szentgotthárdi győzelem után a kedvezőtlen **vasvári béke**, 1664), a magyar rendekkel szemben viszont **abszolutista** módon kormányoztak.\n\n**1683**-ban a török fősereg ostrom alá vette Bécset, de a lengyel király, Sobieski János vezette európai erők felmentették. **1684**-ben XI. Ince pápa kezdeményezésére megalakult a **Szent Liga** (a Habsburg Birodalom, Lengyelország és Velence), és megindult a felszabadító háború: **1686**-ban visszafoglalták Budát, **1687**-ben a második mohácsi csatában győztek, 1697-ben Zentánál (Savoyai Jenő) döntő győzelmet arattak, az **1699-es karlócai béke** pedig a Habsburgoknak juttatta Magyarországot (a Temesköz kivételével).\n\nA visszaszerzett birtokokért fizetni kellett, a császári katonaság zsarolta a lakosságot, nőttek az adók, folyt az erőszakos rekatolizáció.\n\nEbből az elégedetlenségből tört ki **1703**-ban a **Rákóczi-szabadságharc**. A **szécsényi országgyűlésen** (1705) rendi szövetség (konföderáció) jött létre, Rákóczi lett a **vezérlő fejedelem** egy szenátus mellett; az **ónodi országgyűlés** (1707) kimondta a Habsburg-ház **trónfosztását**.\n\nA kurucok azonban nem kaptak elegendő külföldi segítséget (XIV. Lajos nem kötött szövetséget), a hadsereg finanszírozása összeomlott, és a **trencséni vereség** (1708) után a harc kilátástalanná vált. ==Az **1711-es szatmári béke** amnesztiát adott, és megőrizte a rendi alkotmányt.==\n\nA béke utáni évtizedekben indult meg az ország **újranépesülése**: belső vándorlás, spontán bevándorlás (szerbek, románok, szlovákok, ruszinok) és szervezett **betelepítés** (németek – „svábok”). ==A népesség 1720 és 1787 között több mint háromszorosára, kb. 8 millióra nőtt, de a magyarság aránya a felénél kisebb lett: Magyarország **soknemzetiségű** országgá vált.==",
+    "jellemzes": "A 17. század második felében a Habsburgok a törökkel szemben óvatosak voltak (a szentgotthárdi győzelem után a kedvezőtlen **vasvári béke**, 1664), a magyar rendekkel szemben viszont **abszolutista** módon kormányoztak.\n\n**1683**-ban a török fősereg ostrom alá vette Bécset, de a lengyel király, Sobieski János vezette európai erők felmentették. **1684**-ben XI. Ince pápa kezdeményezésére megalakult a **Szent Liga** (a Habsburg Birodalom, Lengyelország és Velence), és megindult a felszabadító háború: **1686**-ban visszafoglalták Budát, **1687**-ben a második mohácsi csatában győztek, 1697-ben Zentánál (Savoyai Jenő) döntő győzelmet arattak, az **1699-es karlócai béke** pedig a Habsburgoknak juttatta Magyarországot (a Temesköz kivételével).\n\nA visszaszerzett birtokokért fizetni kellett, a császári katonaság zsarolta a lakosságot, nőttek az adók, folyt az erőszakos rekatolizáció.\n\nEbből az elégedetlenségből tört ki **1703**-ban a **Rákóczi-szabadságharc**. A **szécsényi országgyűlésen** (1705) rendi szövetség (konföderáció) jött létre, Rákóczi lett a **vezérlő fejedelem** egy szenátus mellett; az **ónodi országgyűlés** (1707) kimondta a Habsburg-ház **trónfosztását**.\n\nA kurucok azonban nem kaptak elegendő külföldi segítséget (XIV. Lajos nem kötött szövetséget), a hadsereg finanszírozása összeomlott, és a **trencséni vereség** (1708) után a harc kilátástalanná vált. ==Az **1711-es szatmári béke** amnesztiát adott, és megőrizte a rendi alkotmányt.==\n\nA béke utáni évtizedekben indult meg az ország **újranépesülése**: belső vándorlás, spontán bevándorlás (szerbek, románok, szlovákok, ruszinok) és szervezett **betelepítés** (németek – „svábok”). ==A népesség a 18. század elejétől a század végéig kb. a kétszeresére nőtt, megközelítette a 10 milliót, de a magyarság aránya a felénél kisebb lett: Magyarország **soknemzetiségű** országgá vált.==",
     "miert": [
       {
         "ok": "1687-ben a pozsonyi országgyűlés elismerte a Habsburgok örökösödési jogát, és a nemesség lemondott a király elleni ellenállás jogáról.",
@@ -2381,7 +2334,7 @@
       },
       {
         "nev": "Újszerzeményi Bizottság",
-        "def": "A visszafoglalt (újonnan szerzett) területek ügyeit intéző bécsi bizottság (Kollonich bíboros irányította); a szabadságharc egyik oka a működése miatti elégedetlenség."
+        "def": "A visszafoglalt (újonnan szerzett) területek ügyeit intéző bécsi bizottság (az 1680-as évek végétől működött, Kollonich bíboros irányította); a szabadságharc egyik oka a működése miatti elégedetlenség."
       },
       {
         "nev": "fegyverváltság",
@@ -2547,27 +2500,16 @@
         "helyesen": "Ónodon (1707) a Habsburg-ház trónfosztását mondták ki; Rákóczi vezérlő fejedelem volt (Szécsény, 1705), királyt nem választottak."
       },
       {
-        "hiba": "„A betelepítés és a betelepülés ugyanaz.”",
-        "helyesen": "Betelepítés = szervezett, ösztönzött (pl. svábok); betelepülés/bevándorlás = spontán (pl. szerbek, románok); ezenkívül belső vándorlás is zajlott."
-      },
-      {
-        "hiba": "„A 18. században a magyarok száma csökkent.”",
-        "helyesen": "A magyarok száma nőtt, de arányuk csökkent, mert a bevándorlók és a nemzetiségek gyorsabban gyarapodtak."
-      },
-      {
         "hiba": "„Mohácsnál csak 1526-ban volt csata.”",
         "helyesen": "1687-ben a második mohácsi csatában a Szent Liga serege győzött a törökön; ez már a felszabadító háború része."
       }
     ],
     "osszefoglalas": [
-      "Előzmények: vasvári béke (1664), Bécs ostroma (1683), Szent Liga (1684), Buda visszafoglalása (1686), második mohácsi csata és pozsonyi országgyűlés (1687), zentai győzelem (1697), karlócai béke (1699).",
-      "Okok: Habsburg abszolutizmus, birtokvisszaszerzés díja, magas adók, katonai zsarolás, rekatolizáció.",
-      "1703: paraszti felkelés, élére II. Rákóczi Ferenc áll; francia támogatás (XIV. Lajos), spanyol örökösödési háború.",
-      "1705 Szécsény: konföderáció, vezérlő fejedelem, szenátus; 1707 Ónod: Habsburg-trónfosztás.",
-      "Bukás okai: külföldi segítség hiánya (Höchstädt 1704), pénzügyi összeomlás, társadalmi ellentétek, 1708 Trencsén.",
-      "1711 szatmári béke: amnesztia, rendi alkotmány megmarad – kompromisszum.",
-      "Újranépesülés: belső vándorlás, spontán bevándorlás (szerbek, románok), szervezett betelepítés (svábok).",
-      "Eredmény: népesség többszörösére nő, a magyarság aránya a fele alá csökken – soknemzetiségű ország."
+      "A török kiűzése után a Habsburgok abszolutista módon kormányoztak: a visszaszerzett birtokokért fizetni kellett, nőttek az adók, a katonaság zsarolta a lakosságot, folyt a rekatolizáció.",
+      "A paraszti felkelés élére II. Rákóczi Ferenc állt; a spanyol örökösödési háború idején XIV. Lajos pénzzel támogatta a kurucokat.",
+      "A szécsényi országgyűlés rendi konföderációt hozott létre Rákóczi vezérlő fejedelemmel és szenátussal, az ónodi kimondta a Habsburg-ház trónfosztását.",
+      "Külföldi szövetséges nélkül, pénzügyi összeomlás és társadalmi ellentétek közepette a harc kilátástalanná vált; a szatmári béke kompromisszum lett: amnesztia és a rendi alkotmány megőrzése.",
+      "Az elnéptelenedett országot belső vándorlás, spontán bevándorlás (szerbek, románok) és szervezett betelepítés (svábok) népesítette be: a népesség megsokszorozódott, de a magyarság aránya a fele alá csökkent – soknemzetiségű ország lett."
     ],
     "onellenorzes": {
       "gyors": [
@@ -2731,21 +2673,17 @@
           "A kedvezőtlen vasvári béke elleni elégedetlenségből született a főurak szervezkedése (**Wesselényi-összeesküvés**); az udvar a vezetőit **1671-ben kivégeztette**, és abszolutista kormányzásba kezdett.",
           "Az üldözött protestánsok és az elbocsátott végvári katonák **bujdosókká** lettek, nevük **kuruc** lett (a szót a latin *crux*, ’kereszt’ szóval is kapcsolatba hozzák). **Thököly Imre** vezetésével **1682-ben** a török támogatásával Felső-Magyarországon kuruc fejedelemség jött létre.",
           "A felszabadító háború után az udvar a végvári katonák nagy részét **elbocsátotta**, és német zsoldosokat állomásoztatott az országban; a katonák beszállásolása és szállítása a jobbágyokat terhelte.",
-          "A visszafoglalt területek a bécsi **Udvari Kamara** irányítása alá kerültek. Az **Újszerzeményi Bizottság** (az 1680-as évek végétől) vizsgálta a birtokjogot. Aki nem tudta okirattal igazolni, vagy nem fizette meg a **fegyverváltságot** (a birtok értékének 10%-át), elveszíthette birtokát, és sok föld idegen kézbe került.",
-          "Az 1687-es pozsonyi országgyűlésen a rendek elismerték a Habsburg-ház fiágának örökös királyságát, és lemondtak az Aranybulla **ellenállási záradékáról**.",
-          "Erdély a **Diploma Leopoldinummal** (1691) került Habsburg-uralom alá. A rendi jogokat és a négy bevett vallást elismerték, de az országot Bécsből irányították."
+          "A visszafoglalt területek a bécsi **Udvari Kamara** irányítása alá kerültek. Aki nem tudta okirattal igazolni birtokjogát, vagy nem fizetett, elveszíthette birtokát, és sok föld idegen kézbe került."
         ]
       },
       {
         "cim": "A Rákóczi-szabadságharc részletei",
         "pontok": [
           "Rákóczi 1703-ban Lengyelországból, Brezán várából adta ki **kiáltványát**, amelyben a nemeseket és a nem nemeseket (jobbágyokat) is fegyverbe szólította.",
-          "Rákóczi számított **XIV. Lajos** támogatására, mert a francia királynak az volt az érdeke, hogy a magyar felkelés lekösse a Habsburg-erőket a spanyol örökösödési háború idején.",
           "**1704-ben** Gyulafehérváron **erdélyi fejedelemmé** is választották. A kuruc sereg csúcspontján mintegy **70 ezer főre** nőtt.",
           "A pénzügyi válság miatt Rákóczi a **nemesség megadóztatását** (ideiglenes közteherviselést) is szorgalmazta – ez sok nemest elidegenített a mozgalomtól.",
           "A harc végén Rákóczi **Nagy Péter orosz cártól** remélt segítséget; a szatmári békét nem fogadta el, és híveivel – köztük **Mikes Kelemennel** (*Törökországi levelek*) – végül az Oszmán Birodalomba, **Rodostóba** került száműzetésbe.",
-          "Rákóczi 1703-ban Lengyelországból, **Kárpátalja** felől tért vissza. A család egyik központja **Sárospatak** volt, ahol az 1708-as országgyűlés felszabadította a katonáskodó jobbágyokat. A **Délvidéken** a szerbek a Habsburgok oldalán harcoltak a kurucok ellen.",
-          "Bukás okai: külföldi segítség hiánya (Höchstädt 1704), pénzügyi összeomlás, társadalmi ellentétek, 1708 Trencsén."
+          "Rákóczi **Kárpátalja** felől tért vissza az országba. A család egyik központja **Sárospatak** volt, ahol az 1708-as országgyűlés felszabadította a katonáskodó jobbágyokat. A **Délvidéken** a szerbek a Habsburgok oldalán harcoltak a kurucok ellen."
         ]
       },
       {
@@ -2753,9 +2691,7 @@
         "pontok": [
           "A betelepülőket **földdel és több évi adókedvezménnyel** csábították; a szervezett telepítéssel érkező németek (**svábok**) gyakran előre felépített falvakba költözhettek, eszközöket és igásállatot is kaptak.",
           "Benépesült a **Bácska**, a **Bánság (Bánát)** és a határőrvidék is.",
-          "A mezőgazdaságban megjelentek az amerikai eredetű **kapásnövények (kukorica, burgonya)**, és a szabad téri, rideg állattartást fokozatosan felváltotta az **istállózó állattartás**, amelyhez takarmánynövényeket kellett termeszteni.",
-          "A 18. századi betelepítés és bevándorlás után Magyarország **etnikailag heterogén** (soknemzetiségű) ország lett, a magyarság a lakosság felénél kisebb arányra esett vissza.",
-          "Eredmény: népesség többszörösére nő, a magyarság aránya a fele alá csökken – soknemzetiségű ország."
+          "A mezőgazdaságban megjelentek az amerikai eredetű **kapásnövények (kukorica, burgonya)**, és a szabad téri, rideg állattartást fokozatosan felváltotta az **istállózó állattartás**, amelyhez takarmánynövényeket kellett termeszteni."
         ]
       },
       {
@@ -3132,20 +3068,12 @@
     ],
     "hibak": [
       {
-        "hiba": "„Az alkotmányos monarchiában a király hozza a törvényeket.”",
-        "helyesen": "A törvényeket a parlament hozza; a király hozzájárulása formális, a kormány a parlamentnek felelős."
-      },
-      {
         "hiba": "„Montesquieu a népfelség, Rousseau a hatalmi ágak megosztása elvét dolgozta ki.”",
         "helyesen": "Fordítva: Montesquieu – hatalmi ágak megosztása (1748), Rousseau – népfelség, társadalmi szerződés (1762)."
       },
       {
         "hiba": "„Az Emberi és polgári jogok nyilatkozatát az USA-ban adták ki 1776-ban.”",
         "helyesen": "1776: amerikai Függetlenségi nyilatkozat; 1789. augusztus 26.: francia Emberi és polgári jogok nyilatkozata."
-      },
-      {
-        "hiba": "„A 18. századi Angliában általános választójog volt.”",
-        "helyesen": "Cenzusos választójog volt: csak a vagyonos férfiak szavazhattak."
       },
       {
         "hiba": "„Az amerikai elnök a Kongresszusnak felelős, mint a brit miniszterelnök a parlamentnek.”",
@@ -3161,13 +3089,11 @@
       }
     ],
     "osszefoglalas": [
-      "Angol polgárháború: 1642 kitör, 1649 I. Károly kivégzése, köztársaság, Cromwell; 1660 a Stuartok visszatérnek.",
-      "Abszolutizmus (XIV. Lajos) ↔ Anglia: dicsőséges forradalom (1688), Jognyilatkozat (1689) → alkotmányos monarchia.",
-      "Brit rendszer: kétkamarás parlament, cenzusos választójog, két párt, felelős kormány, miniszterelnök; a király uralkodik, de nem kormányoz.",
-      "Felvilágosodás: ész, természetes jogok, társadalmi szerződés (Locke, Rousseau), hatalmi ágak megosztása (Montesquieu 1748), népfelség (Rousseau 1762), szabad verseny (Adam Smith 1776).",
-      "USA: 1776 Függetlenségi nyilatkozat, 1787 alkotmány; szövetségi elnöki köztársaság, Kongresszus (Szenátus + Képviselőház), Legfelsőbb Bíróság; első elnök Washington.",
-      "1789 francia forradalom; augusztus 26. Emberi és polgári jogok nyilatkozata: jogegyenlőség, népfelség, hatalmi ágak megosztása, közteherviselés, szólás- és vallásszabadság.",
-      "Jakobinus diktatúra (1793–1794, Robespierre), Napóleon császársága (1804–1814/1815), Waterloo (1815), Szent Szövetség."
+      "A kontinens abszolutizmusával szemben Angliában a polgárháború, majd a dicsőséges forradalom után a Jognyilatkozat alkotmányos monarchiát teremtett.",
+      "A brit rendszer: kétkamarás parlament, cenzusos választójog, két párt, felelős kormány miniszterelnökkel; a király uralkodik, de nem kormányoz.",
+      "A felvilágosodás az észre, a természetes jogokra és a társadalmi szerződésre épített: Locke a természetes jogokat, Montesquieu a hatalmi ágak megosztását, Rousseau a népfelséget, Adam Smith a szabad versenyt hirdette.",
+      "Az USA a Függetlenségi nyilatkozattal és az alkotmánnyal szövetségi elnöki köztársaság lett: Kongresszus (Szenátus és Képviselőház), elnök, Legfelsőbb Bíróság.",
+      "A francia Emberi és polgári jogok nyilatkozata kimondta a jogegyenlőséget, a népfelséget, a hatalmi ágak megosztását, a közteherviselést, a szólás- és vallásszabadságot; a forradalom jakobinus diktatúrába, majd Napóleon császárságába torkollott."
     ],
     "onellenorzes": {
       "gyors": [
@@ -3351,7 +3277,7 @@
           "Cromwell kiszorította a presbiteriánusokat a parlamentből (**csonka parlament**), leverte a földosztást követelő radikálisokat (**levellerek**), majd **Lord Protectorként** egyszemélyi hatalmat gyakorolt; Írországot és Skóciát is fegyverrel vetette alá.",
           "Az **1651-es hajózási törvény** (Navigation Act) a holland kereskedelmet szorította ki: az angol kikötőkbe gyarmati árut csak angol hajó (vagy a termelő ország hajója) hozhatott be.",
           "Cromwell halála után visszaállították a királyságot (**restauráció**, 1660).",
-          "Anglia és Skócia 1707-ben egyesült Nagy-Britanniává, 1801-ben pedig Írországgal is (Nagy-Britannia és Írország Egyesült Királysága)."
+          "1801-ben Nagy-Britannia Írországgal is egyesült (Nagy-Britannia és Írország Egyesült Királysága)."
         ]
       },
       {
@@ -3360,8 +3286,8 @@
           "Az észak-amerikai partvidékre főleg angol **puritánok** települtek, és magukkal vitték az **önkormányzat** hagyományát. Így jött létre a **tizenhárom gyarmat**: északon farmergazdaságok, délen rabszolgamunkára épülő ültetvények.",
           "A **hétéves háborúban** (1756–1763) Franciaország elvesztette észak-amerikai birtokai nagy részét (Kanadát). A háborús költségek miatt London megadóztatta a gyarmatokat (pl. **bélyegtörvény**), de a gyarmatok tiltakoztak: nincs képviselőjük az angol parlamentben.",
           "1774-ben ült össze az első **kontinentális kongresszus**. A háború 1781-ben a gyarmatok döntő győzelmével (Yorktown) gyakorlatilag véget ért.",
-          "Az 1787-es alkotmány szerint a képviselőházba az választható, aki betöltötte **25. életévét** és legalább **7 éve** az USA polgára.",
-          "Az amerikai alkotmány (1787) szerint a kongresszus két háza a **képviselőház** (a lakosság arányában választják) és a **szenátus** (minden tagállam 2 szenátort küld). A szabadságjogokat (vallás-, szólás-, sajtószabadság) az alkotmány első kiegészítései (Bill of Rights, 1791) garantálják."
+          "Az alkotmány szerint a képviselőházba az választható, aki betöltötte **25. életévét** és legalább **7 éve** az USA polgára.",
+          "Az amerikai alkotmány szerint a kongresszus két háza a **képviselőház** (a lakosság arányában választják) és a **szenátus** (minden tagállam 2 szenátort küld). A szabadságjogokat (vallás-, szólás-, sajtószabadság) az alkotmány első kiegészítései (Bill of Rights, 1791) garantálják."
         ]
       },
       {
@@ -3374,12 +3300,11 @@
       {
         "cim": "A francia forradalom és Napóleon – részletek",
         "pontok": [
-          "XVI. Lajos az államcsőd miatt **1789-ben** – 1614 óta először – hívta össze a **rendi gyűlést**. A harmadik rend kétszeres létszámot kapott (kb. 600 fő a papság és a nemesség kb. 300–300 fője mellett), de ez csak **fejenkénti szavazással** ért volna valamit, ezért ezt követelte.",
+          "XVI. Lajos az államcsőd miatt – 1614 óta először – hívta össze a **rendi gyűlést**. A harmadik rend kétszeres létszámot kapott (kb. 600 fő a papság és a nemesség kb. 300–300 fője mellett), de ez csak **fejenkénti szavazással** ért volna valamit, ezért ezt követelte.",
           "A Bastille **állami börtön** volt, az önkény jelképe. Vidéken a parasztok kastélyokat gyújtottak fel („**nagy félelem**”); erre **1789. augusztus 4-én** éjjel a nemesség lemondott a feudális kiváltságai jelentős részéről.",
           "Az 1791-es alkotmány **vagyoni cenzushoz** kötötte a választójogot – ez a radikális **jakobinusokat** elégedetlenné tette. A háborút kezdetben a mérsékelt **girondiak** sürgették. **1792 szeptemberében Valmynál** a francia sereg megállította a poroszokat, és kikiáltották a köztársaságot.",
           "A jakobinus diktatúra alatt **Robespierre** a mérsékeltebb **Dantont** is kivégeztette. A paraszti termények elkobzása (rekvirálás) és a terror elvette a diktatúra támogatottságát.",
-          "Napóleon **1804-ben** császárrá koronázta magát; ugyanebben az évben jelent meg a **polgári törvénykönyv** (Code civil). Oroszországban **Borogyinónál** még győzött, de Kutuzov a „felperzselt föld” taktikájával visszavonulásra kényszerítette; **1813-ban Lipcsénél** („népek csatája”) vereséget szenvedett.",
-          "A jakobinus diktatúra (Robespierre) bukása után a **Direktórium** (1795–1799) kormányzott. Napóleon 1799-ben államcsínnyel vette át a hatalmat, 1804-ben császár lett, 1814-ben megbukott."
+          "Napóleon császárrá koronázásának évében jelent meg a **polgári törvénykönyv** (Code civil). Oroszországban **Borogyinónál** még győzött, de Kutuzov a „felperzselt föld” taktikájával visszavonulásra kényszerítette; **1813-ban Lipcsénél** („népek csatája”) vereséget szenvedett."
         ]
       },
       {
@@ -3528,7 +3453,7 @@
       },
       {
         "nev": "úrbéri rendelet",
-        "def": "Mária Terézia 1767-es rendelete, amely országosan egységesen szabályozta a jobbágytelek nagyságát és a jobbágyok kötelezettségeit (robot, kilenced, egyéb szolgáltatások)."
+        "def": "Mária Terézia 1767-es rendelete (**Urbárium**), amely országosan egységesen szabályozta és maximálta a jobbágytelek nagyságát és a jobbágyok kötelezettségeit (robot, kilenced, egyéb szolgáltatások)."
       },
       {
         "nev": "Ratio Educationis",
@@ -3549,10 +3474,6 @@
       {
         "nev": "„kalapos király”",
         "def": "II. József gúnyneve, mert nem koronáztatta meg magát magyar királlyá, így nem kellett esküt tennie a rendi alkotmányra."
-      },
-      {
-        "nev": "Urbárium",
-        "def": "Mária Terézia úrbéri rendelete (1767): egységesen szabályozta és maximálta a jobbágytelek nagyságát és a jobbágyterheket (robot, kilenced)."
       },
       {
         "nev": "holt nyelv",
@@ -3620,11 +3541,7 @@
       },
       {
         "ev": "1784",
-        "esemeny": "Nyelvrendelet (német hivatalos nyelv)."
-      },
-      {
-        "ev": "1784",
-        "esemeny": "A Horea-felkelés Erdélyben; ugyanebben az évben a nyelvrendelet."
+        "esemeny": "Nyelvrendelet (német hivatalos nyelv); Horea-felkelés Erdélyben."
       },
       {
         "ev": "1785",
@@ -3680,26 +3597,16 @@
         "helyesen": "Épp ellenkezőleg: az osztrák és cseh iparnak biztosított piacot, Magyarországot mezőgazdasági termékek szállítójává tette."
       },
       {
-        "hiba": "„II. József minden rendeletét visszavonta.”",
-        "helyesen": "Három kivétellel: a türelmi rendelet, a jobbágyrendelet és a lelkészségekről szóló rendelet érvényben maradt."
-      },
-      {
-        "hiba": "„II. József a magyar nyelvet tette hivatalossá.”",
-        "helyesen": "A nyelvrendelet (1784) a németet tette hivatalossá a latin helyett; éppen ez váltotta ki a magyar nyelv védelmének mozgalmát."
-      },
-      {
         "hiba": "„II. Józsefet is megkoronázták magyar királlyá, mint Mária Teréziát.”",
         "helyesen": "Mária Teréziát 1741-ben megkoronázták, II. József viszont nem koronáztatta meg magát – ezért „kalapos király”, és nem kellett esküt tennie a rendi alkotmányra."
       }
     ],
     "osszefoglalas": [
-      "Háttér: szatmári béke (1711), Pragmatica Sanctio (1723), Habsburg–rendi kompromisszum.",
-      "Mária Terézia (1740–1780): osztrák örökösödési háború, Szilézia elvesztése, 1741 a magyar rendek segítsége.",
-      "Felvilágosult abszolutizmus: felülről, rendeletekkel végrehajtott modernizáció az állam erősítéséért.",
-      "Mária Terézia reformjai: kettős vámhatár (1754), úrbéri rendelet (1767), Ratio Educationis (1777) – óvatosan, a rendekkel kompromisszumban.",
-      "II. József (1780–1790): „kalapos király”; türelmi rendelet (1781), szerzetesrendek feloszlatása, nyelvrendelet (1784), népszámlálás, kerületek, jobbágyrendelet (1785).",
-      "1790: rendeleteinek visszavonása – kivéve a türelmi, a jobbágy- és a lelkészségi rendeletet.",
-      "Hatás: a reformkor kérdéseinek (jobbágykérdés, nyelvkérdés, gazdasági függés) előkészítése."
+      "A szatmári béke után a Habsburgok és a magyar rendek kompromisszumban éltek; a Pragmatica Sanctióval a rendek a nőági öröklést is elfogadták.",
+      "Mária Terézia trónra lépésekor elvesztette Sziléziát, de a magyar rendek katonai segítséget adtak neki; a háborúk tanulsága szerint erősebb, jövedelmezőbb birodalom kellett.",
+      "Felvilágosult abszolutizmus: felülről, rendeletekkel végrehajtott modernizáció az állam erősítéséért; Mária Terézia óvatosan, a rendekkel kompromisszumban reformált (kettős vámhatár, úrbéri rendelet, Ratio Educationis).",
+      "II. József, a „kalapos király” a rendi alkotmányt megkerülve rendeletekkel kormányzott (türelmi rendelet, szerzetesrendek feloszlatása, nyelvrendelet, kerületek, jobbágyrendelet), de halála előtt – három kivétellel – visszavonta őket.",
+      "Hatásuk: előkészítették a reformkor kérdéseit (jobbágykérdés, nyelvkérdés, gazdasági függés)."
     ],
     "onellenorzes": {
       "gyors": [
@@ -3872,10 +3779,10 @@
         "pontok": [
           "Mária Terézia örökölte a Habsburg-tartományokat, de a **német-római császári címet** csak férje, **Lotaringiai Ferenc** viselhette (1745-től).",
           "A hétéves háborúban **Hadik András** huszárjai 1757-ben rajtaütésszerűen **megsarcolták Berlint**, Sziléziát azonban nem sikerült visszaszerezni.",
-          "Az **úrbéri rendelet** (1767) egy egész jobbágytelek után legfeljebb évi **52 nap igás vagy 104 nap kézi robotot** engedett, és megszabta a telek nagyságát – a földesúr nem csökkenthette önkényesen a jobbágyföldet.",
+          "Az **úrbéri rendelet** egy egész jobbágytelek után legfeljebb évi **52 nap igás vagy 104 nap kézi robotot** engedett, és megszabta a telek nagyságát – a földesúr nem csökkenthette önkényesen a jobbágyföldet.",
           "A magyar ipar nagy része még **céhes** keretek között működött, manufaktúra főleg az ország északi részén volt. Fejlődött a réz- és vasércbányászat; külföldre főleg **bort, gabonát és szarvasmarhát** vittek.",
-          "Az úrbéri rendelet (**Urbárium**, 1767) előzménye a jobbágyfelkelés veszélye volt. Maximálta a jobbágyterheket (robot, kilenced), és elkülönítette a majorsági és az úrbéres földet. Következménye a feudális viszonyok rögzítése lett.",
-          "A **Ratio Educationis** (1777) egységes tanügyi rendelet volt a népiskolától az egyetemig, állami tantervekkel és új tantárgyakkal (pl. történelem). A jobbágyokat is utasította, hogy iskolába járassák gyermekeiket, de tényleges tankötelezettség nem valósult meg.",
+          "Az úrbéri rendelet elkülönítette a majorsági és az úrbéres földet; hosszú távon a feudális viszonyokat rögzítette.",
+          "A **Ratio Educationis** egységes tanügyi rendelet volt a népiskolától az egyetemig, állami tantervekkel és új tantárgyakkal (pl. történelem). A jobbágyokat is utasította, hogy iskolába járassák gyermekeiket, de tényleges tankötelezettség nem valósult meg.",
           "A **Pragmatica Sanctio** (1722–23, III. Károly) szerint Ausztria és Magyarország „**oszthatatlanul és elválaszthatatlanul**” együtt öröklődik, a leányágon is."
         ]
       },
@@ -3884,9 +3791,8 @@
         "pontok": [
           "II. József az **alsó papság** megélhetését állami fizetéssel biztosította, és feloszlatta azokat a szerzetesrendeket, amelyek nem tanítottak, nem gyógyítottak (szerinte nem végeztek „hasznos” munkát).",
           "A pápai rendelkezések kihirdetését királyi engedélyhez kötötte. **VI. Pius pápa** 1782-ben személyesen Bécsbe utazott, hogy jobb belátásra bírja – eredménytelenül.",
-          "**Jobbágyrendelete** (1785) a szabad költözés mellett azt is lehetővé tette, hogy a jobbágyok szabadon **mesterséget tanuljanak**.",
           "A vármegyék helyett az országot **tíz kerületre** osztotta, élükön királyi biztosokkal.",
-          "II. József **nyelvrendelete** (1784) a közigazgatás nyelvévé a latin helyett a németet tette. Érve az volt, hogy a latin **holt nyelv**: senki sem beszéli anyanyelveként."
+          "II. József a nyelvrendeletet azzal indokolta, hogy a latin **holt nyelv**."
         ]
       },
       {

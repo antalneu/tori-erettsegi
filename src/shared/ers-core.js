@@ -525,7 +525,7 @@
       var cur = o.start && ids.indexOf(o.start) >= 0 ? o.start : (ids.filter(function (x) { return seen.indexOf(x) < 0; })[0] || ids[0]);
       var m = pref();
       var bar = document.createElement('div'); bar.className = 'ers-chbar';
-      bar.innerHTML = '<p class="ers-chpos"></p><button type="button" class="ers-btn ghost ers-chtog" aria-pressed="false">Teljes lecke egyben</button>';
+      bar.innerHTML = '<p class="ers-chpos"></p><button type="button" class="ers-btn ghost ers-chtog">Teljes lecke egyben</button>';
       main.insertBefore(bar, main.firstChild);
       var pos = bar.querySelector('.ers-chpos'), tog = bar.querySelector('.ers-chtog');
       secs.forEach(function (x, i) {
@@ -538,7 +538,7 @@
       function apply() {
         var one = m === 'one';
         root.classList.toggle('ers-ch-one', one);
-        tog.setAttribute('aria-pressed', String(!one));
+        tog.textContent = one ? 'Teljes lecke egyben' : 'Részenként';
         secs.forEach(function (x) { x.hidden = one && x.getAttribute('data-sec') !== cur; });
         phases.forEach(function (p) { p.hidden = one && p !== phaseOf[cur]; });
         if (end) end.hidden = one && cur !== ids[ids.length - 1];
