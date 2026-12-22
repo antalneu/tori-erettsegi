@@ -18,7 +18,7 @@ A 7. változatot váltja (REDESIGN-PROMPT.md §7). A diák 2026. december 18-án
 
 ## Tokenek
 
-Egy helyen élnek: `shared/ers-core.css` (`:root` és `[data-theme=dark]`). Az alkalmazások nem definiálnak saját színt, méretet vagy árnyékot. A régi tokennevek (`--card`, `--accent`, `--muted` …) átmenetileg a v8 értékekre mutatnak; a 4. fázis után nem használjuk őket.
+Egy helyen élnek: `shared/ers-core.css` (`:root` és `[data-theme=dark]`). Az alkalmazások nem definiálnak saját színt, méretet vagy árnyékot. A régi tokennevek (`--card`, `--accent`, `--muted` …) a v8 értékekre mutatnak, hogy a régebbi nézetek is ezeket használják; új kódban a v8 neveket írd.
 
 ### Színek
 
@@ -73,11 +73,11 @@ Egy hasáb, hat számozatlan rész, mindig ebben a sorrendben; ami nincs, az kim
 5. **Érettségi feladatok:** sorok (cím, forrás: év, rész, feladat; pont; állapot). Csak a lecke saját feladatai (`tags[0]`). Alattuk „Ismétlés PDF ebből a leckéből”.
 6. **Kapcsolódik:** linkek (lecke, szóbeli tétel). Nem kötelező.
 
-A hasáb alján: „Kész, tovább: <következő lecke>” (fő gomb) és „Még tanulom” (csendes gomb).
+A hasáb alján: „Kész, tovább: <következő lecke>” (fő gomb) és „Még tanulom” (csendes gomb). Az utolsó résznél nincs „következő rész” gomb, így egyszerre csak egy fő gomb látszik. Az „Ellenőrizd magad” attól nem lesz kész, hogy átgörgeted.
 
-**Elrendezés asztalon:** vázlat 208 · köz 48 · hasáb 640 · köz 40 · margó 232 (összesen 1168 px). 1180 px alatt a vázlat helyett „Tartalom” kapcsoló a hasáb tetején; 860 px alatt a margó a bekezdés alá hajlik.
+**Elrendezés asztalon:** vázlat 208 · köz 36 · hasáb 640 · köz 36 · margó 232 (összesen 1152 px). 1200 px alatt a vázlat helyett „Tartalom” kapcsoló van a hasáb tetején, a margó pedig a rész végére kerül. A lecke lépésenként (részenként) nyílik; a „Teljes lecke egyben” kapcsolóval egy lapon olvasható.
 
-**Vázlat:** ragadós; hat sor (kész: tárgyszínű pipa; most: kitöltött sor; hátra: üres pont), alatta „2 / 6 rész kész” és 2 px-es tárgyszínű csík.
+**Vázlat:** ragadós; hat sor (kész: pipa; most: kitöltött sor). Külön számláló és csík nincs alatta.
 
 ## Komponensek
 
@@ -92,12 +92,15 @@ Mind a `shared/ers-core.css`-ben és a `shared/ers-core.js`-ben.
 | Lépéslétra | egy vezérlő: „Következő lépés 2/3”. A súgó szövege egyszer szerepel, nem minden lépés alatt. |
 | Hivatalos feladat sor | cím, forrás, pont, állapot; az egész sor link, alatta hajszálvonal. |
 | Haladás | vékony (2 px) tárgyszínű csík és kiírt szám („12 / 47 lecke kész”), kész pipa. Kör és százalék nincs. |
+| Listák | `.kk`: linklista rövid magyarázattal; `.rows`: sorok hajszálvonallal, a sor végén finom nyíl (`.row-a`); `.lx-rc`: összecsukott lista darabszámmal; `.hal-n`: „Számokban” név–érték sorok; `.bar-row`: témakör, csík, szám. |
 | Kiemelés | `mark` (kulcsmondat, `--hilite`), versben aláhúzásszerű kiemelés. |
 | „Bővebben” blokk | `details`, lefelé nyíllal; csak Sárgakönyv-mélységű kiegészítéshez, kötelező anyag nem kerülhet bele. |
 | Gombok | 8 px sarok. Fő: tinta alap, lap színű szöveg, 44 px, 17 px. Másodlagos: hajszálkeret (`--line-2`), 40 px (telefonon 44 px), 14 px. Csendes: csak szöveg. Gombon nincs nyíl, a felirat a műveletet nevezi meg. |
 | Űrlapelemek | 44 px, 8 px sarok, `--line-2` keret, fókuszban 2 px tárgyszínű körvonal. |
 | Üres, betöltő, hiba állapot | egy mondat: mi történt és mi a teendő; betöltésnél a tartalom helyén halvány kitöltés, pörgő ikon nincs. |
 | Értesítés (toast), párbeszédablak | a lap fölött, enyhe árnyékkal (az egyetlen árnyék); a toast alul középen, 4 mp; a párbeszédablak `dialog`, a fókusz bent marad. |
+
+**Közös viselkedés** (`shared/ers-core.js`): a Vissza gomb a nagyított képet zárja, nem az oldalt (`ERS.backCloses`); visszalépéskor a görgetés ott van, ahol hagytad; az Escape zárja a „Tartalom” kapcsolót; nyomtatáskor világos téma, és minden összecsukott rész kinyílik; a be nem töltött kép helyén szöveg mondja meg, mi hiányzik.
 
 **Tárgyi pillanatok** (itt van a gazdagság, minden más csendes):
 - **Irodalom:** a vers Literatában, `--raised` háttéren, a kulcsszavak („még” – „már”) kiemelve, a margón a verstani megjegyzés, alatta a lépéslétrás elemzés.
