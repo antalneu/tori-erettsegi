@@ -101,6 +101,7 @@ Minden leckének saját képe van, a fájl neve a lecke azonosítója (`shared/i
 - Adat: `shared/img/kepek.json`, soronként forrásszöveg, a kivágás helye (`object-position`), és álló képnél `1`. A build megáll, ha egy leckének nincs képe.
 - Fekvő kép kitölti a fejlécet. Álló kép (portré, torony, magas festmény) a jobb szélen ül, a szélesség 40%-án, hogy az arc ne vágódjon le; telefonon a szélesség 78%-án.
 - A nagyobb méret csak igény szerint töltődik; internet nélkül a kisebb jelenik meg.
+- A sötétítés a legvilágosabb képen is ≥ 4,5:1 kontrasztot ad a címnek, a leírásnak és a menünek. Az axe kép fölött nem mér, ezt külön kell ellenőrizni.
 - Új képnél nézd meg a feliratot és a kivágást 390 és 1280 px-en is.
 
 ## Ikon
