@@ -663,7 +663,7 @@ a.cardlink .card h3 .i{width:18px;height:18px;color:var(--ink-2);flex:none}
 .lx-people{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
 .lx-people li{display:grid;grid-template-columns:minmax(0,13rem) 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}
 .lx-pn{font-size:1.125rem;line-height:1.35;color:var(--ink)}
-.lx-pn small{display:block;margin-top:3px;font-family:var(--lx-mono);font-size:.9375rem;color:var(--muted)}
+.lx-pn small{display:block;margin-top:3px;font-family:var(--lx-sans);font-variant-numeric:tabular-nums;font-size:.9375rem;color:var(--muted)}
 .lx-pr{font-size:.9375rem;line-height:1.5;color:var(--lx-ink2)}
 .lx-pr>p{margin:0 0 .5em}.lx-pr>p:last-child{margin:0}
 @media (max-width:560px){.lx-people li{grid-template-columns:1fr}}
@@ -688,6 +688,7 @@ a.cardlink .card h3 .i{width:18px;height:18px;color:var(--ink-2);flex:none}
 .lx-steps>li>:is(b,strong):first-child{display:block;font-weight:500;color:var(--ink);margin-bottom:2px;background:none!important}
 /* --- definíciók --- */
 .lx-defs{margin:10px 0 0;border-top:1px solid var(--line)}
+.ers-more+.lx-defs{margin-top:28px}
 .lx-defs>div{display:grid;grid-template-columns:minmax(0,12rem) 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}
 .lx-defs dt{font-size:1.125rem;color:var(--ink);line-height:1.4}
 .lx-defs dd{margin:0;font-size:1.125rem;line-height:1.55;color:var(--lx-ink2)}

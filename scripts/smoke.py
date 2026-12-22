@@ -96,6 +96,24 @@ def main():
         ctx = br.new_context(viewport={'width': 390, 'height': 800}); page = ctx.new_page(); errs = []
         page.on('pageerror', lambda e: errs.append(str(e)))
         # egyoldalas lecke (CONTRACT §1): hat szakasz; a szakasz végére érve a szakasz lépései mentődnek (§4); szakasztérkép; „Lecke kész”
+        # Idővonal minden leckében: valódi évszámok a tengelyen; elöl a kulcsévszámok, a többi „Bővebben” alatt, és semmi nem vész el
+        for f in sorted((ROOT / 'src' / 'data').glob('leckek-*.json')):
+            lk = json.loads(f.read_text(encoding='utf-8')); lk = lk if isinstance(lk, list) else lk['leckek']
+            for l in lk:
+                page.goto(base + f'#/tananyag/{l["id"]}/tananyag'); page.wait_for_selector(f'.lx[data-lid="{l["id"]}"] #sec-tananyag', state='attached')
+                r = page.evaluate("""() => { const s = document.querySelector('#sec-tananyag'), n = q => s.querySelectorAll(q).length;
+                  return { ax: [...s.querySelectorAll('.lx-axis text')].map(t => t.textContent.trim()), tl: n('.lx-tl li'), p: n('.lx-people li'), d: n('.lx-defs>div'), hidKey: n('details .lx-tl li.key, details .lx-people li.key, details .lx-defs>div.key'),
+                    folds: [...s.querySelectorAll('.ers-more')].filter(x => x.querySelector('.lx-tl,.lx-people,.lx-defs')).map(x => [x.querySelector('.ers-more-t').textContent, x.querySelectorAll('.lx-tl li,.lx-people li,.lx-defs>div').length]) }; }""")
+                rossz = [t for t in r['ax'] if len(re.sub(r'\D', '', t)) > 4 or (t.isdigit() and int(t) > 2030)]
+                if rossz: fail(f'{l["id"]}: hibás évszám az idővonal tengelyén: {rossz}')
+                if (r['tl'], r['p'], r['d']) != tuple(len(l.get(k) or []) for k in ('evszamok', 'szemelyek', 'fogalmak')): fail(f'{l["id"]}: hiányzó évszám, szereplő vagy fogalom: {r}')
+                if r['hidKey']: fail(f'{l["id"]}: kulcselem van a „Bővebben” alatt')
+                if any(f' {n} ' not in f' {t} ' for t, n in r['folds']): fail(f'{l["id"]}: a „Bővebben” darabszáma nem egyezik: {r["folds"]}')
+        page.goto(base + '#/tananyag/hideghaboru-kadar-korszak#fo-10'); page.wait_for_function("(e => e && e.closest('details') && e.closest('details').open)(document.getElementById('fo-10'))", timeout=5000)
+        page.goto(base + '#/gyakorlas'); page.wait_for_selector('.eg-fd')
+        if page.locator('main .eg-fd a:visible').count(): fail('Gyakorlás: a lenyitható sorok nyitva indulnak')
+        page.click('.eg-fd summary')
+        if not page.is_visible('.eg-fd a[href="#/gyakorlas/esszeiro"]'): fail('Gyakorlás: az Esszé sor nem nyílik ki')
         page.goto(base + f'#/tananyag/{l0}/lenyeg'); page.wait_for_selector('#sec-lenyeg')
         if not page.query_selector('.ers-chbar .ers-chtog'): fail('szakasznézet: nincs „Teljes lecke egyben” kapcsoló')
         if page.evaluate("[...document.querySelectorAll('.lxc[data-sec]')].filter(s => !s.hidden).length") != 1: fail('szakasznézet: nem pontosan egy szakasz látszik')

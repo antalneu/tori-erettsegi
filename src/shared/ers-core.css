@@ -172,7 +172,7 @@ button.ers-subj-b:hover,.ers-subj-b[aria-expanded="true"]{background:var(--fill)
 .ers-more>summary:focus-visible{outline:2px solid var(--ink,#000);outline-offset:2px;border-radius:var(--r-fig)}
 .ers-more-k{flex:none;padding:1px 8px;border:1px solid var(--line-2,var(--line2,#b3b3b3));border-radius:4px;font-size:var(--t-s);font-weight:500;letter-spacing:.03em;color:var(--muted,#666)}
 .ers-more-b{padding:2px 16px 14px}
-@media print{.ers-chbar,.ers-chn{display:none!important}.ers-ch-one .lxc[hidden],.ers-ch-one .lx-phase[hidden],.ers-ch-one .ers-ch-end[hidden]{display:block!important}.ers-more>.ers-more-b{display:block!important}}
+@media print{.ers-chbar,.ers-chn{display:none!important}.ers-ch-one .lxc[hidden],.ers-ch-one .lx-phase[hidden],.ers-ch-one .ers-ch-end[hidden]{display:block!important}.ers-more>.ers-more-b{display:block!important}.ers-more::details-content{content-visibility:visible!important;display:block!important;height:auto!important}}
 .ers-fl{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 16px;margin:16px 0 8px}
 .ers-fl-f{display:flex;flex-direction:column;gap:6px;flex:1 1 220px;min-width:0}
 .ers-fl-f label{font-size:var(--t-s);font-weight:500}
@@ -376,6 +376,18 @@ button.ers-subj-b:hover,.ers-subj-b[aria-expanded="true"]{background:var(--fill)
 .rows .row-t.row-t small{display:block;margin-top:2px;font-size:var(--t-b);font-weight:400;color:var(--ink-3);text-decoration:none}
 .rows .row-m.row-m{flex:none;margin-left:auto;font-size:var(--t-b);color:var(--ink-3);font-variant-numeric:tabular-nums;white-space:nowrap}
 .rows .row-a{display:none}
+.eg-fd{margin-top:56px;border-top:1px solid var(--line)}
+.eg-fd>details{border-bottom:1px solid var(--line)}
+.eg-fd summary{position:relative;display:grid;gap:2px;padding:20px 44px 20px 0;cursor:pointer;list-style:none}
+.eg-fd summary::-webkit-details-marker{display:none}
+.eg-fd summary::after{content:"";position:absolute;right:8px;top:50%;width:9px;height:9px;margin-top:-8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+.eg-fd [open]>summary::after{margin-top:-3px;transform:rotate(-135deg)}
+.eg-fd summary h2{margin:0;padding:0;border:0;font:400 var(--t-m)/1.25 var(--disp)}
+.eg-fd summary .s{color:var(--ink-3);line-height:1.45}
+.eg-fd summary:hover h2{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.eg-fd summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.eg-fd .rows.rows{margin:0 0 20px}
+.eg-fd .btnrow{margin-bottom:28px}
 .rows.two{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
 .rows.two>li:nth-child(2){border-top:0}
 .eg-st{margin:20px 0 0}

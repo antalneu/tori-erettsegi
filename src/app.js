@@ -578,20 +578,30 @@ function lxAxis(pts, y0, y1, label, caption) {
   return `<figure class="lx-axis">${svg(640, 40, 'ax-d')}${svg(340, 50, 'ax-m')}${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>`;
 }
 function lxYearT(s) {
-  const m = String(s).match(/(Kr\.\s?e\.\s?)?(\d{1,4})(\.\s?(?:sz|század))?/); if (!m) return null;
+  /* „13. sz.” és „13. század” évszázad, de az „1989. szeptember” nem az */
+  const m = String(s).match(/(Kr\.\s?e\.\s?)?(\d{1,4})(\.\s?(?:sz\.|század))?/); if (!m) return null;
   if (!m[3]) return m[1] ? -m[2] : +m[2];
   /* évszázad: az eleje, közepe, vége szó szerinti helye a száz éven belül (Kr. e. visszafelé számolunk) */
   const r = String(s).slice(m.index + m[0].length), k = /^[^,;]{0,3}\s*(eleje|első fele)/.test(r) ? (/eleje/.test(r) ? 10 : 25) : /közepe/.test(r) ? 50 : /második fele/.test(r) ? 75 : /vége/.test(r) ? 90 : 0;
   return m[1] ? -m[2] * 100 + k : (m[2] - 1) * 100 + k;
 }
+/* kulcsévszám: a lecke bevezetőjében kiemelt dátumok és az Idővonal kötelező évszámai (pontos dátum, vagy az adott év egyetlen eseménye) */
+function lxKeyDates(l) {
+  const a = l.evszamok || [], ks = new Set(), add = (i) => { if (i >= 0) ks.add(i); }, exact = (t) => a.findIndex(e => e.ev === t);
+  ((l.bevezeto || {}).evszamok || []).forEach(b => { const i = exact(b.ev); add(i >= 0 ? i : a.findIndex(e => e.ev.startsWith(b.ev) || b.ev.startsWith(e.ev))); });
+  (D.idovonal || []).filter(e => e.lecke === l.id && e.kulcs).forEach(e => { const i = exact(e.cimke), same = a.map((x, j) => j).filter(j => lxYearT(a[j].ev) === e.ev); add(i >= 0 ? i : same.length === 1 ? same[0] : -1); });
+  return ks;
+}
+/* a lényeg elöl, a többi „Bővebben” alatt; egy-két elemért nem csukunk össze semmit. list: [{ k, … }], wrap(elemek) → HTML */
+const lxFold = (list, wrap, title) => { const a = list.filter(x => x.k), b = list.filter(x => !x.k); return a.length && b.length > 2 ? wrap(a) + ERS.more(title(b.length), wrap(b)) : wrap(list); };
 function lxTimeline(l) {
-  const key = new Set((D.idovonal || []).filter(e => e.lecke === l.id && e.kulcs).map(e => e.ev));
-  const ev = (l.evszamok || []).map((e, i) => ({ y: lxYearT(e.ev), e, i })).sort((a, b) => (a.y ?? 1e9) - (b.y ?? 1e9) || a.i - b.i);
+  const key = lxKeyDates(l);
+  const ev = (l.evszamok || []).map((e, i) => ({ y: lxYearT(e.ev), e, i, k: key.has(i) })).sort((a, b) => (a.y ?? 1e9) - (b.y ?? 1e9) || a.i - b.i);
   const ys = ev.filter(x => x.y != null).map(x => x.y);
   const y0 = ys.length ? Math.min(...ys) : 0, y1 = ys.length ? Math.max(...ys) : 0;
-  return lxAxis(ev.map(x => ({ y: x.y, key: key.has(x.y) })), y0, y1, `A lecke évszámai ${fmtY(y0)} és ${fmtY(y1)} között`, 'Arányos idősáv: a pontok távolsága az eltelt időt mutatja. A kiemelt pont kulcsévszám.')
-    + `<ol class="lx-tl">${ev.map(x => `<li${key.has(x.y) ? ' class="key"' : ''}><span class="lx-tl-y">${esc(x.e.ev)}</span><div class="lx-tl-t">${inline(x.e.esemeny)}</div></li>`).join('')}</ol>
-    <p class="lx-note">A korszak minden évszáma az <a href="#/idovonal?temakor=${l.temakor}">Idővonalon</a>; gyakorolni az <a href="#/gyakorlas/evszam">évszám-gyakorlóval</a> tudod.</p>`;
+  return lxAxis(ev.map(x => ({ y: x.y, key: x.k })), y0, y1, `A lecke évszámai ${fmtY(y0)} és ${fmtY(y1)} között`, 'Arányos idősáv: a pontok távolsága az eltelt időt mutatja. A kiemelt pont kulcsévszám.')
+    + lxFold(ev, a => `<ol class="lx-tl">${a.map(x => `<li${x.k ? ' class="key"' : ''}><span class="lx-tl-y">${esc(x.e.ev)}</span><div class="lx-tl-t">${inline(x.e.esemeny)}</div></li>`).join('')}</ol>`, n => `További ${n} évszám`)
+    + `<p class="lx-note">A korszak minden évszáma az <a href="#/idovonal?temakor=${l.temakor}">Idővonalon</a>; gyakorolni az <a href="#/gyakorlas/evszam">évszám-gyakorlóval</a> tudod.</p>`;
 }
 /* a bevezető kulcselemének helye a teljes listában (név egyezés vagy előtag): ezek kerülnek előre */
 const keyIdx = (arr, name) => { const b = norm(name); return (arr || []).findIndex(f => { const a = norm(f.nev); return a === b || a.startsWith(b + ' ') || b.startsWith(a + ' ') || a.startsWith(b + ',') || b.startsWith(a + ','); }); };
@@ -616,8 +626,8 @@ function lxTananyag(l) {
   if (maps.length || at.length || ab) h += `<h3>${maps.length ? (ab ? 'Térkép és ábrák' : 'Térkép') : ab ? 'Ábrák' : 'Az atlaszban'}</h3>${maps.map(m => mapFigureHTML(m, true)).join('')}`
     + (at.length ? `<p class="lx-note">${maps.length ? 'Az atlaszban' : 'Az érettségin használható atlaszban'}: ${at.map(x => `${esc(x.cim)} (${esc(x.oldal)})`).join(', ')}.</p>` : '') + ab;
   if (sz.length || fo.length) h += `<h3>${sz.length ? 'Szereplők és fogalmak' : 'Fogalmak'}</h3>`
-    + (sz.length ? `<ul class="lx-people hlx">${keyFirst(sz, bv.szemelyek).map(({ x: p, i, k }) => `<li id="sz-${i}" tabindex="-1"${k ? ' class="key"' : ''}><span class="lx-pn">${esc(p.nev)}${p.evek ? `<small>${esc(p.evek)}</small>` : ''}</span><div class="lx-pr">${inline(p.szerep)}</div></li>`).join('')}</ul>` : '')
-    + (fo.length ? `<dl class="lx-defs hlx">${keyFirst(fo, bv.fogalmak).map(({ x: f, i, k }) => `<div id="fo-${i}" tabindex="-1"${k ? ' class="key"' : ''}><dt>${esc(f.nev)}</dt><dd>${inline(f.def)}</dd></div>`).join('')}</dl>` : '')
+    + (sz.length ? lxFold(keyFirst(sz, bv.szemelyek), a => `<ul class="lx-people hlx">${a.map(({ x: p, i, k }) => `<li id="sz-${i}" tabindex="-1"${k ? ' class="key"' : ''}><span class="lx-pn">${esc(p.nev)}${p.evek ? `<small>${esc(p.evek)}</small>` : ''}</span><div class="lx-pr">${inline(p.szerep)}</div></li>`).join('')}</ul>`, n => `További ${n} szereplő`) : '')
+    + (fo.length ? lxFold(keyFirst(fo, bv.fogalmak), a => `<dl class="lx-defs hlx">${a.map(({ x: f, i, k }) => `<div id="fo-${i}" tabindex="-1"${k ? ' class="key"' : ''}><dt>${esc(f.nev)}</dt><dd>${inline(f.def)}</dd></div>`).join('')}</dl>`, n => `További ${n} fogalom`) : '')
     + (sz.length ? `<p class="lx-note">A korszak többi szereplője: <a href="#/szemelyek?temakor=${l.temakor}">Személyek</a>.</p>` : '');
   return h;
 }
@@ -1579,9 +1589,10 @@ function viewGyakorlas(main, parts, query) {
     45: (nx ? [li(lessonHrefT(nx.l), nx.l.cim, 'A következő lecke végig')] : []).concat([li('#/gyakorlas/esszeiro', 'Egy esszé megírása', 'Szószámlálóval, időzítővel, önértékeléssel'), li('#/erettsegi', 'Néhány érettségi feladat', 'Témakörönként vagy feladatsoronként, megoldással')]),
     180: [li('#/proba', 'Próbaérettségi', 'Teljes feladatsor 180 percben, pontozással')] }) +
   V.band('lt', '<h2>Vagy válassz magad</h2>' + V.tiles([{ img: 'kozepkor-aranybulla-tatarjaras', href: '#/erettsegi', t: 'Érettségi feladatok', s: TASKS.length + ' hivatalos feladat témakörönként és feladatsoronként, megoldással' }, { img: 'ujkor-reformkor', href: '#/proba', t: 'Próbaérettségi', s: 'Teljes feladatsor 180 percben, pontozással' }, { img: 'koraujkor-reformacio-katolikus-megujulas', href: '#/szobeli', t: 'Szóbeli tételek', s: 'A szóbeli tételek vázlatai, felmondás időre' }]) +
-    '<h2>Esszé</h2><p>II. rész, 50 pont. Hogyan építsd fel, mit pontoz a javító, és hol írhatod meg.</p>' + V.rows([li('#/gyakorlas/kifejtos', 'Esszé-útmutató', 'Dolgozatfelépítés, a T, K, F, E szempont részletesen, tény + megállapítás, jelölt minta'), li('#/gyakorlas/esszeiro', 'Esszéíró mód', `Szószámláló, időzítő, önértékelés a ${ESSAY_TASKS.length} hivatalos esszéfeladattal`), li('#/gyakorlas/mintaesszek', 'Mintaesszék', `${(D.mintaesszek || []).length} kidolgozott esszé, a pontot érő részek színnel jelölve`)], 1) +
-    '<h2>Feladattípusok</h2><p>I. rész, 50 pont. Típusonként: mit kérdeznek, hogyan oldd meg, kidolgozott példával.</p>' + V.rows(tip.map(t => li(`#/gyakorlas/${t.id}`, t.cim, esc(t.rovid || ''))), 1) +
-    '<h2>Ismétlés</h2>' + V.rows([li(reviewHref(), 'Ismétlés témakörönként', 'Hivatalos érettségi feladatok a kiválasztott témakörökből' + (SHARED_REVIEW() ? ', PDF-ben' : '')), li('#/gyakorlas/evszam', 'Évszám-gyakorló', 'Eseményhez évszám és fordítva'), li('#/felmeres', 'Témakör-felmérés', '10 vegyes kérdés egy témakörből'), li('#/gyakorlas/diagnozis', 'Hibadiagnózis', 'Hol akadtál el? Mit gyakorolj?')], 1));
+    /* minden más három lenyitható sorban */
+    V.fold([{ t: 'Esszé', s: 'II. rész, 50 pont. Hogyan építsd fel, mit pontoz a javító, és hol írhatod meg', h: V.rows([li('#/gyakorlas/kifejtos', 'Esszé-útmutató', 'Dolgozatfelépítés, a T, K, F, E szempont részletesen, tény + megállapítás, jelölt minta'), li('#/gyakorlas/esszeiro', 'Esszéíró mód', `Szószámláló, időzítő, önértékelés a ${ESSAY_TASKS.length} hivatalos esszéfeladattal`), li('#/gyakorlas/mintaesszek', 'Mintaesszék', `${(D.mintaesszek || []).length} kidolgozott esszé, a pontot érő részek színnel jelölve`)], 1) },
+    { t: 'Feladattípusok', s: 'I. rész, 50 pont. Típusonként: mit kérdeznek, hogyan oldd meg, kidolgozott példával', h: V.rows(tip.map(t => li(`#/gyakorlas/${t.id}`, t.cim, esc(t.rovid || ''))), 1) },
+    { t: 'Ismétlés', s: 'Témakörönkénti ismétlés, évszámok, felmérés és hibadiagnózis', h: V.rows([li(reviewHref(), 'Ismétlés témakörönként', 'Hivatalos érettségi feladatok a kiválasztott témakörökből' + (SHARED_REVIEW() ? ', PDF-ben' : '')), li('#/gyakorlas/evszam', 'Évszám-gyakorló', 'Eseményhez évszám és fordítva'), li('#/felmeres', 'Témakör-felmérés', '10 vegyes kérdés egy témakörből'), li('#/gyakorlas/diagnozis', 'Hibadiagnózis', 'Hol akadtál el? Mit gyakorolj?')], 1) }]));
 }
 function officialOfType(t) { return t.hivatalos_ids ? TASKS.filter(x => t.hivatalos_ids.includes(x.id)) : TASKS.filter(x => (t.hivatalos_tipus || [t.id]).includes(x.tipus)); }
 function viewTipus(main, id) {

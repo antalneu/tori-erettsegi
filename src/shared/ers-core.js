@@ -542,6 +542,8 @@
     function tiles(xs, n4) { return '<ul class="eg-tg' + (n4 ? ' n4' : '') + '">' + xs.map(function (x) { return '<li><a href="' + E(x.href) + '"' + (x.attr || '') + '>' + pic(x.img, n4 ? '(max-width:1000px) 50vw,300px' : '(max-width:760px) 100vw,400px') + '<b>' + x.t + '</b>' + (x.p == null ? '' : bar(x.p)) + (x.s ? '<span class="s">' + x.s + '</span>' : '') + '</a></li>'; }).join('') + '</ul>'; }
     function row(x) { return '<li><a class="row" href="' + E(x.href) + '"' + (x.attr || '') + '>' + (x.k ? '<span class="row-k">' + x.k + '</span>' : '') + '<span class="row-t">' + x.t + (x.s ? '<small>' + x.s + '</small>' : '') + '</span>' + (x.m ? '<span class="row-m">' + x.m + '</span>' : '') + '</a></li>'; }
     function rows(xs, two) { return '<ul class="rows' + (two ? ' two' : '') + '">' + xs.map(row).join('') + '</ul>'; }
+    /* lenyitható sorok: [{ t, s, h }] – a cím és egy sor arról, mi van benne; a tartalom csukva is a lapon van */
+    function fold(xs) { return '<div class="eg-fd">' + xs.map(function (x) { return '<details><summary><h2>' + x.t + '</h2><span class="s">' + x.s + '</span></summary>' + x.h + '</details>'; }).join('') + '</div>'; }
     function stats(xs) { return '<dl class="eg-st">' + xs.map(function (x) { return '<div><dt>' + x.t + '</dt><dd>' + x.v + '</dd>' + (x.p == null ? '' : bar(x.p)) + '</div>'; }).join('') + '</dl>'; }
     /* xs: egy betű leckénként: d = kész, c = itt tartasz, egyéb = hátravan */
     function segs(xs) { return '<span class="eg-sv" aria-hidden="true">' + xs.map(function (c) { return '<i' + (c ? ' class="' + c + '"' : '') + '></i>'; }).join('') + '</span>'; }
@@ -594,7 +596,7 @@
         setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, 600);
       }, true);
     }
-    return { pic: pic, key: key, credits: credits, hero: hero, bt: bt, band: band, bar: bar, tiles: tiles, row: row, rows: rows, stats: stats, segs: segs, prog: prog, bol: bol, legend: legend, time: time, topics: topics, wrap: wrap };
+    return { pic: pic, key: key, credits: credits, hero: hero, bt: bt, band: band, bar: bar, tiles: tiles, row: row, rows: rows, fold: fold, stats: stats, segs: segs, prog: prog, bol: bol, legend: legend, time: time, topics: topics, wrap: wrap };
   })();
 
   /* ================= chapters: fejezetenkénti leckenézet ================= */
