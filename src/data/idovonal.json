@@ -1862,46 +1862,18 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
-    "id": "e-1848-a-pesti-forradalom",
+    "id": "e-1848-a-kommunista-kialtvany-megjelenese",
     "ev": 1848,
     "veg": null,
-    "cimke": "1848. március 15.",
+    "cimke": "1848",
     "pontossag": "ev",
-    "cim": "A pesti forradalom",
+    "cim": "A Kommunista Kiáltvány megjelenése",
     "temakor": "t4",
     "tema": "politika",
-    "magyar": true,
-    "lecke": "ujkor-1848-forradalom-aprilisi-torvenyek",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1848-az-aprilisi-torvenyek-szentesitese",
-    "ev": 1848,
-    "veg": null,
-    "cimke": "1848. április 11.",
-    "pontossag": "ev",
-    "cim": "Az áprilisi törvények szentesítése",
-    "temakor": "t4",
-    "tema": "politika",
-    "magyar": true,
-    "lecke": "ujkor-1848-forradalom-aprilisi-torvenyek",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1848-a-pakozdi-csata",
-    "ev": 1848,
-    "veg": null,
-    "cimke": "1848. szeptember 29.",
-    "pontossag": "ev",
-    "cim": "A pákozdi csata",
-    "temakor": "t4",
-    "tema": "haboru",
-    "magyar": true,
-    "lecke": "ujkor-szabadsagharc",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
+    "magyar": false,
+    "lecke": "ujkor-polgari-nemzetallam-marxizmus",
+    "kulcs": false,
+    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_19th_century"
   },
   {
     "id": "e-1848-a-parizsi-februari-forradalom",
@@ -1932,18 +1904,32 @@
     "forras": "https://en.wikipedia.org/wiki/Revolutions_of_1848"
   },
   {
-    "id": "e-1848-a-kommunista-kialtvany-megjelenese",
+    "id": "e-1848-a-pesti-forradalom",
     "ev": 1848,
     "veg": null,
-    "cimke": "1848",
+    "cimke": "1848. március 15.",
     "pontossag": "ev",
-    "cim": "A Kommunista Kiáltvány megjelenése",
+    "cim": "A pesti forradalom",
     "temakor": "t4",
     "tema": "politika",
-    "magyar": false,
-    "lecke": "ujkor-polgari-nemzetallam-marxizmus",
-    "kulcs": false,
-    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_19th_century"
+    "magyar": true,
+    "lecke": "ujkor-1848-forradalom-aprilisi-torvenyek",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
+    "id": "e-1848-az-aprilisi-torvenyek-szentesitese",
+    "ev": 1848,
+    "veg": null,
+    "cimke": "1848. április 11.",
+    "pontossag": "ev",
+    "cim": "Az áprilisi törvények szentesítése",
+    "temakor": "t4",
+    "tema": "politika",
+    "magyar": true,
+    "lecke": "ujkor-1848-forradalom-aprilisi-torvenyek",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
   },
   {
     "id": "e-1848-az-elso-frankfurti-nemzetgyules-osszeul",
@@ -1960,6 +1946,20 @@
     "forras": "https://en.wikipedia.org/wiki/Revolutions_of_1848"
   },
   {
+    "id": "e-1848-a-pakozdi-csata",
+    "ev": 1848,
+    "veg": null,
+    "cimke": "1848. szeptember 29.",
+    "pontossag": "ev",
+    "cim": "A pákozdi csata",
+    "temakor": "t4",
+    "tema": "haboru",
+    "magyar": true,
+    "lecke": "ujkor-szabadsagharc",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
     "id": "e-1848-ferenc-jozsef-uralkodasa",
     "ev": 1848,
     "veg": 1916,
@@ -1970,6 +1970,20 @@
     "tema": "politika",
     "magyar": true,
     "lecke": "ujkor-kiegyezes-dualista-allam",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
+    "id": "e-1849-a-tavaszi-hadjarat",
+    "ev": 1849,
+    "veg": 1849,
+    "cimke": "1849. április–május",
+    "pontossag": "ev",
+    "cim": "A tavaszi hadjárat",
+    "temakor": "t4",
+    "tema": "haboru",
+    "magyar": true,
+    "lecke": "ujkor-szabadsagharc",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
   },
@@ -2024,20 +2038,6 @@
     "cim": "Az aradi vértanúk és Batthyány Lajos kivégzése",
     "temakor": "t4",
     "tema": "politika",
-    "magyar": true,
-    "lecke": "ujkor-szabadsagharc",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1849-a-tavaszi-hadjarat",
-    "ev": 1849,
-    "veg": 1849,
-    "cimke": "1849. április–május",
-    "pontossag": "ev",
-    "cim": "A tavaszi hadjárat",
-    "temakor": "t4",
-    "tema": "haboru",
     "magyar": true,
     "lecke": "ujkor-szabadsagharc",
     "kulcs": true,
@@ -2142,26 +2142,26 @@
     "forras": "https://www.wikiwand.com/en/Kingdom_of_Hungary"
   },
   {
+    "id": "e-1868-a-meidzsi-restauracio-japanban",
+    "ev": 1868,
+    "veg": null,
+    "cimke": "1868",
+    "pontossag": "ev",
+    "cim": "A Meidzsi-restauráció Japánban",
+    "temakor": "t4",
+    "tema": "politika",
+    "magyar": false,
+    "lecke": "ujkor-polgari-nemzetallam-marxizmus",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
     "id": "e-1868-a-horvatmagyar-kiegyezes",
     "ev": 1868,
     "veg": null,
     "cimke": "1868",
     "pontossag": "ev",
     "cim": "A horvát–magyar kiegyezés",
-    "temakor": "t4",
-    "tema": "politika",
-    "magyar": true,
-    "lecke": "ujkor-kiegyezes-dualista-allam",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1868-a-nemzetisegi-torveny",
-    "ev": 1868,
-    "veg": null,
-    "cimke": "1868",
-    "pontossag": "ev",
-    "cim": "A nemzetiségi törvény",
     "temakor": "t4",
     "tema": "politika",
     "magyar": true,
@@ -2184,16 +2184,16 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
-    "id": "e-1868-a-meidzsi-restauracio-japanban",
+    "id": "e-1868-a-nemzetisegi-torveny",
     "ev": 1868,
     "veg": null,
     "cimke": "1868",
     "pontossag": "ev",
-    "cim": "A Meidzsi-restauráció Japánban",
+    "cim": "A nemzetiségi törvény",
     "temakor": "t4",
     "tema": "politika",
-    "magyar": false,
-    "lecke": "ujkor-polgari-nemzetallam-marxizmus",
+    "magyar": true,
+    "lecke": "ujkor-kiegyezes-dualista-allam",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
   },
@@ -2338,20 +2338,6 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
-    "id": "e-1917-a-bolsevik-hatalomatvetel-oroszorszagban",
-    "ev": 1917,
-    "veg": null,
-    "cimke": "1917",
-    "pontossag": "ev",
-    "cim": "A bolsevik hatalomátvétel Oroszországban",
-    "temakor": "t5",
-    "tema": "politika",
-    "magyar": false,
-    "lecke": "vilaghaboruk-totalis-diktaturak",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
     "id": "e-1917-az-orosz-februari-forradalom-a-car-bukas",
     "ev": 1917,
     "veg": null,
@@ -2366,12 +2352,40 @@
     "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
   },
   {
+    "id": "e-1917-a-bolsevik-hatalomatvetel-oroszorszagban",
+    "ev": 1917,
+    "veg": null,
+    "cimke": "1917",
+    "pontossag": "ev",
+    "cim": "A bolsevik hatalomátvétel Oroszországban",
+    "temakor": "t5",
+    "tema": "politika",
+    "magyar": false,
+    "lecke": "vilaghaboruk-totalis-diktaturak",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
     "id": "e-1918-az-oszirozsas-forradalom-magyarorszagon",
     "ev": 1918,
     "veg": null,
     "cimke": "1918. október 31.",
     "pontossag": "ev",
     "cim": "Az őszirózsás forradalom Magyarországon",
+    "temakor": "t5",
+    "tema": "politika",
+    "magyar": true,
+    "lecke": "vilaghaboruk-forradalmak-1918-1920",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
+    "id": "e-1919-a-tanacskoztarsasag",
+    "ev": 1919,
+    "veg": 1919,
+    "cimke": "1919. március–augusztus",
+    "pontossag": "ev",
+    "cim": "A Tanácsköztársaság",
     "temakor": "t5",
     "tema": "politika",
     "magyar": true,
@@ -2394,18 +2408,18 @@
     "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
   },
   {
-    "id": "e-1919-a-tanacskoztarsasag",
-    "ev": 1919,
-    "veg": 1919,
-    "cimke": "1919. március–augusztus",
+    "id": "e-1920-horthy-miklos-kormanyzova-valasztasa",
+    "ev": 1920,
+    "veg": null,
+    "cimke": "1920",
     "pontossag": "ev",
-    "cim": "A Tanácsköztársaság",
+    "cim": "Horthy Miklós kormányzóvá választása",
     "temakor": "t5",
     "tema": "politika",
     "magyar": true,
-    "lecke": "vilaghaboruk-forradalmak-1918-1920",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
+    "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
+    "kulcs": false,
+    "forras": "https://en.wikipedia.org/wiki/History_of_Hungary"
   },
   {
     "id": "e-1920-a-trianoni-bekediktatum",
@@ -2420,20 +2434,6 @@
     "lecke": "vilaghaboruk-trianon",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1920-horthy-miklos-kormanyzova-valasztasa",
-    "ev": 1920,
-    "veg": null,
-    "cimke": "1920",
-    "pontossag": "ev",
-    "cim": "Horthy Miklós kormányzóvá választása",
-    "temakor": "t5",
-    "tema": "politika",
-    "magyar": true,
-    "lecke": "vilaghaboruk-konszolidacio-kulturpolitika",
-    "kulcs": false,
-    "forras": "https://en.wikipedia.org/wiki/History_of_Hungary"
   },
   {
     "id": "e-1920-a-horthy-korszak",
@@ -2464,20 +2464,6 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
-    "id": "e-1922-a-szovjetunio-letrejotte",
-    "ev": 1922,
-    "veg": null,
-    "cimke": "1922",
-    "pontossag": "ev",
-    "cim": "A Szovjetunió létrejötte",
-    "temakor": "t5",
-    "tema": "politika",
-    "magyar": false,
-    "lecke": "vilaghaboruk-totalis-diktaturak",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
     "id": "e-1922-mussolini-romai-menetelese-a-fasiszta-ha",
     "ev": 1922,
     "veg": null,
@@ -2490,6 +2476,20 @@
     "lecke": "vilaghaboruk-totalis-diktaturak",
     "kulcs": false,
     "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+  },
+  {
+    "id": "e-1922-a-szovjetunio-letrejotte",
+    "ev": 1922,
+    "veg": null,
+    "cimke": "1922",
+    "pontossag": "ev",
+    "cim": "A Szovjetunió létrejötte",
+    "temakor": "t5",
+    "tema": "politika",
+    "magyar": false,
+    "lecke": "vilaghaboruk-totalis-diktaturak",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
   },
   {
     "id": "e-1924-lenin-halala",
@@ -2576,6 +2576,20 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
+    "id": "e-1938-az-elso-zsidotorveny",
+    "ev": 1938,
+    "veg": null,
+    "cimke": "1938",
+    "pontossag": "ev",
+    "cim": "Az első zsidótörvény",
+    "temakor": "t5",
+    "tema": "tarsadalom",
+    "magyar": true,
+    "lecke": "vilaghaboruk-holokauszt",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
     "id": "e-1938-a-muncheni-konferencia",
     "ev": 1938,
     "veg": null,
@@ -2600,20 +2614,6 @@
     "tema": "nemzetkozi",
     "magyar": true,
     "lecke": "vilaghaboruk-magyarorszag-haboruban",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1938-az-elso-zsidotorveny",
-    "ev": 1938,
-    "veg": null,
-    "cimke": "1938",
-    "pontossag": "ev",
-    "cim": "Az első zsidótörvény",
-    "temakor": "t5",
-    "tema": "tarsadalom",
-    "magyar": true,
-    "lecke": "vilaghaboruk-holokauszt",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
   },
@@ -2744,20 +2744,6 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
-    "id": "e-1941-pearl-harbor-bombazasa",
-    "ev": 1941,
-    "veg": null,
-    "cimke": "1941. december 7.",
-    "pontossag": "ev",
-    "cim": "Pearl Harbor bombázása",
-    "temakor": "t5",
-    "tema": "haboru",
-    "magyar": false,
-    "lecke": "vilaghaboruk-masodik-vilaghaboru",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
     "id": "e-1941-a-harmadik-zsidotorveny",
     "ev": 1941,
     "veg": null,
@@ -2768,6 +2754,20 @@
     "tema": "tarsadalom",
     "magyar": true,
     "lecke": "vilaghaboruk-holokauszt",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
+    "id": "e-1941-pearl-harbor-bombazasa",
+    "ev": 1941,
+    "veg": null,
+    "cimke": "1941. december 7.",
+    "pontossag": "ev",
+    "cim": "Pearl Harbor bombázása",
+    "temakor": "t5",
+    "tema": "haboru",
+    "magyar": false,
+    "lecke": "vilaghaboruk-masodik-vilaghaboru",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
   },
@@ -2856,6 +2856,34 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
+    "id": "e-1945-a-jaltai-konferencia",
+    "ev": 1945,
+    "veg": null,
+    "cimke": "1945. február",
+    "pontossag": "ev",
+    "cim": "A jaltai konferencia",
+    "temakor": "t6",
+    "tema": "nemzetkozi",
+    "magyar": false,
+    "lecke": "hideghaboru-ketpolusu-vilag",
+    "kulcs": false,
+    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+  },
+  {
+    "id": "e-1945-a-foldosztas",
+    "ev": 1945,
+    "veg": null,
+    "cimke": "1945",
+    "pontossag": "ev",
+    "cim": "A földosztás",
+    "temakor": "t6",
+    "tema": "gazdasag",
+    "magyar": true,
+    "lecke": "hideghaboru-rakosi-diktatura",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
     "id": "e-1945-a-haboru-vege-magyarorszagon",
     "ev": 1945,
     "veg": null,
@@ -2866,6 +2894,20 @@
     "tema": "haboru",
     "magyar": true,
     "lecke": "vilaghaboruk-magyarorszag-haboruban",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
+    "id": "e-1945-szovjet-megszallas-magyarorszagon",
+    "ev": 1945,
+    "veg": null,
+    "cimke": "1945",
+    "pontossag": "ev",
+    "cim": "Szovjet megszállás Magyarországon",
+    "temakor": "t6",
+    "tema": "politika",
+    "magyar": true,
+    "lecke": "hideghaboru-rakosi-diktatura",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
   },
@@ -2882,6 +2924,20 @@
     "lecke": "vilaghaboruk-masodik-vilaghaboru",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
+  },
+  {
+    "id": "e-1945-a-potsdami-konferencia",
+    "ev": 1945,
+    "veg": null,
+    "cimke": "1945. július–augusztus",
+    "pontossag": "ev",
+    "cim": "A potsdami konferencia",
+    "temakor": "t6",
+    "tema": "nemzetkozi",
+    "magyar": false,
+    "lecke": "hideghaboru-ketpolusu-vilag",
+    "kulcs": false,
+    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
   },
   {
     "id": "e-1945-atomtamadas-hirosima-ellen",
@@ -2912,20 +2968,6 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
-    "id": "e-1945-szovjet-megszallas-magyarorszagon",
-    "ev": 1945,
-    "veg": null,
-    "cimke": "1945",
-    "pontossag": "ev",
-    "cim": "Szovjet megszállás Magyarországon",
-    "temakor": "t6",
-    "tema": "politika",
-    "magyar": true,
-    "lecke": "hideghaboru-rakosi-diktatura",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
     "id": "e-1945-az-elso-szabad-valasztas-magyarorszagon",
     "ev": 1945,
     "veg": null,
@@ -2938,48 +2980,6 @@
     "lecke": "hideghaboru-rakosi-diktatura",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1945-a-foldosztas",
-    "ev": 1945,
-    "veg": null,
-    "cimke": "1945",
-    "pontossag": "ev",
-    "cim": "A földosztás",
-    "temakor": "t6",
-    "tema": "gazdasag",
-    "magyar": true,
-    "lecke": "hideghaboru-rakosi-diktatura",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1945-a-jaltai-konferencia",
-    "ev": 1945,
-    "veg": null,
-    "cimke": "1945. február",
-    "pontossag": "ev",
-    "cim": "A jaltai konferencia",
-    "temakor": "t6",
-    "tema": "nemzetkozi",
-    "magyar": false,
-    "lecke": "hideghaboru-ketpolusu-vilag",
-    "kulcs": false,
-    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
-  },
-  {
-    "id": "e-1945-a-potsdami-konferencia",
-    "ev": 1945,
-    "veg": null,
-    "cimke": "1945. július–augusztus",
-    "pontossag": "ev",
-    "cim": "A potsdami konferencia",
-    "temakor": "t6",
-    "tema": "nemzetkozi",
-    "magyar": false,
-    "lecke": "hideghaboru-ketpolusu-vilag",
-    "kulcs": false,
-    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
   },
   {
     "id": "e-1946-a-forint-bevezetese-a-pengo-hiperinflaci",
@@ -3052,6 +3052,20 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
+    "id": "e-1948-a-marshall-terv-eletbe-lepese",
+    "ev": 1948,
+    "veg": null,
+    "cimke": "1948",
+    "pontossag": "ev",
+    "cim": "A Marshall-terv életbe lépése",
+    "temakor": "t6",
+    "tema": "gazdasag",
+    "magyar": false,
+    "lecke": "hideghaboru-ketpolusu-vilag",
+    "kulcs": false,
+    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+  },
+  {
     "id": "e-1948-izrael-allam-megalapitasa",
     "ev": 1948,
     "veg": null,
@@ -3078,20 +3092,6 @@
     "lecke": "hideghaboru-rakosi-diktatura",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1948-a-marshall-terv-eletbe-lepese",
-    "ev": 1948,
-    "veg": null,
-    "cimke": "1948",
-    "pontossag": "ev",
-    "cim": "A Marshall-terv életbe lépése",
-    "temakor": "t6",
-    "tema": "gazdasag",
-    "magyar": false,
-    "lecke": "hideghaboru-ketpolusu-vilag",
-    "kulcs": false,
-    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
   },
   {
     "id": "e-1948-a-berlini-blokad",
@@ -3122,6 +3122,20 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
+    "id": "e-1949-a-nato-megalakulasa",
+    "ev": 1949,
+    "veg": null,
+    "cimke": "1949",
+    "pontossag": "ev",
+    "cim": "A NATO megalakulása",
+    "temakor": "t6",
+    "tema": "nemzetkozi",
+    "magyar": false,
+    "lecke": "hideghaboru-ketpolusu-vilag",
+    "kulcs": false,
+    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+  },
+  {
     "id": "e-1949-az-nszk-es-az-ndk-megalakulasa",
     "ev": 1949,
     "veg": null,
@@ -3130,20 +3144,6 @@
     "cim": "Az NSZK és az NDK megalakulása",
     "temakor": "t6",
     "tema": "nemzetkozi",
-    "magyar": false,
-    "lecke": "hideghaboru-ketpolusu-vilag",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1949-a-kommunista-fordulat-kinaban",
-    "ev": 1949,
-    "veg": null,
-    "cimke": "1949",
-    "pontossag": "ev",
-    "cim": "A kommunista fordulat Kínában",
-    "temakor": "t6",
-    "tema": "politika",
     "magyar": false,
     "lecke": "hideghaboru-ketpolusu-vilag",
     "kulcs": true,
@@ -3164,18 +3164,18 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
-    "id": "e-1949-a-nato-megalakulasa",
+    "id": "e-1949-a-kommunista-fordulat-kinaban",
     "ev": 1949,
     "veg": null,
     "cimke": "1949",
     "pontossag": "ev",
-    "cim": "A NATO megalakulása",
+    "cim": "A kommunista fordulat Kínában",
     "temakor": "t6",
-    "tema": "nemzetkozi",
+    "tema": "politika",
     "magyar": false,
     "lecke": "hideghaboru-ketpolusu-vilag",
-    "kulcs": false,
-    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
   },
   {
     "id": "e-1950-a-koreai-haboru-kitorese",
@@ -3234,6 +3234,20 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
+    "id": "e-1956-a-szuezi-valsag",
+    "ev": 1956,
+    "veg": null,
+    "cimke": "1956",
+    "pontossag": "ev",
+    "cim": "A szuezi válság",
+    "temakor": "t6",
+    "tema": "nemzetkozi",
+    "magyar": false,
+    "lecke": "hideghaboru-ketpolusu-vilag",
+    "kulcs": false,
+    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+  },
+  {
     "id": "e-1956-a-forradalom-kitorese",
     "ev": 1956,
     "veg": null,
@@ -3242,34 +3256,6 @@
     "cim": "A forradalom kitörése",
     "temakor": "t6",
     "tema": "politika",
-    "magyar": true,
-    "lecke": "hideghaboru-1956",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1956-a-kossuth-teri-sortuz",
-    "ev": 1956,
-    "veg": null,
-    "cimke": "1956. október 25.",
-    "pontossag": "ev",
-    "cim": "A Kossuth téri sortűz",
-    "temakor": "t6",
-    "tema": "politika",
-    "magyar": true,
-    "lecke": "hideghaboru-1956",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1956-a-szovjet-tamadas",
-    "ev": 1956,
-    "veg": null,
-    "cimke": "1956. november 4.",
-    "pontossag": "ev",
-    "cim": "A szovjet támadás",
-    "temakor": "t6",
-    "tema": "haboru",
     "magyar": true,
     "lecke": "hideghaboru-1956",
     "kulcs": true,
@@ -3290,6 +3276,20 @@
     "forras": "https://en.wikipedia.org/wiki/Imre_Nagy"
   },
   {
+    "id": "e-1956-a-kossuth-teri-sortuz",
+    "ev": 1956,
+    "veg": null,
+    "cimke": "1956. október 25.",
+    "pontossag": "ev",
+    "cim": "A Kossuth téri sortűz",
+    "temakor": "t6",
+    "tema": "politika",
+    "magyar": true,
+    "lecke": "hideghaboru-1956",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
     "id": "e-1956-nagy-imre-bejelenti-a-kilepest-a-varsoi",
     "ev": 1956,
     "veg": null,
@@ -3304,18 +3304,18 @@
     "forras": "https://en.wikipedia.org/wiki/Imre_Nagy"
   },
   {
-    "id": "e-1956-a-szuezi-valsag",
+    "id": "e-1956-a-szovjet-tamadas",
     "ev": 1956,
     "veg": null,
-    "cimke": "1956",
+    "cimke": "1956. november 4.",
     "pontossag": "ev",
-    "cim": "A szuezi válság",
+    "cim": "A szovjet támadás",
     "temakor": "t6",
-    "tema": "nemzetkozi",
-    "magyar": false,
-    "lecke": "hideghaboru-ketpolusu-vilag",
-    "kulcs": false,
-    "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+    "tema": "haboru",
+    "magyar": true,
+    "lecke": "hideghaboru-1956",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
   },
   {
     "id": "e-1956-a-kadar-rendszer",
@@ -3472,34 +3472,6 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
-    "id": "e-1989-a-berlini-fal-lebontasa",
-    "ev": 1989,
-    "veg": null,
-    "cimke": "1989",
-    "pontossag": "ev",
-    "cim": "A berlini fal lebontása",
-    "temakor": "t6",
-    "tema": "nemzetkozi",
-    "magyar": false,
-    "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1989-a-rendszervaltoztatas-kozep-europaban",
-    "ev": 1989,
-    "veg": null,
-    "cimke": "1989",
-    "pontossag": "ev",
-    "cim": "A rendszerváltoztatás Közép-Európában",
-    "temakor": "t6",
-    "tema": "politika",
-    "magyar": false,
-    "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
     "id": "e-1989-nagy-imre-es-tarsainak-ujratemetese",
     "ev": 1989,
     "veg": null,
@@ -3512,6 +3484,20 @@
     "lecke": "hideghaboru-rendszervaltoztatas",
     "kulcs": false,
     "forras": "https://en.wikipedia.org/wiki/Imre_Nagy"
+  },
+  {
+    "id": "e-1989-a-berlini-fal-lebontasa",
+    "ev": 1989,
+    "veg": null,
+    "cimke": "1989",
+    "pontossag": "ev",
+    "cim": "A berlini fal lebontása",
+    "temakor": "t6",
+    "tema": "nemzetkozi",
+    "magyar": false,
+    "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
   },
   {
     "id": "e-1989-a-csehszlovakiai-barsonyos-forradalom-gy",
@@ -3528,26 +3514,26 @@
     "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
   },
   {
+    "id": "e-1989-a-rendszervaltoztatas-kozep-europaban",
+    "ev": 1989,
+    "veg": null,
+    "cimke": "1989",
+    "pontossag": "ev",
+    "cim": "A rendszerváltoztatás Közép-Európában",
+    "temakor": "t6",
+    "tema": "politika",
+    "magyar": false,
+    "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
     "id": "e-1989-a-rendszervaltoztatas-magyarorszagon",
     "ev": 1989,
     "veg": 1990,
     "cimke": "1989–1990",
     "pontossag": "ev",
     "cim": "A rendszerváltoztatás Magyarországon",
-    "temakor": "t6",
-    "tema": "politika",
-    "magyar": true,
-    "lecke": "hideghaboru-rendszervaltoztatas",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
-    "id": "e-1990-az-elso-szabad-valasztasok",
-    "ev": 1990,
-    "veg": null,
-    "cimke": "1990",
-    "pontossag": "ev",
-    "cim": "Az első szabad választások",
     "temakor": "t6",
     "tema": "politika",
     "magyar": true,
@@ -3570,6 +3556,20 @@
     "forras": "kovetelmeny/kerettanterv"
   },
   {
+    "id": "e-1990-az-elso-szabad-valasztasok",
+    "ev": 1990,
+    "veg": null,
+    "cimke": "1990",
+    "pontossag": "ev",
+    "cim": "Az első szabad választások",
+    "temakor": "t6",
+    "tema": "politika",
+    "magyar": true,
+    "lecke": "hideghaboru-rendszervaltoztatas",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
     "id": "e-1990-a-nemet-ujraegyesites",
     "ev": 1990,
     "veg": null,
@@ -3584,20 +3584,6 @@
     "forras": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
   },
   {
-    "id": "e-1991-a-szovjetunio-felbomlasa",
-    "ev": 1991,
-    "veg": null,
-    "cimke": "1991",
-    "pontossag": "ev",
-    "cim": "A Szovjetunió felbomlása",
-    "temakor": "t6",
-    "tema": "nemzetkozi",
-    "magyar": false,
-    "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
-    "kulcs": true,
-    "forras": "kovetelmeny/kerettanterv"
-  },
-  {
     "id": "e-1991-a-szovjet-csapatok-kivonulasa-magyarorsz",
     "ev": 1991,
     "veg": null,
@@ -3608,6 +3594,20 @@
     "tema": "politika",
     "magyar": true,
     "lecke": "hideghaboru-rendszervaltoztatas",
+    "kulcs": true,
+    "forras": "kovetelmeny/kerettanterv"
+  },
+  {
+    "id": "e-1991-a-szovjetunio-felbomlasa",
+    "ev": 1991,
+    "veg": null,
+    "cimke": "1991",
+    "pontossag": "ev",
+    "cim": "A Szovjetunió felbomlása",
+    "temakor": "t6",
+    "tema": "nemzetkozi",
+    "magyar": false,
+    "lecke": "hideghaboru-ketpolusu-vilag-felbomlasa",
     "kulcs": true,
     "forras": "kovetelmeny/kerettanterv"
   },

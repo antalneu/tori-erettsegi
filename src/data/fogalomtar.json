@@ -113,7 +113,7 @@
  {
   "id": "arisztokracia",
   "nev": "arisztokrácia",
-  "def": "A születési előkelőség, a nagy földbirtokosok uralma; szó szerint „a legjobbak\" hatalma. Az ókori Athénban a demokrácia előtt ők irányítottak.",
+  "def": "A születési előkelőség, a nagy földbirtokosok uralma; szó szerint „a legjobbak” hatalma. Az ókori Athénban a demokrácia előtt ők irányítottak.",
   "temakor": "t1",
   "leckek": [
    "okor-athen-demokracia"
@@ -424,7 +424,7 @@
  {
   "id": "apostol",
   "nev": "apostol",
-  "def": "Jézus tanítványa, akit tanításának terjesztésére küldött; a szó jelentése „küldött\".",
+  "def": "Jézus tanítványa, akit tanításának terjesztésére küldött; a szó jelentése „küldött”.",
   "temakor": "t1",
   "leckek": [
    "okor-zsido-vallas-keresztenyseg"
@@ -464,7 +464,7 @@
  {
   "id": "evangelium",
   "nev": "evangélium",
-  "def": "Szó szerint „örömhír\"; Jézus életét és tanítását elbeszélő négy könyv (Máté, Márk, Lukács, János) az Újszövetségben.",
+  "def": "Szó szerint „örömhír”; Jézus életét és tanítását elbeszélő négy könyv (Máté, Márk, Lukács, János) az Újszövetségben.",
   "temakor": "t1",
   "leckek": [
    "okor-zsido-vallas-keresztenyseg"
@@ -616,7 +616,7 @@
  {
   "id": "ortodox",
   "nev": "ortodox",
-  "def": "A keresztény egyház keleti ága, amely a pápa elsőségét nem ismeri el, és a nyugati egyháztól 1054-ben szakadt el véglegesen; a szó jelentése „igazhitű\".",
+  "def": "A keresztény egyház keleti ága, amely a pápa elsőségét nem ismeri el, és a nyugati egyháztól 1054-ben szakadt el véglegesen; a szó jelentése „igazhitű”.",
   "temakor": "t2",
   "leckek": [
    "kozepkor-egyhaz-szerzetesseg",
@@ -768,7 +768,7 @@
  {
   "id": "bences-rend",
   "nev": "bencés rend",
-  "def": "Nursiai Szent Benedek szabályai szerint élő szerzetesrend; jelmondata „Imádkozzál és dolgozzál!\".",
+  "def": "Nursiai Szent Benedek szabályai szerint élő szerzetesrend; jelmondata „Imádkozzál és dolgozzál!”.",
   "temakor": "t2",
   "leckek": [
    "kozepkor-egyhaz-szerzetesseg"
@@ -818,7 +818,7 @@
  {
   "id": "katolikus",
   "nev": "katolikus",
-  "def": "A nyugati kereszténység legnagyobb egyháza, amelynek feje a pápa; a szó „egyetemes\" jelentésű.",
+  "def": "A nyugati kereszténység legnagyobb egyháza, amelynek feje a pápa; a szó „egyetemes” jelentésű.",
   "temakor": "t2",
   "leckek": [
    "kozepkor-egyhaz-szerzetesseg"
@@ -3096,7 +3096,7 @@
  {
   "id": "fuhrer",
   "nev": "Führer",
-  "def": "A német „vezér\"; Hitler címe a náci diktatúrában.",
+  "def": "A német „vezér”; Hitler címe a náci diktatúrában.",
   "temakor": "t5",
   "leckek": [
    "vilaghaboruk-totalis-diktaturak"
@@ -3373,7 +3373,7 @@
  {
   "id": "malenkij-robot",
   "nev": "malenkij robot",
-  "def": "Szovjet kényszermunkára való, civilek és katonák 1944–1945-ös tömeges elhurcolása, amelyet a hivatalos propaganda „kis munkának\" nevezett.",
+  "def": "Szovjet kényszermunkára való, civilek és katonák 1944–1945-ös tömeges elhurcolása, amelyet a hivatalos propaganda „kis munkának” nevezett.",
   "temakor": "t5",
   "leckek": [
    "vilaghaboruk-magyarorszag-haboruban"
@@ -3404,7 +3404,7 @@
  {
   "id": "kitelepites",
   "nev": "kitelepítés",
-  "def": "Emberek kényszerű, hatósági elköltöztetése lakóhelyükről; Magyarországon a német nemzetiségűeket, majd a „megbízhatatlannak\" tartottakat telepítették ki.",
+  "def": "Emberek kényszerű, hatósági elköltöztetése lakóhelyükről; Magyarországon a német nemzetiségűeket, majd a „megbízhatatlannak” tartottakat telepítették ki.",
   "temakor": "t6",
   "leckek": [
    "hideghaboru-rakosi-diktatura",
@@ -3833,7 +3833,7 @@
  {
   "id": "pragai-tavasz",
   "nev": "prágai tavasz",
-  "def": "Az 1968-as csehszlovákiai reformmozgalom a „emberarcú szocializmus\" jegyében, amelyet a Varsói Szerződés csapatai leállítottak.",
+  "def": "Az 1968-as csehszlovákiai reformmozgalom az „emberarcú szocializmus” jegyében, amelyet a Varsói Szerződés csapatai leállítottak.",
   "temakor": "t6",
   "leckek": [
    "hideghaboru-ketpolusu-vilag-felbomlasa",

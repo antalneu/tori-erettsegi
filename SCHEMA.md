@@ -81,7 +81,7 @@ Minden tartalom MAGYARUL. Minden fájl UTF-8 JSON, a `src/data/` alatt. Minden �
 
 ## 3. `idovonal.json`, `fogalomtar.json`, `szemelyek.json` – idővonal-ügynök
 ```json
-// idovonal.json
+// idovonal.json – év szerint rendezve; azonos éven belül a bejegyzések sorrendje az időrend (a validate.py ellenőrzi)
 [{"id":"e-1222-aranybulla","ev":1222,"veg":null,"cimke":"1222","pontossag":"ev|szazad|evtized",
   "cim":"II. András kiadja az Aranybullát","temakor":"t2","tema":"politika|gazdasag|tarsadalom|vallas-kultura|haboru|nemzetkozi",
   "magyar":true,"lecke":"kozepkor-arpad-kor","kulcs":true,"forras":"kovetelmeny | https://..."}]
