@@ -448,7 +448,7 @@ button.ers-subj-b:hover,.ers-subj-b[aria-expanded="true"]{background:var(--fill)
 .eg-ts>.eg-lt{padding-left:48px}
 .eg-ts>.eg-dk{padding-right:48px}
 .eg-sp>.eg-lt{max-width:none}
-.eg-sp.eg-sp>.eg-lt>:first-child,.eg-rm.n.n>div>:first-child{margin-top:0;border-top:0;padding-top:0}
+.eg-sp.eg-sp>.eg-lt>:first-child,.eg-rm.n.n>div>:first-child:not(.btn){margin-top:0;border-top:0;padding-top:0}
 .eg-lt>:first-child>h2:first-child{margin-top:0}
 .eg-tx :is(.bar,.progress){display:none}
 .eg-dk .btn.btn:not(.primary,.ok,.bad,[aria-pressed="true"]){background:#070b0d80;border:1px solid var(--line-2);color:var(--ink)}

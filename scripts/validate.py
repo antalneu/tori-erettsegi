@@ -255,6 +255,15 @@ def main():
         y = year_of(e.get('cimke', ''))
         if e.get('pontossag', 'ev') == 'ev' and y is not None and y != e['ev']: err(f'{w}: a címke ({e.get("cimke")}) és az ev ({e["ev"]}) eltér')
         if not e.get('forras'): warn(f'{w}: nincs forrás')
+    # azonos éven belül a fájl sorrendje az időrend: a címkében szereplő hónap és nap nem mehet visszafelé
+    HO = ('január', 'február', 'március', 'április', 'május', 'június', 'július', 'augusztus', 'szeptember', 'október', 'november', 'december')
+    prev = {}
+    for e in tl:
+        m = re.search(r'\b(' + '|'.join(HO) + r')(?:–\w+)?\s*(\d+)?', e.get('cimke', ''))
+        if not m or e.get('veg') not in (None, e.get('ev')): continue
+        k = (HO.index(m[1]), int(m[2] or 0))
+        if prev.get(e['ev'], (-1, 0)) > k: err(f'idovonal {e.get("id")}: azonos éven belül nem időrendben áll')
+        prev[e['ev']] = k
     # korszakhatár-ellenőrzés (durva): témakörök időrendje
     order = {t['id']: t['sorszam'] for t in tem['temakorok']}
     rng = {}

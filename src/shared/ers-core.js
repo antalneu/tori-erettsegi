@@ -375,7 +375,7 @@
       var keys = collect();
       return build(keys).then(function (o) {
         var txt = JSON.stringify(o), name = 'erettsegi-mentes-' + U.today() + '.json';
-        return U.download(name, txt).then(function () { U.lsSet(LAST, String(Date.now())); U.lsDel(SNOOZE); return { name: name, size: txt.length }; });
+        return U.download(name, txt).then(function () { U.lsSet(LAST, String(Date.now())); U.lsDel(SNOOZE); try { document.dispatchEvent(new CustomEvent('ers:backup')); } catch (e) { /* a kezdőoldal ebből frissíti a „Legutóbb” feliratot */ } return { name: name, size: txt.length }; });
       });
     }
     /* beolvasás és ellenőrzés: { ok, file, error } */
@@ -1007,11 +1007,11 @@
 
   /* ================= onboard: közös terv (melyik tárgyak, napi idő, heti napok) =================
      Nem felugró ablak: a kezdőoldalon beágyazott űrlap, a tantárgyak kezdőlapján egy kis kártya (a beállítás párbeszédablakban nyílik).
-     A napi időkeret a kiválasztott tárgyak között a hátralévő leckék és a vizsgáig hátralévő napok arányában oszlik meg
-     (a leckék száma a közös oldalon: window.__SITE__.totals). Az adapterek (adopt) a tantárgyak saját beállításaiba is beírják
+     A napi időkeret a kiválasztott tárgyak között a hátralévő leckék ideje és a vizsgáig hátralévő napok arányában oszlik meg
+     (a leckék száma a közös oldalon: window.__SITE__.totals; egy lecke átlagos ideje: LMIN). Az összeg mindig a megadott napi idő. Az adapterek (adopt) a tantárgyak saját beállításaiba is beírják
      – egyszer, minden mentés után (erettsegi:adopt:<tárgy>). */
   ERS.onboard = (function () {
-    var MINS = [20, 30, 45, 60, 90, 120, 180], NAMES = { m: 'Magyar', t: 'Töri', e: 'Matek' };
+    var MINS = [20, 30, 45, 60, 90, 120, 180], NAMES = { m: 'Magyar', t: 'Töri', e: 'Matek' }, LMIN = { m: 45, t: 45, e: 90 }; // egy lecke kb. ennyi perc
     function totals() { var s = root.__SITE__; return s && U.isObj(s.totals) ? s.totals : null; }
     function split(prof, today) {
       prof = prof || ERS.profile.get(); if (!prof) return null;
@@ -1020,10 +1020,18 @@
       prof.subjects.forEach(function (s) {
         var done = 0; try { done = SUBJ[s].summary(null).done; } catch (e) { done = 0; }
         var left = tot[s] ? Math.max(1, tot[s] - done) : 10, days = ERS.exams[s] ? U.diffDays(ERS.exams[s], today) : null;
-        w[s] = left / Math.max(7, days == null || days < 0 ? 365 : days); sum += w[s];
+        w[s] = left * (LMIN[s] || 45) / Math.max(7, days == null || days < 0 ? 365 : days); sum += w[s];
       });
-      var floor = prof.dailyMin / prof.subjects.length >= 10 ? 10 : 5; // kis napi időnél se lépje túl nagyon a keretet
-      prof.subjects.forEach(function (s) { out[s] = Math.max(floor, Math.round(prof.dailyMin * w[s] / (sum || 1) / 5) * 5); });
+      /* 5 perces egységek: tárgyanként legalább 10 (kis napi időnél 5) perc; ami a kerekítésen elcsúszik, az a leginkább rövidre vagy hosszúra kerekített tárgyhoz kerül */
+      var n = prof.subjects.length, min = prof.dailyMin / n >= 10 ? 2 : 1, units = Math.max(n * min, Math.round(prof.dailyMin / 5)), used = 0, raw = {};
+      prof.subjects.forEach(function (s) { raw[s] = units * w[s] / (sum || 1); out[s] = Math.max(min, Math.round(raw[s])); used += out[s]; });
+      while (used !== units) {
+        var d = used < units ? 1 : -1, pick = null;
+        prof.subjects.forEach(function (s) { if (d < 0 && out[s] <= min) return; if (pick == null || d * (raw[s] - out[s]) > d * (raw[pick] - out[pick])) pick = s; });
+        if (pick == null) break;
+        out[pick] += d; used += d;
+      }
+      prof.subjects.forEach(function (s) { out[s] *= 5; });
       return out;
     }
     function formHTML(prof, idp) {
@@ -1066,7 +1074,7 @@
       var prof = ERS.profile.get(), err = false, val = null;
       return ERS.ui.dialog({
         title: 'Közös terv mindhárom tárgyhoz',
-        body: '<p>Add meg, mely tárgyakból készülsz, és naponta mennyi időd van. A napi időt a tárgyak között a hátralévő leckék és a vizsgáig hátralévő napok arányában osztjuk el; a tantárgyak saját terve is ehhez igazodik.</p>' + formHTML(prof, 'ers-obd') + '<p class="ers-note bad" id="ers-obd-err" hidden>Legalább egy tárgyat jelölj be.</p>',
+        body: '<p>Add meg, mely tárgyakból készülsz, és naponta mennyi időd van. A napi időt a tárgyak között a hátralévő leckék ideje és a vizsgáig hátralévő napok arányában osztjuk el; a tantárgyak saját terve is ehhez igazodik.</p>' + formHTML(prof, 'ers-obd') + '<p class="ers-note bad" id="ers-obd-err" hidden>Legalább egy tárgyat jelölj be.</p>',
         actions: [{ label: 'Mégse', value: 'no', kind: 'ghost' }, { label: 'Mentés', value: 'yes', kind: 'primary' }],
         beforeClose: function (d, v) { if (v === 'yes') { val = read(d, 'ers-obd'); err = !val.subjects.length; } }
       }).then(function (v) {

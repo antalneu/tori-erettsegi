@@ -462,8 +462,9 @@ const tkYears = (tkId) => { const yrs = (D.idovonal || []).filter(e => e.temakor
 /* Közös oldal (a tantárgyak egy címen): a build window.__SITE__-ot ad át (home, subjects); önállóan a másik tantárgy külön linken van */
 const SITE = (window.__SITE__ && typeof window.__SITE__ === 'object') ? window.__SITE__ : null;
 const SIBLING = { url: SITE && SITE.sibling ? SITE.sibling : 'https://claude.ai/artifact/S4AbdkHpxUq9HyJiTwNy1j', title: 'Magyar nyelv és irodalom' };
-/* melyik fő menüpont alá tartozik egy útvonal (DESIGN.md v8, Keret); a Kézikönyv oldalai egyik alá sem */
-const PRIMARY_OF = { '': '', tananyag: 'tananyag', gyakorlas: 'gyakorlas', erettsegi: 'gyakorlas', proba: 'gyakorlas', szobeli: 'gyakorlas', ismetles: 'gyakorlas', felmeres: 'gyakorlas', haladas: 'haladas', terv: 'haladas' };
+/* melyik fő menüpont alá tartozik egy útvonal (DESIGN.md v8, Keret); a Kézikönyv oldalai a Tananyag alá, a keresés egyik alá sem */
+const PRIMARY_OF = { '': '', tananyag: 'tananyag', gyakorlas: 'gyakorlas', erettsegi: 'gyakorlas', proba: 'gyakorlas', szobeli: 'gyakorlas', ismetles: 'gyakorlas', felmeres: 'gyakorlas', haladas: 'haladas', terv: 'haladas',
+  kezikonyv: 'tananyag', idovonal: 'tananyag', terkepek: 'tananyag', szemelyek: 'tananyag', fogalomtar: 'tananyag', kovetelmeny: 'tananyag', vizsga: 'tananyag' };
 function mountShell() {
   ERS.shell.mount({
     subj: 't', home: SITE && SITE.home,
@@ -2686,10 +2687,12 @@ function viewIdovonal(main, parts, query) {
   const draw = () => {
     const v = Object.fromEntries(new FormData(form));
     $$('.tl-axis button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tk === v.temakor)));
-    const ev = (D.idovonal || []).filter(e => (!v.temakor || e.temakor === v.temakor) && (!v.tema || e.tema === v.tema) && (!v.hely || (v.hely === 'magyar') === !!e.magyar) && (!v.kulcs || e.kulcs)).sort((a, b) => a.ev - b.ev || (a.veg || a.ev) - (b.veg || b.ev));
+    const ev = (D.idovonal || []).filter(e => (!v.temakor || e.temakor === v.temakor) && (!v.tema || e.tema === v.tema) && (!v.hely || (v.hely === 'magyar') === !!e.magyar) && (!v.kulcs || e.kulcs)).sort((a, b) => a.ev - b.ev || (a.veg || a.ev) - (b.veg || b.ev));   /* azonos évben a fájl sorrendje az időrend */
     $('#tcnt').textContent = `${ev.length} bejegyzés`;
-    let cur = '';
-    $('#tl').innerHTML = `<div class="tl">${ev.map(e => { let h = ''; if (e.temakor !== cur) { cur = e.temakor; h += `<div class="tl-era">${esc(tkName(cur))}</div>`; }
+    /* korszakfejléc oda, ahonnan már nem jön korábbi témakör: így a határéveknél (1945, 1990) sem ismétlődik */
+    const no = (t) => D.tematika.temakorok.findIndex(x => x.id === t), rest = []; ev.reduceRight((m, e, i) => (rest[i] = Math.min(m, no(e.temakor))), Infinity);
+    let cur = -1;
+    $('#tl').innerHTML = `<div class="tl">${ev.map((e, i) => { let h = ''; if (rest[i] > cur) { cur = rest[i]; h += `<div class="tl-era">${esc(tkName(D.tematika.temakorok[cur].id))}</div>`; }
       return h + `<div class="tl-item ${e.magyar ? 'hu' : ''}"><span class="y">${esc(fmtYearSpan(e))}</span> ${esc(e.cim)} ${e.kulcs ? '<span class="chip acc" title="kulcsévszám">kulcs</span>' : ''}<br><span class="small muted">${esc(TEMA_NEV[e.tema] || '')}${e.magyar ? ', magyar' : ', egyetemes'}${e.lecke && L[e.lecke] ? ', ' + lessonLink(e.lecke) : ''}</span></div>`; }).join('')}</div>`;
     const qs = new URLSearchParams(Object.entries(v).filter(([, x]) => x)); history.replaceState(null, '', '#/idovonal' + (qs.toString() ? '?' + qs : ''));
   };
