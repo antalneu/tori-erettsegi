@@ -525,9 +525,11 @@
       var cur = o.start && ids.indexOf(o.start) >= 0 ? o.start : (ids.filter(function (x) { return seen.indexOf(x) < 0; })[0] || ids[0]);
       var m = pref();
       var bar = document.createElement('div'); bar.className = 'ers-chbar';
-      bar.innerHTML = '<p class="ers-chpos"></p><button type="button" class="ers-btn ghost ers-chtog">Teljes lecke egyben</button>';
+      bar.innerHTML = '<button type="button" class="ers-btn ghost ers-chtog">Teljes lecke egyben</button>';
       main.insertBefore(bar, main.firstChild);
-      var pos = bar.querySelector('.ers-chpos'), tog = bar.querySelector('.ers-chtog');
+      var tog = bar.querySelector('.ers-chtog'), hl = root.querySelector('.hl-dd'), mt = root.querySelector('.lx-mt-c'), pos = null;
+      if (hl) bar.insertBefore(hl, tog);
+      if (mt) { pos = document.createElement('span'); pos.className = 'lx-mt-n'; mt.parentNode.insertBefore(pos, mt); }
       secs.forEach(function (x, i) {
         var nx = secs[i + 1], nav = document.createElement('nav');
         nav.className = 'ers-chn'; nav.setAttribute('aria-label', 'Lépés a részek között');
@@ -543,7 +545,7 @@
         phases.forEach(function (p) { p.hidden = one && p !== phaseOf[cur]; });
         if (end) end.hidden = one && cur !== ids[ids.length - 1];
         var i = ids.indexOf(cur);
-        pos.textContent = one ? (i + 1) + ' / ' + ids.length + ' rész' : ids.length + ' rész egy oldalon';
+        if (pos) pos.textContent = one ? (i + 1) + ' / ' + ids.length : '';
       }
       function focusSec(x) {
         try { x.scrollIntoView({ block: 'start' }); } catch (e) { /* régi böngésző */ }

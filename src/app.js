@@ -942,9 +942,10 @@ function abraBody(a) {
     return `<div class="ab-ossz ab-n${n}" style="--n:${n}"><div class="ab-oh" aria-hidden="true"><span></span>${a.oszlopok.map((o, i) => `<b class="ab-c${i + 1}"><i class="ab-dot"></i>${inline(o)}</b>`).join('')}</div>${a.sorok.map(r => `<div class="ab-or"><b class="ab-sz">${inline(r.szempont)}</b>${r.ertekek.map((v, i) => `<div class="ab-oc ab-c${i + 1}"><span class="ab-ol"><i class="ab-dot" aria-hidden="true"></i>${inline(a.oszlopok[i])}:</span> ${inline(v)}</div>`).join('')}</div>`).join('')}</div>`;
   }
   if (a.tipus === 'adat') {
-    /* egy adatsor: egy szín, vékony sávok a nullától, az érték a sáv végén szöveges színnel; a leghosszabb sáv a hely 80%-a, így a szám mindig mellé fér */
+    /* egy adatsor: egy szín, vékony sávok a nullától, az érték a sáv végén szöveges színnel; a leghosszabb felirat helyét (--v) a sáv előre kihagyja, így a szám sosem vágódik le */
     const max = Math.max(...a.adatok.map(d => +d.ertek || 0)) || 1; const fmt = (v) => String(v).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-    return `<ul class="ab-adat">${a.adatok.map(d => `<li class="ab-bar"><span class="ab-bl">${inline(d.nev)}</span><span class="ab-track"><span class="ab-fill" style="width:${Math.max(1.5, 80 * (+d.ertek) / max).toFixed(1)}%"></span><b class="ab-bv">${fmt(d.ertek)}${a.egyseg ? ' ' + esc(a.egyseg) : ''}</b></span></li>`).join('')}</ul>`;
+    const val = (d) => fmt(d.ertek) + (a.egyseg ? ' ' + a.egyseg : ''), v = Math.max(...a.adatok.map(d => val(d).length));
+    return `<ul class="ab-adat" style="--v:${v}ch">${a.adatok.map(d => `<li class="ab-bar"><span class="ab-bl">${inline(d.nev)}</span><span class="ab-track"><span class="ab-fill" style="--p:${Math.max(.015, (+d.ertek) / max).toFixed(3)}"></span><b class="ab-bv">${esc(val(d))}</b></span></li>`).join('')}</ul>`;
   }
   return '';
 }
@@ -1653,7 +1654,7 @@ function viewEvszam(main, query) {
   function q1() {
     if (pool.length < 4) { ebox.innerHTML = '<p>Ehhez legalább 4 évszám kell a szűrésben.</p>'; return; }
     const e = pool[Math.floor(Math.random() * pool.length)];
-    ebox.innerHTML = `<div class="card"><p class="small muted">Mikor történt?</p><p style="font-family:var(--f-serif);font-size:1.2rem"><b>${esc(e.cim)}</b></p>
+    ebox.innerHTML = `<div class="card"><p class="small muted">Mikor történt?</p><p style="font-family:var(--f-serif);font-size:1.0625rem"><b>${esc(e.cim)}</b></p>
       <form id="yf" class="row"><label class="sr-only" for="yin">Évszám</label><input id="yin" type="text" inputmode="text" placeholder="pl. 1526 vagy Kr. e. 490" style="max-width:240px" autocomplete="off"><button class="btn primary">Ellenőrzés</button></form><div id="yres" aria-live="polite"></div></div>`;
     $('#yin').focus();
     $('#yf').onsubmit = (ev) => { ev.preventDefault(); const v = $('#yin').value; if (!v.trim()) return; const good = yearNorm(v) === yearNorm(e.cimke) || yearNorm(v) === String(e.ev);
