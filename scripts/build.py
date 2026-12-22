@@ -51,6 +51,7 @@ def collect():
     for f in sorted(glob.glob(str(DATA / 'leckek-*.json'))):
         for l in json.loads(Path(f).read_text(encoding='utf-8')):
             content[l['id']] = l
+    fej = jload('fejezetek.json')  # a lecke témák szerinti részei
     leckek = []
     for m in sorted(tem['leckek'], key=lambda x: x['sorrend']):
         l = dict(content.get(m['id'], {}))
@@ -61,6 +62,7 @@ def collect():
         ab = DATA / 'abrak' / f"{m['id']}.json"
         if ab.exists():
             l['abrak'] = json.loads(ab.read_text(encoding='utf-8'))['abrak']
+        l['tem'] = fej[m['id']]
         leckek.append(l)
     idx = jload('feladatok-index.json')
     sol = {}

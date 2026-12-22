@@ -11,7 +11,7 @@
 <style>/*CSS*/</style>
 <!--ERS-CSS-->
 <!--PRELOAD-->
-<script>try{var t=localStorage.getItem('erettsegi:theme');if(!/^(auto|light|dark)$/.test(t||''))t=JSON.parse(localStorage.getItem('tortkozep.v1.settings')||'{}').theme;if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script>try{var t=localStorage.getItem('erettsegi:theme');if(!/^(auto|light|dark|system)$/.test(t||''))t=JSON.parse(localStorage.getItem('tortkozep.v1.settings')||'{}').theme;if(t!=='light')t=t==='system'&&!matchMedia('(prefers-color-scheme: dark)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Ugrás a tartalomra</a>
