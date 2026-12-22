@@ -342,7 +342,7 @@ A naplót a `p4-tori-tartalom/apply_all.py` írja a leckénkénti műveletlistá
 - törölve (ismétlés): „Eredmény: népesség többszörösére nő, a magyarság aránya a fele alá csökken – soknemzetiségű ország.” → megmarad: jellemzes (kulcsmondat), osszefoglalas 5. pont
 - törölve (ismétlés): hiba „„A betelepítés és a betelepülés ugyanaz.” → Betelepítés = szervezett, ösztönzött (pl. svábok); betelepülés/bevándorlás = spontán (pl. szerbek, románok); ezenkívül belső v…” → megmarad: fogalmak (betelepítés és betelepülés, belső vándorlás)
 - törölve (ismétlés): hiba „„A 18. században a magyarok száma csökkent.” → A magyarok száma nőtt, de arányuk csökkent, mert a bevándorlók és a nemzetiségek gyorsabban gyarapodtak.” → megmarad: modszer.tipp (szám és arány)
-- javítás: jellemzes „A népesség 1720 és 1787 között több mint háromszorosára, kb. 8 millióra nőtt” → „A népesség a 18. század elejétől a század végéig kb. a kétszeresére nőtt, megközelítette a 10 milliót”, forrás: OH-TOR10TB tankönyv 107–108. o. (a lecke `kovetkezmenyek` mezője és ellenőrzési jegyzete már ezt az adatot követte; a két mező ellentmondott egymásnak)
+- javítás: jellemzes „A népesség 1720 és 1787 között több mint háromszorosára, kb. 8 millióra nőtt” → „A népesség a 18. század elejétől a század végéig több mint a kétszeresére nőtt, megközelítette a 10 milliót”, forrás: OH-TOR10TB tankönyv 107–108. o. (a lecke `kovetkezmenyek` mezője és ellenőrzési jegyzete már ezt az adatot követte; a két mező ellentmondott egymásnak)
 
 ## koraujkor-alkotmanyos-allamok-felvilagosodas
 
@@ -697,7 +697,7 @@ A naplót a `p4-tori-tartalom/apply_all.py` írja a leckénkénti műveletlistá
 - törölve (ismétlés): „Emlékezz a segítőkre is: a Világ Igaza kitüntetettek között van Angelo Rotta, Salkaházi Sára, Sztehlo Gábor, Oskar Schindler; Szenes Hanna az ellenállás egyik jelképe.” → megmarad: szemelyek (Angelo Rotta, Salkaházi Sára, Sztehlo Gábor, Oskar Schindler, Szenes Hanna), fogalmak (Világ Igaza)
 - osszefoglalas: 8 pont helyett 5 (Lényeg)
 - rövidítve: „A nyilas uralom (1944. október 16-tól) eszméje, a **hungarizmus** mindenkit a „nemzetközösségnek” rendelt alá, és elvetette az egyéni jogokat. A vasútvonalak nagy része m…” → „A vasútvonalak nagy része a nyilas uralom idején már használhatatlan volt, ezért a nyilasok a budapesti zsidókat helyben gyilkolták.”; a hungarizmus fogalma: fogalmak; október 16.: evszamok (1944. november – 1945. január), miert; Duna-parti gyilkosságok: miert, evszamok
-- törölve (ismétlés): „A háborús bűnök közé tartoztak a tömeges kivégzések is, például a lengyel tisztek lemészárlása **Katynban** (1940, a szovjet NKVD műve).” → megmarad: más lecke anyaga: vilaghaboruk-masodik-vilaghaboru – ott megvan (katyńi mészárlás)
+- törölve (ismétlés): „A háborús bűnök közé tartoztak a tömeges kivégzések is, például a lengyel tisztek lemészárlása **Katynban** (1940, a szovjet NKVD műve).” → megmarad: más lecke anyaga: vilaghaboruk-masodik-vilaghaboru, `hibak[2]` (az 5. fázis ellenőrzése után a dátummal, az elkövetővel és az áldozatokkal kiegészítve)
 - törölve (ismétlés): „A budapesti embermentők között volt **Giorgio Perlasca** olasz kereskedő, aki spanyol diplomatának kiadva magát mentett zsidókat, és **Slachta Margit** szerzetesnő, akine…” → megmarad: szemelyek (Giorgio Perlasca, Slachta Margit)
 - átnevezve: reszletek csoport „Nyilas uralom és háborús bűnök” → „A nyilas terror”
 - átnevezve: reszletek csoport „Embermentők és a többségi társadalom” → „A többségi társadalom”
