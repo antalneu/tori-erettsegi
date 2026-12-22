@@ -89,7 +89,7 @@
         "Kuba"
       ]
     },
-    "jellemzes": "==„Hideg”, mert a két nagyhatalom közvetlenül soha nem háborúzott egymással: az atomfegyverek miatt egy nyílt háború mindkettőt elpusztíthatta volna.==\n\nHelyette fegyverkezési versennyel, űrversennyel, propagandával, gazdasági nyomással és harmadik országokban vívott „helyettesítő” háborúkkal (Korea, Vietnam, Afganisztán) küzdöttek. ==A világ **kétpólusúvá** vált: Európát a **vasfüggöny** osztotta ketté.== Nyugaton az USA vezette **NATO**, keleten a Szovjetunió irányította **Varsói Szerződés** és **KGST** fogta össze a szövetségeseket.\n\nA két világrend alapjaiban különbözött. Nyugaton **többpártrendszer**, szabad választások, magántulajdonon alapuló **piacgazdaság** és egyre bővülő jóléti rendszer működött. Keleten a kommunista párt egyeduralma (**pártállam**), állami tulajdon, **tervgazdaság**, cenzúra és politikai rendőrség jellemezte az életet.\n\nA négy megszállási övezetből 1949-ben két német állam jött létre: a Németországi Szövetségi Köztársaság (NSZK) és a Német Demokratikus Köztársaság (NDK).",
+    "jellemzes": "==„Hideg”, mert a két nagyhatalom közvetlenül soha nem háborúzott egymással: az atomfegyverek miatt egy nyílt háború mindkettőt elpusztíthatta volna.==\n\nHelyette fegyverkezési versennyel, űrversennyel, propagandával, gazdasági nyomással és harmadik országokban vívott „helyettesítő” háborúkkal (Korea, Vietnam, Afganisztán) küzdöttek. A hetvenes években a feszültség átmenetileg enyhült: 1972-ben fegyverzetkorlátozó szerződést kötöttek (SALT), 1975-ben 35 állam írta alá a helsinki záróokmányt. ==A világ **kétpólusúvá** vált: Európát a **vasfüggöny** osztotta ketté.== Nyugaton az USA vezette **NATO**, keleten a Szovjetunió irányította **Varsói Szerződés** és **KGST** fogta össze a szövetségeseket.\n\nA két világrend alapjaiban különbözött. Nyugaton **többpártrendszer**, szabad választások, magántulajdonon alapuló **piacgazdaság** és egyre bővülő jóléti rendszer működött. Keleten a kommunista párt egyeduralma (**pártállam**), állami tulajdon, **tervgazdaság**, cenzúra és politikai rendőrség jellemezte az életet.\n\nA négy megszállási övezetből 1949-ben két német állam jött létre: a Németországi Szövetségi Köztársaság (NSZK) és a Német Demokratikus Köztársaság (NDK).",
     "miert": [
       {
         "ok": "A közös ellenség (Hitler Németországa) legyőzése után megszűnt a szövetség oka, a két győztes eltérő ideológiát (liberális demokrácia, illetve kommunizmus) és eltérő érdekeket képviselt.",
@@ -1207,12 +1207,15 @@
       {
         "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
         "hol": "tanari-ppt"
+      },
+      {
+        "allitas": "Sulyok Dezső és a Magyar Szabadság Párt",
+        "hol": "szemelyek.json, Sulyok Dezső bejegyzés"
       }
     ],
     "ellenorizetlen": [
       "Vorosilov a magyarországi SZEB elnöke volt – a név a kerettantervi lexikában szerepel, a tisztséget külön forrással nem ellenőriztük.",
       "A szerzetesrendek feloszlatásának évét (1950 vagy 1948) a források eltérően adják meg, ezért évszám nélkül szerepel.",
-      "Sulyok Dezső (lexika) szerepét nem sikerült ellenőrizni, ezért kimaradt a személyek közül.",
       "A B-listázás A/B/C kategóriái, az államosítási hullámok pontos dátumai, a Ratkó-korszak részletei, Hegedűs András, Nagy Ferenc lemondásának körülményei: a tanári anyagban szerepelnek, külön nem dolgoztam fel őket.",
       "A tanári lista a „fekete Volgát” az ÁVH autójaként említi. A Volga típust azonban csak 1956-tól gyártották, a „fekete Volga” későbbi városi legenda, ezért a leckébe nem vettem át.",
       "A tanári vázlat a forint bevezetését 1946 februárjára teszi. A helyes dátum 1946. augusztus 1. (februárban a köztársaságot kiáltották ki), ezért a lecke dátuma maradt."
@@ -1238,6 +1241,7 @@
           "A kommunista vezetők két csoportja: a **moszkoviták** (Rákosi, Gerő, Révai, Farkas Mihály) a Szovjetunióban töltötték a Horthy-korszakot, és élvezték Moszkva bizalmát; a **hazai kommunisták** (pl. Rajk László, Kádár János) illegalitásban szervezkedtek.",
           "Az **1945. novemberi** választást a **Független Kisgazdapárt** nyerte (57%), de a **Szövetséges Ellenőrző Bizottság (SZEB)** szovjet elnöke, **Vorosilov** marsall nyomására koalíciós kormány alakult, és a kommunisták megkapták a belügyminisztériumot (a rendőrséget).",
           "A **szalámitaktika** eszközei a vezetők elleni lejárató kampány, a beépített emberek és a koholt vádak voltak. A **Baloldali Blokk** kikényszerítette a jobboldali kisgazda képviselők kizárását; 1947 elején „köztársaság-ellenes összeesküvés” vádjával kisgazda politikusokat tartóztattak le.",
+          "A kommunistákkal szemben nyílt ellenzékként lépett fel **Sulyok Dezső** Magyar Szabadság Pártja (1946). A párt 1947 júliusában az új választójogi törvény elleni tiltakozásul feloszlatta magát, Sulyok emigrált.",
           "Az **MKP** a kékcédulás csalással is csak kb. 22%-ot ért el 1947-ben, a demokratikus pártok együtt többségben maradtak: a kommunista hatalomátvétel tehát nem a választók döntése volt.",
           "Gazdaság: a hároméves terv (1947–1949) után az első **ötéves terv** (1950–1954) az erőltetett nehézipart fejlesztette. Szocialista iparvárosok épültek: **Sztálinváros** (ma Dunaújváros), és ide sorolják **Leninvárost** (ma Tiszaújváros) is, bár ez a nevet csak 1970-ben kapta."
         ]
@@ -1250,7 +1254,8 @@
           "Az önellátás jegyében az éghajlatnak nem megfelelő növényeket (pl. **gyapotot**, citrusféléket) is próbáltak termeszteni.",
           "Általánossá vált a **kétkeresős családmodell**. Kialakult egy kiváltságos **pártelit** (lakás, autó, utazás), miközben a régi középosztály tönkrement.",
           "A „**Ratkó-korszakban**” (az 1950-es évek első fele) az abortusz tilalmával és a gyermektelenségi adóval akarták növelni a születésszámot.",
-          "A diktatúra eszköze volt az állandó **ellenségkeresés** („kulák”, „klerikális reakció”, „imperialista ügynök”) és az **ifjúság ideológiai átnevelése** (úttörőmozgalom, DISZ)."
+          "A diktatúra eszköze volt az állandó **ellenségkeresés** („kulák”, „klerikális reakció”, „imperialista ügynök”) és az **ifjúság ideológiai átnevelése** (úttörőmozgalom, DISZ).",
+          "A korszak nagy sportsikere: az **aranycsapat** 1953. november 25-én a londoni Wembleyben 6:3-ra legyőzte Angliát."
         ]
       },
       {
@@ -5131,11 +5136,18 @@
       {
         "allitas": "A tanár órai vázlatai (a pirossal kiemelt részek): ",
         "hol": "tanari-ppt"
+      },
+      {
+        "allitas": "Csúrog magyar lakosságát 1945. január 23-án a járeki gyűjtőtáborba hurcolták",
+        "hol": "https://kisebbsegkutato.tk.hu/uploads/files/archive/22.pdf"
+      },
+      {
+        "allitas": "A Duna-delta (Periprava) kényszermunkatáborai, 1956 utáni erdélyi magyar elítéltek",
+        "hol": "https://hungarianreview.com/article/transylvania_1956/"
       }
     ],
     "ellenorizetlen": [
       "Esterházy János életrajzi részletei (a háború utáni elítélése és börtönhalála) külön forrással nem ellenőrzöttek; csak a kerettantervi név és a legáltalánosabb szerep szerepel.",
-      "A délvidéki megtorlások (Csúrog, Járek) és a romániai munkatáborok (Duna-delta) részletei nem ellenőrzöttek, ezért csak említés szintjén szerepelnek.",
       "A falurombolás tervének részletei általánosan ismertek, külön nem ellenőrizve.",
       "A 13 nemzetiség felsorolása a nemzetiségi törvény melléklete szerint általánosan ismert; a forrás csak a számukat (13) igazolta.",
       "Az ukrajnai kisebbségi oktatási törvény (2017) részletei nem ellenőrzöttek, ezért évszám nélkül szerepel.",
@@ -5165,6 +5177,8 @@
         "pontok": [
           "Az 1947-es párizsi béke **nem tartalmazott kisebbségvédelmi** pontokat, ez is lehetővé tette a felvidéki magyarok jogfosztását; Esterházy János hiába tiltakozott.",
           "Romániában **1952 és 1968** között a Székelyföldön (a Magyar, később Maros-Magyar) **Autonóm Tartomány** működött – valódi önkormányzat nélkül. Az 1970-es évektől Ceaușescu nyílt beolvasztó politikát folytatott.",
+          "1956 után Romániában sok magyart is elítéltek politikai okból; egy részük a **Duna-delta** kényszermunkatáboraiba került.",
+          "A Délvidéken a jugoszláv partizánok bosszúja és a kollektív bűnösség elve sújtotta a magyarokat: **Csúrog** életben maradt magyar lakosságát 1945 januárjában a **járeki** gyűjtőtáborba hurcolták.",
           "Jugoszláviában az 1970-es évektől javult a magyarok helyzete; **1974-ben** a **Vajdaság** széles autonómiát kapott.",
           "Kárpátalján a magyarság önszerveződésével kulturális intézmények (pl. **főiskola, magyar színház**) jöttek létre.",
           "A kitelepített felvidéki magyaroknak ingóságaik nagy részét hátra kellett hagyniuk.",

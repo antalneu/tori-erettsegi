@@ -64,6 +64,13 @@
    "Vázlatpontokban beadott esszé – a szövegalkotásra 0 pont.",
    "A megengedett terjedelmen túl írt szöveg – azon túl nem értékelik.",
    "Időzavar: a hosszú, 33 pontos feladat a végére marad, és befejezetlen."
+  ],
+  "osszeallitas": [
+   "**I. rész:** az 1. és a 7. témakörből 1-1, a többiből 2-2 feladat szerepel. Legalább a felük magyar történelem, a 6 pontos komplex feladat mindig az.",
+   "**Politika-, esemény-, állam- és jogtörténet:** a feladatsor 35–45%-a.",
+   "**Társadalom-, életmód- és művelődéstörténet:** 17–23%.",
+   "**Gazdaság- és technikatörténet, környezeti kultúra:** 17–23%.",
+   "**Eszme- és vallástörténet:** 17–23%."
   ]
  },
  "szobeli": {
@@ -118,6 +125,12 @@
     "pont": "50",
     "mit": "A részletes értékelési útmutatót a tételsort összeállító iskola készíti el."
    }
+  ],
+  "tetelsor": [
+   "Az iskola állítja össze: témakörönként 2–4, összesen 20–22 tétel. Évente legalább az ötödét módosítani kell.",
+   "A tételek 55–65%-a magyar, 35–45%-a egyetemes történelem; 45–55%-uk az 1849 utáni időszakról szól.",
+   "Hat tématerület kötelező; ezen felül az iskola szabadon választott témakört is kijelölhet, például helytörténetet.",
+   "A címeket legalább 60 nappal a május–júniusi vizsgaidőszak kezdete előtt közzéteszik. Magukat a tételeket csak a vizsgán ismered meg."
   ]
  },
  "napja": [

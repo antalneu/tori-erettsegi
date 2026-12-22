@@ -2846,13 +2846,14 @@ function confirmDlg(title, html, okText, onOk) {
 /* ============ Vizsgastratégia ============ */
 function viewVizsga(main) {
   setTitle('A vizsga');
-  const s = D.strategia || {}; const ir = s.irasbeli || {}; const sz = s.szobeli || {}; const vl = D.tematika.vizsgaleiras || {};
+  const s = D.strategia || {}; const ir = s.irasbeli || {}; const sz = s.szobeli || {}; 
   main.innerHTML = `<h1>A vizsga</h1><p class="lead">Írásbeli: <b>${esc(D.vizsga.irasbeli.cimke)}</b>, 180 perc, 100 pont. Szóbeli: ${esc(D.vizsga.szobeli_kozep.cimke)}, 15 perc, 50 pont.</p>
   <h2>Az írásbeli időbeosztása</h2><div class="table-wrap"><table><tbody>${(ir.idobeosztas || []).map(r => `<tr><td style="white-space:nowrap"><b>${esc(r.perc)}</b></td><td>${inline(r.mit)}</td></tr>`).join('')}</tbody></table></div>
+  <h2>Miből áll össze a feladatsor?</h2>${list(ir.osszeallitas)}
   <h2>Mi ér pontot?</h2>${list(ir.pontok)}
   <h2>Hogyan válassz a kifejtendő feladatok közül?</h2>${list(ir.valasztas)}
   <h2>Tipikus pontvesztések</h2>${list(ir.pontvesztesek)}
-  <h2>A szóbelin</h2><div class="grid-2"><div class="card"><h3>Felkészülési idő</h3>${list(sz.felkeszules)}</div><div class="card"><h3>A felelet</h3>${list(sz.felelet)}</div></div>
+  <h2>A szóbelin</h2><h3>A tételsor</h3>${list(sz.tetelsor)}<div class="grid-2"><div class="card"><h3>Felkészülési idő</h3>${list(sz.felkeszules)}</div><div class="card"><h3>A felelet</h3>${list(sz.felelet)}</div></div>
   ${sz.pontozas ? `<h3>A szóbeli értékelése</h3><div class="table-wrap"><table><thead><tr><th scope="col">Szempont</th><th scope="col">Pont</th><th scope="col">Mire figyelj?</th></tr></thead><tbody>${sz.pontozas.map(p => `<tr><td>${esc(p.szempont)}</td><td>${esc(p.pont)}</td><td>${inline(p.mit)}</td></tr>`).join('')}</tbody></table></div>` : ''}
   <h2>A vizsga napján</h2><ul class="checklist">${(s.napja || []).map((x, i) => `<li><input type="checkbox" id="vn${i}"><label for="vn${i}">${inline(x)}</label></li>`).join('')}</ul>
   ${s.forrasok ? `<p class="small muted">Források: ${s.forrasok.map(esc).join('; ')}</p>` : ''}`;

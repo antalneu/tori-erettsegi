@@ -472,7 +472,7 @@
       {
         "cim": "Háborúk és a poliszvilág válsága",
         "pontok": [
-          "A görög–perzsa háborúk fő csatái Marathón (Miltiadész) mellett: **Kr. e. 480 Szalamisz** (tengeri csata, Themisztoklész) és **Kr. e. 479 Plataiai** – itt verték le végleg a perzsa szárazföldi sereget.",
+          "A görög–perzsa háborúk fő csatái Marathón (Miltiadész) mellett: **Kr. e. 480 Szalamisz** (tengeri csata, Themisztoklész) és **Kr. e. 479 Plataiai** – itt verték le végleg a perzsa szárazföldi sereget. A görög nehézgyalogosok (hopliták) zárt alakzatban, **falanxban** harcoltak.",
           "A **peloponnészoszi háborúban** (Kr. e. 431–404) Spárta legyőzte Athént. A háború mindkét felet kimerítette, a poliszrendszer válságba került.",
           "A meggyengült görög poliszokat **II. Philipposz** makedón király vonta uralma alá (Kr. e. 338, Khairóneia), fia pedig Nagy Sándor volt.",
           "Periklész korában a rabszolgák már a termelésben is meghatározók lettek (**klasszikus rabszolgaság**), szemben a korábbi, csak háztartási (patriarchális) rabszolgasággal."
@@ -967,6 +967,8 @@
       {
         "cim": "Róma: jog és városi élet",
         "pontok": [
+          "A köztársaság idején a **plebejusok** jogokért küzdöttek az előkelő patríciusokkal szemben. Érdekeiket a **néptribunus** védte, aki megvétózhatta a többi tisztviselő döntését. Válságban legfeljebb fél évre **dictatort** neveztek ki, korlátlan hatalommal.",
+          "Róma a pun háborúkban legyőzte Karthágót, pedig **Hannibál** az Alpokon át Itáliába tört, és Cannae-nál megsemmisítő győzelmet aratott.",
           "A római jog alapja a **XII táblás törvény** (Kr. e. 5. sz. közepe): védte a magántulajdont, szabályozta az öröklést és a családi viszonyokat; a római gyerekek ezen tanultak olvasni.",
           "A nagyvárosok miatt az államnak **közműveket** kellett építenie: vízvezetéket, csatornát, utakat – ezek a római mérnöki tudás legismertebb emlékei.",
           "A hunok (Attila, **451**: catalaunumi csata) és a germánok támadásai gyengítették a Nyugatrómai Birodalmat.",
@@ -1499,10 +1501,13 @@
     ],
     "reszletek": [
       {
-        "cim": "Az ókori Kelet vallási háttere",
+        "cim": "Az ókori Kelet: államok és vallások",
         "pontok": [
+          "Az **ókor** az első államok kialakulásától (Kr. e. 3000 körül) a Nyugatrómai Birodalom bukásáig (**Kr. u. 476**) tart. Az első államokat a **háziasítás** és az **öntözéses földművelés** tette lehetővé: a fölöslegből írnokok, papok, katonák is megéltek.",
+          "Mezopotámiában **ékírással** írtak: ék alakú jeleket nyomtak nedves agyagtáblába. **Hammurapi** babiloni király (Kr. e. 18. század) törvénygyűjteménye a „szemet szemért” elvet követte, de a büntetés a társadalmi helyzettől is függött.",
           "Egyiptomban a **fáraó** isteni hatalmú uralkodó volt. A **piramisok** a fáraók síremlékei és hatalmuk jelképei; a legnagyobb Kheopsz fáraó piramisa Gízában.",
           "A **múmiák** készítése a túlvilágba vetett hithez kapcsolódott, és az emberi test megismerésével az orvoslás fejlődését is segítette. A **hieroglifa** a legősibb egyiptomi írás.",
+          "Indiában két vallás született. A **hinduizmus** sok istent tisztel, hisz a lélekvándorlásban, és a társadalmat zárt rétegekre osztja (**kasztrendszer**). A **buddhizmus** Buddha tanítása: a szenvedéstől a belső megvilágosodás szabadít meg.",
           "A rómaiak átvették a görög isteneket, csak más nevet adtak nekik: Zeusz – Jupiter, Héra – Juno, Aphrodité – Venus, Arész – Mars, Dionüszosz – Bacchus."
         ]
       },
