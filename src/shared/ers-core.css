@@ -328,6 +328,8 @@ button.ers-subj-b:hover,.ers-subj-b[aria-expanded="true"]{background:var(--fill)
 .eg-he{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:58vh;margin-top:calc(-1*var(--top));padding:132px var(--g) 52px}
 .eg-he.eg-big{min-height:82vh;padding-bottom:68px}
 .eg-he>.eg-im,.lx-head>.eg-im{position:absolute;inset:0;z-index:-1}
+/* álló kép (portré, kódexlap) a széles sávban: jobb oldalt, teljes magasságban, balra a sötétbe olvad */
+:is(.eg-he,.lx-head)>.eg-im.po img{left:auto;right:0;width:min(40%,600px);-webkit-mask-image:linear-gradient(90deg,#0000,#000 38%);mask-image:linear-gradient(90deg,#0000,#000 38%)}
 .eg-he>.eg-im::after,.lx-head>.eg-im::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070b0dd9,#070b0d99 38%,#070b0d1a 76%),linear-gradient(0deg,#070b0dc0,#070b0d00 58%)}
 .eg-tx{max-width:620px}
 .eg-tx h1{margin:0}
@@ -578,6 +580,7 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
   .lx-head .crumbs.crumbs{flex-wrap:nowrap;white-space:nowrap;gap:8px}
   .lx-head .crumbs a:last-of-type{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;line-height:44px}
   .ers-chbar .hl-bar{position:fixed;left:18px;right:18px;top:auto;bottom:calc(72px + env(safe-area-inset-bottom));width:auto}
+  :is(.eg-he,.lx-head)>.eg-im.po img{width:78%}
   .lx-head>.eg-im::after,.eg-he>.eg-im::after{background:linear-gradient(0deg,#070b0df0,#070b0da6 60%,#070b0d59)}
   .lxc{scroll-margin-top:52px}
   .ers-chbar{margin:0;padding:8px var(--g);border-top:1px solid var(--line)}

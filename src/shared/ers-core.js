@@ -522,21 +522,19 @@
      A képek a közös oldal shared/img mappájából jönnek (window.__SITE__.img); ha nincs kép (önálló, egyfájlos változat), a felület sötét marad.
      Minden kirajzolt kép forrása a láblécbe kerül: credits(). A forrásjegyzék: shared/img/FORRASOK.md. */
   ERS.view = (function () {
-    var E = U.esc, CR = {
-      heade: 'Martin Johnson Heade: Point Judith, Rhode Island', podvecer: 'Mednyánszky László: Est', swamp: 'Mednyánszky László: Mocsaras táj (fotó: Dguendel, CC BY 4.0)', marsh: 'Mednyánszky László: Alkony a mocsár fölött',
-      segesvar: 'Bogdan Willewalde: A segesvári csata', kronika: 'Képes krónika: a magyarok bejövetele', jajce: 'Csontváry Kosztka Tivadar: Jajcei villanymű éjjel', taormina: 'Csontváry Kosztka Tivadar: Telihold Taorminában',
-      lance: 'Adolf Schreyer: Lándzsás lovas a hóban', egmond: 'Jacob van Ruisdael: Egmond várának romjai', church: 'Frederic Edwin Church: Alkony a vadonban', hokusai: 'Hokuszai: A nagy hullám Kanagavánál',
-      temple: 'Hubert Robert: A régi templom', durer: 'Albrecht Dürer: Melankólia I.', venice: 'Jacopo de’ Barbari: Velence látképe', seurat: 'Georges Seurat: Vasárnap délután Grande Jatte szigetén',
-      parlament: 'Az Országház éjjel, Aleksander Kracht-Winter, CC BY-SA 4.0', tribun: 'Május 1-i dísztribün, Fortepan / Szent-tamási Mihály, CC BY-SA 3.0', front: 'Lövészárok a Monte San Gabrielén, Fortepan / Komlós Péter, CC BY-SA 3.0',
-      mohacs: 'Than Mór: A mohácsi csata', isaszeg: 'Than Mór: Az isaszegi csata'
-    }, used = [], tmSel = '15';
+    var E = U.esc, used = [], tmSel = '15';
     function base() { return (window.__SITE__ || {}).img || ''; }
+    /* képek: kulcs (többnyire leckeazonosító) → [forrás, igazítás, álló kép-e]; az összeállító teszi a lapba a shared/img/kepek.json alapján */
+    function P(k) { var p = (window.__SITE__ || {}).pics; return p && Object.prototype.hasOwnProperty.call(p, k) ? p[k] : null; }
+    /* a lecke saját képe, ha nincs, a tartalék */
+    function key(id, alt) { return P(id) ? id : alt; }
     function pic(k, sizes, eager) {
-      var b = base(); if (!b || !CR[k]) return '<span class="eg-im"></span>';
+      var b = base(), q = P(k); if (!b || !q) return '<span class="eg-im"></span>';
       if (used.indexOf(k) < 0) used.push(k);
-      return '<span class="eg-im"><img src="' + b + k + '-800.webp" srcset="' + b + k + '-800.webp 800w,' + b + k + '-1600.webp 1600w" sizes="' + (sizes || '100vw') + '" alt="" decoding="async"' + (eager ? '' : ' loading="lazy"') + '></span>';
+      return '<span class="eg-im' + (q[2] ? ' po' : '') + '"><img' + (q[1] ? ' style="object-position:' + q[1] + '"' : '') + ' src="' + b + k + '-800.webp" srcset="' + b + k + '-800.webp 800w,' + b + k + '-1600.webp 1600w" sizes="' + (q[2] && !(sizes && sizes !== '100vw') ? '(max-width:760px) 78vw,600px' : sizes || '100vw') + '" alt="" decoding="async"' + (eager ? '' : ' loading="lazy"') + '></span>';
     }
-    function credits() { var u = used; used = []; return u.length ? '<p class="eg-cr">' + (u.length > 1 ? 'Képek: ' : 'Kép: ') + u.map(function (k) { return E(CR[k]); }).join('; ').replace(/\.$/, '') + '.</p>' : ''; }
+    function credits() { var u = used; used = []; return u.length ? '<p class="eg-cr">' + (u.length > 1 ? 'Képek: ' : 'Kép: ') + u.map(function (k) { return E(P(k)[0]); }).filter(function (x, i, a) { return a.indexOf(x) === i; }).join('; ')
+      .replace(/CC (BY(?:-SA)?) (\d\.\d)/g, function (m, t, v) { return '<a href="https://creativecommons.org/licenses/' + t.toLowerCase() + '/' + v + '/" rel="license noopener" target="_blank">' + m + '</a>'; }) + '.</p>' : ''; }
     function hero(o) { return '<div class="eg-he eg-dk' + (o.big ? ' eg-big' : '') + '">' + pic(o.img, '100vw', 1) + '<div class="eg-tx"><h1>' + o.h + '</h1>' + (o.p ? '<p>' + o.p + '</p>' : '') + (o.acts ? '<div class="eg-bb">' + o.acts + '</div>' : '') + '</div></div>'; }
     function bt(href, t, cls) { return '<a class="eg-bt' + (cls ? ' ' + cls : '') + '" href="' + E(href) + '">' + t + '</a>'; }
     function band(k, html, attr) { return '<section class="eg-rm eg-' + k + '"' + (attr ? ' ' + attr : '') + '>' + html + '</section>'; }
@@ -592,11 +590,11 @@
         var im = pa.querySelectorAll('.eg-im'), old = im[im.length - 1], oi = old && old.querySelector('img');
         if (!k || !base() || (oi && oi.src.indexOf('/' + k + '-') >= 0)) return;
         pa.insertAdjacentHTML('afterbegin', pic(k, '(max-width:1000px) 100vw,40vw', 1)); var nw = pa.firstChild; pa.insertBefore(nw, old.nextSibling);
-        var cr = document.querySelector('.eg-cr'); if (cr && cr.textContent.indexOf(CR[k]) < 0) cr.textContent = 'Képek: ' + cr.textContent.replace(/^Kép(ek)?: |\.$/g, '') + '; ' + CR[k] + '.';
+        var cr = document.querySelector('.eg-cr'); if (cr && P(k) && cr.textContent.indexOf(P(k)[0]) < 0) cr.textContent = 'Képek: ' + cr.textContent.replace(/^Kép(ek)?: |\.$/g, '') + '; ' + P(k)[0] + '.';
         setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, 600);
       }, true);
     }
-    return { pic: pic, credits: credits, hero: hero, bt: bt, band: band, bar: bar, tiles: tiles, row: row, rows: rows, stats: stats, segs: segs, prog: prog, bol: bol, legend: legend, time: time, topics: topics, wrap: wrap };
+    return { pic: pic, key: key, credits: credits, hero: hero, bt: bt, band: band, bar: bar, tiles: tiles, row: row, rows: rows, stats: stats, segs: segs, prog: prog, bol: bol, legend: legend, time: time, topics: topics, wrap: wrap };
   })();
 
   /* ================= chapters: fejezetenkénti leckenézet ================= */

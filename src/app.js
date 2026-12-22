@@ -457,7 +457,7 @@ function todayBar(main) {
 
 /* ============ Ma (kezdőlap) ============ */
 /* a témakörök képei (a közös shared/img mappából; forrás: FORRASOK.md) */
-const V = ERS.view, TIMG = { t1: 'temple', t2: 'kronika', t3: 'mohacs', t4: 'isaszeg', t5: 'front', t6: 'tribun', t7: 'parlament' };
+const V = ERS.view, TIMG = { t1: 'okor-athen-demokracia', t2: 'kozepkor-honfoglalas-kalandozasok', t3: 'koraujkor-mohacs-harom-reszre-szakadas', t4: 'ujkor-szabadsagharc', t5: 'vilaghaboruk-masodik-vilaghaboru', t6: 'hideghaboru-1956', t7: 'jelenkor-alaptorveny-europai-unio' };
 const tkYears = (tkId) => { const yrs = (D.idovonal || []).filter(e => e.temakor === tkId && e.kulcs).map(e => e.ev); return yrs.length ? fmtY(Math.min(...yrs)) + '–' + fmtY(Math.max(...yrs)) : ''; };
 /* Közös oldal (a tantárgyak egy címen): a build window.__SITE__-ot ad át (home, subjects); önállóan a másik tantárgy külön linken van */
 const SITE = (window.__SITE__ && typeof window.__SITE__ === 'object') ? window.__SITE__ : null;
@@ -496,7 +496,7 @@ function viewHome(main) {
   const kinds = { lecke: 'Lecke', kartya: 'Ismétlés', feladat: 'Érettségi feladat' };
   const go = nx && lessonStarted(nx.l.id), x = nx && lxNextT(nx.l), off = TASKS.filter(q => officialStatus(q.id) === 'ok').length;
   const later = D.tematika.temakorok.map(tk => ({ tk, e: eraStats(tk) })).filter(q => q.e.d < q.e.ls.length && !(nx && nx.l.temakor === q.tk.id)).slice(0, 4);
-  main.innerHTML = V.hero({ img: 'tribun', h: 'Történelem',
+  main.innerHTML = V.hero({ img: nx ? V.key(nx.l.id, TIMG[nx.l.temakor]) : TIMG.t4, h: 'Történelem',
     p: nx ? `<b>${esc(nx.l.cim)}</b> ${go ? 'következik.' : 'az első.'}${x.n && x.next ? ` Innen folytatod: ${esc(x.next.t)}.` : ''} Kb. ${lessonMinutesLeft(nx.l)} perc.` : 'Minden lecke kész. Most az érettségi feladatok és az ismétlés jönnek.',
     acts: nx ? V.bt(lessonHrefT(nx.l), go ? 'Folytatom' : 'Kezdem') + V.bt('#/tananyag', 'Másik lecke', 'o') : V.bt('#/erettsegi', 'Érettségi feladatok') }) +
   V.band('lt', `<div class="eg-k3"><div><h2 id="ma-cim">${t && t.done ? 'Mára kész' : 'Ma ' + ['', 'egy', 'két', 'három', 'négy'][items.length] + ' dolog vár'}</h2><p>${t && t.done ? 'A mai tervet teljesítetted. Ha van kedved, folytasd a leckét.' : `Kb. ${tot} perc: egy leckerész, évszám-ismétlés és egy hivatalos feladat.`}</p>
@@ -717,7 +717,7 @@ function viewLesson(main, id, slug) {
   setTitle(l.cim);
   const tk = TK[l.temakor], seen = lxSeen(lessonState(id), l).filter(x => ids.includes(x)), left = lessonMinutesLeft(l), next = LESSONS[LESSONS.indexOf(l) + 1], sets = setsForLesson(id);
   const done = lessonDone(id);
-  main.innerHTML = `<div class="lx wide" data-lid="${esc(id)}"><header class="lx-head eg-dk">${V.pic(TIMG[l.temakor], '100vw', 1)}
+  main.innerHTML = `<div class="lx wide" data-lid="${esc(id)}"><header class="lx-head eg-dk">${V.pic(V.key(id, TIMG[l.temakor]), '100vw', 1)}
   <nav class="crumbs" aria-label="Morzsamenü"><a href="#/tananyag">Tananyag</a> › <a href="#/tananyag/tema/${l.temakor}">${esc(tk ? tk.sorszam + '. ' + tk.cim : '')}</a></nav>
   <h1 class="lesson-h1">${esc(l.cim)}</h1><p class="lx-meta${done ? ' ok' : ''}">${done ? 'A lecke kész.' : left ? `Kb. ${left} perc van hátra.` : 'Minden részét elolvastad.'}${sets ? ` ${sets} / ${SETS.length} érettségin volt belőle feladat.` : ''}</p></header>
   <nav class="lx-map" aria-label="A lecke részei"><div class="lx-ml" id="lx-ml">
@@ -1577,7 +1577,7 @@ function viewGyakorlas(main, parts, query) {
     15: [li('#/felmeres', 'Témakör-felmérés', '10 vegyes kérdés egy témakörből'), li('#/szobeli', 'Egy szóbeli tétel időre', 'Húzz egyet, és mondd fel a vázlata alapján'), li('#/gyakorlas/diagnozis', 'Hibadiagnózis', 'Hol akadtál el? Mit gyakorolj?')],
     45: (nx ? [li(lessonHrefT(nx.l), nx.l.cim, 'A következő lecke végig')] : []).concat([li('#/gyakorlas/esszeiro', 'Egy esszé megírása', 'Szószámlálóval, időzítővel, önértékeléssel'), li('#/erettsegi', 'Néhány érettségi feladat', 'Témakörönként vagy feladatsoronként, megoldással')]),
     180: [li('#/proba', 'Próbaérettségi', 'Teljes feladatsor 180 percben, pontozással')] }) +
-  V.band('lt', '<h2>Vagy válassz magad</h2>' + V.tiles([{ img: 'isaszeg', href: '#/erettsegi', t: 'Érettségi feladatok', s: TASKS.length + ' hivatalos feladat témakörönként és feladatsoronként, megoldással' }, { img: 'front', href: '#/proba', t: 'Próbaérettségi', s: 'Teljes feladatsor 180 percben, pontozással' }, { img: 'mohacs', href: '#/szobeli', t: 'Szóbeli tételek', s: 'A szóbeli tételek vázlatai, felmondás időre' }]) +
+  V.band('lt', '<h2>Vagy válassz magad</h2>' + V.tiles([{ img: 'kozepkor-aranybulla-tatarjaras', href: '#/erettsegi', t: 'Érettségi feladatok', s: TASKS.length + ' hivatalos feladat témakörönként és feladatsoronként, megoldással' }, { img: 'ujkor-reformkor', href: '#/proba', t: 'Próbaérettségi', s: 'Teljes feladatsor 180 percben, pontozással' }, { img: 'koraujkor-reformacio-katolikus-megujulas', href: '#/szobeli', t: 'Szóbeli tételek', s: 'A szóbeli tételek vázlatai, felmondás időre' }]) +
     '<h2>Esszé</h2><p>II. rész, 50 pont. Hogyan építsd fel, mit pontoz a javító, és hol írhatod meg.</p>' + V.rows([li('#/gyakorlas/kifejtos', 'Esszé-útmutató', 'Dolgozatfelépítés, a T, K, F, E szempont részletesen, tény + megállapítás, jelölt minta'), li('#/gyakorlas/esszeiro', 'Esszéíró mód', `Szószámláló, időzítő, önértékelés a ${ESSAY_TASKS.length} hivatalos esszéfeladattal`), li('#/gyakorlas/mintaesszek', 'Mintaesszék', `${(D.mintaesszek || []).length} kidolgozott esszé, a pontot érő részek színnel jelölve`)], 1) +
     '<h2>Feladattípusok</h2><p>I. rész, 50 pont. Típusonként: mit kérdeznek, hogyan oldd meg, kidolgozott példával.</p>' + V.rows(tip.map(t => li(`#/gyakorlas/${t.id}`, t.cim, esc(t.rovid || ''))), 1) +
     '<h2>Ismétlés</h2>' + V.rows([li(reviewHref(), 'Ismétlés témakörönként', 'Hivatalos érettségi feladatok a kiválasztott témakörökből' + (SHARED_REVIEW() ? ', PDF-ben' : '')), li('#/gyakorlas/evszam', 'Évszám-gyakorló', 'Eseményhez évszám és fordítva'), li('#/felmeres', 'Témakör-felmérés', '10 vegyes kérdés egy témakörből'), li('#/gyakorlas/diagnozis', 'Hibadiagnózis', 'Hol akadtál el? Mit gyakorolj?')], 1));

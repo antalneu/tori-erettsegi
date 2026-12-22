@@ -94,7 +94,18 @@ Az oldalak az `ERS.view` függvényeiből épülnek (`shared/ers-core.js`), a st
 
 ## Képek
 
-Csak ellenőrzött jogú festmény, metszet és fotó (`shared/img/`, forrás és licenc: `shared/img/FORRASOK.md`), generált kép és 3D-tárgy nincs. Minden használt kép forrása kiíródik a lap alján. Két méret (800 és 1600 px, WebP); a nagyobb csak igény szerint töltődik. Feliratos képen a sötétítés adja a kontrasztot, ezért új képnél világos és sötét témában is nézd meg a feliratot 390 és 1280 px-en.
+Minden leckének saját képe van, a fájl neve a lecke azonosítója (`shared/img/<lecke>-800.webp` és `-1600.webp`). A témakörök és a csempék ezek közül választanak egyet.
+
+- Tartalom: a lecke szerzője, korszaka, helyszíne vagy tárgya. Elvontabb témánál (nyelvtan, matek) hangulatban illő festmény vagy épület. A kép legyen önmagában is szép: szobor hátulról, poros műszer, gyenge fotó nem kerül be. Generált kép és 3D-tárgy nincs.
+- Jog: csak közkincs vagy szabad licenc, a forrás a `shared/img/FORRASOK.md` táblában. Minden használt kép forrása kiíródik a lap alján, a licenc linkkel.
+- Adat: `shared/img/kepek.json`, soronként forrásszöveg, a kivágás helye (`object-position`), és álló képnél `1`. A build megáll, ha egy leckének nincs képe.
+- Fekvő kép kitölti a fejlécet. Álló kép (portré, torony, magas festmény) a jobb szélen ül, a szélesség 40%-án, hogy az arc ne vágódjon le; telefonon a szélesség 78%-án.
+- A nagyobb méret csak igény szerint töltődik; internet nélkül a kisebb jelenik meg.
+- Új képnél nézd meg a feliratot és a kivágást 390 és 1280 px-en is.
+
+## Ikon
+
+Az `É` három fehér sávja a három tantárgy, az ékezete a sárga kiemelővonás (`assets/icons/icon.svg`, a PNG-k ebből készülnek). Ugyanez a rajz van beágyazva lapikonként a három tárgy oldalába; ha változik, mindenhol cseréld.
 
 ## Szabályok
 
