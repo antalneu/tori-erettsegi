@@ -35,7 +35,7 @@ def contrast(c1, c2):
 CHECK_JS = r"""
 () => {
   const de = document.documentElement;
-  const over = de.scrollWidth - de.clientWidth;
+  const over = (h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - de.clientWidth;
   const offenders = [];
   if (over > 1) {
     document.querySelectorAll('body *').forEach(el => { const r = el.getBoundingClientRect(); if (r.right > de.clientWidth + 1 && r.width > 0 && getComputedStyle(el).position !== 'fixed') offenders.push(el.tagName + '.' + el.className + ' ' + Math.round(r.right)); });
@@ -133,7 +133,7 @@ def main():
         if 'nem sikerült' not in page.inner_text('#tlist'): fail('szűrő: „nem sikerült” szűrés nem működik')
         # export → import
         exp = page.evaluate('JSON.stringify(window.__app ? null : null)')
-        page.evaluate("location.hash='#/haladas'"); page.wait_for_selector('#exp-code'); page.click('#exp-code'); page.wait_for_timeout(100)
+        page.evaluate("location.hash='#/haladas'"); page.click('details:has(#exp-code)>summary'); page.click('#exp-code'); page.wait_for_timeout(100)
         code = page.input_value('#code-out')
         page.evaluate("localStorage.clear()")
         page.fill('#imp-code', 'szemét'); page.click('#imp-go'); page.wait_for_timeout(100)
@@ -142,13 +142,13 @@ def main():
         st = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.official')||'{}')")
         if st.get(t0, {}).get('status') != 'bad': fail('import: a visszatöltés nem állította vissza az adatokat')
         bad = json.dumps({'app': 'tortkozep', 'v': 1, 'data': {'leitner': {'x': {'box': 9}}}})
-        page.fill('#imp-code', bad); page.click('#imp-go'); page.wait_for_timeout(100)
+        page.evaluate("document.querySelector('details:has(#imp-go)').open=true"); page.fill('#imp-code', bad); page.click('#imp-go'); page.wait_for_timeout(100)
         if 'Hibás formájú' not in page.inner_text('#imp-msg'): fail('import: a rossz formájú adatot nem utasította el')
         # import: rossz/hiányzó verzió, XSS-es pontszám
         for v in (None, 2):
             o = {'app': 'tortkozep', 'data': {}}
             if v: o['v'] = v
-            page.fill('#imp-code', json.dumps(o)); page.click('#imp-go'); page.wait_for_timeout(100)
+            page.evaluate("document.querySelector('details:has(#imp-go)').open=true"); page.fill('#imp-code', json.dumps(o)); page.click('#imp-go'); page.wait_for_timeout(100)
             if 'verzió' not in page.inner_text('#imp-msg'): fail(f'import: a verzió={v} mentést nem utasította el')
         page.fill('#imp-code', json.dumps({'app': 'tortkozep', 'v': 1, 'data': {'official': {t0: {'score': '"><img src=x onerror=window.__xss=1>'}}}})); page.click('#imp-go'); page.wait_for_timeout(100)
         if 'Hibás formájú' not in page.inner_text('#imp-msg'): fail('import: szöveges pontszámot elfogadott')
@@ -191,7 +191,7 @@ def main():
         if page.query_selector('#k-new') or page.query_selector('.flashcard'): fail('régi kártyás cím: még kártyás ismétlés jelenik meg')
         if not page.evaluate("[...document.querySelectorAll('main a')].some(a => /temakor=/.test(a.getAttribute('href')))"): fail('Ismétlés: nincs témakörönkénti link a hivatalos feladatokra')
         # a window.claude hiánya / hibás volta nem okoz hibát a letöltésnél
-        page.evaluate("location.hash='#/haladas'"); page.wait_for_selector('#exp-file'); page.evaluate("delete window.claude"); page.click('#exp-file'); page.wait_for_timeout(200)
+        page.evaluate("location.hash='#/haladas'"); page.click('details:has(#exp-file)>summary'); page.wait_for_selector('#exp-file'); page.evaluate("delete window.claude"); page.click('#exp-file'); page.wait_for_timeout(200)
         page.evaluate("window.claude = {use: () => Promise.reject(new Error('nem'))}"); page.click('#exp-file'); page.wait_for_timeout(200)
         page.evaluate("window.claude = {use: () => Promise.resolve({})}"); page.click('#exp-file'); page.wait_for_timeout(200)
         if page.evaluate("window.__xss") : fail('XSS: a beszúrt kód lefutott')
@@ -338,7 +338,7 @@ def main():
             if page.evaluate("window.__xss"): fail(f'XSS: settings {list(bad)}')
             if page.is_hidden('#banner'): fail(f'settings validálás: a hibás {list(bad)} mezőt nem utasította el')
         # 2. import: szöveges próba/szóbeli/esszé-adat elutasítva
-        page.evaluate("localStorage.clear()"); page.goto(base + '#/haladas'); page.reload(); page.wait_for_selector('#imp-go')
+        page.evaluate("localStorage.clear()"); page.goto(base + '#/haladas'); page.reload(); page.click('details:has(#imp-go)>summary'); page.wait_for_selector('#imp-go')
         for key, val in (('oral', {'e1': {'best': '<img src=x onerror=window.__xss=1>', 'max': 3}}), ('proba', {'26okt': {'start': 1, 'scores': {'a': '<b>'}}}), ('proba', {'26okt': {'start': 1, 'choice': 'xx'}}), ('essays', {'K2612-13': {'total': '<b>'}}), ('settings', {'dailyMin': '<b>'}), ('quiz', {'a#b': 'talan'}), ('szim', {'hist': [{'id': '<b>', 'ts': 1, 'pont': 0, 'max': 8}]}), ('szim', {'cur': {'id': 'e1', 'phase': 'x', 'ps': 1, 'pl': 30}}), ('szim', {'hist': [{'id': 'e1', 'ts': 1, 'pont': 9, 'max': 8}]})):
             page.fill('#imp-code', json.dumps({'app': 'tortkozep', 'v': 1, 'data': {key: val}})); page.click('#imp-go'); page.wait_for_timeout(80)
             if 'Hibás formájú' not in page.inner_text('#imp-msg'): fail(f'import: hibás {key} adatot elfogadott')
@@ -399,7 +399,7 @@ def main():
         if page.eval_on_selector_all('.sz-ccsec .cc-li:not(.rev)', 'a => a.length'): fail('ok–okozat: a „Mind felfed” nem fedett fel mindent')
         page.set_viewport_size({'width': 390, 'height': 844}); page.wait_for_timeout(250)
         if page.eval_on_selector_all('.sz-ccsec .cc-lines path', 'a => a.length'): fail('ok–okozat: keskeny nézetben is rajzol vonalakat')
-        if page.evaluate('document.documentElement.scrollWidth - document.documentElement.clientWidth') > 1: fail('ok–okozat: vízszintes túlcsordulás mobilon')
+        if page.evaluate("(h => { const b = document.body; h.style.overflowX = b.style.overflowX = 'visible'; const w = h.scrollWidth; h.style.overflowX = b.style.overflowX = ''; return w; })(document.documentElement) - document.documentElement.clientWidth") > 1: fail('ok–okozat: vízszintes túlcsordulás mobilon')
         page.set_viewport_size(vp0); page.wait_for_timeout(100)
         page.evaluate("localStorage.removeItem('tortkozep.v1.szim'); location.hash='#/szobeli/huzas'"); page.wait_for_selector('#sim-draw'); page.click('#sim-draw'); page.wait_for_selector('#sim-clock')
         if not page.evaluate("window.__iv.size"): fail('tételhúzás: a felkészülés órája nem indult')

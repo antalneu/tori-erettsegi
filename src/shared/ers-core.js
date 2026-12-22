@@ -295,7 +295,7 @@
         : '<div class="ers-subj-m"><span class="ers-subj-b">' + U.esc(me.short) + '</span></div>';
       hd.innerHTML = '<div class="ers-hd-in"><a class="ers-brand" href="' + U.esc(cfg.home || '#/') + '" aria-label="érettségi – ' + (cfg.home ? 'minden tantárgy' : 'kezdőlap') + '">érettségi</a>' + seg +
         '<nav class="ers-prim" aria-label="Fő menü">' + PRIM.map(function (p) { return '<a data-p="' + p[0] + '" href="#/' + p[0] + '">' + p[1] + '</a>'; }).join('') + '</nav>' +
-        '<button type="button" class="ers-search" data-ers="search" aria-haspopup="dialog" aria-label="Keresés">' + ic('search') + '<span>Keresés</span></button>' +
+        '<button type="button" class="ers-search" data-ers="search"' + (cfg.subj === 'm' ? ' aria-haspopup="dialog"' : '') + ' aria-label="Keresés">' + ic('search') + '<span>Keresés</span></button>' +
         '<button type="button" class="ers-icon" data-ers="settings" aria-haspopup="dialog" aria-label="Beállítások">' + ic('sliders') + '</button></div>';
       if (bb) bb.innerHTML = PRIM.map(function (p) { return '<a data-p="' + p[0] + '" href="#/' + p[0] + '">' + ic(p[2]) + '<span>' + p[1] + '</span></a>'; }).join('');
       hd.addEventListener('click', function (e) {
@@ -306,6 +306,7 @@
       });
       document.addEventListener('click', function (e) { var m = hd.querySelector('.ers-subj-m'); if (m && !m.contains(e.target)) toggleSubj(false); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { var b = hd.querySelector('.ers-subj-b'); if (b && b.getAttribute('aria-expanded') === 'true') { toggleSubj(false); b.focus(); } } });
+      hd.addEventListener('focusout', function (e) { var m = hd.querySelector('.ers-subj-m'), l = hd.querySelector('.ers-subj-l'); if (m && l && !l.hidden && e.relatedTarget && !m.contains(e.relatedTarget)) toggleSubj(false); });
       update(cur);
     }
     function toggleSubj(on) {
@@ -433,6 +434,8 @@
           Object.keys(cur).forEach(function (k) { U.lsSet(k, cur[k]); });
           return { ok: false, msg: 'A visszatöltés nem fért el a böngésző tárhelyén, ezért mindent visszaállítottunk az előző állapotra.' };
         }
+        /* aki fájlból töltött vissza, annak van mentőfájlja: a „még nem mentettél” üzenet már nem igaz */
+        var made = Date.parse(file.created) || 0; if (made > (Number(U.lsGet(LAST)) || 0) && made <= Date.now()) U.lsSet(LAST, String(made));
         return { ok: true, msg: 'Visszatöltve: ' + groups.map(function (g) { return g === 'shared' ? 'közös beállítások' : SUBJ[g].name; }).join(', ') + '. Az előző állapotról biztonsági másolat készült.' };
       });
     }
@@ -454,9 +457,11 @@
         '<p class="ers-sub">A mentőfájl mindhárom tantárgy haladását, a próbaérettségik eredményeit és a közös beállításokat tartalmazza. Bármelyik böngészőben visszatölthető, akár a kezdőoldalon, akár egy tantárgy Haladás oldalán.</p>' +
         '<div class="ers-row"><button type="button" class="ers-btn primary" data-bk="save">Mentőfájl letöltése</button>' +
         '<label class="ers-btn ghost ers-file">Visszatöltés fájlból…<input type="file" accept="application/json,.json" data-bk="file"></label>' +
-        (pre ? '<button type="button" class="ers-btn ghost" data-bk="pre">Visszatöltés előtti állapot letöltése</button><button type="button" class="ers-btn ghost" data-bk="undo">…visszaállítása</button>' : '') + '</div>' +
+        (pre ? '<button type="button" class="ers-btn ghost" data-bk="pre">Visszatöltés előtti állapot letöltése</button><button type="button" class="ers-btn ghost" data-bk="undo">Visszatöltés előtti állapot visszaállítása</button>' : '') + '</div>' +
         '<div class="ers-bk-msg" role="status" aria-live="polite"></div></div>';
       var msg = el.querySelector('.ers-bk-msg'), show = function (t, kind) { msg.innerHTML = '<p class="ers-note ' + (kind || '') + '">' + t + '</p>'; };
+      try { var dm = sessionStorage.getItem('ers:bk-msg'); if (dm) { sessionStorage.removeItem('ers:bk-msg'); show(U.esc(dm), 'ok'); setTimeout(function () { msg.scrollIntoView({ block: 'center' }); }, 120); } } catch (e) { /* tárhely nélkül is működik */ }
+      var later = function (t) { try { sessionStorage.setItem('ers:bk-msg', t); } catch (e) { /* tárhely nélkül is működik */ } setTimeout(function () { location.reload(); }, 900); };
       el.querySelector('[data-bk="save"]').onclick = function () {
         save().then(function (r) { show('Kész: <b>' + U.esc(r.name) + '</b> (' + U.kb(r.size) + '). Ha a letöltés nem indult el, engedélyezd a böngészőben. Tedd biztos helyre, pl. a felhőtárhelyedre.', 'ok'); refreshSt(); ERS.backup.hideReminder(); })
           .catch(function () { show('A mentés nem sikerült. Próbáld újra.', 'bad'); });
@@ -467,14 +472,14 @@
           if (!r.ok) { show(U.esc(r.error), 'bad'); return; }
           return restoreDialog(r.file).then(function (res) {
             if (res.msg) show(U.esc(res.msg), res.ok === false ? 'bad' : 'ok');
-            if (res.done && res.ok) { if (o.onRestore) o.onRestore(); else setTimeout(function () { location.reload(); }, 900); }
+            if (res.done && res.ok) { if (o.onRestore) o.onRestore(); else later(res.msg || 'A mentés visszatöltve.'); }
           });
         }).catch(function (er) { show(U.esc(er.message || 'A fájl nem olvasható.'), 'bad'); });
       };
       var pb = el.querySelector('[data-bk="pre"]'); if (pb) pb.onclick = function () { U.download('erettsegi-visszatoltes-elotti-' + U.today() + '.json', U.lsGet(PRE) || ''); };
       var ub = el.querySelector('[data-bk="undo"]'); if (ub) ub.onclick = function () {
         ERS.ui.dialog({ title: 'Előző állapot visszaállítása', body: '<p>A legutóbbi visszatöltés előtti állapot kerül vissza; a mostani adatok helyére lép. Biztosan folytatod?</p>', actions: [{ label: 'Mégse', value: '', kind: 'ghost' }, { label: 'Visszaállítás', value: 'go', kind: 'bad' }] })
-          .then(function (v) { if (v !== 'go') return; return undo().then(function (r) { show(U.esc(r.msg), r.ok ? 'ok' : 'bad'); if (r.ok) setTimeout(function () { location.reload(); }, 900); }); });
+          .then(function (v) { if (v !== 'go') return; return undo().then(function (r) { show(U.esc(r.msg), r.ok ? 'ok' : 'bad'); if (r.ok) later(r.msg); }); });
       };
       function refreshSt() { var l = Number(U.lsGet(LAST)) || 0; el.querySelector('.ers-bk-st').innerHTML = 'Legutóbbi mentés: <b>' + U.esc(U.huDate(l)) + '</b> (ma).'; }
     }
@@ -527,14 +532,14 @@
       var bar = document.createElement('div'); bar.className = 'ers-chbar';
       bar.innerHTML = '<button type="button" class="ers-btn ghost ers-chtog">Teljes lecke egyben</button>';
       main.insertBefore(bar, main.firstChild);
-      var tog = bar.querySelector('.ers-chtog'), hl = root.querySelector('.hl-dd'), mt = root.querySelector('.lx-mt-c'), pos = null;
+      var curT = root.querySelector('[data-curt]'), tog = bar.querySelector('.ers-chtog'), hl = root.querySelector('.hl-dd'), mt = root.querySelector('.lx-mt-c'), pos = null;
       if (hl) bar.insertBefore(hl, tog);
       if (mt) { pos = document.createElement('span'); pos.className = 'lx-mt-n'; mt.parentNode.insertBefore(pos, mt); }
       secs.forEach(function (x, i) {
         var nx = secs[i + 1], nav = document.createElement('nav');
         nav.className = 'ers-chn'; nav.setAttribute('aria-label', 'Lépés a részek között');
         nav.innerHTML = (i ? '<button type="button" class="ers-btn ghost" data-ch="prev">Előző rész</button>' : '') +
-          '<button type="button" class="ers-btn primary" data-ch="next">' + (nx ? 'Kész, következő: ' + U.esc(title(nx)) : 'Kész, a lecke végére') + '</button>';
+          (nx ? '<button type="button" class="ers-btn primary" data-ch="next">Kész, következő: ' + U.esc(title(nx)) + '</button>' : '');
         var em = x.querySelector('.lxc-end'); x.insertBefore(nav, em && em.parentNode === x ? em : null);
       });
       function apply() {
@@ -545,6 +550,7 @@
         phases.forEach(function (p) { p.hidden = one && p !== phaseOf[cur]; });
         if (end) end.hidden = one && cur !== ids[ids.length - 1];
         var i = ids.indexOf(cur);
+        if (curT && one) curT.textContent = title(byId(cur));
         if (pos) pos.textContent = one ? (i + 1) + ' / ' + ids.length : '';
       }
       function focusSec(x) {
@@ -560,7 +566,6 @@
       tog.addEventListener('click', function () {
         if (m === 'one') { m = 'all'; apply(); focusSec(byId(cur)); }
         else { cur = inView(); m = 'one'; apply(); focusSec(byId(cur)); }
-        tog.focus({ preventScroll: true });
         U.lsSet(KEY, m); ERS.ui.say(m === 'one' ? 'Részenkénti nézet' : 'A teljes lecke egy oldalon');
       });
       root.addEventListener('click', function (e) {
@@ -572,12 +577,14 @@
           if (seen.indexOf(sid) < 0) seen.push(sid);
           if (o.onFinish) o.onFinish(sid);
           if (i < ids.length - 1) go(ids[i + 1]);
-          else if (end) { end.hidden = false; focusSec(end); }
           return;
         }
         /* fejezettérkép, ugrólinkek: ha a cél egy rejtett fejezetben van, előbb azt mutatjuk (a lap saját kezelője görget) */
         var a = e.target.closest && e.target.closest('[data-scroll]');
-        if (a) { var tg = document.getElementById(a.getAttribute('data-scroll')); if (tg) reveal(tg); }
+        if (a) { var tg = document.getElementById(a.getAttribute('data-scroll')); if (tg) reveal(tg);
+          /* a kiválasztott rész a címbe is bekerül: újratöltéskor és Vissza gombnál ugyanide érkezel */
+          var sx = tg && tg.closest('.lxc[data-sec]');
+          if (sx && root.contains(sx) && o.href) { try { history.replaceState(history.state, '', o.href(sx.getAttribute('data-sec'))); } catch (er) { /* beágyazás */ } if (o.onShow) o.onShow(sx.getAttribute('data-sec')); } }
       }, true);
       function reveal(el) {
         if (!el) return;
@@ -593,6 +600,66 @@
     }
     return { mount: mount, reveal: function (el) { if (last) last.reveal(el); }, pref: pref };
   })();
+
+  /* ================= görgetés és Vissza gomb ================= */
+  /* A görgetési helyet az előzménybejegyzés őrzi (history.state.ersY): Vissza után ugyanoda érkezel, új linkre a lap tetejére. */
+  (function () {
+    if (!window.addEventListener || !document.addEventListener) return;
+    var t = 0, busy = 0;
+    function keep() { clearTimeout(t); t = 0; if (Date.now() < busy) return; try { history.replaceState(Object.assign({}, history.state, { ersY: Math.round(window.scrollY) }), ''); } catch (e) { /* beágyazás */ } }
+    window.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(keep, 200); }, { passive: true });
+    document.addEventListener('click', function () { if (t) keep(); }, true);
+    window.addEventListener('hashchange', function () {
+      var y = history.state && history.state.ersY, end = Date.now() + 1500; clearTimeout(t);
+      if (!(y > 0)) return;
+      busy = end;
+      var stop = function () { busy = 0; }; ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (k) { window.addEventListener(k, stop, { passive: true, once: true }); });
+      (function step() {
+        if (!busy) return;
+        if (Math.abs(window.scrollY - y) > 2 && document.documentElement.scrollHeight >= y + window.innerHeight - 2) window.scrollTo({ top: y, behavior: 'instant' });
+        if (Date.now() < end - 900 || (Date.now() < end && Math.abs(window.scrollY - y) > 2)) requestAnimationFrame(step); else busy = 0;
+      })();
+    });
+  })();
+  if (window.addEventListener && document.addEventListener) (function () {
+  /* Escape: a nyitott Tartalom és a Kiemelések is bezárul, a fókusz a gombjára kerül */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var mp = document.querySelector('.lx-map.open .lx-mt'), dd = document.querySelector('.hl-dd[open]');
+    if (mp) { mp.click(); mp.focus(); } else if (dd) { dd.open = false; dd.querySelector('summary').focus(); }
+  });
+  /* nyomtatás: a lenyílók nyitva, a színek világosak (sötét témából is olvasható papír); utána minden visszaáll */
+  (function () {
+    var th = null, R = document.documentElement;
+    window.addEventListener('beforeprint', function () {
+      [].forEach.call(document.querySelectorAll('main details:not([open])'), function (d) { d.open = true; d.setAttribute('data-po', ''); });
+      if (th == null) th = R.getAttribute('data-theme') || ''; R.setAttribute('data-theme', 'light');
+    });
+    window.addEventListener('afterprint', function () {
+      [].forEach.call(document.querySelectorAll('main details[data-po]'), function (d) { d.open = false; d.removeAttribute('data-po'); });
+      if (th) R.setAttribute('data-theme', th); th = null;
+    });
+  })();
+  /* a feladatlapok képei: ha internet nélkül nem jönnek le, a törött ikon helyett magyarázat áll */
+  document.addEventListener('error', function (e) {
+    var im = e.target; if (!im || im.tagName !== 'IMG' || !im.closest('main,dialog') || im.hidden) return;
+    var s = document.createElement('span'); s.className = 'ers-noimg';
+    s.textContent = navigator.onLine === false ? 'Ez a kép internet nélkül nem érhető el. A kezdőoldalon, a „Telepítés és offline” résznél előre letöltheted.' : 'Ez a kép most nem töltődött be. Frissítsd az oldalt.';
+    im.hidden = true; im.parentNode.insertBefore(s, im.nextSibling);
+  }, true);
+  /* széles képlet vagy táblázat: ha vízszintesen görgethető, billentyűzettel is elérhető */
+  function scrollable() { [].forEach.call(document.querySelectorAll('main .mathblock, main .katex-display, main .table-wrap, .lbbody'), function (x) { if (x.scrollWidth > x.clientWidth + 1 || (x.className === 'lbbody' && x.scrollHeight > x.clientHeight)) { if (!x.hasAttribute('tabindex')) { x.setAttribute('tabindex', '0'); x.setAttribute('role', 'group'); x.setAttribute('aria-label', 'Görgethető rész'); } } }); }
+  ['click', 'hashchange', 'load', 'keyup'].forEach(function (k) { window.addEventListener(k, function () { setTimeout(scrollable, 350); }); });
+
+  })();
+  /* nagyított kép: a telefon Vissza gombja csak az ablakot zárja be, az oldalt nem hagyja el */
+  ERS.backCloses = function (d) {
+    try { history.pushState(Object.assign({}, history.state, { ersDlg: 1 }), ''); } catch (e) { return; }
+    var off = function () { window.removeEventListener('popstate', pop); d.removeEventListener('close', cl); };
+    var pop = function () { off(); if (d.open) d.close(); };
+    var cl = function () { off(); if (history.state && history.state.ersDlg) history.back(); };
+    window.addEventListener('popstate', pop); d.addEventListener('close', cl);
+  };
 
   /* „Bővebben”: kiegészítő rész összecsukva (semmi nem vész el, csak nem ez az első, amit látsz) */
   ERS.more = function (summary, html) {
@@ -915,9 +982,8 @@
         var sp = p && p.onboarded ? split(p) : null;
         el.className = 'ers-ob';
         el.innerHTML = !sp
-          ? '<p class="ers-ob-h">Közös terv mindhárom tárgyhoz</p><p>Egy perc: add meg, mely tárgyakból készülsz és mennyi időd van naponta – szétosztjuk a tárgyak között a vizsgáig hátralévő idő szerint.</p><div class="ers-row"><button type="button" class="ers-btn primary" data-ob="open">Beállítom</button></div>'
-          : '<p class="ers-ob-h">Mai közös terv</p><p><b>' + U.esc(summaryText(p, sp)) + '</b>' + (sp[subj] ? ' – ebből itt ' + sp[subj] + ' perc.' : '.') + ' Hetente ' + p.days + ' nap.</p>' +
-            '<div class="ers-row">' + (site.review ? '<a class="ers-btn" href="' + U.esc(site.review) + '">Ismétlés: feladatsor PDF-ben</a>' : '') + '<button type="button" class="ers-btn" data-ob="open">Módosítom</button></div>';
+          ? '<p>Több tárgyból készülsz? <button type="button" class="ers-lb" data-ob="open">Állítsd be a napi idődet</button>, és szétosztjuk köztük.</p>'
+          : '<p>Mai közös terv: <b>' + U.esc(summaryText(p, sp)) + '</b>' + (sp[subj] ? ' – ebből itt ' + sp[subj] + ' perc.' : '.') + ' Hetente ' + p.days + ' nap. <button type="button" class="ers-lb" data-ob="open">Módosítom</button></p>';
         var b = el.querySelector('[data-ob="open"]');
         if (b) b.onclick = function () { open().then(function (ok) { if (ok) { draw(); if (typeof el.onsaved === 'function') el.onsaved(); } }); };
       };
