@@ -71,11 +71,11 @@ Minden tartalom MAGYARUL. Minden fájl UTF-8 JSON, a `src/data/` alatt. Minden �
   "ellenorizetlen":[]
 }]
 ```
-- `reszletek` (nem kötelező): alcímes részletek, amelyek „A lényeg” fejezetben, a `jellemzes` szövege után, „Bővebben” alatt összecsukva jelennek meg (a régi `#/tananyag/<lecke>/reszletek` és `/korszak` mélylink erre a fejezetre visz). A Sárgakönyv alapján kiegészített, saját szavakkal megírt, tankönyvi alapismerettel egyeztetett részletek; a Sárgakönyv hibáit a pontban dőlt zárójeles megjegyzés jelzi. Forrását a `forrasok` „Részletesebben fejezet …” eleme rögzíti.
+- `reszletek` (nem kötelező): alcímes részletek, amelyek a Tananyag szakaszban, a `jellemzes` szövege után, „Bővebben” alatt összecsukva jelennek meg (a régi `/reszletek` és `/korszak` mélylink ide visz). A Sárgakönyv alapján kiegészített, saját szavakkal megírt, tankönyvi alapismerettel egyeztetett részletek; a Sárgakönyv hibáit a pontban dőlt zárójeles megjegyzés jelzi. Forrását a `forrasok` „Részletesebben fejezet …” eleme rögzíti.
 - A tanár órai vázlataiból (a PPT-k pirossal kiemelt részeiből) származó, a leckéből hiányzó, ellenőrzött tények saját szavakkal a meglévő `reszletek` csoportokba kerülnek (témájuk szerint; ha egyik sem illik, új, tematikus csoportba) — külön „tanári” blokk nincs. A végére kerülhet a „Tanári tipp: erre figyelj az érettségin” csoport (`"tipus":"tipp"`, kiemelt dobozként jelenik meg). Forrásuk a `forrasok` `"hol":"tanari-ppt"` eleme; ahol a tanári vázlat téved, a helyes adat kerül a leckébe, az eltérés az `ellenorizetlen` listába.
 - `jellemzes`: 1–2 **kulcsmondat** `==…==` jelöléssel – a lecke kiemelősávjának „Kulcsgondolatok” kategóriája (sárga aláhúzás). A jelölés nem vághat ketté `**…**` részt. Az évszámokat, a `szemelyek` neveit és a `fogalmak` kifejezéseit a felület magától emeli ki, ezeket nem kell jelölni.
-- Lépések a 7 lépéses lecke-szerkezetre: Áttekintés → Fogalmak → Módszer → Kidolgozott példák → Gyakori hibák → Összefoglalás → Önellenőrzés.
-- Mennyiség leckénként: 5–10 fogalom, 3–8 személy, 4–10 évszám, 3–6 ok-okozat, 2 kidolgozott példa, 3–5 hiba, 5–8 összefoglaló pont,
+- A lecke hat szakasza: Lényeg → Tananyag → Így csináld → Ellenőrizd magad → Érettségi feladatok → Kapcsolódik; a mezőtérkép a magyar tároló `docs/redesign/phase4/CONTRACT.md` fájljában. A mentett haladás a régi 7 lépés alakját őrzi. Ugyanaz a tény egy mezőben szerepeljen.
+- Mennyiség leckénként: 5–10 fogalom, 3–8 személy, 4–10 évszám, 3–6 ok-okozat, 2 kidolgozott példa, 3–5 hiba, 3–5 összefoglaló pont,
   5 gyors kérdés, 3 saját feladat (1 alap, 1 közepes, 1 érettségi szintű), mindegyikhez 2 tipp.
 - A `feladatok` tömb SORRENDJE a mentett haladás kulcsa (`leckeid:index`) – később csak a végére fűzz.
 
