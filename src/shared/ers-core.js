@@ -795,7 +795,7 @@
     im.hidden = true; im.parentNode.insertBefore(s, im.nextSibling);
   }, true);
   /* széles képlet vagy táblázat: ha vízszintesen görgethető, billentyűzettel is elérhető */
-  function scrollable() { [].forEach.call(document.querySelectorAll('main .mathblock, main .katex-display, main .table-wrap, .lbbody'), function (x) { if (x.scrollWidth > x.clientWidth + 1 || (x.className === 'lbbody' && x.scrollHeight > x.clientHeight)) { if (!x.hasAttribute('tabindex')) { x.setAttribute('tabindex', '0'); x.setAttribute('role', 'group'); x.setAttribute('aria-label', 'Görgethető rész'); } } }); }
+  function scrollable() { [].forEach.call(document.querySelectorAll('main .mathblock, main .katex-display, main .table-wrap, .lbbody'), function (x) { if (x.scrollWidth > x.clientWidth + 1 || (x.className === 'lbbody' && x.scrollHeight > x.clientHeight)) { if (!x.hasAttribute('tabindex') && !x.closest('[aria-hidden="true"]')) { x.setAttribute('tabindex', '0'); x.setAttribute('role', 'group'); x.setAttribute('aria-label', 'Görgethető rész'); } } }); }
   ['click', 'hashchange', 'load', 'keyup'].forEach(function (k) { window.addEventListener(k, function () { setTimeout(scrollable, 350); }); });
 
   })();

@@ -40,7 +40,6 @@ def fonts_css(files=None):
     for sub, rng in (('latin', LATIN), ('latin-ext', LATIN_EXT)):
         for w in ('400', '500', '600'):
             face('Barlow', f'barlow-{sub}-{w}-normal.woff2', 'normal', w, rng)
-        face('Jost', f'jost-{sub}-400-normal.woff2', 'normal', '400', rng)
     return '\n'.join(out)
 
 

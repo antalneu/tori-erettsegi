@@ -64,6 +64,8 @@ def main():
               '#/terkepek', '#/haladas', '#/vizsga', '#/terv', '#/kereses?q=tatarjaras', '#/kovetelmeny', '#/nincs-ilyen', '#/tananyag/nincs-ilyen-lecke', '#/%E0%A4%A']
     maps = json.loads((ROOT / 'src' / 'data' / 'terkepek.json').read_text(encoding='utf-8')) if (ROOT / 'src' / 'data' / 'terkepek.json').exists() else []
     if maps: routes += ['#/terkepek/' + m['id'] for m in maps]
+    tem = json.loads((ROOT / 'src' / 'data' / 'fejezetek.json').read_text(encoding='utf-8'))
+    def parts_of(lid): return ['lenyeg'] + ['tananyag' if i == 0 else f'tananyag-{i + 1}' for i in range(len(tem[lid]['t']))] + ['ellenorizd', 'feladatok']   # a lecke részei a felosztás szerint
     srv = serve(); base = f'http://127.0.0.1:{srv.server_address[1]}/index.html'
     with sync_playwright() as p:
         br = p.chromium.launch(executable_path=next((x for x in ('/usr/bin/google-chrome', '/opt/pw-browsers/chromium') if os.path.exists(x)), None), args=['--no-sandbox'])
@@ -95,21 +97,27 @@ def main():
         # ---- működési tesztek
         ctx = br.new_context(viewport={'width': 390, 'height': 800}); page = ctx.new_page(); errs = []
         page.on('pageerror', lambda e: errs.append(str(e)))
-        # egyoldalas lecke (CONTRACT §1): hat szakasz; a szakasz végére érve a szakasz lépései mentődnek (§4); szakasztérkép; „Lecke kész”
-        # Idővonal minden leckében: valódi évszámok a tengelyen; elöl a kulcsévszámok, a többi „Bővebben” alatt, és semmi nem vész el
+        # a lecke részei („Film”, DESIGN.md): Áttekintés, a témák, Gyakorlás, Érettségi; a rész végére érve a lépései mentődnek
+        # minden leckében: minden évszám, szereplő, fogalom, ok és következmény pontosan egyszer ott van a témák között; a kulcselemek nyitva,
+        # a többi „Még N” alatt lehet, helyes darabszámmal; a korszak vonalán valódi évszámok vannak
+        folded = None
         for f in sorted((ROOT / 'src' / 'data').glob('leckek-*.json')):
             lk = json.loads(f.read_text(encoding='utf-8')); lk = lk if isinstance(lk, list) else lk['leckek']
             for l in lk:
                 page.goto(base + f'#/tananyag/{l["id"]}/tananyag'); page.wait_for_selector(f'.lx[data-lid="{l["id"]}"] #sec-tananyag', state='attached')
-                r = page.evaluate("""() => { const s = document.querySelector('#sec-tananyag'), n = q => s.querySelectorAll(q).length;
-                  return { ax: [...s.querySelectorAll('.lx-axis text')].map(t => t.textContent.trim()), tl: n('.lx-tl li'), p: n('.lx-people li'), d: n('.lx-defs>div'), hidKey: n('details .lx-tl li.key, details .lx-people li.key, details .lx-defs>div.key'),
-                    folds: [...s.querySelectorAll('.ers-more')].filter(x => x.querySelector('.lx-tl,.lx-people,.lx-defs')).map(x => [x.querySelector('.ers-more-t').textContent, x.querySelectorAll('.lx-tl li,.lx-people li,.lx-defs>div').length]) }; }""")
-                rossz = [t for t in r['ax'] if len(re.sub(r'\D', '', t)) > 4 or (t.isdigit() and int(t) > 2030)]
-                if rossz: fail(f'{l["id"]}: hibás évszám az idővonal tengelyén: {rossz}')
-                if (r['tl'], r['p'], r['d']) != tuple(len(l.get(k) or []) for k in ('evszamok', 'szemelyek', 'fogalmak')): fail(f'{l["id"]}: hiányzó évszám, szereplő vagy fogalom: {r}')
-                if r['hidKey']: fail(f'{l["id"]}: kulcselem van a „Bővebben” alatt')
-                if any(f' {n} ' not in f' {t} ' for t, n in r['folds']): fail(f'{l["id"]}: a „Bővebben” darabszáma nem egyezik: {r["folds"]}')
-        page.goto(base + '#/tananyag/hideghaboru-kadar-korszak#fo-10'); page.wait_for_function("(e => e && e.closest('details') && e.closest('details').open)(document.getElementById('fo-10'))", timeout=5000)
+                r = page.evaluate("""() => { const T = [...document.querySelectorAll('.lxc[data-sec^="tananyag"]')], s = q => T.flatMap(t => [...t.querySelectorAll(q)]), n = q => s(q).length;
+                  return { ax: [...document.querySelectorAll('#sec-lenyeg .f-fl b')].map(t => t.textContent.trim()), ev: n('.f-dl>.f-ev'), sz: n('.f-dl>.f-sz'), fo: n('.f-dl>.f-fo'), ok: n('.f-cau>li'), kv: n('.f-kv>li'),
+                    ids: new Set(s('.f-dl>[id]').map(e => e.id)).size, key: n('.f-dl>.key'), hidKey: n('details .f-dl>.key'), fold: (s('details.f-mo [id^="fo-"]')[0] || {}).id || '',
+                    folds: s('details.f-mo').map(x => [x.querySelector('summary').textContent, x.querySelectorAll('.f-dl>div').length]) }; }""")
+                rossz = [t for t in r['ax'] if any(int(y) > 2030 for y in re.findall(r'\d+', t)) or not re.search(r'\d', t)]
+                if rossz: fail(f'{l["id"]}: hibás évszám a korszak vonalán: {rossz}')
+                if (r['ev'], r['sz'], r['fo'], r['ok'], r['kv']) != tuple(len(l.get(k) or []) for k in ('evszamok', 'szemelyek', 'fogalmak', 'miert', 'kovetkezmenyek')): fail(f'{l["id"]}: hiányzó vagy ismétlődő évszám, szereplő, fogalom, ok vagy következmény: {r}')
+                if r['ids'] != r['sz'] + r['fo']: fail(f'{l["id"]}: a szereplők és fogalmak horgonyai nem egyediek')
+                if not r['key'] or r['hidKey']: fail(f'{l["id"]}: nincs kulcselem, vagy a „Még N” alatt van')
+                if any(f' {n} ' not in f' {t} ' for t, n in r['folds']): fail(f'{l["id"]}: a „Még N” darabszáma nem egyezik: {r["folds"]}')
+                if r['fold'] and not folded: folded = (l['id'], r['fold'])
+        if not folded: fail('nincs összecsukott fogalom egyik leckében sem, a horgonyos megnyitás nem ellenőrizhető')
+        else: page.goto(base + f'#/tananyag/{folded[0]}#{folded[1]}'); page.wait_for_function("id => (e => e && e.offsetParent && e.closest('details').open)(document.getElementById(id))", arg=folded[1], timeout=5000)
         page.goto(base + '#/gyakorlas'); page.wait_for_selector('.eg-fd')
         if page.locator('main .eg-fd a:visible').count(): fail('Gyakorlás: a lenyitható sorok nyitva indulnak')
         page.click('.eg-fd summary')
@@ -119,11 +127,11 @@ def main():
         if page.evaluate("[...document.querySelectorAll('.lxc[data-sec]')].filter(s => !s.hidden).length") != 1: fail('szakasznézet: nem pontosan egy szakasz látszik')
         page.evaluate("document.querySelector('#sec-lenyeg .lxc-end').scrollIntoView({block: 'center'})"); page.wait_for_timeout(160)
         st = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.lessons')||'{}')").get(l0, {})
-        if 0 not in st.get('steps', []): fail('lecke: a 0. lépés nem mentődött a Lényeg végigolvasása után')
+        if 0 not in st.get('steps', []): fail('lecke: a 0. lépés nem mentődött az Áttekintés végigolvasása után')
         if 'lenyeg' not in (st.get('ch') or []): fail('lecke: a szakasz-haladás nem mentődött')
         if 1 in st.get('steps', []): fail('lecke: olvasatlan lépés is késznek jelölődött')
         if not page.query_selector('.lx-ml a[data-sec="lenyeg"].seen'): fail('lecke: a szakasztérképen nincs pipa')
-        if page.evaluate("[...document.querySelectorAll('.lx-ml a[data-sec]')].map(a => a.dataset.sec).join()") not in ('lenyeg,tananyag,igy,ellenorizd,feladatok', 'lenyeg,tananyag,igy,ellenorizd,feladatok,kapcsolodik'): fail('lecke: a szakasztérkép nem a hat szakasz')
+        if page.evaluate("[...document.querySelectorAll('.lx-ml a[data-sec]')].map(a => a.dataset.sec).join()") != ','.join(parts_of(l0)): fail('lecke: a bal oldali lista nem a lecke részeit adja')
         page.evaluate("window.scrollTo(0, 0)"); page.wait_for_timeout(80)
         if not page.is_visible('.lx-ml a[data-sec="tananyag"]'): fail('lecke: a szakaszlista nem látszik a lecke tetején')
         page.click('.lx-ml a[data-sec="tananyag"]'); page.wait_for_timeout(200)
@@ -308,26 +316,29 @@ def main():
         if page.evaluate("document.activeElement && document.activeElement.closest('#esz-F') ? 0 : 1"): fail('esszé-útmutató: a jelmagyarázat nem ugrik az F szemponthoz')
         page.goto(base + '#/gyakorlas'); page.wait_for_selector('main a[href="#/erettsegi"]:visible')
         if page.evaluate("document.querySelectorAll('main a[href*=\"temakor=\"]').length"): fail('gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista (az Érettségi feladatok oldalon van)')
-        # Lényeg (CONTRACT §1): a lényeg-mondat, az összefoglaló pontok kiemelésekkel, „Az érettségin így kérdezik”; nincs „Ezt kell tudni” doboz és régi elem
+        # Áttekintés: a lényeg egy mondatban, követelménytérkép a részekre mutató linkekkel, összefoglaló pontok kiemelésekkel, „Így kérdezik”; nincs régi elem
         page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek'); page.wait_for_selector('#sec-lenyeg', state='attached')
-        bv = page.evaluate("[!!document.querySelector('#sec-lenyeg .bv-lenyeg'), document.querySelectorAll('#sec-lenyeg .ln-pts li').length, document.querySelectorAll('#sec-lenyeg .ln-pts .hl').length, /Ezt kell tudni|Röviden, egy perc alatt|Mit tanulsz meg[?]/.test(document.querySelector('#sec-lenyeg').innerText), document.querySelector('#h-lenyeg').textContent, !!document.querySelector('.bv-lead, .bv-card, .ln-col, #sec-attekintes, #sec-korszak, #sec-szereplok, .lx-cx, .lx-flow')]")
-        if not bv[0] or bv[1] < 3 or bv[2] < 3 or bv[3] or bv[4] != 'Lényeg' or bv[5]: fail(f'Lényeg: hiányos vagy régi szerkezet (lényeg, pontok, kiemelések, régi doboz, cím, régi elemek) {bv}')
-        # minden leckében: a hat szakasz sorrendben, számozás nélkül, egyetlen önellenőrző cím; az ok–okozat pontosan egyszer, a Tananyagban
-        ORDER = ['lenyeg', 'tananyag', 'igy', 'ellenorizd', 'feladatok', 'kapcsolodik']
+        bv = page.evaluate("[!!document.querySelector('#sec-lenyeg .f-key'), document.querySelectorAll('#sec-lenyeg .ln-pts li').length, document.querySelectorAll('#sec-lenyeg .ln-pts .hl').length, /Ezt kell tudni|Röviden, egy perc alatt|Mit tanulsz meg[?]/.test(document.querySelector('#sec-lenyeg').innerText), document.querySelector('#sec-lenyeg h2').textContent, !!document.querySelector('.bv-lead, .bv-card, .ln-col, #sec-attekintes, #sec-korszak, #sec-szereplok, .lx-cx, .lx-flow, .cx'), document.querySelectorAll('#sec-lenyeg .f-map .f-go a').length, [...document.querySelectorAll('#sec-lenyeg .f-bx h3')].some(h => h.textContent === 'Így kérdezik')]")
+        if not bv[0] or bv[1] < 3 or bv[2] < 3 or bv[3] or bv[4] != 'Áttekintés' or bv[5] or bv[6] < 2 or not bv[7]: fail(f'Áttekintés: hiányos vagy régi szerkezet (lényeg, pontok, kiemelések, régi doboz, cím, régi elemek, követelménylinkek, így kérdezik) {bv}')
+        # minden leckében: a részek sorrendben, számozatlan címmel; témánként kérdés, kiemelt mondat és legfeljebb egy „Megy már?”; a leckében minden kérdés egyszer
+        quiz = {}
+        for f in (ROOT / 'src' / 'data' / 'miniquiz').glob('*.json'): quiz.update((lambda d: {d['lecke']: d['kerdesek']})(json.loads(f.read_text(encoding='utf-8'))))
         for lid in LESSON_IDS:
             page.goto(base + f'#/tananyag/{lid}'); page.wait_for_selector('#sec-lenyeg', state='attached')
-            r = page.evaluate("""[[...document.querySelectorAll('.lxc[data-sec]')].map(s => s.dataset.sec), document.querySelectorAll('.cx').length, document.querySelectorAll('#sec-tananyag .cx').length,
-              [...document.querySelectorAll('main :is(h2,h3,h4,summary)')].filter(h => /ellenőrizd magad|önellenőrzés|felidézés|megy már|kérdések a leckéből|összefoglalás/i.test(h.textContent)).length,
-              [...document.querySelectorAll('#sec-tananyag h3')].filter(h => h.textContent.trim() === 'Okok és következmények').length,
-              [...document.querySelectorAll('.lxc h2, .lx-ml a')].filter(h => /^\\s*(\\d+|[IVX]+)[.\\s]/.test(h.textContent)).length]""")
-            if r[0] != ORDER[:len(r[0])] or len(r[0]) < 5: fail(f'{lid}: a szakaszok nem a szerződés szerintiek {r[0]}')
-            if r[3] != 1: fail(f'{lid}: nem pontosan egy önellenőrző cím ({r[3]})')
-            if r[5]: fail(f'{lid}: számozott szakaszcím')
-            if r[1] != 1 or r[2] != 1 or r[4] != 1: fail(f'{lid}: az ok–okozat nem pontosan egyszer szerepel (ábra {r[1]}, a Tananyagban {r[2]}, cím {r[4]})')
+            r = page.evaluate("""[[...document.querySelectorAll('.lxc[data-sec]')].map(s => s.dataset.sec),
+              [...document.querySelectorAll('.lxc[data-sec^="tananyag"]')].filter(s => !/\\?$/.test((s.querySelector('.f-op p') || {textContent: ''}).textContent.trim()) || s.querySelectorAll('.f-key').length !== 1).map(s => s.dataset.sec),
+              [...document.querySelectorAll('.lxc')].filter(s => [...s.querySelectorAll('h2,h3,h4,summary')].filter(h => /ellenőrizd magad|önellenőrzés|felidézés|megy már|kérdések a leckéből/i.test(h.textContent)).length > (/^tananyag/.test(s.dataset.sec) ? 1 : 0)).map(s => s.dataset.sec),
+              [...document.querySelectorAll('.quiz[data-qid]')].map(q => q.dataset.qid).sort().join(),
+              [...document.querySelectorAll('.lxc h2, .lx-ml a')].filter(h => /^\\s*(\\d+|[IVX]+)\\.\\s/.test(h.textContent) && !/^(\\d+\\. század|II\\. József|IV\\. Béla)/.test(h.textContent)).length]""")
+            if r[0] != parts_of(lid): fail(f'{lid}: a részek nem a felosztás szerintiek {r[0]}')
+            if r[1]: fail(f'{lid}: téma vezérkérdés vagy kiemelt mondat nélkül: {r[1]}')
+            if r[2]: fail(f'{lid}: egynél több önellenőrző cím egy részben: {r[2]}')
+            if r[3] != ','.join(sorted(q['id'] for q in quiz.get(lid, []))): fail(f'{lid}: a „Megy már?” kérdések nem pontosan egyszer szerepelnek ({r[3]})')
+            if r[4]: fail(f'{lid}: számozott cím')
         # régi fejezetcímek (könyvjelzők, régi linkek) az új szakaszra mutatnak
-        for old, new in (('korszak', 'lenyeg'), ('attekintes', 'lenyeg'), ('idovonal', 'tananyag'), ('modszer', 'igy'), ('felidezes', 'ellenorizd'), ('onellenorzes', 'ellenorizd'), ('erettsegi', 'feladatok')):
+        for old, new in (('korszak', 'lenyeg'), ('attekintes', 'lenyeg'), ('idovonal', 'tananyag'), ('okok', 'tananyag'), ('igy', 'ellenorizd'), ('modszer', 'ellenorizd'), ('kapcsolodik', parts_of('ujkor-1848-forradalom-aprilisi-torvenyek')[-3]), ('felidezes', 'ellenorizd'), ('onellenorzes', 'ellenorizd'), ('erettsegi', 'feladatok')):
             page.goto(base + f'#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek/{old}'); page.wait_for_selector(f'#sec-{new}:not([hidden])')
-        page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek/szereplok#sz-0'); page.wait_for_selector('#sec-tananyag:not([hidden]) #sz-0')
+        page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek/szereplok#sz-0'); page.wait_for_selector('.lxc:not([hidden]) #sz-0')
         # az 5. lépés régi címe (osszefoglalas) az Ellenőrizd magadra visz, nem „nem található” oldalra
         page.goto(base + '#/tananyag/ujkor-reformkor/osszefoglalas'); page.wait_for_selector('#sec-ellenorizd:not([hidden])')
         if 'nem található' in page.inner_text('main').lower(): fail('az osszefoglalas régi lépéscím zsákutcába visz')
@@ -335,8 +346,8 @@ def main():
         page.evaluate("""() => { const k = 'tortkozep.v1.lessons', o = JSON.parse(localStorage.getItem(k) || '{}'); o['ujkor-reformkor'] = { steps: [], ch: ['korszak', 'szereplok'] }; o['ujkor-1848-forradalom-aprilisi-torvenyek'] = { steps: [0, 1, 2, 3, 4], ch: [] }; localStorage.setItem(k, JSON.stringify(o)); localStorage.removeItem('erettsegi:schema:t'); }""")
         page.goto(base + '#/tananyag/ujkor-reformkor'); page.reload(); page.wait_for_selector('.lx-ml', state='attached')
         mg = page.evaluate("JSON.parse(localStorage.getItem('tortkozep.v1.lessons') || '{}')")
-        if (mg.get('ujkor-reformkor') or {}).get('ch') != ['korszak', 'szereplok', 'lenyeg']: fail(f'migráció: a régi korszak pipa nem került át a Lényegre (a régiek maradnak) {mg.get("ujkor-reformkor")}')
-        if (mg.get('ujkor-1848-forradalom-aprilisi-torvenyek') or {}).get('ch') != ['lenyeg', 'tananyag', 'igy']: fail(f'migráció: a kész lépések szakaszai nem jelölődtek {mg.get("ujkor-1848-forradalom-aprilisi-torvenyek")}')
+        if (mg.get('ujkor-reformkor') or {}).get('ch') != ['korszak', 'szereplok', 'lenyeg']: fail(f'migráció: a régi korszak pipa nem került át az Áttekintésre (a régiek maradnak) {mg.get("ujkor-reformkor")}')
+        if (mg.get('ujkor-1848-forradalom-aprilisi-torvenyek') or {}).get('ch') != ['lenyeg', 'tananyag', 'igy'] + parts_of('ujkor-1848-forradalom-aprilisi-torvenyek')[2:-2]: fail(f'migráció: a kész lépések szakaszai nem jelölődtek {mg.get("ujkor-1848-forradalom-aprilisi-torvenyek")}')
         if not page.evaluate("localStorage.getItem('erettsegi:schema:t')"): fail('migráció: a séma-verzió nem íródott')
         if page.evaluate("document.querySelectorAll('.lx-ml a.seen[data-sec=\"lenyeg\"]').length") != 1 or page.query_selector('.lx-ml a.seen[data-sec="tananyag"]'): fail('haladás: a szakasztérkép pipái nem a migrált állapotot mutatják')
         page.evaluate("localStorage.removeItem('erettsegi:schema:t')"); page.reload(); page.wait_for_selector('.lx-ml', state='attached')
