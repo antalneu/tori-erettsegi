@@ -195,6 +195,13 @@ def main():
         page.evaluate("window.claude = {use: () => Promise.reject(new Error('nem'))}"); page.click('#exp-file'); page.wait_for_timeout(200)
         page.evaluate("window.claude = {use: () => Promise.resolve({})}"); page.click('#exp-file'); page.wait_for_timeout(200)
         if page.evaluate("window.__xss") : fail('XSS: a beszúrt kód lefutott')
+        # lépéslista nélküli leckebejegyzés: a kezdőlap és a lecke is megnyílik
+        old_l = page.evaluate("localStorage.getItem('tortkozep.v1.lessons')")
+        page.evaluate("localStorage.setItem('tortkozep.v1.lessons', JSON.stringify({'okor-athen-demokracia':{last:1}}))")
+        for h in ('#/', '#/tananyag/okor-athen-demokracia', '#/haladas'):
+            page.evaluate(f"location.hash='{h}'"); page.reload(); page.wait_for_selector('main h1')
+            if 'Hiba történt' in page.inner_text('main h1'): fail(f'lépéslista nélküli lecke: {h} nem nyílik meg')
+        page.evaluate("v => v === null ? localStorage.removeItem('tortkozep.v1.lessons') : localStorage.setItem('tortkozep.v1.lessons', v)", old_l); page.reload(); page.wait_for_selector('main h1')
         # sérült tárolt adat
         page.evaluate("localStorage.setItem('tortkozep.v1.lessons','{nem json'); localStorage.setItem('tortkozep.v1.leitner', JSON.stringify({a:{box:'x'}}))")
         page.reload(); page.wait_for_selector('main h1')

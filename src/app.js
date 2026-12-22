@@ -269,9 +269,10 @@ const THEME_MQ = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') 
 if (THEME_MQ) { try { THEME_MQ.addEventListener('change', () => applyTheme()); } catch (e) { /* régi böngésző: újratöltéskor frissül */ } }
 
 /* ============ Haladás-segédek ============ */
-function lessonState(id) { return S.lessons[id] || { steps: [] }; }
+/* lépéslista nélkül mentett (régi vagy hiányos) bejegyzésnél is van steps */
+function lessonState(id) { const s = S.lessons[id]; return s && s.steps ? s : Object.assign({}, s, { steps: [] }); }
 function markStep(id, i) {
-  const st = Object.assign({ steps: [] }, S.lessons[id]);
+  const st = Object.assign({}, lessonState(id));
   if (!st.steps.includes(i)) st.steps = st.steps.concat(i).sort((a, b) => a - b);
   st.last = Date.now();
   save('lessons', Object.assign({}, S.lessons, { [id]: st }));
@@ -735,7 +736,7 @@ function viewLesson(main, id, slug) {
   const links = $$('.lx-ml a[data-sec]', main);
   /* egy szakasz végén: az új azonosító a ch-ba (a régiek maradnak), és a szakasz minden lépése kész */
   const finish = (sid) => {
-    const s0 = Object.assign({ steps: [] }, S.lessons[id]), ch = Array.isArray(s0.ch) ? s0.ch.slice() : [], c = C[ids.indexOf(sid)];
+    const s0 = Object.assign({}, lessonState(id)), ch = Array.isArray(s0.ch) ? s0.ch.slice() : [], c = C[ids.indexOf(sid)];
     if (!c) return;
     if (!ch.includes(sid) && ch.length < 30) ch.push(sid);
     s0.steps = [...new Set(s0.steps.concat(c.steps))].sort((x, y) => x - y);
