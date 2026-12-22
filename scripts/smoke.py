@@ -41,11 +41,11 @@ CHECK_JS = r"""
     document.querySelectorAll('body *').forEach(el => { const r = el.getBoundingClientRect(); if (r.right > de.clientWidth + 1 && r.width > 0 && getComputedStyle(el).position !== 'fixed') offenders.push(el.tagName + '.' + el.className + ' ' + Math.round(r.right)); });
   }
   const small = [];
-  document.querySelectorAll('main button:not(.gl), main .btn, main select, main input:not([type=checkbox]):not([type=radio]):not([type=file]), main summary, .topbar a, .topbar button, .nav-list a, .steps a, .lx-mt').forEach(el => {
+  document.querySelectorAll('main button:not(.gl), main .btn, main select, main input:not([type=checkbox]):not([type=radio]):not([type=file]), main summary, .topbar a, .topbar button, .nav-list a, .steps a, .lx-ml a').forEach(el => {
     const r = el.getBoundingClientRect(); if (r.width === 0 || r.height === 0) return;
     if (r.height < 43.5 && !el.classList.contains('small')) small.push((el.textContent || el.getAttribute('aria-label') || el.tagName).trim().slice(0, 40) + ' ' + Math.round(r.height));
   });
-  const scrollers = []; document.querySelectorAll('main *').forEach(el => { const cs = getComputedStyle(el); if (/auto|scroll/.test(cs.overflowX) && el.scrollWidth > el.clientWidth + 2) scrollers.push(el.tagName + '.' + el.className); });
+  const scrollers = []; document.querySelectorAll('main *').forEach(el => { const cs = getComputedStyle(el); if (/auto|scroll/.test(cs.overflowX) && el.scrollWidth > el.clientWidth + 2) { /* a lecke részeinek fülsora görgethet, de az aktuális résznek látszania kell */ const c = el.classList.contains('lx-ml') && el.querySelector('[aria-current="true"]'); if (c) { const r = c.getBoundingClientRect(); if (r.left >= -1 && r.right <= de.clientWidth + 1) return; } scrollers.push(el.tagName + '.' + el.className); } });
   return { over, offenders: offenders.slice(0, 5), small: small.slice(0, 8), scrollers: scrollers.slice(0, 5), h1: (document.querySelector('main h1') || {}).textContent || '' };
 }"""
 
@@ -106,11 +106,11 @@ def main():
         if 1 in st.get('steps', []): fail('lecke: olvasatlan lépés is késznek jelölődött')
         if not page.query_selector('.lx-ml a[data-sec="lenyeg"].seen'): fail('lecke: a szakasztérképen nincs pipa')
         if page.evaluate("[...document.querySelectorAll('.lx-ml a[data-sec]')].map(a => a.dataset.sec).join()") not in ('lenyeg,tananyag,igy,ellenorizd,feladatok', 'lenyeg,tananyag,igy,ellenorizd,feladatok,kapcsolodik'): fail('lecke: a szakasztérkép nem a hat szakasz')
-        page.evaluate("window.scrollTo(0, 0)"); page.click('.lx-mt'); page.wait_for_timeout(80)
-        if not page.query_selector('.lx-map.open'): fail('lecke: a szakasztérkép nem nyílt ki')
+        page.evaluate("window.scrollTo(0, 0)"); page.wait_for_timeout(80)
+        if not page.is_visible('.lx-ml a[data-sec="tananyag"]'): fail('lecke: a szakaszlista nem látszik a lecke tetején')
         page.click('.lx-ml a[data-sec="tananyag"]'); page.wait_for_timeout(200)
-        if page.query_selector('.lx-map.open'): fail('lecke: a szakasztérkép nem csukódott be ugrás után')
-        if page.evaluate("Math.abs(document.querySelector('#sec-tananyag').getBoundingClientRect().top) > 200"): fail('lecke: a szakaszra ugrás nem működik')
+        if page.get_attribute('.lx-ml a[data-sec="tananyag"]', 'aria-current') != 'true': fail('lecke: a szakaszlista nem jelöli az új szakaszt')
+        if page.evaluate("(t => t < 0 || t > innerHeight / 2)(document.querySelector('#sec-tananyag').getBoundingClientRect().top)"): fail('lecke: a szakaszra ugrás nem működik')
         if page.is_visible('#lesson-done'): fail('szakasznézet: a „Lecke kész” a lecke vége előtt is látszik')
         for _ in range(40):
             if page.is_visible('#lesson-done'): break
@@ -281,7 +281,7 @@ def main():
         if 'Hosszú esszé' not in page.inner_text('#eu-mebox'): fail('esszé-útmutató: a hosszú minta nem jelenik meg')
         page.click('.ek-legend a >> nth=2'); page.wait_for_timeout(150)
         if page.evaluate("document.activeElement && document.activeElement.closest('#esz-F') ? 0 : 1"): fail('esszé-útmutató: a jelmagyarázat nem ugrik az F szemponthoz')
-        page.goto(base + '#/gyakorlas'); page.wait_for_selector('main a[href="#/erettsegi"]')
+        page.goto(base + '#/gyakorlas'); page.wait_for_selector('main a[href="#/erettsegi"]:visible')
         if page.evaluate("document.querySelectorAll('main a[href*=\"temakor=\"]').length"): fail('gyakorlás: újra megjelent a témakörönkénti hivatalos feladatlista (az Érettségi feladatok oldalon van)')
         # Lényeg (CONTRACT §1): a lényeg-mondat, az összefoglaló pontok kiemelésekkel, „Az érettségin így kérdezik”; nincs „Ezt kell tudni” doboz és régi elem
         page.goto(base + '#/tananyag/ujkor-1848-forradalom-aprilisi-torvenyek'); page.wait_for_selector('#sec-lenyeg', state='attached')

@@ -38,10 +38,9 @@ def fonts_css(files=None):
         out.append(f"@font-face{{font-family:'{fam}';font-style:{style};font-display:swap;font-weight:{weight};"
                    f"src:url({url}) format('woff2');unicode-range:{rng}}}")
     for sub, rng in (('latin', LATIN), ('latin-ext', LATIN_EXT)):
-        face('Geist', f'geist-{sub}-wght-normal.woff2', 'normal', '100 900', rng)
-        face('Geist Mono', f'geist-mono-{sub}-wght-normal.woff2', 'normal', '100 900', rng)
-        for st in ('normal', 'italic'):
-            face('Literata', f'literata-{sub}-wght-{st}.woff2', st, '200 900', rng)
+        for w in ('400', '500', '600'):
+            face('Barlow', f'barlow-{sub}-{w}-normal.woff2', 'normal', w, rng)
+        face('Jost', f'jost-{sub}-400-normal.woff2', 'normal', '400', rng)
     return '\n'.join(out)
 
 
