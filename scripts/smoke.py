@@ -267,6 +267,12 @@ def main():
             page.goto(base + f'#/tananyag/{lesson}/lenyeg'); page.wait_for_selector('.lxc[data-sec]', state='attached')
             sid = page.evaluate("s => { const q = document.querySelector(s); const c = q && q.closest('.lxc[data-sec]'); return c ? c.dataset.sec : ''; }", sel)
             if sid: page.goto(base + f'#/tananyag/{lesson}/{sid}')
+            page.wait_for_selector(sel, state='attached')
+            # egyszerre egy kérdés látszik: a keresettig a „Következő kérdés” gombbal lépünk, ahogy a tanuló
+            for _ in range(12):
+                nx = page.locator(f'.f-qz:has({sel}) [data-qn="1"]')
+                if page.is_visible(sel) or not nx.count() or nx.is_disabled(): break
+                nx.click()
             page.wait_for_selector(sel)
         page.goto(base + '#/tananyag/vilaghaboruk-trianon/lenyeg'); page.wait_for_selector('.quiz', state='attached')
         open_sec('vilaghaboruk-trianon', '.quiz[data-qid="q1"]')

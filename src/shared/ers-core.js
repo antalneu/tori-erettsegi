@@ -603,17 +603,32 @@
      egy kiemelt mondata, a szövege táblázatban vagy rövid listában, a jobb oldalon pedig a „fejből tudandó” doboza van. */
   ERS.film = (function () {
     var E = U.esc, V = ERS.view, POS = ['50% 34%', '50% 58%', '50% 78%', '50% 18%', '50% 46%', '50% 90%'];
-    /* rész: { id, n: rövid név, t: cím, k: kérdés, img, i: sorszám (kivágás), pos, kov: [HTML], mn, as } – cím nélkül (o.h) csak képernyőolvasónak */
+    /* rész: { id, n: rövid név, t: cím, k: kérdés, img, i: sorszám (kivágás), pos, kov: [HTML], mn, as, wide } – cím nélkül (o.h) csak képernyőolvasónak;
+       wide: nincs oldalsó hasáb, a blokkok címe bal oldalt áll, a tartalma mellette, az o.as dobozai a rész végére kerülnek */
     function sec(o) {
       var h = '<h2 id="h-' + o.id + '"' + (o.h ? ' class="ers-sr"' : '') + '>' + o.t + '</h2>';
-      return '<section class="lxc" id="sec-' + o.id + '" data-sec="' + o.id + '" data-n="' + E(o.n) + '" tabindex="-1" aria-labelledby="h-' + o.id + '">' +
+      return '<section class="lxc' + (o.wide ? ' f-wd' : '') + '" id="sec-' + o.id + '" data-sec="' + o.id + '" data-n="' + E(o.n) + '" tabindex="-1" aria-labelledby="h-' + o.id + '">' +
         (o.h ? h : '<div class="f-op eg-dk">' + V.pic(o.img, '(max-width:1000px) 100vw,1074px', 0, o.pos || V.own(o.img) || POS[(o.i || 0) % POS.length]) + '<div class="f-ot">' + h + (o.k ? '<p>' + o.k + '</p>' : '') + '</div></div>') +
-        (o.kov && o.kov.length ? '<p class="f-rq"><b>Követelmény:</b> ' + o.kov.join('; ') + '</p>' : '') +
+        (o.kov && o.kov.length ? (o.wide ? '<details class="f-rq f-kov"><summary>Mit kér ebből a követelmény?</summary><p>' + o.kov.join('; ') + '</p></details>' : '<p class="f-rq"><b>Követelmény:</b> ' + o.kov.join('; ') + '</p>') : '') +
         '<div class="f-co' + (o.as ? '' : ' one') + '"><div class="f-mn">' + o.mn + '</div>' + (o.as ? '<aside class="f-as" aria-label="Fejből tudandó és kiegészítés">' + o.as + '</aside>' : '') + '</div><span class="lxc-end" aria-hidden="true"></span></section>';
     }
     function b(t, html, cls) { return html ? '<div class="f-b' + (cls ? ' ' + cls : '') + '">' + (t ? '<h3>' + t + '</h3>' : '') + html + '</div>' : ''; }
     function box(t, html) { return html ? '<div class="f-bx"><h3>' + t + '</h3>' + html + '</div>' : ''; }
     function key(lab, html) { return html ? '<div class="f-b f-key"><p><b>' + lab + '</b>' + html + '</p></div>' : ''; }
+    /* a lecke témái képes csempéken: [{ sid, href, img, t, k }] – kép csak akkor, ha minden témának saját képe van */
+    function tiles(xs) {
+      var im = xs.map(function (x) { return x.img; }), pic = im.every(function (k, i) { return k && im.indexOf(k) === i; });
+      return '<ol class="f-ti n' + xs.length + (pic ? '' : ' np') + '">' + xs.map(function (x) { return '<li><a href="' + E(x.href) + '" data-scroll="sec-' + x.sid + '">' + (pic ? V.pic(x.img, '(max-width:760px) 120px,360px', 0, V.own(x.img)) : '') + '<b>' + x.t + '</b><span>' + x.k + '</span></a></li>'; }).join('') + '</ol>';
+    }
+    /* „Ezt fejből tudd”: csoportok egy sávban, [[címke, dl-HTML]]; rest: ami csak segít, összecsukva */
+    function memo(t, gs, rest) { gs = gs.filter(function (g) { return g[1]; }); return gs.length || rest ? '<div class="f-b f-fj"><h3>' + t + '</h3>' + gs.map(function (g) { return '<div class="f-gr"><h4>' + g[0] + '</h4>' + g[1] + '</div>'; }).join('') + (rest || '') + '</div>' : ''; }
+    /* gyakori hiba: [[a rossz gondolat, a jó]] */
+    function wrong(xs) { return '<ul class="f-hb hlx">' + xs.map(function (x) { return '<li><p class="x"><span class="ers-sr">Hibás: </span>' + x[0] + '</p><p class="v"><span class="ers-sr">Helyesen: </span>' + x[1] + '</p></li>'; }).join('') + '</ul>'; }
+    /* kérdéssor: egyszerre egy kérdés látszik */
+    function quiz(t, xs) {
+      return '<div class="f-b f-qz"><h3>' + t + '</h3><div class="f-qs">' + xs.map(function (x, i) { return '<div class="f-qi"' + (i ? ' hidden' : '') + '>' + x + '</div>'; }).join('') + '</div>' +
+        (xs.length > 1 ? '<div class="f-qn"><button type="button" class="ers-btn" data-qn="-1" disabled>Előző</button><span role="status">1 / ' + xs.length + '</span><button type="button" class="ers-btn" data-qn="1">Következő kérdés</button></div>' : '') + '</div>';
+    }
     /* a rész(ek)re mutató követelménysorok: [{ t, s, to: [[részazonosító, felirat, href]] }] */
     function map(xs) { return '<ol class="f-map">' + xs.map(function (x) { return '<li><p>' + x.t + (x.s ? '<small>' + x.s + '</small>' : '') + '</p><p class="f-go">' + x.to.map(function (r) { return '<a href="' + E(r[2]) + '" data-scroll="sec-' + r[0] + '">' + E(r[1]) + '</a>'; }).join('') + '</p></li>'; }).join('') + '</ol>'; }
     function flow(xs) { return xs.length > 1 ? '<ol class="f-fl">' + xs.map(function (x) { return '<li><b>' + x[0] + '</b><span>' + x[1] + '</span></li>'; }).join('') + '</ol>' : ''; }
@@ -632,14 +647,43 @@
     function rec(xs) { return xs.length ? '<ol class="f-rec">' + xs.map(function (x) { return '<li><button type="button" class="f-hid" aria-expanded="false"><span class="f-sh">Mutasd</span><span class="f-an" hidden>' + x[1] + '</span></button><span>' + x[0] + '</span></li>'; }).join('') + '</ol><button type="button" class="ers-btn" data-recall-all>Mutasd mindet</button>' : ''; }
     function show(bt, on) { bt.setAttribute('aria-expanded', String(on)); bt.querySelector('.f-sh').hidden = on; bt.querySelector('.f-an').hidden = !on; }
     if (typeof document !== 'undefined' && document.addEventListener) document.addEventListener('click', function (e) {
-      var t = e.target.closest && e.target.closest('.f-hid,[data-recall-all]'); if (!t) return;
+      var t = e.target.closest && e.target.closest('.f-hid,[data-recall-all],[data-qn]'); if (!t) return;
+      if (t.matches('[data-qn]')) {
+        var q = t.closest('.f-qz'), qi = [].slice.call(q.querySelectorAll('.f-qi')), at = qi.findIndex(function (x) { return !x.hidden; }) + Number(t.getAttribute('data-qn')), nb = q.querySelectorAll('[data-qn]');
+        if (!qi[at]) return;
+        qi.forEach(function (x, i) { x.hidden = i !== at; }); nb[0].disabled = !at; nb[1].disabled = at === qi.length - 1; q.querySelector('.f-qn [role=status]').textContent = (at + 1) + ' / ' + qi.length;
+        if (t.disabled) nb[at ? 0 : 1].focus(); if (q.getBoundingClientRect().top < 0) q.scrollIntoView({ block: 'start' });
+        return;
+      }
       if (t.matches('.f-hid')) { show(t, t.getAttribute('aria-expanded') !== 'true'); return; }
       var l = [].slice.call(t.parentNode.querySelectorAll('.f-hid')), on = l.some(function (x) { return x.getAttribute('aria-expanded') !== 'true'; });
       l.forEach(function (x) { show(x, on); }); t.textContent = on ? 'Rejtsd el újra' : 'Mutasd mindet';
     });
     /* „**kulcs**: szöveg” pontokból álló lista → táblázatsorok; ha akár egy pont is más alakú, null */
     function kv(xs) { var r = xs.map(function (x) { var m = /^\*\*([^*]{2,60})\*\*\s*(?::|–|-)\s*(\S[\s\S]*)$/.exec(x) || /^\*\*([^*]{2,60}):\*\*\s*(\S[\s\S]*)$/.exec(x); return m ? [m[1], m[2]] : null; }); return r.length > 1 && r.every(Boolean) ? r : null; }
-    return { sec: sec, b: b, box: box, key: key, map: map, flow: flow, table: table, dl: dl, more: more, two: two, rec: rec, kv: kv };
+    /* hosszú, egybefolyó bekezdés → rövidebb gondolatok: csak mondat végén (vagy „(1)”, „2.” jelölésnél) törünk, a szöveg betűre ugyanaz marad */
+    var AIR = /(?:(?:\p{Ll}{4}|\p{Ll}[)”»]|\d\)|\)”)[.!?]|\p{Ll}{3}[?!]”|\p{Ll}{2}\.”)(\s+)(?=[„(]?\p{Lu}[\p{Ll}\s])|[.;:,)](\s+)(?=\(\d\)\s|\(\p{Lu}(?:, ?\p{Lu})*\)\s|\d\.\s\p{Lu})|[.;:,)?!](\s+)(?=[a-h]\)\s)/gu;
+    function air(root) {
+      if (!root) return;
+      /* a mintadolgozat bekezdései a felépítést is tanítják: ahol a megoldás legalább három hosszú bekezdés, ott nem törünk */
+      var own = [].filter.call(root.querySelectorAll('.solution,details,.lxc:not([data-sec^="tananyag"]) .prose'), function (x) { var h = x.matches('details') && x.querySelector('summary'); return h ? /minta/i.test(h.textContent) : [].filter.call(x.querySelectorAll('p'), function (p) { return p.textContent.length > 240; }).length > 2; });
+      /* ami máshol már önálló egység (rövid összefoglaló, a megoldás megadott eleje), az itt ne legyen külön bekezdés */
+      var key = function (x) { return x.toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim(); }, has = {};
+      [].forEach.call(root.querySelectorAll('p,li,dd,td'), function (x) { has[key(x.textContent)] = 1; });
+      [].forEach.call(root.querySelectorAll('.f-wd .f-mn p,.f-wd .f-qi p'), function (p) {
+        if (own.some(function (x) { return x.contains(p); })) return;
+        if (p.closest('.qopts,.f-key,.quick,.lx-note,figure,svg')) return;
+        var s = p.textContent, wc = function (x) { return (x.match(/\S+/g) || []).length; }; var abc = (s.match(/(?:^|\s)[a-h]\)\s/g) || []).length > 2; if (wc(s) < (abc ? 18 : 46)) return;
+        var num = (s.match(/(?:^|\s)(?:\(\d\)|\(\p{Lu}(?:, ?\p{Lu})*\)|\d\.(?=\s\p{Lu}))\s/gu) || []).length > 1, at = [], last = 0, m; AIR.lastIndex = 0;
+        while ((m = AIR.exec(s))) { var abcd = m[3] != null, list = m[2] != null || abcd, x = m.index + m[0].length; if (has[key(s.slice(last, x))] || has[key(s.slice(x))]) continue; if (abcd ? abc : list && num ? wc(s.slice(last, x)) > 6 : !list && wc(s.slice(last, x)) >= 24 && wc(s.slice(x)) >= 12) { at.push(x); last = x; } }
+        at.reverse().forEach(function (x) {
+          for (var n = p.firstChild, o = 0; n; n = n.nextSibling) { var len = n.textContent.length; if (x <= o + len) break; o += len; }
+          if (!n) return; if (x < o + len) { if (n.nodeType !== 3) return; n = n.splitText(x - o); } else n = n.nextSibling;
+          if (!n) return; var q = document.createElement('p'); q.className = (p.className + ' f-sz2').trim(); while (n) { var nx = n.nextSibling; q.appendChild(n); n = nx; } p.after(q);
+        });
+      });
+    }
+    return { sec: sec, air: air, b: b, box: box, key: key, map: map, flow: flow, table: table, dl: dl, more: more, two: two, rec: rec, kv: kv, tiles: tiles, memo: memo, wrong: wrong, quiz: quiz };
   })();
 
   /* ================= chapters: fejezetenkénti leckenézet ================= */
@@ -732,6 +776,8 @@
           if (sx && root.contains(sx) && o.href) { try { history.replaceState(history.state, '', o.href(sx.getAttribute('data-sec'))); } catch (er) { /* beágyazás */ } if (o.onShow) o.onShow(sx.getAttribute('data-sec')); } }
       }, true);
       function reveal(el) {
+        /* léptethető kérdéssorban a keresett kérdésig lépünk */
+        var qi = el.closest && el.closest('.f-qi'), nx = qi && qi.closest('.f-qz').querySelector('[data-qn="1"]'); while (qi && qi.hidden && nx && !nx.disabled) nx.click();
         if (!el) return;
         var d = el.closest('details'); if (d && !d.open) d.open = true;
         if (m !== 'one') return;

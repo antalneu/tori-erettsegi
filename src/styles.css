@@ -282,6 +282,8 @@ details.box[open]>.inner{animation:reveal .3s var(--ease)}
 button.gl{all:unset;cursor:pointer;border-bottom:1.5px dotted var(--accent);color:inherit;font:inherit}
 button.gl:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 button.gl[aria-expanded="true"]{background:var(--accent-soft)}
+.gl-nb{white-space:nowrap}
+.gl-nb>:is(.gl,.gl-pop){white-space:normal}
 .gl-pop{display:block;margin:6px 0 10px;padding:12px 14px;border-radius:var(--radius-s);background:var(--accent-soft);font-family:var(--f-sans);font-size:.9375rem;line-height:1.5}
 .quiz{margin:20px 0;position:relative}
 .quiz .qk{font-weight:500;margin-top:0;font-size:1.125rem;}
