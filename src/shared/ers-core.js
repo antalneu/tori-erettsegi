@@ -529,6 +529,8 @@
     function P(k) { var p = (window.__SITE__ || {}).pics; return p && Object.prototype.hasOwnProperty.call(p, k) ? p[k] : null; }
     /* a lecke saját képe, ha nincs, a tartalék */
     function key(id, alt) { return P(id) ? id : alt; }
+    /* own: a kép saját igazítása (kepek.json 4. elem: külön a lapos témasávhoz) – tp: egy téma képe: shared/img/temak.json (lecke → témánként egy kulcs, null: a lecke saját képe) */
+    function tp(id, i, im) { var t = ((window.__SITE__ || {}).tp || {})[id], k = t && t[i]; return k && P(k) ? k : im; }
     function pic(k, sizes, eager, pos) {
       var b = base(), q = P(k); if (!b || !q) return '<span class="eg-im"></span>';
       if (used.indexOf(k) < 0) used.push(k);
@@ -597,7 +599,7 @@
         setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, 600);
       }, true);
     }
-    return { pic: pic, key: key, credits: credits, hero: hero, bt: bt, band: band, bar: bar, tiles: tiles, row: row, rows: rows, fold: fold, stats: stats, segs: segs, prog: prog, bol: bol, legend: legend, time: time, topics: topics, wrap: wrap };
+    return { pic: pic, key: key, tp: tp, own: function (k) { var p = P(k); return p && (p[2] || /^t-/.test(k)) ? p[3] || p[1] : ''; }, credits: credits, hero: hero, bt: bt, band: band, bar: bar, tiles: tiles, row: row, rows: rows, fold: fold, stats: stats, segs: segs, prog: prog, bol: bol, legend: legend, time: time, topics: topics, wrap: wrap };
   })();
 
   /* ================= film: a leckék közös részei (DESIGN.md „Film”) ================= */
@@ -609,7 +611,7 @@
     function sec(o) {
       var h = '<h2 id="h-' + o.id + '"' + (o.h ? ' class="ers-sr"' : '') + '>' + o.t + '</h2>';
       return '<section class="lxc" id="sec-' + o.id + '" data-sec="' + o.id + '" data-n="' + E(o.n) + '" tabindex="-1" aria-labelledby="h-' + o.id + '">' +
-        (o.h ? h : '<div class="f-op eg-dk">' + V.pic(o.img, '(max-width:1000px) 100vw,1074px', 0, o.pos || POS[(o.i || 0) % POS.length]) + '<div class="f-ot">' + h + (o.k ? '<p>' + o.k + '</p>' : '') + '</div></div>') +
+        (o.h ? h : '<div class="f-op eg-dk">' + V.pic(o.img, '(max-width:1000px) 100vw,1074px', 0, o.pos || V.own(o.img) || POS[(o.i || 0) % POS.length]) + '<div class="f-ot">' + h + (o.k ? '<p>' + o.k + '</p>' : '') + '</div></div>') +
         (o.kov && o.kov.length ? '<p class="f-rq"><b>Követelmény:</b> ' + o.kov.join('; ') + '</p>' : '') +
         '<div class="f-co' + (o.as ? '' : ' one') + '"><div class="f-mn">' + o.mn + '</div>' + (o.as ? '<aside class="f-as" aria-label="Fejből tudandó és kiegészítés">' + o.as + '</aside>' : '') + '</div><span class="lxc-end" aria-hidden="true"></span></section>';
     }

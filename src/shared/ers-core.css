@@ -532,6 +532,8 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 .f-op>.eg-im{position:absolute;inset:0;z-index:-1}
 :is(.f-op,.lx-head)>.eg-im::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000d 10%,#000b 58%,#0003 94%)}
 .f-op h2{margin:0;font-size:2rem;line-height:1.15}
+/* gépen a fekvő kép a sáv jobb kétharmada: több látszik belőle, a cím feketén áll */
+@media (min-width:1001px){.f-op{min-height:168px}.f-op>.eg-im:not(.po) img{left:auto;right:0;width:68%;-webkit-mask-image:linear-gradient(90deg,#0000,#000 46%);mask-image:linear-gradient(90deg,#0000,#000 46%)}.f-op>.eg-im:not(.po)::after{background:linear-gradient(90deg,#000d 10%,#000b 62%,#0002 94%)}}
 .f-op p{margin:6px 0 0;max-width:44em;color:#dcdcd8;line-height:1.45}
 .f-rq{margin:14px 0 0;max-width:none!important;color:var(--ink-3);font-size:var(--t-s);line-height:1.5}
 .f-rq b{margin-right:10px;color:var(--ink)}
