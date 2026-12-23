@@ -210,6 +210,7 @@ class Map:
     def label(self, text, lon, lat, cls='city', anchor='middle', dx=0, dy=0, size=None, rotate=0, opt=False, key=False):
         x, y = self.xy(lon, lat); x += dx; y += dy
         fs = step(size or {'country': 13, 'big': 15, 'region': 12, 'sea': 12, 'city': 11, 'small': 10, 'note': 11}[cls])
+        fs = round(fs * {'country': 1.16, 'big': 1.27}.get(cls, 1) * 2) / 2   # az országnevek rendes írásmóddal keskenyebbek, ezért nagyobb betűt kapnak
         lines = text.split('\n')
         tsp = tspans(lines, x)
         y0 = y - (len(lines) - 1) * fs * 0.55

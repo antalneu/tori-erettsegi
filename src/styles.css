@@ -15,12 +15,12 @@
   --hl-soft:#fbf3d0; --hl-ink:#4a3c00;
   --dock:rgba(0,0,0,.8); --dock-ink:#ffffff; --dock-muted:rgba(255,255,255,.6); --dock-hover:rgba(255,255,255,.1);
   --focus:#000000;
-  /* térképek – „Csendes atlaszlap”: papír szárazföld, hűvös tenger, tompított tárgyszínek, egyetlen narancs kiemelés */
-  --map-sea:#e4ecef; --map-land:#f7f4ef; --map-coast:#a8a29a; --map-line:#a3988a; --map-text:#2f2c28; --map-text-2:#5c574f;
-  --map-river:#7fa2b3; --map-water-ink:#3f6b7b; --map-halo:#f7f4ef; --map-mix:38%;
-  --map-a:#9b3b55; --map-b:#3c6878; --map-c:#a87f33; --map-d:#6d5776; --map-e:#6e7f3e;
-  --map-mix-a:36%; --map-mix-b:30%; --map-mix-c:40%; --map-mix-d:46%; --map-mix-e:30%;
-  --map-key:#fc4c02; --map-key-ink:#a63300; --map-bat:#a8405d;
+  /* térképek („Film”): tengerként szinte fekete/halványszürke sáv, tömör, tompa foltok, egyetlen sárga kiemelés; --map-a…e: vonal és jel, --map-fa…ff: kitöltés */
+  --map-sea:#e6eaeb; --map-land:#f8f8f6; --map-coast:#b9bab5; --map-line:#8d8e88; --map-text:#101010; --map-text-2:#4a4a47;
+  --map-river:#9fb6be; --map-water-ink:#47616b; --map-halo:#fffffff0; --map-gap:#fff;
+  --map-a:#a8382a; --map-b:#1f6279; --map-c:#8a6410; --map-d:#67508a; --map-e:#55691f;
+  --map-fa:#ecc0b6; --map-fb:#b3cdd6; --map-fc:#ead9a8; --map-fd:#d0c4de; --map-fe:#cdd6b0; --map-ff:#e2e2dd;
+  --map-key:#e0a800; --map-key-ink:#6f5200; --map-cas:#6f5200; --map-bat:#101010;
   --shadow:none; --shadow-pop:0 1px 2px rgba(0,0,0,.06),0 16px 48px -12px rgba(0,0,0,.2);
   --radius:12px; --radius-s:8px; --r-s:4px; --pill:999px;
   --f-sans:"Barlow","Arial Narrow",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
@@ -42,11 +42,11 @@
   --ok:#74c995; --ok-soft:#0f2418; --bad:#ff8a80; --bad-soft:#2d1311; --warn:#e8c06c; --warn-soft:#2a210f;
   --hl-soft:#2a2410; --hl-ink:#f6e7a6;
   --dock:rgba(26,26,26,.86); --focus:#ffffff;
-  --map-sea:#111a1e; --map-land:#1c1b19; --map-coast:#4f4b45; --map-line:#6c645a; --map-text:#ece7df; --map-text-2:#b8b0a5;
-  --map-river:#5f8c9f; --map-water-ink:#8db5c6; --map-halo:#1c1b19; --map-mix:30%;
-  --map-a:#d27b93; --map-b:#86b3c6; --map-c:#d6b264; --map-d:#b39cc0; --map-e:#a9b979;
-  --map-mix-a:24%; --map-mix-b:38%; --map-mix-c:30%; --map-mix-d:28%; --map-mix-e:22%;
-  --map-key:#ff6a2b; --map-key-ink:#ff9a6b; --map-bat:#e58ba3;
+  --map-sea:#0b0e10; --map-land:#1d1d1c; --map-coast:#3d3e3b; --map-line:#7a7b75; --map-text:#fff; --map-text-2:#c4c4bf;
+  --map-river:#4d6670; --map-water-ink:#8fa9b3; --map-halo:#000000b3; --map-gap:#0b0b0b;
+  --map-a:#ff9d8c; --map-b:#94cbe0; --map-c:#dcb878; --map-d:#c9b4ea; --map-e:#bccf8a;
+  --map-fa:#74362c; --map-fb:#2f5563; --map-fc:#6e5626; --map-fd:#51446b; --map-fe:#4a5630; --map-ff:#343432;
+  --map-key:#ffd84d; --map-key-ink:#ffd84d; --map-cas:#000; --map-bat:#fff;
   --shadow-pop:0 1px 2px rgba(0,0,0,.5),0 16px 48px -10px rgba(0,0,0,.8);
   color-scheme:dark;
 }
@@ -62,11 +62,11 @@
     --ok:#74c995; --ok-soft:#0f2418; --bad:#ff8a80; --bad-soft:#2d1311; --warn:#e8c06c; --warn-soft:#2a210f;
     --hl-soft:#2a2410; --hl-ink:#f6e7a6;
     --dock:rgba(26,26,26,.86); --focus:#ffffff;
-    --map-sea:#111a1e; --map-land:#1c1b19; --map-coast:#4f4b45; --map-line:#6c645a; --map-text:#ece7df; --map-text-2:#b8b0a5;
-    --map-river:#5f8c9f; --map-water-ink:#8db5c6; --map-halo:#1c1b19; --map-mix:30%;
-    --map-a:#d27b93; --map-b:#86b3c6; --map-c:#d6b264; --map-d:#b39cc0; --map-e:#a9b979;
-    --map-mix-a:24%; --map-mix-b:38%; --map-mix-c:30%; --map-mix-d:28%; --map-mix-e:22%;
-    --map-key:#ff6a2b; --map-key-ink:#ff9a6b; --map-bat:#e58ba3;
+    --map-sea:#0b0e10; --map-land:#1d1d1c; --map-coast:#3d3e3b; --map-line:#7a7b75; --map-text:#fff; --map-text-2:#c4c4bf;
+    --map-river:#4d6670; --map-water-ink:#8fa9b3; --map-halo:#000000b3; --map-gap:#0b0b0b;
+    --map-a:#ff9d8c; --map-b:#94cbe0; --map-c:#dcb878; --map-d:#c9b4ea; --map-e:#bccf8a;
+    --map-fa:#74362c; --map-fb:#2f5563; --map-fc:#6e5626; --map-fd:#51446b; --map-fe:#4a5630; --map-ff:#343432;
+    --map-key:#ffd84d; --map-key-ink:#ffd84d; --map-cas:#000; --map-bat:#fff;
     --shadow-pop:0 1px 2px rgba(0,0,0,.5),0 16px 48px -10px rgba(0,0,0,.8);
     color-scheme:dark;
   }
@@ -295,7 +295,7 @@ button.gl[aria-expanded="true"]{background:var(--accent-soft)}
 .order{list-style:none;padding:0;counter-reset:o}
 .order li{display:flex;gap:8px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:var(--radius-s);padding:6px 8px 6px 14px;margin:6px 0;background:var(--card);counter-increment:o}
 .order li>span:first-child::before{content:counter(o) '. ';font-weight:600;color:var(--muted)}
-.ord-btns{display:flex;gap:4px;flex:none}
+.ord-btns{display:flex;gap:8px;flex:none}
 .ord-btns .btn{min-width:44px;min-height:44px;padding:0}
 .today-bar{position:sticky;top:calc(var(--top) + 8px);z-index:20;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:var(--pill);padding:6px 6px 6px 18px;margin:0 0 20px;box-shadow:0 6px 24px -12px rgba(20,18,14,.2)}
 .today-bar .btn{min-height:44px}
@@ -325,7 +325,7 @@ dialog.viewer .icon-btn:hover{background:rgba(255,255,255,.12)}
 .op-rows li{padding:8px 10px;border-radius:0}
 .op-rows li.now{background:var(--accent-soft);outline:1.5px solid var(--accent)}
 .weak li{margin:.5em 0}
-.map-figure{background:var(--map-sea);border-radius:var(--radius-s);overflow:hidden;border:1px solid var(--line)}
+.map-figure{background:var(--map-sea);overflow:hidden}
 .map-figure svg{display:block;width:100%;height:auto}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0;font-size:.9375rem}
 .legend i{display:inline-block;flex:none;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px;border:1px solid var(--line-2)}
@@ -363,82 +363,87 @@ mark[class^="ess-"]{border-radius:3px;padding:0 1px;color:inherit;-webkit-box-de
 .mapfig .legend .mf-t{flex-basis:100%;font-weight:600}
 /* vázlatábrák */
 .map-figure svg .mnum circle{fill:var(--map-text);stroke:var(--map-halo);stroke-width:1.5px;vector-effect:non-scaling-stroke}
-.map-figure svg .mnum text{fill:var(--map-land);font-weight:600;font-family:var(--f-mono)}
+.map-figure svg .mnum text{fill:var(--map-land);font-weight:600;font-family:var(--f-sans)}
 .map-figure svg .mnum .mnum-ln{fill:none;stroke:var(--map-text-2);stroke-width:1px;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 .8px var(--map-halo))}
 .map-figure svg .mnum .mnum-pt{stroke-width:1px}
 .map-nums{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px;font-size:.9375rem;line-height:1.35}
 .map-nums li{margin:0;display:flex;align-items:baseline;gap:8px;min-width:0}
-.map-nums .mn{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:var(--pill);background:var(--map-text);color:var(--map-land);font:600 .9375rem/1 var(--f-mono);flex:none;transform:translateY(-1px)}
+.map-nums .mn{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:0;background:var(--map-text);color:var(--map-land);font:600 .9375rem/1 var(--f-sans);flex:none;transform:translateY(-1px)}
 .ab-index{padding-left:1.1em}
 .ab-index li{margin:.2em 0}
 .ab-index a{display:inline-block;min-height:var(--t);line-height:1.35;padding:.6em 0 .2em}
-/* ===== térképek: „Csendes atlaszlap” – papír szárazföld, hűvös tenger, tompított tárgyszínek, egy narancs kiemelés ===== */
+/* ===== térképek („Film”): keret nélküli, sötét képsáv; a területek tömör foltok, köztük vékony rés; egyetlen sárga elem ===== */
 .nmap{font-family:var(--f-sans)}
 .nmap .m-sea{fill:var(--map-sea)}
-.nmap .m-land{fill:var(--map-land);stroke:var(--map-coast);stroke-width:.7px;vector-effect:non-scaling-stroke}
-.nmap .m-lake{fill:var(--map-sea);stroke:var(--map-river);stroke-width:.5px;vector-effect:non-scaling-stroke}
-.nmap .m-riv{fill:none;stroke:var(--map-river);stroke-width:1px;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
-.nmap .m-bord{fill:none;stroke:var(--map-line);stroke-width:.7px;stroke-dasharray:3 2;vector-effect:non-scaling-stroke}
-/* területek: a tárgyszín 30–46%-a a papíron (--map-mix-a…e), teljes színű körvonallal; a keverési arányok világosság-létrát adnak, így a szomszédos területek színtévesztéssel (protan, deutan, tritan) is elválnak */
-.nmap .m-reg{stroke-width:.9px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
-.nmap .m-reg.a{fill:color-mix(in srgb,var(--map-a) var(--map-mix-a),var(--map-land));stroke:var(--map-a)}
-.nmap .m-reg.b{fill:color-mix(in srgb,var(--map-b) var(--map-mix-b),var(--map-land));stroke:var(--map-b)}
-.nmap .m-reg.c{fill:color-mix(in srgb,var(--map-c) var(--map-mix-c),var(--map-land));stroke:var(--map-c)}
-.nmap .m-reg.d{fill:color-mix(in srgb,var(--map-d) var(--map-mix-d),var(--map-land));stroke:var(--map-d)}
-.nmap .m-reg.e{fill:color-mix(in srgb,var(--map-e) var(--map-mix-e),var(--map-land));stroke:var(--map-e)}
-.nmap .m-reg.f{fill:color-mix(in srgb,var(--map-text) 10%,var(--map-land));stroke:var(--map-line)}
-.nmap .m-reg.ex{fill-opacity:.55;stroke-dasharray:4 3}
+.nmap .m-land{fill:var(--map-land);stroke:var(--map-coast);stroke-width:.6px;vector-effect:non-scaling-stroke}
+.nmap .m-lake{fill:var(--map-sea);stroke:none}
+.nmap .m-riv{fill:none;stroke:var(--map-river);stroke-width:.9px;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.nmap .m-bord{fill:none;stroke:var(--map-line);stroke-width:.7px;vector-effect:non-scaling-stroke;opacity:.6}
+/* területek: a szomszédokat a rés és a színek világossága is elválasztja, nem csak az árnyalat; a jelentést felirat és jelmagyarázat is adja */
+.nmap .m-reg{stroke:var(--map-gap);stroke-width:1.1px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.nmap .m-reg.a{fill:var(--map-fa)} .nmap .m-reg.b{fill:var(--map-fb)} .nmap .m-reg.c{fill:var(--map-fc)} .nmap .m-reg.d{fill:var(--map-fd)} .nmap .m-reg.e{fill:var(--map-fe)} .nmap .m-reg.f{fill:var(--map-ff)}
+.nmap .m-reg.ex{fill-opacity:.5;stroke:var(--map-text-2);stroke-width:1px;stroke-dasharray:4 3}
 .nmap .m-hatch{stroke:none}
-.nmap .hp line{stroke:var(--map-text);stroke-width:1.4;opacity:.5} .nmap .hp.a line{stroke:var(--map-a);opacity:.85} .nmap .hp.b line{stroke:var(--map-b);opacity:.85} .nmap .hp.c line{stroke:var(--map-c);opacity:.95} .nmap .hp.d line{stroke:var(--map-d);opacity:.85}
-/* vonalak: határ 1,5–2,1 px, útvonal 1,8 px, front 2,2 px */
-.nmap .m-old{fill:none;stroke:var(--map-text);stroke-width:1.5px;stroke-dasharray:5 3.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
-.nmap .m-new{fill:none;stroke:var(--map-text);stroke-width:2.1px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
-.nmap .m-front{fill:none;stroke:var(--map-a);stroke-width:2.2px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.nmap .m-route{fill:none;stroke:var(--map-text);stroke-width:1.8px;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.nmap .hp line{stroke:var(--map-text);stroke-width:1.4;opacity:.5} .nmap .hp.a line{stroke:var(--map-a);opacity:.85} .nmap .hp.b line{stroke:var(--map-b);opacity:.85} .nmap .hp.c line{stroke:var(--map-c);opacity:.95} .nmap .hp.d line{stroke:var(--map-d);opacity:.85} .nmap .hp.e line{stroke:var(--map-e);opacity:.85}
+/* határok, frontok, útvonalak */
+.nmap .m-old{fill:none;stroke:var(--map-text);stroke-width:1.4px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.nmap .m-new{fill:none;stroke:var(--map-text);stroke-width:1.9px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.nmap :is(.m-front,.m-route){fill:none;stroke-width:2.4px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 1px var(--map-halo))}
+.nmap .m-front{stroke:var(--map-a)} .nmap .m-route{stroke:var(--map-text)}
 .nmap .m-route.a{stroke:var(--map-a)} .nmap .m-route.b{stroke:var(--map-b)} .nmap .m-route.c{stroke:var(--map-c)} .nmap .m-route.d{stroke:var(--map-d)} .nmap .m-route.e{stroke:var(--map-e)}
-.nmap .m-route.dash{stroke-dasharray:6 4}
+.nmap .m-route.dash{stroke-dasharray:7 6}
 .nmap .mk path{fill:var(--map-text)} .nmap .mk.a path{fill:var(--map-a)} .nmap .mk.b path{fill:var(--map-b)} .nmap .mk.c path{fill:var(--map-c)} .nmap .mk.d path{fill:var(--map-d)} .nmap .mk.e path{fill:var(--map-e)}
-/* a térkép egyetlen kiemelt eleme (key): narancs, vékony papírszegéllyel, hogy a színes kitöltésen is elváljon */
-.nmap .m-new.key,.nmap .m-front.key,.nmap .m-route.key{stroke:var(--map-key);stroke-width:2.4px;filter:drop-shadow(0 0 .8px var(--map-halo)) drop-shadow(0 0 .8px var(--map-halo))}
-.nmap .m-route.key{stroke-width:2.2px}
-.nmap .mk.key path{fill:var(--map-key)}
-/* jelek: képernyőn 6–9 px, minden térképen azonos */
-.nmap .m-pt{fill:var(--map-land);stroke:var(--map-text);stroke-width:1.2px;vector-effect:non-scaling-stroke}
-.nmap .m-pt.cap{fill:var(--map-land)} .nmap .m-pt-in{fill:var(--map-text)}
-.nmap .m-battle path{stroke:var(--map-bat);stroke-width:2px;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 .7px var(--map-halo))}
-.nmap .m-star{fill:var(--map-c);stroke:var(--map-text);stroke-width:.8px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
-/* feliratok: ország verzál 650 + ritkítás, táj dőlt 500, város 600, víz dőlt acélkék, évszám Geist Mono; papírszínű glória */
-.nmap .m-lbl{fill:var(--map-text);font-weight:500;paint-order:stroke;stroke:var(--map-halo);stroke-width:3px;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.nmap .m-lbl.big,.nmap .m-lbl.country{font-weight:600;}
-.nmap .m-lbl.region{font-weight:500;font-style:italic;fill:var(--map-text-2)}
-.nmap .m-lbl.sea{fill:var(--map-water-ink);stroke:var(--map-sea);font-weight:500;font-style:italic;}
-.nmap .m-lbl.city{font-weight:600}
-.nmap .m-lbl.small,.nmap .m-lbl.b{font-weight:500}
+/* a térkép egyetlen kiemelt eleme (key): az oldal sárgája, vékony sötét szegéllyel, hogy minden kitöltésen elváljon */
+.nmap :is(.m-new,.m-front,.m-route).key{stroke:var(--map-key);stroke-width:3px;filter:drop-shadow(0 0 .7px var(--map-cas)) drop-shadow(0 0 .7px var(--map-cas))}
+.nmap .mk.key path{fill:var(--map-key);stroke:var(--map-cas);stroke-width:.4px}
+/* jelek: képernyőn 6–9 px, minden térképen azonos: város tömör pont, központ gyűrűs pont, csata ×, fontos hely csillag */
+.nmap .m-pt{fill:var(--map-text);stroke:var(--map-gap);stroke-width:1.2px;vector-effect:non-scaling-stroke}
+.nmap .m-pt.cap{fill:var(--map-gap);stroke:var(--map-text);stroke-width:1.6px} .nmap .m-pt-in{fill:var(--map-text)}
+.nmap .m-battle path{stroke:var(--map-bat);stroke-width:2px;stroke-linecap:square;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 1px var(--map-halo))}
+.nmap .m-star{fill:var(--map-key);stroke:var(--map-cas);stroke-width:.8px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+/* feliratok: ország nagyobb betűvel, táj dőlt, víz dőlt és szürkéskék; a sötét (világosban fehér) árnyék csak az olvashatóságért van */
+.nmap .m-lbl{fill:var(--map-text);font-weight:500;paint-order:stroke;stroke:var(--map-halo);stroke-width:2.6px;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.nmap .m-lbl.big{font-weight:600}
+.nmap .m-lbl.region{font-style:italic;fill:var(--map-text-2)}
+.nmap .m-lbl.sea{fill:var(--map-water-ink);stroke:var(--map-sea);font-style:italic}
 .nmap .m-lbl.note{font-weight:600;fill:var(--map-a)}
 .nmap .m-lbl.note.key{fill:var(--map-key-ink)}
-.nmap .m-lbl .y{font-family:var(--f-mono);font-size:.92em;font-weight:500;font-style:normal;}
-/* jelmagyarázat: a minták ugyanazok, mint a térképen (3 px sarok, ugyanaz a keverés és körvonal) */
+.nmap .m-lbl .y{font-family:var(--f-sans);font-size:.92em;font-weight:500;font-style:normal}
+/* jelmagyarázat: a minták ugyanazok, mint a térképen */
 .legend span{display:inline-flex;align-items:center;gap:0}
-.legend .lg-sym{width:28px;height:14px;flex:none;overflow:visible;margin-right:6px}
-.legend i.tint{background:color-mix(in srgb,var(--c) var(--m,var(--map-mix)),var(--map-land));border:1px solid var(--c);border-radius:3px}
+.legend .lg-sym{width:28px;height:14px;flex:none;overflow:visible;margin-right:8px}
+.legend i.tint{width:18px;height:14px;margin-right:8px;background:var(--f,var(--map-ff));border:0;border-radius:0}
 .legend i.tint.sraff{background:repeating-linear-gradient(45deg,var(--c) 0 1.5px,transparent 1.5px 5px),var(--map-land)}
-.legend i.tint.f{background:color-mix(in srgb,var(--map-text) 10%,var(--map-land));border:1px solid var(--map-line)}
-.legend i.tint.ex{background:color-mix(in srgb,var(--c) 22%,var(--map-land));border:1px dashed var(--c)}
-.lg-sym .lg-l{fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round} .lg-sym .lg-l.w{stroke-width:2.2} .lg-sym .lg-l.thin{stroke-width:1.6} .lg-sym .lg-l.dash{stroke-dasharray:5 3.5;stroke-linecap:butt}
+.legend i.tint.ex{background:color-mix(in srgb,var(--f,var(--map-ff)) 50%,var(--map-land));border:1px dashed var(--map-text-2)}
+.lg-sym .lg-l{fill:none;stroke:var(--c);stroke-width:2.2;stroke-linecap:round} .lg-sym .lg-l.thin{stroke-width:1.6} .lg-sym .lg-l.dash{stroke-dasharray:5 3.5;stroke-linecap:butt}
 .lg-sym .lg-l.dk{stroke:var(--map-text)} .lg-sym .lg-f{fill:var(--c)}
-.lg-sym .lg-l.key{stroke:var(--map-key);stroke-width:2.4} .lg-sym .lg-f.key{fill:var(--map-key)}
-.lg-sym .lg-x{stroke:var(--map-bat);stroke-width:2;stroke-linecap:round}
-.lg-sym .lg-star{fill:var(--map-c);stroke:var(--map-text);stroke-width:.8;stroke-linejoin:round}
-.lg-sym .lg-pt{fill:var(--map-land);stroke:var(--map-text);stroke-width:1.2} .lg-sym .lg-pti{fill:var(--map-text)}
-/* térképkártya: a térkép, a számozott nevek és a jelmagyarázat egy 14 px-es keretben */
-.mapfig{margin:8px 0 16px;border:1px solid var(--line);border-radius:0;background:var(--card);overflow:hidden}
+.lg-sym .lg-l.key{stroke:var(--map-key);stroke-width:3} .lg-sym .lg-f.key{fill:var(--map-key)}
+.lg-sym .lg-x{stroke:var(--map-bat);stroke-width:2.2;stroke-linecap:square}
+.lg-sym .lg-star{fill:var(--map-key);stroke:var(--map-cas);stroke-width:.8;stroke-linejoin:round}
+.lg-sym .lg-pt{fill:var(--map-gap);stroke:var(--map-text);stroke-width:1.6} .lg-sym .lg-pti{fill:var(--map-text)}
+/* a térkép a hasábon túl telefonon a képernyő széléig ér, mint az oldal képei; alatta a számozott nevek és a jelmagyarázat, doboz nélkül */
+.mapfig{margin:12px 0 28px;border:0;background:none;overflow:visible}
 .mapfig>.map-figure{border:0;border-radius:0}
-.mapfig>.map-nums{margin:0;padding:12px 16px;border-top:1px solid var(--line)}
-.mapfig>.legend{margin:0;padding:12px 16px 14px;gap:8px 18px;border-top:1px solid var(--line);color:var(--ink-2);font-size:.9375rem;line-height:1.35}
-.mapfig>.legend .mf-t{color:var(--ink)}
-.mapfig>p.small{margin:0;padding:0 16px 14px}
-/* előnézet a térképlistában: ekkora méretben a felirat csak zaj – a rajz és a jelek maradnak */
-.map-figure.thumb .m-lbl{display:none}
+.mapfig>.map-nums{margin:0;padding:14px 0 0}
+.mapfig>.legend{margin:0;padding:14px 0 0;gap:8px 22px;color:var(--ink-2);font-size:.9375rem;line-height:1.35}
+.mapfig>.legend .mf-t{color:var(--ink);font-size:var(--t-b);font-weight:500;margin-bottom:2px}
+.mapfig>p.small{margin:0;padding:12px 0 0}
+@media (max-width:760px){main .mapfig>.map-figure{margin-inline:calc(-1*var(--g))}}
+/* előnézet a térképlistában: ekkora méretben a felirat és az apró jel csak zaj – a rajz és az útvonalak maradnak */
+.map-figure.thumb :is(.m-lbl,.m-pt,.m-pt-in,.m-battle,.m-star){display:none}
+/* térképlista: doboz nélküli képek, mint a leckék képei; alattuk a cím */
+:root:root main>.map-grid{max-width:none}
+.map-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:32px 20px;margin:0 0 56px}
+.map-grid>a{display:block;color:inherit;text-decoration:none}
+.map-grid h3{margin:12px 0 0;font-size:1.125rem;font-weight:500;line-height:1.3;text-wrap:balance}
+.map-grid .map-figure svg{transition:transform .5s var(--ease)}
+.map-grid>a:hover .map-figure svg{transform:scale(1.03)}
+.map-grid>a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.map-figure.thumb{aspect-ratio:8/5}
+.map-figure.thumb svg{width:100%;height:100%}
+.cardlink h3{margin:12px 0 0}
+.table-wrap td>p{margin:0}
+.table-wrap td>p+p{margin-top:8px}
 /* „Mit figyelj meg?” */
 .map-watch{margin:14px 0}
 .map-watch h2.lx-lbl{font-size:.9375rem;font-weight:600;color:var(--muted);margin:0 0 6px;display:flex;align-items:center;gap:6px}
@@ -590,7 +595,7 @@ a.cardlink .card h3 .i{width:18px;height:18px;color:var(--ink-2);flex:none}
 .notice .nb{display:flex;align-items:center;gap:8px;margin-bottom:4px;font-weight:500}
 .notice .nb .i{width:16px;height:16px;color:var(--ink-2)}
 /* LX-álnevek (töri oldal) */
-:root{--lx-bg2:var(--bg-2);--lx-ink2:var(--ink-2);--lx-line2:var(--line-2);--lx-sans:var(--f-sans);--lx-mono:var(--f-mono);--lx-serif:var(--f-serif);--lx-r:var(--radius);--lx-rs:var(--radius-s)}
+:root{--lx-bg2:var(--bg-2);--lx-ink2:var(--ink-2);--lx-line2:var(--line-2);--lx-sans:var(--f-sans);--lx-mono:var(--f-sans);--lx-serif:var(--f-serif);--lx-r:var(--radius);--lx-rs:var(--radius-s)}
 /* LX-BEGIN */
 /* Lecke (DESIGN.md v8, Lecke): egy hasáb, hat számozatlan rész (Lényeg, Tananyag, Így csináld, Ellenőrizd magad,
    Érettségi feladatok, Kapcsolódik); asztalon ragadós vázlat balra, telefonon „Tartalom” kapcsoló. */
@@ -749,7 +754,7 @@ a.cardlink .card h3 .i{width:18px;height:18px;color:var(--ink-2);flex:none}
 .lx-net-b{display:grid;grid-template-columns:1fr;gap:6px 24px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
 @media (min-width:700px){.lx-net-b{grid-template-columns:1fr 1fr}}
 .lx-cast{margin:4px 0 0}
-.lx-cast>div{padding:6px 0;border-bottom:1px solid var(--line);font-size:.9375rem;line-height:1.4}
+.lx-cast>div,.lx-cast>div.hero{padding:10px 0;border-bottom:1px solid var(--line);font-size:.9375rem;line-height:1.4}
 .lx-cast dt{color:var(--ink)}
 .lx-cast dd{margin:0;color:var(--muted)}
 .lx-cast>div.hero dt{font-weight:500}
@@ -801,7 +806,7 @@ a.cardlink .card h3 .i{width:18px;height:18px;color:var(--ink-2);flex:none}
 .gy-ok{--gy:var(--ok);--gy-s:var(--ok-soft)}
 .gy-head h2{margin:0 0 4px}
 .gy-sub{margin:0 0 12px;color:var(--muted);font-size:.9375rem;line-height:1.5}
-.gy-bar{display:flex;height:10px;border-radius:0;overflow:hidden;background:var(--sunk);gap:2px}
+.gy-bar{display:flex;margin-top:14px;height:10px;border-radius:0;overflow:hidden;background:var(--sunk);gap:2px}
 .gy-bar span{display:block;min-width:6px;background:var(--gy)}
 .gy-bar .gy-none{background:var(--line)}
 .gy-leg{list-style:none;margin:10px 0 4px;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.9375rem;color:var(--ink)}
@@ -1278,8 +1283,8 @@ h1 .sz-num{font-size:.9375rem;vertical-align:.4em;margin-right:.15em}
 .ab-multi.ab-in::before{top:0}
 .ab-multi.ab-out::after{bottom:0}
 .ab-box{flex:1;display:flex;flex-direction:column;justify-content:center;background:var(--card);border:1px solid var(--line-2);border-top:2px solid var(--ab-acc);border-radius:0;padding:10px 12px;text-align:center;min-width:0}
-.ab-box b{display:block;font-size:.9375rem;font-weight:600;line-height:1.3;color:var(--ink)}
-.ab-box span{display:block;font-size:.9375rem;line-height:1.4;color:var(--ink-2);margin-top:3px}
+.ab-box>b{display:block;font-size:.9375rem;font-weight:600;line-height:1.3;color:var(--ink)}
+.ab-box>span{display:block;font-size:.9375rem;line-height:1.4;color:var(--ink-2);margin-top:3px}
 /* a címek nem válnak el; négy doboznál kisebb belső margó */
 .ab-box b,.ab-fc b,.ab-pir b,.ab-sz,.ab-oh b,.ab-cap b,.ab-bl{hyphens:manual;-webkit-hyphens:manual}
 .ab-row.ab-k4 .ab-box{padding:10px 8px}
@@ -1305,7 +1310,7 @@ h1 .sz-num{font-size:.9375rem;vertical-align:.4em;margin-right:.15em}
 .ab-pir li{width:var(--w);min-width:min(100%,220px);margin:0;text-align:center;padding:10px 9%;background:color-mix(in srgb,var(--ab-acc) calc(34% - var(--k) * 20%),var(--card));clip-path:polygon(5% 0,95% 0,100% 100%,0 100%)}
 .ab-pir li:first-child{background:var(--ab-acc);clip-path:polygon(12% 0,88% 0,100% 100%,0 100%)}
 .ab-pir b{display:block;font-size:.9375rem;font-weight:600;line-height:1.3;color:var(--ink)}
-.ab-pir li span{display:block;font-size:.9375rem;line-height:1.4;color:var(--ink-2);margin-top:2px}
+.ab-pir li>span{display:block;font-size:.9375rem;line-height:1.4;color:var(--ink-2);margin-top:2px}
 .ab-pir li:first-child b{color:var(--ab-on)}
 .ab-pir li:first-child span{color:color-mix(in srgb,var(--ab-on) 82%,transparent)}
 /* ---- folyamatábra: idősáv (évszám | csomópont | lépés), a lépések között kis nyíl, az utolsó csomópont kitöltve ---- */
@@ -1319,8 +1324,8 @@ h1 .sz-num{font-size:.9375rem;vertical-align:.4em;margin-right:.15em}
 .ab-fn{grid-area:n;position:relative;z-index:1;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:2px solid var(--ab-acc);color:var(--ab-acc);font:600 .9375rem/1 var(--f-sans);font-variant-numeric:tabular-nums}
 .ab-fly li:last-child .ab-fn{background:var(--ab-acc);color:var(--ab-on)}
 .ab-fc{grid-area:c;min-width:0;padding-top:3px}
-.ab-fc b{display:block;font-size:.9375rem;font-weight:600;line-height:1.3;color:var(--ink)}
-.ab-fc span{display:block;font-size:.9375rem;line-height:1.45;color:var(--ink-2);margin-top:2px}
+.ab-fc>b{display:block;font-size:.9375rem;font-weight:600;line-height:1.3;color:var(--ink)}
+.ab-fc>span{display:block;font-size:.9375rem;line-height:1.45;color:var(--ink-2);margin-top:2px}
 @media (max-width:600px){
   .ab-fly.ab-fly-y li{grid-template-columns:28px minmax(0,1fr);grid-template-areas:"n y" "n c"}
   .ab-fly.ab-fly-y li:not(:last-child)::before{left:13px}
@@ -1362,3 +1367,8 @@ h1 .sz-num{font-size:.9375rem;vertical-align:.4em;margin-right:.15em}
 .lxc .prose>p{max-width:44em}
 .lx-end.lx-end{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
 .lx-end h3{margin:0 0 14px}
+
+/* a lap közvetlen sorai (címkék, gombok) nem tapadnak a szomszédjukhoz */
+:where(main)>.row{margin:16px 0}
+:where(main)>.eu-mebar{margin:36px 0 12px}
+:where(main)>.eu-mebar+*{margin-bottom:16px}
