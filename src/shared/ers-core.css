@@ -44,7 +44,7 @@
   --disp:var(--sans); --serif:var(--sans);
   --ease:cubic-bezier(.2,.7,.2,1); --dur:.15s;
   --r-ctl:0px; --r-fig:0px; --r-s:0px; --pill:0px; --shadow-pop:0 18px 50px -18px rgba(0,0,0,.5);
-  --t-s:.9375rem; --t-b:1.0625rem; --t-m:1.3125rem; --t-l:2rem; --t-xl:clamp(2.25rem,1.4rem + 2.9vw,3.25rem);
+  --t-s:.9375rem; --t-b:1.0625rem; --t-m:1.3125rem; --t-l:2rem; --t-xl:clamp(2.25rem,1.4rem + 2.9vw,3.25rem); --t-xxl:clamp(2.875rem,min(7vw,11.5svh),6.75rem);
   --g:max(24px,calc((100vw - 1304px)/2)); --top:64px; --bottombar:0px;
 }
 @media (max-width:860px){:root:root:root{--top:56px; --bottombar:68px}}

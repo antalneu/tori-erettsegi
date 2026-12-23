@@ -327,7 +327,7 @@
     /* képpel kezdődő oldalon a fejléc átlátszó, amíg az oldal tetején vagy */
     var heroOn = false;
     function onHero() {
-      var f = function () { var h = document.querySelector('.eg-he'); document.documentElement.classList.toggle('eg-ov', !!h && (window.scrollY || 0) < 40); };
+      var f = function () { var h = document.querySelector('.eg-he,.nb'); document.documentElement.classList.toggle('eg-ov', !!h && (window.scrollY || 0) < 40); };
       if (!heroOn) { heroOn = true; window.addEventListener('scroll', f, { passive: true }); }
       f(); if (window.requestAnimationFrame) requestAnimationFrame(f);
     }
