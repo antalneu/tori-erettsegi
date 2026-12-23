@@ -47,7 +47,7 @@
   --t-s:.9375rem; --t-b:1.0625rem; --t-m:1.3125rem; --t-l:2rem; --t-xl:clamp(2.25rem,1.4rem + 2.9vw,3.25rem); --t-xxl:clamp(2.875rem,min(7vw,11.5svh),6.75rem);
   --g:max(24px,calc((100vw - 1304px)/2)); --top:64px; --bottombar:0px;
 }
-@media (max-width:860px){:root:root:root{--top:56px; --bottombar:68px}}
+@media (max-width:860px){:root:root:root{--top:56px; --bottombar:59px}}
 @media (max-width:760px){:root:root:root{--g:18px}}
 html{font-synthesis-weight:none}
 .eg-lt,.eg-dk{background:var(--bg);color:var(--ink)}
@@ -100,12 +100,11 @@ button.ers-subj-b:hover,.ers-subj-b[aria-expanded="true"]{background:var(--fill)
   .ers-prim{display:none}
   .ers-prim+.ers-search{margin-left:auto}
   body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
-  .ers-bb{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
-  .ers-bb a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;font:400 12px var(--sans);color:var(--ink-3);text-decoration:none}
-  .ers-bb a .ers-i{width:22px;height:22px}
-  .ers-bb a[aria-current],.ers-bb a[aria-current] span{color:var(--ink);font-weight:600}
+  .ers-bb{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--line);padding:0 4px env(safe-area-inset-bottom)}
+  .ers-bb a{display:flex;align-items:center;justify-content:center;min-height:58px;font:600 var(--t-b)/1 var(--sans);color:var(--ink-3);text-decoration:none}
+  .ers-bb a[aria-current]{color:var(--ink);box-shadow:inset 0 3px var(--now)}
 }
-@media (max-width:359px){.ers-subj-b{padding:0 8px}}
+@media (max-width:359px){.ers-subj-b{padding:0 8px}.ers-bb a{font-size:var(--t-s)}}
 @media print{.ers-hd,.ers-bb{display:none!important}body{padding-bottom:0}}
 .ers-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .ers-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:0;border:1px solid var(--line-2,var(--line2,#b3b3b3));background:none;color:var(--ink,#000);font:inherit;font-weight:500;font-size:var(--t-b);line-height:1.2;cursor:pointer;text-decoration:none}

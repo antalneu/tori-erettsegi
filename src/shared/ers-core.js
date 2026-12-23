@@ -272,12 +272,8 @@
      ERS.shell.mount({ subj, home, subjects:[{k,short,href}], onSearch(), getTheme(), setTheme(t), extraSettings:[{label,href}] })
      ERS.shell.update(primary)  – primary: '' | 'tananyag' | 'gyakorlas' | 'haladas' | null */
   ERS.shell = (function () {
-    var PRIM = [['', 'Ma', 'ma'], ['tananyag', 'Tananyag', 'tananyag'], ['gyakorlas', 'Gyakorlás', 'gyakorlas'], ['haladas', 'Haladás', 'haladas']];
+    var PRIM = [['', 'Ma'], ['tananyag', 'Tananyag'], ['gyakorlas', 'Gyakorlás'], ['haladas', 'Haladás']];
     var IC = {
-      ma: '<rect x="3.75" y="5" width="16.5" height="15.25" rx="2.5"/><path d="M3.75 9.75h16.5M8 3v4M16 3v4"/><circle cx="12" cy="14.75" r="1.4" fill="currentColor" stroke="none"/>',
-      tananyag: '<path d="M12 6.75C10.2 5.4 7.7 4.75 4.5 4.75v13c3.2 0 5.7.65 7.5 2 1.8-1.35 4.3-2 7.5-2v-13c-3.2 0-5.7.65-7.5 2z"/><path d="M12 6.75v13"/>',
-      gyakorlas: '<path d="M14.75 5.25l4 4L8.5 19.5H4.5v-4z"/><path d="M12.5 7.5l4 4"/>',
-      haladas: '<path d="M4.5 19.5h15"/><path d="M7.5 16v-4.5M12 16V7.5M16.5 16v-6"/>',
       search: '<circle cx="11" cy="11" r="6.25"/><path d="M19.5 19.5l-3.9-3.9"/>',
       sliders: '<path d="M4.5 8h8.5M17.5 8h2M4.5 16h2M11 16h8.5"/><circle cx="15.25" cy="8" r="2.25"/><circle cx="8.75" cy="16" r="2.25"/>',
       down: '<path d="M7 10l5 5 5-5"/>'
@@ -299,7 +295,7 @@
         '<nav class="ers-prim" aria-label="Fő menü">' + PRIM.map(function (p) { return '<a data-p="' + p[0] + '" href="#/' + p[0] + '">' + p[1] + '</a>'; }).join('') + '</nav>' +
         '<button type="button" class="ers-search" data-ers="search"' + (cfg.subj === 'm' ? ' aria-haspopup="dialog"' : '') + ' aria-label="Keresés">' + ic('search') + '<span>Keresés</span></button>' +
         '<button type="button" class="ers-icon" data-ers="settings" aria-haspopup="dialog" aria-label="Beállítások">' + ic('sliders') + '</button></div>';
-      if (bb) bb.innerHTML = PRIM.map(function (p) { return '<a data-p="' + p[0] + '" href="#/' + p[0] + '">' + ic(p[2]) + '<span>' + p[1] + '</span></a>'; }).join('');
+      if (bb) bb.innerHTML = PRIM.map(function (p) { return '<a data-p="' + p[0] + '" href="#/' + p[0] + '">' + p[1] + '</a>'; }).join('');
       hd.addEventListener('click', function (e) {
         var t = e.target.closest('[data-ers],.ers-subj-b'); if (!t) return;
         if (t.classList.contains('ers-subj-b')) { toggleSubj(); return; }
