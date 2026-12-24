@@ -625,7 +625,7 @@ function lxAside(l, x) {
   const gr = (xs) => [['Évszámok', 'f-ev', 'f-yr'], ['Személyek', 'f-sz', 'f-ps'], ['Fogalmak', 'f-fo', 'f-cn']].map(g => [g[0], F.dl(xs.filter(q => q.c.startsWith(g[1])), g[2])]);
   const rest = (xs) => gr(xs).filter(g => g[1]).map(g => `<div class="f-gr"><h4>${g[0]}</h4>${g[1]}</div>`).join('');
   if (!A.length) return F.memo('Nevek és fogalmak', gr(B));
-  return F.memo('Ezt fejből tudd', gr(A), B.length ? `<details class="f-mo"><summary>Még ${B.length} évszám, név vagy fogalom, ami segít</summary>${rest(B)}</details>` : '');
+  return F.memo('Ezt fejből tudd', gr(A), B.length ? `<details class="f-mo"><summary>Még ${B.length} évszám, név vagy fogalom, ami segít</summary>${rest(B)}</details>` : '', 1);
 }
 /* a fő mondatban az utolsó félkövér rész kapja a sárga kiemelést, ha nincs külön megjelölve */
 const lxHi = (t) => /==/.test(t) ? t : String(t).replace(/\*\*([^*]+)\*\*(?![\s\S]*\*\*)/, '==$1==');
@@ -646,12 +646,12 @@ function lxOver(l, C, o) {
   const rq = []; T.forEach((x, i) => { const add = (t, e) => { const r = rq.find(q => q.t === t); const to = [lxTid(i), `${i + 2}. ${x.n}`, `#/tananyag/${id}/${lxTid(i)}`]; if (r) r.to.push(to); else rq.push({ t, s: e ? 'csak emelt szinten' : '', to: [to] }); }; (x.kov || []).forEach(t => add(esc(t))); (x.em || []).forEach(t => add(esc(t), 1)); });
   const ev = (b.evszamok || []), names = (k) => (b[k] || []).map(x => esc(x.nev)).join(', ');
   const line = ev.length > 1 && ev.length < 8, tk = TIMG[l.temakor];
-  const mn = F.key('A lényeg', inline(lxHi(b.lenyeg || l.rovid || ''))) +
+  const mn = F.key('', inline(lxHi(b.lenyeg || l.rovid || ''))) +
     F.b('Ezt tanulod meg', F.tiles(T.map((x, i) => ({ sid: lxTid(i), href: `#/tananyag/${id}/${lxTid(i)}`, img: x.im || V.tp(id, i, V.key(id, tk)), t: esc(x.n), k: esc(x.k || '') }))), 'f-full') +
     (ev.length > 1 ? F.b('A korszak egy vonalon', F.flow(ev.slice(0, 7).map(e => [esc(e.ev), inline(e.mi)])), 'f-full') : '') +
-    ((l.osszefoglalas || []).length ? F.b(`A lecke ${({ 3: 'három', 4: 'négy', 5: 'öt', 6: 'hat', 7: 'hét' })[l.osszefoglalas.length] || l.osszefoglalas.length} mondatban`, `<ul class="f-pts ln-pts hlx">${l.osszefoglalas.map(x => `<li>${inline(x)}</li>`).join('')}</ul>`) : '') +
-    F.b('Kötelező nevek és adatok', F.dl([!line && ev.length && { k: 'Évszámok', v: ev.map(e => `${esc(e.ev)}: ${inline(e.mi)}`).join('<br>') }, names('szemelyek') && { k: 'Személyek', v: names('szemelyek') }, names('fogalmak') && { k: 'Fogalmak', v: names('fogalmak') }].filter(Boolean))) +
-    (rq.length ? F.b('', ERS.more('Ezt kéri a követelmény', F.map(rq)), 'f-full') : '') +
+    ((l.osszefoglalas || []).length ? F.deep(`A lecke ${({ 3: 'három', 4: 'négy', 5: 'öt', 6: 'hat', 7: 'hét' })[l.osszefoglalas.length] || l.osszefoglalas.length} mondatban`, `<ul class="f-pts ln-pts hlx">${l.osszefoglalas.map(x => `<li>${inline(x)}</li>`).join('')}</ul>`) : '') +
+    F.deep('Kötelező nevek és adatok', F.dl([!line && ev.length && { k: 'Évszámok', v: ev.map(e => `${esc(e.ev)}: ${inline(e.mi)}`).join('<br>') }, names('szemelyek') && { k: 'Személyek', v: names('szemelyek') }, names('fogalmak') && { k: 'Fogalmak', v: names('fogalmak') }].filter(Boolean))) +
+    (rq.length ? F.deep('Ezt kéri a követelmény', F.map(rq)) : '') +
     `<p class="lx-note">${o.done ? 'A lecke kész.' : o.left ? `Kb. ${o.left} perc van hátra.` : 'Minden részét elolvastad.'}${o.sets ? ` ${o.sets} / ${SETS.length} érettségin volt belőle feladat.` : ''}${pre.length ? ` Előtte érdemes átnézni: ${pre.map(x => lessonLink(x)).join(', ')}.` : ''}</p>`;
   const as = (a.erettsegi ? F.box('Így kérdezik', lxAsk(a.erettsegi)) : '') + (l.reszletek || []).filter(g => g.tipus === 'tipp').map(g => F.box(esc(g.cim), `<ul>${g.pontok.map(x => `<li>${inline(x)}</li>`).join('')}</ul>`)).join('');
   return F.sec({ id: 'lenyeg', n: 'Áttekintés', t: 'Áttekintés', h: 1, mn, as, wide: 1 });
@@ -661,25 +661,33 @@ const lxPt = (l, r) => { const [g, i] = String(r).split('.'); return l.reszletek
 function lxPoints(pts) {
   const r = F.kv(pts); return r ? F.table(null, r.map(x => [inline(x[0]), inline(x[1])])) : lxUl(pts);
 }
-/* 2–6. Téma: kiemelt mondat, szöveg, részletek (táblázat vagy lista), ábrák, okok, következmények, térkép, „Megy már?” */
+/* 2–6. Téma: kiemelt mondat, a téma vázlata (történet, két oldal vagy részek), ábra, térkép, „Ezt fejből tudd”, „Megy már?”, a végén csukva a részletek */
 function lxTopic(l, c, im) {
   const x = c.topic, j = String(l.jellemzes || '').split(/\n\s*\n/), T = lxTopics(l), last = c.i === T.length - 1, z = l.osszefuggesek || {};
   const maps = x.tk ? lessonMaps(l) : [], at = x.tk ? l.atlasz || [] : [];
-  let mn = F.key(x.l0 ? esc(x.l0) : 'A legfontosabb', inline(x.l || ''));
-  if ((x.j || []).length) mn += `<div class="f-b prose hlx"><h3>Röviden</h3>${md(x.j.map(i => j[i]).join('\n\n'))}</div>`;
+  /* ami a vázlat mellett is mond valami újat, az elöl marad; a folyamatábra a történet mellett ismétlés, az a részletekhez kerül */
+  const va = x.va || {}, ab = (x.ab || []).map(k => (l.abrak || []).find(a => a.id === k)).filter(Boolean), dbl = (a) => (va.s && a.tipus === 'folyamat') || (va.r && a.tipus === 'osszevetes');
+  const plan = F.plan(va, inline), out = va.a ? ab.slice(0, 1) : [], up = ab.filter(a => !out.includes(a) && !dbl(a)), down = ab.filter(dbl);
+  let mn = F.key(x.l0 ? esc(x.l0) : '', inline(x.l || '')) + (plan ? F.b('', plan, 'f-full f-out hlx') : '') + abrakHTML(l, out.concat(up).map(a => a.id));
+  const atl = at.length ? `<p class="lx-note">${maps.length ? 'Az atlaszban' : 'Az érettségin használható atlaszban'}: ${at.map(x => `${esc(x.cim)} (${esc(x.oldal)})`).join(', ')}.</p>` : '';
+  if (maps.length) mn += F.b('Térkép', maps.map(m => mapFigureHTML(m, true)).join('') + atl);
+  /* „Részletesen”: a teljes magyarázat egy csukott sorban a téma végén */
+  let de = '';
+  if ((x.j || []).length) de += F.b('A teljes történet', md(x.j.map(i => j[i]).join('\n\n')), 'prose hlx');
   (x.b || []).forEach(b => {
-    if (b.r) mn += F.b(esc(b.h || l.reszletek[+String(b.r[0]).split('.')[0]].cim), lxPoints(b.r.map(r => lxPt(l, r))), 'hlx');
-    else if (b.t) mn += F.b(esc(b.h), F.table(b.t[0].map(esc), b.t.slice(1).map(r => r.map(inline)), { cap: b.h }), 'hlx');
-    else if (b.k) mn += F.b(esc(b.h), F.two(b.k.map(q => [esc(q[0]), `<ul>${q.slice(1).map(p => `<li>${inline(p)}</li>`).join('')}</ul>`])), 'hlx');
+    if (b.r) de += F.b(esc(b.h || l.reszletek[+String(b.r[0]).split('.')[0]].cim), lxPoints(b.r.map(r => lxPt(l, r))), 'hlx');
+    else if (b.t) de += F.b(esc(b.h), F.table(b.t[0].map(esc), b.t.slice(1).map(r => r.map(inline)), { cap: b.h }), 'hlx');
+    else if (b.k) de += F.b(esc(b.h), F.two(b.k.map(q => [esc(q[0]), `<ul>${q.slice(1).map(p => `<li>${inline(p)}</li>`).join('')}</ul>`])), 'hlx');
   });
-  mn += abrakHTML(l, x.ab || []);
-  if ((x.ok || []).length) mn += F.b('Miért történt, és mi lett belőle?', `<ol class="f-cau hlx">${x.ok.map(i => l.miert[i]).map(o => `<li><p class="f-ok"><b class="f-lb">Ok:</b>${inline(o.ok)}</p><p class="f-ef"><b>Következmény:</b> ${inline(o.okozat)}</p></li>`).join('')}</ol>`);
-  if ((x.kv || []).length) mn += F.b('Hosszabb távon', `<ul class="f-pts f-kv hlx">${x.kv.map(i => `<li>${inline(l.kovetkezmenyek[i])}</li>`).join('')}</ul>`);
-  if (maps.length || at.length) mn += F.b(maps.length ? 'Térkép' : 'Az atlaszban', maps.map(m => mapFigureHTML(m, true)).join('') + (at.length ? `<p class="lx-note">${maps.length ? 'Az atlaszban' : 'Az érettségin használható atlaszban'}: ${at.map(x => `${esc(x.cim)} (${esc(x.oldal)})`).join(', ')}.</p>` : ''));
-  if (last && (z.magyar || z.egyetemes)) mn += F.b('Nagyobb összefüggés', F.two([z.magyar && ['Magyar történelem', md(z.magyar)], z.egyetemes && ['Egyetemes történelem', md(z.egyetemes)]].filter(Boolean)), 'hlx');
+  de += abrakHTML(l, down.map(a => a.id));
+  if ((x.ok || []).length) de += F.b('Mi miért történt?', F.why(x.ok.map(i => l.miert[i]).map(o => [inline(o.ok), inline(o.okozat)])), 'hlx');
+  if ((x.kv || []).length) de += F.b('Mi lett belőle hosszabb távon?', `<ul class="f-pts f-kv hlx">${x.kv.map(i => `<li>${inline(l.kovetkezmenyek[i])}</li>`).join('')}</ul>`);
+  if (last && (z.magyar || z.egyetemes)) de += F.b('Nagyobb összefüggés', F.two([z.magyar && ['Magyar történelem', md(z.magyar)], z.egyetemes && ['Egyetemes történelem', md(z.egyetemes)]].filter(Boolean)), 'hlx');
+  if (!maps.length) de += F.b('Az atlaszban', atl);
   const qs = (x.q || []).map(id => QUIZ[l.id].find(q => q.id === id)).filter(Boolean);
   mn += lxAside(l, x);
   if (qs.length) mn += F.quiz('Megy már?', qs.map(q => quizHTML(l, q)));
+  if (de) mn += F.deep('Részletesen', de);
   return F.sec({ id: c.id, i: c.i, n: x.n, t: esc(x.c), k: esc(x.k || ''), img: x.im || im, pos: x.pos, kov: (x.kov || []).map(esc).concat((x.em || []).map(e => esc(e) + ' (emelt szint)')), mn, wide: 1 });
 }
 /* Gyakorlás: évszámok fejből, gyors kérdések, a módszer és a kidolgozott példák, saját feladatok; oldalt a gyakori hibák. A mentési kulcsok a régiek. */
@@ -950,7 +958,7 @@ function abraBody(a) {
 function abraSec(l, a) { return lxTid(Math.max(0, lxTopics(l).findIndex(t => (t.ab || []).includes(a.id)))); }   /* melyik témában van az ábra */
 function abrakHTML(l, ids) {
   return ids.map(id => (l.abrak || []).find(a => a.id === id)).filter(Boolean).map(a => ERS.film.b(inline(a.cim), `<figure class="abra ab-t-${esc(a.tipus)}" id="abra-${esc(a.id)}" tabindex="-1" aria-label="${esc(AB_KIND[a.tipus] || 'Ábra')}">
-    ${a.tipus === 'osszevetes' ? ERS.film.table([''].concat(a.oszlopok.map(inline)), a.sorok.map(r => [inline(r.szempont)].concat(r.ertekek.map(inline))), { cap: String(a.cim).replace(/\*/g, '') }) : `<div class="ab-body">${abraBody(a)}</div>`}
+    ${a.tipus === 'osszevetes' && a.oszlopok.length === 2 ? ERS.film.plan({ o: a.oszlopok, r: a.sorok.map(r => [r.szempont].concat(r.ertekek)) }, inline) : a.tipus === 'osszevetes' ? ERS.film.table([''].concat(a.oszlopok.map(inline)), a.sorok.map(r => [inline(r.szempont)].concat(r.ertekek.map(inline))), { cap: String(a.cim).replace(/\*/g, '') }) : `<div class="ab-body">${abraBody(a)}</div>`}
     ${a.magyarazat || a.kerdes ? `<figcaption>${a.magyarazat ? `<p class="ab-mag">${inline(a.magyarazat)}</p>` : ''}${a.kerdes ? `<details class="ab-q"><summary>Gondold végig</summary><p>${inline(a.kerdes)}</p></details>` : ''}</figcaption>` : ''}</figure>`, 'hlx')).join('');
 }
 /* ---- fogalom- és rövidítés-magyarázat koppintásra ---- */

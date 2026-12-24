@@ -617,7 +617,7 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
   .f-fl{grid-auto-flow:row;gap:12px;margin-left:5px;border-top:0;border-left:2px solid var(--ink)}
   .f-fl.f-fl>li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:0 0 0 18px;font-size:var(--t-b);align-items:baseline}
   .f-fl>li::before{left:-6px;top:7px}
-  .f-two,.f-qs,.f-cau>li{grid-template-columns:minmax(0,1fr)}
+  .f-two,.f-qs{grid-template-columns:minmax(0,1fr)}
   .f-mn .f-dl>div{grid-template-columns:minmax(0,1fr)}
   .f-rec>li{grid-template-columns:104px minmax(0,1fr);gap:12px}
   .f-t.f-t:not([class*=" n"]) tbody th{width:112px;hyphens:auto}
@@ -662,14 +662,105 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 .f-ti b{padding:0 18px;font-size:1.125rem;font-weight:600;line-height:1.3}
 .f-ti a>span:last-child{margin-top:4px;padding:0 18px;font-size:var(--t-s);line-height:1.45;color:var(--ink-3)}
 .f-ti a:hover b{text-decoration:underline;text-underline-offset:4px}
-/* ok és következmény egymás mellett, nyíllal */
-.f-wd .f-cau{display:grid;gap:14px}
-.f-wd .f-cau>li{position:relative;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0 44px;padding:0;border:0;align-items:stretch}
-.f-wd .f-cau p{padding:16px 0;line-height:1.5}
-.f-wd .f-cau .f-ok{border-top:1px solid var(--line);color:var(--ink-2)}
-.f-wd .f-cau .f-ef{position:relative;padding:16px 20px;background:var(--raised)}
-.f-wd .f-cau .f-ef::before{content:"";position:absolute;left:-30px;top:24px;width:9px;height:9px;border:solid var(--ink);border-width:1.75px 1.75px 0 0;transform:rotate(45deg)}
-.f-cau .f-lb,.f-wd .f-ef>b:first-child{display:block;margin-bottom:3px;font:600 var(--t-s)/1.4 var(--sans);color:var(--ink-3)}
+/* a téma vázlata: történet (idővonal kötőszavakkal), két oldal vagy részek; ez a téma fő ábrája */
+.f-wd .f-mn .f-out.f-out{margin-top:40px;padding-top:0;border-top:0}
+.f-va{width:100%;max-width:none!important;margin:0;padding:0;list-style:none}
+.f-va.f-va li{margin:0}
+.lxc .f-mn .f-va h3{margin:0;font:600 var(--t-m)/1.25 var(--sans);text-wrap:balance}
+.f-va p{margin:6px 0 0;color:var(--ink-2);line-height:1.5;text-wrap:pretty}
+.f-va p mark,.f-va td mark{color:var(--hilite-ink)}
+.f-vw{display:block;font-size:1.75rem;font-weight:500;line-height:1.15;font-variant-numeric:tabular-nums}
+.f-vw,.f-vw *{text-decoration:none!important;border:0!important}
+.f-va thead *,.f-va h3 *{font-weight:inherit}
+.f-vs i{font-style:normal;font-size:var(--t-b);font-weight:600;line-height:1.3;color:var(--ink-3)}
+.f-vs>li{position:relative}
+.f-vs>li::before{content:"";position:absolute;z-index:1;width:12px;height:12px;background:var(--ink)}
+.f-vs>li:last-child::before{background:var(--hilite);box-shadow:0 0 0 1px var(--ink)}
+/* függőlegesen: telefonon mindig, gépen az öt- és hatlépéses */
+.f-vs>li{padding:0 0 30px 30px;border-left:2px solid var(--line-2,var(--line))}
+.f-vs>li:last-child{padding-bottom:0;border-color:transparent}
+.f-vs>li::before{left:-7px;top:9px}
+.f-vs.ny>li::before{top:7px}
+.f-vs i{display:block;margin:0 0 6px}
+.f-vs>li:has(>i)::before{top:36px}
+.f-vs.ny>li:has(>i)::before{top:34px}
+.f-vs .f-vw{margin-bottom:4px}
+.f-vk{border-collapse:collapse;table-layout:fixed}
+.lxc .f-vk.f-vk :is(th,td){padding:16px 28px 16px 0;border:0;border-top:1px solid var(--line);background:none;text-align:left;vertical-align:top;font-size:var(--t-b);line-height:1.5;color:var(--ink)}
+.lxc .f-vk.f-vk tbody th{width:19%;font-weight:600;color:var(--ink-3)}
+.lxc .f-vk.f-vk thead :is(th,td){padding-top:0;border-top:0}
+.lxc .f-vk.f-vk thead td{width:19%}
+.lxc .f-vk.f-vk thead th{font-size:1.75rem;font-weight:500;line-height:1.2}
+.lxc .f-vk.f-vk :is(th,td):last-child{padding:16px 0 16px 28px;border-left:1px solid var(--line)}
+.lxc .f-vk.f-vk thead th:last-child{padding-top:0}
+.f-vp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px 28px}
+.f-vp>li{padding-top:16px;border-top:2px solid var(--ink)}
+.f-vp.n4{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* példa feliratokkal: a szó vagy mondat részei, alattuk, hogy mi a szerepük */
+.f-ve{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:40px 28px}
+.f-va .f-sg{display:flex;flex-wrap:wrap;gap:22px 14px;margin:0;color:var(--ink)}
+.f-sg>span{display:flex;flex-direction:column;max-width:100%}
+.f-sg b{padding-bottom:8px;border-bottom:3px solid var(--ink);font-size:1.75rem;font-weight:500;line-height:1.25}
+.f-sg small{padding-top:8px;font-size:var(--t-b);line-height:1.35;color:var(--ink-3)}
+.f-sg.w b{font-size:var(--t-l)}
+.f-sg.j{gap:22px 4px}
+.f-sg.j small{padding-right:12px}
+.f-va .f-sg+p{margin-top:18px;max-width:46rem;font-size:var(--t-m);line-height:1.4;color:var(--ink)}
+@media (min-width:1001px){
+  .f-vs:is(.n3,.n4){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto 1fr;gap:0 30px}
+  .f-vs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .f-vs:is(.n3,.n4)>li{display:grid;grid-row:1/4;grid-template-rows:subgrid;padding:44px 0 0;border:0}
+  .f-vs:is(.n3,.n4) .f-vw{grid-row:1}.f-vs:is(.n3,.n4) h3{grid-row:2}.f-vs:is(.n3,.n4) p{grid-row:3}
+  .f-vs:is(.n3,.n4)>li::before,.f-vs:is(.n3,.n4)>li:has(>i)::before{left:0;top:7px}
+  .f-vs:is(.n3,.n4)>li::after{content:"";position:absolute;left:0;right:-30px;top:12px;height:2px;background:var(--line-2,var(--line))}
+  .f-vs:is(.n3,.n4)>li:last-child::after{display:none}
+  .f-vs:is(.n3,.n4) i{position:absolute;z-index:1;right:calc(100% + 18px);top:1px;margin:0;padding:0 10px;background:var(--bg,var(--card));white-space:nowrap}
+  .f-vs.l>li{display:grid;grid-template-columns:232px minmax(0,1fr);gap:0 74px;margin-left:0;padding:0 0 34px;border:0}
+  .f-vs.l>li::before,.f-vs.l>li:has(>i)::before{left:263px;top:9px}
+  .f-vs.l>li::after{content:"";position:absolute;left:268px;top:9px;bottom:-9px;width:2px;background:var(--line-2,var(--line))}
+  .f-vs.l>li:last-child{padding-bottom:0}.f-vs.l>li:last-child::after{display:none}
+  .f-vs.l .f-vw{grid-column:1;grid-row:1/3;text-align:right}
+  .f-vs.l :is(h3,p){grid-column:2;max-width:42rem}
+  .f-vs.l h3{padding-top:2px}
+  .f-vs.l i{position:absolute;right:calc(100% - 252px);top:-32px;z-index:1;margin:0}
+  /* dátum nélküli lépések: három hasáb, a kötőszó a vonalon */
+  .f-vs.l.ny{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 30px}
+  .f-vs.l.ny>li{display:block;padding:40px 0 0}
+  .f-vs.l.ny>li::before,.f-vs.l.ny>li:has(>i)::before{left:0;top:7px}
+  .f-vs.l.ny>li::after{left:0;right:-30px;top:12px;bottom:auto;width:auto;height:2px}
+  .f-vs.l.ny>li:nth-child(3)::after{right:0}
+  .f-vs.l.ny i{left:22px;right:auto;top:1px;padding:0 10px;background:var(--bg,var(--card))}
+}
+@media (max-width:760px){
+  .f-vw,.lxc .f-vk.f-vk thead th,.f-sg b{font-size:1.5rem}
+  .f-vk,.f-vk :is(thead,tbody){display:block}
+  .f-vk tr{display:grid;grid-template-columns:1fr 1fr}
+  .f-vk thead td{display:none}
+  .lxc .f-vk.f-vk tbody th{grid-column:1/-1;width:auto;padding:14px 0 4px}
+  .lxc .f-vk.f-vk tbody td{border-top:0;padding:0 14px 16px 0}
+  .lxc .f-vk.f-vk :is(td,thead th):last-child{padding:0 0 16px 14px}
+  .f-vp.f-vp{grid-template-columns:minmax(0,1fr);gap:24px}
+}
+/* a téma végén egyetlen csukott sor: a teljes magyarázat */
+.f-wd .f-mn>.f-de.f-de{margin:56px 0 0;border-width:1px 0;background:none}
+.f-wd .f-mn>.f-de.f-de+.f-de{margin-top:-1px}
+.f-de>summary{min-height:72px;padding:8px 6px 8px 0;font-size:var(--t-m)}
+.f-de .lx-note{margin-top:0}
+.f-de>.ers-more-b{padding:0 0 32px}
+.f-wd .f-mn .f-de .f-b:first-child{margin-top:12px;padding-top:0;border-top:0}
+/* „Takard le”: a válasz helyén gomb */
+.f-fj{position:relative}
+.f-cv{margin:0 0 22px}
+.f-cvb{min-height:44px;padding:0;border:0;background:none;color:var(--ink-3);font:600 var(--t-b)/1.4 var(--sans);text-align:left;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+@media (min-width:761px){.f-cv{position:absolute;top:26px;right:32px;margin:0}}
+@media print{.f-cv,.f-cvd{display:none}.f-gr dd[hidden]{display:block!important}.f-vs i{background:none}}
+/* az ok és a hatása folyó mondatként: a hatás behúzva, vonallal kötve az okhoz */
+.f-wd .f-cau{display:grid;gap:22px;max-width:46rem}
+.f-wd .f-cau>li{display:block;padding:0;border:0}
+.f-wd .f-cau p{line-height:1.55}
+.f-wd .f-cau .f-ok{font-weight:600}
+.f-wd .f-cau .f-ef{position:relative;margin-top:8px;padding-left:34px}
+.f-wd .f-cau .f-ef::before{content:"";position:absolute;left:6px;top:0;width:16px;height:.8em;border:solid var(--ink-3);border-width:0 0 1.5px 1.5px}
 /* „Ezt fejből tudd”: nagy évszámok, alatta nevek és fogalmak két hasábban */
 .f-wd .f-mn .f-fj,.f-wd .f-mn .f-qz{padding:32px;border-top:0;background:var(--raised)}
 .f-wd .f-mn .f-fj>h3:first-child{margin-bottom:24px}
@@ -723,17 +814,14 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 }
 @media (max-width:760px){
   .f-wd .f-key p{font-size:1.5rem}
-  .f-wd .f-mn :is(.f-b,.f-w){margin-top:40px;padding-top:24px}
+  .f-wd .f-mn :is(.f-b:not(.f-key),.f-w){margin-top:40px;padding-top:24px}
+  .f-wd .f-co{margin-top:18px}
   .f-wd .f-mn :is(.f-fj,.f-qz){margin-inline:calc(-1*var(--g));padding:26px var(--g)}
   .f-ti{grid-template-columns:minmax(0,1fr);gap:10px}
   .f-ti.f-ti>li:nth-child(n){grid-column:auto}
   .f-ti:not(.np) a{display:grid;grid-template-columns:116px minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 16px;padding:0 14px 14px 0}
   .f-ti .eg-im{grid-row:1/3;height:auto;min-height:104px;margin:0 0 -14px}
   .f-ti:not(.np) b{padding:14px 0 0}.f-ti:not(.np) a>span:last-child{padding:0}
-  .f-wd .f-cau>li{grid-template-columns:minmax(0,1fr)}
-  .f-wd .f-cau .f-ok{padding-bottom:30px}
-  .f-wd .f-cau .f-ef{padding:16px 18px}
-  .f-wd .f-cau .f-ef::before{left:20px;top:-22px;transform:rotate(135deg)}
   .f-fj>.f-mo{margin-top:24px}
   .f-gr .f-dl{grid-template-columns:minmax(0,1fr);gap:18px}
   .f-gr .f-dl.f-yr{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
