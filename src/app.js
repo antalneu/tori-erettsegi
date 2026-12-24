@@ -668,7 +668,7 @@ function lxTopic(l, c, im) {
   /* ami a vázlat mellett is mond valami újat, az elöl marad; a folyamatábra a történet mellett ismétlés, az a részletekhez kerül */
   const va = x.va || {}, ab = (x.ab || []).map(k => (l.abrak || []).find(a => a.id === k)).filter(Boolean), dbl = (a) => (va.s && a.tipus === 'folyamat') || (va.r && a.tipus === 'osszevetes');
   const plan = F.plan(va, inline), out = va.a ? ab.slice(0, 1) : [], up = ab.filter(a => !out.includes(a) && !dbl(a)), down = ab.filter(dbl);
-  let mn = F.key(x.l0 ? esc(x.l0) : '', inline(x.l || '')) + (plan ? F.b('', plan, 'f-full f-out hlx') : '') + abrakHTML(l, out.concat(up).map(a => a.id));
+  let mn = F.key(x.l0 ? esc(x.l0) : '', inline(x.l || '')) + (plan ? F.b('', plan, 'f-full f-out hlx') : '') + abrakHTML(l, out.map(a => a.id), F.text(va.d, inline)) + abrakHTML(l, up.map(a => a.id));
   const atl = at.length ? `<p class="lx-note">${maps.length ? 'Az atlaszban' : 'Az érettségin használható atlaszban'}: ${at.map(x => `${esc(x.cim)} (${esc(x.oldal)})`).join(', ')}.</p>` : '';
   if (maps.length) mn += F.b('Térkép', maps.map(m => mapFigureHTML(m, true)).join('') + atl);
   /* „Részletesen”: a teljes magyarázat egy csukott sorban a téma végén */
@@ -956,10 +956,10 @@ function abraBody(a) {
 }
 /* ábrák a témák szövegében: az összevetés táblázat, a többi vonalas ábra; ids: ábraazonosítók a kért sorrendben */
 function abraSec(l, a) { return lxTid(Math.max(0, lxTopics(l).findIndex(t => (t.ab || []).includes(a.id)))); }   /* melyik témában van az ábra */
-function abrakHTML(l, ids) {
+function abrakHTML(l, ids, ex) {
   return ids.map(id => (l.abrak || []).find(a => a.id === id)).filter(Boolean).map(a => ERS.film.b(inline(a.cim), `<figure class="abra ab-t-${esc(a.tipus)}" id="abra-${esc(a.id)}" tabindex="-1" aria-label="${esc(AB_KIND[a.tipus] || 'Ábra')}">
     ${a.tipus === 'osszevetes' && a.oszlopok.length === 2 ? ERS.film.plan({ o: a.oszlopok, r: a.sorok.map(r => [r.szempont].concat(r.ertekek)) }, inline) : a.tipus === 'osszevetes' ? ERS.film.table([''].concat(a.oszlopok.map(inline)), a.sorok.map(r => [inline(r.szempont)].concat(r.ertekek.map(inline))), { cap: String(a.cim).replace(/\*/g, '') }) : `<div class="ab-body">${abraBody(a)}</div>`}
-    ${a.magyarazat || a.kerdes ? `<figcaption>${a.magyarazat ? `<p class="ab-mag">${inline(a.magyarazat)}</p>` : ''}${a.kerdes ? `<details class="ab-q"><summary>Gondold végig</summary><p>${inline(a.kerdes)}</p></details>` : ''}</figcaption>` : ''}</figure>`, 'hlx')).join('');
+    ${a.magyarazat || a.kerdes ? `<figcaption>${a.magyarazat ? `<p class="ab-mag">${inline(a.magyarazat)}</p>` : ''}${a.kerdes ? `<details class="ab-q"><summary>Gondold végig</summary><p>${inline(a.kerdes)}</p></details>` : ''}</figcaption>` : ''}</figure>${ex || ''}`, 'hlx')).join('');
 }
 /* ---- fogalom- és rövidítés-magyarázat koppintásra ---- */
 let GLOSS = null;

@@ -668,6 +668,11 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 .f-va.f-va li{margin:0}
 .lxc .f-mn .f-va h3{margin:0;font:600 var(--t-m)/1.25 var(--sans);text-wrap:balance}
 .f-va p{margin:6px 0 0;color:var(--ink-2);line-height:1.5;text-wrap:pretty}
+.f-va h3+p:not(:last-child){color:var(--ink)}
+.f-va .f-vd{margin-top:8px}
+.f-vt{max-width:46rem;margin-top:26px}
+.f-vt p{margin:0;line-height:1.6;text-wrap:pretty}
+.f-vt p+p{margin-top:.85em}
 .f-va p mark,.f-va td mark{color:var(--hilite-ink)}
 .f-vw{display:block;font-size:1.75rem;font-weight:500;line-height:1.15;font-variant-numeric:tabular-nums}
 .f-vw,.f-vw *{text-decoration:none!important;border:0!important}
@@ -707,10 +712,10 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 .f-sg.j small{padding-right:12px}
 .f-va .f-sg+p{margin-top:18px;max-width:46rem;font-size:var(--t-m);line-height:1.4;color:var(--ink)}
 @media (min-width:1001px){
-  .f-vs:is(.n3,.n4){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto 1fr;gap:0 30px}
+  .f-vs:is(.n3,.n4){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto auto 1fr;gap:0 30px}
   .f-vs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .f-vs:is(.n3,.n4)>li{display:grid;grid-row:1/4;grid-template-rows:subgrid;padding:44px 0 0;border:0}
-  .f-vs:is(.n3,.n4) .f-vw{grid-row:1}.f-vs:is(.n3,.n4) h3{grid-row:2}.f-vs:is(.n3,.n4) p{grid-row:3}
+  .f-vs:is(.n3,.n4)>li{display:grid;grid-row:1/5;grid-template-rows:subgrid;padding:44px 0 0;border:0}
+  .f-vs:is(.n3,.n4) .f-vw{grid-row:1}.f-vs:is(.n3,.n4) h3{grid-row:2}.f-vs:is(.n3,.n4) p{grid-row:3}.f-vs:is(.n3,.n4) .f-vd{grid-row:4}
   .f-vs:is(.n3,.n4)>li::before,.f-vs:is(.n3,.n4)>li:has(>i)::before{left:0;top:7px}
   .f-vs:is(.n3,.n4)>li::after{content:"";position:absolute;left:0;right:-30px;top:12px;height:2px;background:var(--line-2,var(--line))}
   .f-vs:is(.n3,.n4)>li:last-child::after{display:none}
@@ -719,7 +724,7 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
   .f-vs.l>li::before,.f-vs.l>li:has(>i)::before{left:263px;top:9px}
   .f-vs.l>li::after{content:"";position:absolute;left:268px;top:9px;bottom:-9px;width:2px;background:var(--line-2,var(--line))}
   .f-vs.l>li:last-child{padding-bottom:0}.f-vs.l>li:last-child::after{display:none}
-  .f-vs.l .f-vw{grid-column:1;grid-row:1/3;text-align:right}
+  .f-vs.l .f-vw{grid-column:1;grid-row:1/4;text-align:right}
   .f-vs.l :is(h3,p){grid-column:2;max-width:42rem}
   .f-vs.l h3{padding-top:2px}
   .f-vs.l i{position:absolute;right:calc(100% - 252px);top:-32px;z-index:1;margin:0}
@@ -914,3 +919,26 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 
 /* világos módban a képsáv fekete lap marad: ott kell a belső margó */
 @media (min-width:761px){:root[data-theme="light"] :is(.f-op,.lx:not(.lx-np,.wk)>.lx-head.lx-head){padding-left:28px}}
+
+/* magyar, történelem: a téma és a lecke képe majdnem teljes egészében látszik – gépen a cím mellett, telefonon fölötte */
+@media screen and (min-width:761px){
+  :root:is([data-subj=t],[data-subj=m]) .f-op:has(img){display:grid;grid-template-columns:minmax(0,1fr) 46%;gap:0 28px;min-height:0;padding:0}
+  :root:is([data-subj=t],[data-subj=m]) .f-op:has(.po img){grid-template-columns:minmax(0,1fr) 30%}
+  :root:is([data-subj=t],[data-subj=m]) .f-op>.eg-im{position:relative;order:2;z-index:0;aspect-ratio:3/2}
+  :root:is([data-subj=t],[data-subj=m]) .f-op>.eg-im.po{aspect-ratio:5/6}
+  :root:is([data-subj=t],[data-subj=m]) .f-op:has(img)>.f-ot{padding-bottom:22px}
+  :root:is([data-subj=t],[data-subj=m]) .lx:not(.lx-np)>.lx-head.lx-head:has(>.eg-im img){min-height:clamp(270px,25vw,344px);padding-right:calc(48% + 28px)}
+  :root:is([data-subj=t],[data-subj=m]) .lx-head>.eg-im{left:auto;width:48%}
+  :root:is([data-subj=t],[data-subj=m]) .lx-head>.eg-im.po{width:30%}
+  :root:is([data-subj=t],[data-subj=m]) :is(.f-op,.lx-head)>.eg-im img{left:0;right:auto;width:100%;-webkit-mask-image:linear-gradient(90deg,#0000,#000 14%);mask-image:linear-gradient(90deg,#0000,#000 14%)}
+  :root:is([data-subj=t],[data-subj=m]) :is(.f-op,.lx-head)>.eg-im::after{display:none}
+}
+@media screen and (max-width:760px){
+  :root:is([data-subj=t],[data-subj=m]) .f-op:has(img){display:block;padding:0 18px 16px}
+  :root:is([data-subj=t],[data-subj=m]) .f-op:has(img)>.eg-im{position:relative;display:block;margin:0 -18px -20px;aspect-ratio:3/2}
+  :root:is([data-subj=t],[data-subj=m]) .f-op>.eg-im::after{background:linear-gradient(0deg,#000,#0000 34%)}
+  :root:is([data-subj=t],[data-subj=m]) .lx:not(.lx-np)>.lx-head.lx-head:has(>.eg-im img){min-height:0}
+  :root:is([data-subj=t],[data-subj=m]) .lx-head:has(>.eg-im img)>.crumbs{margin-bottom:calc(66.7vw - 72px)}
+  :root:is([data-subj=t],[data-subj=m]) .lx-head>.eg-im{bottom:auto;height:66.7vw}
+  :root:is([data-subj=t],[data-subj=m]) .lx-head>.eg-im::after{background:linear-gradient(180deg,#000000b8 50px,#0000 110px),linear-gradient(0deg,#000,#0000 34%)}
+}
