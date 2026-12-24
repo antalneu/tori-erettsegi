@@ -100,7 +100,7 @@ def main():
         # a lecke részei („Film”, DESIGN.md): Áttekintés, a témák, Gyakorlás, Érettségi; a rész végére érve a lépései mentődnek
         # minden leckében: minden évszám, szereplő, fogalom, ok és következmény pontosan egyszer ott van a témák között; a kulcselemek nyitva,
         # a többi „Még N” alatt lehet, helyes darabszámmal; a korszak vonalán valódi évszámok vannak
-        folded = None
+        folded = None; fej = json.loads((ROOT / 'src' / 'data' / 'fejezetek.json').read_text(encoding='utf-8'))
         for f in sorted((ROOT / 'src' / 'data').glob('leckek-*.json')):
             lk = json.loads(f.read_text(encoding='utf-8')); lk = lk if isinstance(lk, list) else lk['leckek']
             for l in lk:
@@ -108,6 +108,7 @@ def main():
                 r = page.evaluate("""() => { const T = [...document.querySelectorAll('.lxc[data-sec^="tananyag"]')], s = q => T.flatMap(t => [...t.querySelectorAll(q)]), n = q => s(q).length;
                   return { ax: [...document.querySelectorAll('#sec-lenyeg .f-fl b')].map(t => t.textContent.trim()), ev: n('.f-dl>.f-ev'), sz: n('.f-dl>.f-sz'), fo: n('.f-dl>.f-fo'), ok: n('.f-cau>li'), kv: n('.f-kv>li'),
                     ids: new Set(s('.f-dl>[id]').map(e => e.id)).size, key: n('.f-dl>.key'), hidKey: n('details .f-dl>.key'), fold: (s('details.f-mo [id^="fo-"]')[0] || {}).id || '',
+                    vd: T.map(t => [...t.querySelectorAll('.f-vd, .f-vt > p')].filter(e => !e.closest('details')).length),
                     folds: s('details.f-mo').map(x => [x.querySelector('summary').textContent, x.querySelectorAll('.f-dl>div').length]) }; }""")
                 rossz = [t for t in r['ax'] if any(int(y) > 2030 for y in re.findall(r'\d+', t)) or not re.search(r'\d', t)]
                 if rossz: fail(f'{l["id"]}: hibás évszám a korszak vonalán: {rossz}')
@@ -115,6 +116,8 @@ def main():
                 if r['ids'] != r['sz'] + r['fo']: fail(f'{l["id"]}: a szereplők és fogalmak horgonyai nem egyediek')
                 if not r['key'] or r['hidKey']: fail(f'{l["id"]}: nincs kulcselem, vagy a „Még N” alatt van')
                 if any(f' {n} ' not in f' {t} ' for t, n in r['folds']): fail(f'{l["id"]}: a „Még N” darabszáma nem egyezik: {r["folds"]}')
+                # a téma vázlatának kifejtése (va.d) minden témában kint van, nem lenyíló alatt
+                if r['vd'] != [len([x for x in t['va']['d'] if x]) for t in fej[l['id']]['t']]: fail(f'{l["id"]}: a vázlat kifejtése nem látszik minden témában: {r["vd"]}')
                 if r['fold'] and not folded: folded = (l['id'], r['fold'])
         if not folded: fail('nincs összecsukott fogalom egyik leckében sem, a horgonyos megnyitás nem ellenőrizhető')
         else: page.goto(base + f'#/tananyag/{folded[0]}#{folded[1]}'); page.wait_for_function("id => (e => e && e.offsetParent && e.closest('details').open)(document.getElementById(id))", arg=folded[1], timeout=5000)
