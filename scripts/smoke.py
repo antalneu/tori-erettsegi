@@ -119,6 +119,12 @@ def main():
                 # a téma vázlatának kifejtése (va.d) minden témában kint van, nem lenyíló alatt
                 if r['vd'] != [len([x for x in t['va']['d'] if x]) for t in fej[l['id']]['t']]: fail(f'{l["id"]}: a vázlat kifejtése nem látszik minden témában: {r["vd"]}')
                 if r['fold'] and not folded: folded = (l['id'], r['fold'])
+        # telefonon a téma oldalán a lecke neve egyetlen keskeny sor, nem marad alatta a rejtett leckekép helye
+        vp = page.viewport_size; page.set_viewport_size({'width': 390, 'height': 844})
+        page.goto(base + '#/tananyag/hideghaboru-1956/tananyag-2'); page.wait_for_selector('.lx.lx-np[data-lid="hideghaboru-1956"] > .lx-head')
+        mg = page.evaluate("Math.round(document.querySelector('.lx.lx-np > .lx-head').getBoundingClientRect().height)")
+        if not 40 <= mg <= 60: fail(f'lecke, 390 px: a téma oldalán a fejléc sora {mg} px magas (40–60 kell)')
+        page.set_viewport_size(vp)
         if not folded: fail('nincs összecsukott fogalom egyik leckében sem, a horgonyos megnyitás nem ellenőrizhető')
         else: page.goto(base + f'#/tananyag/{folded[0]}#{folded[1]}'); page.wait_for_function("id => (e => e && e.offsetParent && e.closest('details').open)(document.getElementById(id))", arg=folded[1], timeout=5000)
         page.goto(base + '#/gyakorlas'); page.wait_for_selector('.eg-fd')
