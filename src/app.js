@@ -471,7 +471,7 @@ function buildToday() {
     for (let i = nx.step; i < 7 && (steps.length === 0 || budget > 0); i++) { if (st.includes(i)) continue; steps.push(i); budget -= stepMinutes(nx.l, i); }
     items.push({ t: 'lecke', href: lessonHrefT(nx.l), label: `Lecke: ${nx.l.cim}`, sub: lxNextT(nx.l).n && lxNextT(nx.l).next ? lxNextT(nx.l).next.t : [...new Set(steps.map(i => STEP_NAMES[i]))].join(', '), perc: steps.reduce((a, i) => a + stepMinutes(nx.l, i), 0), lecke: nx.l.id, steps });
   }
-  items.push({ t: 'kartya', href: '#/gyakorlas/evszam', label: 'Évszám-gyakorló', sub: 'eseményhez évszám és fordítva', perc: 5 });
+  items.push({ t: 'kartya', href: '#/gyakorlas/evszam', label: 'Évszám-gyakorló', sub: 'Eseményhez évszám és fordítva', perc: 5 });
   let task = nx && tasksForLesson(nx.l.id).find(t => officialStatus(t.id) === 'uj' && t.resz === 'I');
   if (!task && nx) task = TASKS.find(t => t.temakor === nx.l.temakor && officialStatus(t.id) === 'uj' && t.resz === 'I');
   if (!task) task = TASKS.find(t => officialStatus(t.id) === 'bad') || TASKS.find(t => officialStatus(t.id) === 'uj');

@@ -790,10 +790,11 @@
         var h = x.querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
       }
       function go(sid) {
-        cur = sid; apply(); focusSec(byId(sid));
-        if (o.href) { try { history.replaceState(history.state, '', o.href(sid)); } catch (e) { /* file:// vagy beágyazás */ } }
+        var ch = sid !== cur; cur = sid; apply(); focusSec(byId(sid)); addr(sid, ch);
         if (o.onShow) o.onShow(sid);
       }
+      /* részenkénti nézetben minden rész külön előzménybejegyzés: a böngésző Vissza gombja az előző részre visz, nem ki a leckéből */
+      function addr(sid, ch) { if (!o.href) return; try { if (ch && m === 'one') { hist[location.hash] = hist[location.hash] || was; history.pushState(null, '', o.href(sid)); } else history.replaceState(history.state, '', o.href(sid)); hist[location.hash] = was = sid; } catch (e) { /* file:// vagy beágyazás */ } }
       function inView() { var best = cur; secs.some(function (x) { var r = x.getBoundingClientRect(); if (r.bottom > window.innerHeight * 0.3) { best = x.getAttribute('data-sec'); return true; } return false; }); return best; }
       tog.addEventListener('click', function () {
         if (m === 'one') { m = 'all'; apply(); focusSec(byId(cur)); }
@@ -813,10 +814,10 @@
         }
         /* fejezettérkép, ugrólinkek: ha a cél egy rejtett fejezetben van, előbb azt mutatjuk (a lap saját kezelője görget) */
         var a = e.target.closest && e.target.closest('[data-scroll]');
-        if (a) { var tg = document.getElementById(a.getAttribute('data-scroll')); if (tg) reveal(tg);
+        if (a) { var tg = document.getElementById(a.getAttribute('data-scroll')), c0 = cur; if (tg) reveal(tg);
           /* a kiválasztott rész a címbe is bekerül: újratöltéskor és Vissza gombnál ugyanide érkezel */
           var sx = tg && tg.closest('.lxc[data-sec]');
-          if (sx && root.contains(sx) && o.href) { try { history.replaceState(history.state, '', o.href(sx.getAttribute('data-sec'))); } catch (er) { /* beágyazás */ } if (o.onShow) o.onShow(sx.getAttribute('data-sec')); } }
+          if (sx && root.contains(sx) && o.href) { addr(sx.getAttribute('data-sec'), cur !== c0); if (o.onShow) o.onShow(sx.getAttribute('data-sec')); } }
       }, true);
       function reveal(el) {
         /* léptethető kérdéssorban a keresett kérdésig lépünk */
@@ -829,10 +830,11 @@
         else if (end && end.contains(el) && end.hidden) { cur = ids[ids.length - 1]; apply(); }
       }
       apply();
-      last = { reveal: reveal, show: function (sid) { if (ids.indexOf(sid) >= 0) { cur = sid; apply(); } }, mode: function () { return m; }, current: function () { return cur; } };
+      var hist = {}, was = cur; hist[location.hash] = cur;
+      last = { back: function () { var sid = root.isConnected && m === 'one' && hist[location.hash]; if (!sid) return false; cur = was = sid; apply(); if (!(history.state && history.state.ersY > 0)) focusSec(byId(sid)); if (o.onShow) o.onShow(sid); return true; }, reveal: reveal, show: function (sid) { if (ids.indexOf(sid) >= 0) { cur = sid; apply(); } }, mode: function () { return m; }, current: function () { return cur; } };
       return last;
     }
-    return { mount: mount, reveal: function (el) { if (last) last.reveal(el); }, pref: pref };
+    return { mount: mount, reveal: function (el) { if (last) last.reveal(el); }, back: function () { return !!last && last.back(); }, pref: pref };
   })();
 
   /* ================= görgetés és Vissza gomb ================= */
@@ -854,6 +856,8 @@
         if (Date.now() < end - 900 || (Date.now() < end && Math.abs(window.scrollY - y) > 2)) requestAnimationFrame(step); else busy = 0;
       })();
     });
+    /* Vissza ugyanabban a leckében: csak a részt váltjuk, a lap nem épül újra (a megkezdett válaszok megmaradnak) */
+    window.addEventListener('hashchange', function (e) { if (ERS.chapters.back()) e.stopImmediatePropagation(); });
   })();
   if (window.addEventListener && document.addEventListener) (function () {
   /* Escape: a nyitott Tartalom és a Kiemelések is bezárul, a fókusz a gombjára kerül */

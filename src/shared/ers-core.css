@@ -783,9 +783,10 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
   .f-vs.l.ny i{left:22px;right:auto;top:1px;padding:0 10px;background:var(--bg,var(--card))}
 }
 @media (max-width:760px){
-  .f-vw,.lxc .f-vk.f-vk thead th,.f-sg b{font-size:1.5rem}
+  .f-vw,.f-sg b{font-size:1.5rem}
+  .lxc .f-vk.f-vk thead th{font-size:1.125rem;font-weight:600;hyphens:auto;overflow-wrap:break-word}
   .f-vk,.f-vk :is(thead,tbody){display:block}
-  .f-vk tr{display:grid;grid-template-columns:1fr 1fr}
+  .f-vk tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   .f-vk thead td{display:none}
   .lxc .f-vk.f-vk tbody th{grid-column:1/-1;width:auto;padding:16px 0 4px}
   .lxc .f-vk.f-vk tbody td{border-top:0;padding:0 16px 16px 0}
