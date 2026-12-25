@@ -323,7 +323,7 @@
     /* képpel kezdődő oldalon a fejléc átlátszó, amíg az oldal tetején vagy */
     var heroOn = false;
     function onHero() {
-      var f = function () { var h = document.querySelector('.eg-he,.nb.eg-dk'); document.documentElement.classList.toggle('eg-ov', !!h && (window.scrollY || 0) < 40); };
+      var f = function () { var h = document.querySelector('.nb.eg-dk'); document.documentElement.classList.toggle('eg-ov', !!h && (window.scrollY || 0) < 40); };
       if (!heroOn) { heroOn = true; window.addEventListener('scroll', f, { passive: true }); }
       f(); if (window.requestAnimationFrame) requestAnimationFrame(f);
     }
@@ -530,7 +530,7 @@
     function pic(k, sizes, eager, pos) {
       var b = base(), q = P(k); if (!b || !q) return '<span class="eg-im"></span>';
       if (used.indexOf(k) < 0) used.push(k);
-      return '<span class="eg-im' + (q[2] ? ' po' : '') + '"><img' + (pos || q[1] ? ' style="object-position:' + (pos || q[1]) + '"' : '') + ' src="' + b + k + '-800.webp" srcset="' + b + k + '-800.webp 800w,' + b + k + '-1600.webp 1600w" sizes="' + (q[2] && !(sizes && sizes !== '100vw') ? '(max-width:760px) 78vw,600px' : sizes || '100vw') + '" alt="" decoding="async"' + (eager ? '' : ' loading="lazy"') + '></span>';
+      return '<span class="eg-im' + (q[2] ? ' po' : '') + '"><img' + (pos || q[1] ? ' style="object-position:' + (pos || q[1]) + '"' : '') + ' src="' + b + k + '-800.webp"' + (/^[fk]-/.test(k) ? '' : ' srcset="' + b + k + '-800.webp 800w,' + b + k + '-1600.webp 1600w" sizes="' + (q[2] && !(sizes && sizes !== '100vw') ? '(max-width:760px) 78vw,600px' : sizes || '100vw') + '"') + ' alt="" decoding="async"' + (eager ? '' : ' loading="lazy"') + '></span>';
     }
     /* fogalomkép: egy méret (800×600), a szövegben; jel: [[x%, y%, felirat, 'b': a felirat a ponttól balra]] */
     function fig(k, alt, jel) {
@@ -540,9 +540,9 @@
     }
     function credits() { var u = used; used = []; return u.length ? '<p class="eg-cr">' + (u.length > 1 ? 'Képek: ' : 'Kép: ') + u.map(function (k) { return E(P(k)[0]); }).filter(function (x, i, a) { return a.indexOf(x) === i; }).join('; ')
       .replace(/CC (BY(?:-SA)?) (\d\.\d)/g, function (m, t, v) { return '<a href="https://creativecommons.org/licenses/' + t.toLowerCase() + '/' + v + '/" rel="license noopener" target="_blank">' + m + '</a>'; }) + '.</p>' : ''; }
-    function hero(o) { return '<div class="eg-he eg-dk' + (o.big ? ' eg-big' : '') + '">' + pic(o.img, '100vw', 1) + '<div class="eg-tx"><h1>' + o.h + '</h1>' + (o.p ? '<p>' + o.p + '</p>' : '') + (o.acts ? '<div class="eg-bb">' + o.acts + '</div>' : '') + '</div></div>'; }
+    function hero(o) { return '<div class="eg-he">' + pic(o.img, '(max-width:760px) 100vw,56vw', 1) + '<div class="eg-tx"><h1>' + o.h + '</h1>' + (o.p ? '<p>' + o.p + '</p>' : '') + (o.acts ? '<div class="eg-bb">' + o.acts + '</div>' : '') + '</div></div>'; }
     function bt(href, t, cls) { return '<a class="eg-bt' + (cls ? ' ' + cls : '') + '" href="' + E(href) + '">' + t + '</a>'; }
-    function band(k, html, attr) { return '<section class="eg-rm eg-' + k + '"' + (attr ? ' ' + attr : '') + '>' + html + '</section>'; }
+    function band(k, html, attr) { return '<section class="eg-rm eg-' + (k === 'dk' ? 'dk eg-th' : k) + '"' + (attr ? ' ' + attr : '') + '>' + html + '</section>'; }
     function bar(p) { return '<span class="eg-ba" aria-hidden="true"><i style="width:' + Math.round(100 * p) + '%"></i></span>'; }
     function tiles(xs, n4) { return '<ul class="eg-tg' + (n4 ? ' n4' : '') + '">' + xs.map(function (x) { return '<li><a href="' + E(x.href) + '"' + (x.attr || '') + '>' + pic(x.img, n4 ? '(max-width:1000px) 50vw,300px' : '(max-width:760px) 100vw,400px') + '<b>' + x.t + '</b>' + (x.p == null ? '' : bar(x.p)) + (x.s ? '<span class="s">' + x.s + '</span>' : '') + '</a></li>'; }).join('') + '</ul>'; }
     function row(x) { return '<li><a class="row" href="' + E(x.href) + '"' + (x.attr || '') + '>' + (x.k ? '<span class="row-k">' + x.k + '</span>' : '') + '<span class="row-t">' + x.t + (x.s ? '<small>' + x.s + '</small>' : '') + '</span>' + (x.m ? '<span class="row-m">' + x.m + '</span>' : '') + '</a></li>'; }
@@ -576,7 +576,7 @@
       var main = root.closest('main'), ch = [].filter.call(root.children, function (x) { return !x.matches('.footer'); }), i = ch.findIndex(function (x) { return x.matches(o.stop || 'h2,form,section:not(.prose),ul,ol,details,.card'); });
       if (i < 1 || !root.querySelector('h1')) return;
       var bx = document.createElement('div'), he = o.k === 'he', q = root === main ? '' : root.className;
-      bx.innerHTML = he ? '<header class="eg-he eg-mi eg-dk">' + pic(o.img, '100vw', 1) + '<div class="eg-tx"></div></header><section class="eg-rm eg-lt n"><div class="' + q + '"></div></section>' : '<div class="eg-sp eg-' + o.k + '"><div class="eg-dk"><div></div></div><div class="eg-lt ' + q + '"></div></div>';
+      bx.innerHTML = he ? '<header class="eg-he eg-mi">' + pic(o.img, '(max-width:760px) 100vw,56vw', 1) + '<div class="eg-tx"></div></header><section class="eg-rm eg-lt n"><div class="' + q + '"></div></section>' : '<div class="eg-sp eg-' + o.k + '"><div class="eg-dk eg-th"><div></div></div><div class="eg-lt ' + q + '"></div></div>';
       var A = bx.querySelector(he ? '.eg-tx' : '.eg-dk>div'), Z = he ? bx.lastChild.firstChild : bx.querySelector('.eg-lt'), at = root === main ? ch[ch.length - 1].nextSibling : root;
       while (bx.firstChild) main.insertBefore(bx.firstChild, at);
       ch.forEach(function (x, n) { (n < i || (o.also && x.matches(o.also)) ? A : Z).appendChild(x); });
@@ -605,16 +605,16 @@
   })();
 
   /* ================= film: a leckék közös részei (DESIGN.md „Film”) ================= */
-  /* Egy lecke = Áttekintés + 2–5 téma + Gyakorlás + Érettségi. Minden témának saját képsávja, vezető kérdése, követelménysora,
+  /* Egy lecke = Áttekintés + 2–5 téma + Gyakorlás + Érettségi. Minden témának vezető kérdése, követelménysora,
      egy kiemelt mondata, a szövege táblázatban vagy rövid listában, a jobb oldalon pedig a „fejből tudandó” doboza van. */
   ERS.film = (function () {
-    var E = U.esc, V = ERS.view, POS = ['50% 34%', '50% 58%', '50% 78%', '50% 18%', '50% 46%', '50% 90%'];
-    /* rész: { id, n: rövid név, t: cím, k: kérdés, img, i: sorszám (kivágás), pos, kov: [HTML], mn, as, wide } – cím nélkül (o.h) csak képernyőolvasónak;
+    var E = U.esc, V = ERS.view;
+    /* rész: { id, n: rövid név, t: cím, k: kérdés, i: sorszám, kov: [HTML], mn, as, wide } – cím nélkül (o.h) csak képernyőolvasónak;
        wide: nincs oldalsó hasáb, a blokkok címe bal oldalt áll, a tartalma mellette, az o.as dobozai a rész végére kerülnek */
     function sec(o) {
       var h = '<h2 id="h-' + o.id + '"' + (o.h ? ' class="ers-sr"' : '') + '>' + o.t + '</h2>';
       return '<section class="lxc' + (o.wide ? ' f-wd' : '') + '" id="sec-' + o.id + '" data-sec="' + o.id + '" data-n="' + E(o.n) + '" tabindex="-1" aria-labelledby="h-' + o.id + '">' +
-        (o.h ? h : '<div class="f-op eg-dk">' + V.pic(o.img, '(max-width:1000px) 100vw,1074px', 0, o.pos || V.own(o.img) || POS[(o.i || 0) % POS.length]) + '<div class="f-ot">' + h + (o.k ? '<p>' + o.k + '</p>' : '') + '</div></div>') +
+        (o.h ? h : '<div class="f-op">' + h + (o.k ? '<p>' + o.k + '</p>' : '') + '</div>') +
         (o.kov && o.kov.length ? (o.wide ? '<details class="f-rq f-kov"><summary>Mit kér ebből a követelmény?</summary><p>' + o.kov.join('; ') + '</p></details>' : '<p class="f-rq"><b>Követelmény:</b> ' + o.kov.join('; ') + '</p>') : '') +
         '<div class="f-co' + (o.as ? '' : ' one') + '"><div class="f-mn">' + o.mn + '</div>' + (o.as ? '<aside class="f-as" aria-label="Fejből tudandó és kiegészítés">' + o.as + '</aside>' : '') + '</div><span class="lxc-end" aria-hidden="true"></span></section>';
     }

@@ -647,7 +647,7 @@ function lxOver(l, C, o) {
   const ev = (b.evszamok || []), names = (k) => (b[k] || []).map(x => esc(x.nev)).join(', ');
   const line = ev.length > 1 && ev.length < 8, tk = TIMG[l.temakor];
   const mn = F.key('', inline(lxHi(b.lenyeg || l.rovid || ''))) +
-    F.b('Ezt tanulod meg', F.tiles(T.map((x, i) => ({ sid: lxTid(i), href: `#/tananyag/${id}/${lxTid(i)}`, img: x.im || V.tp(id, i, V.key(id, tk)), t: esc(x.n), k: esc(x.k || '') }))), 'f-full') +
+    F.b('Ezt tanulod meg', F.tiles(T.map((x, i) => ({ sid: lxTid(i), href: `#/tananyag/${id}/${lxTid(i)}`, img: V.tp(id, i, V.key(id, tk)), t: esc(x.n), k: esc(x.k || '') }))), 'f-full') +
     (ev.length > 1 ? F.b('A korszak egy vonalon', F.flow(ev.slice(0, 7).map(e => [esc(e.ev), inline(e.mi)])), 'f-full') : '') +
     ((l.osszefoglalas || []).length ? F.deep(`A lecke ${({ 3: 'három', 4: 'négy', 5: 'öt', 6: 'hat', 7: 'hét' })[l.osszefoglalas.length] || l.osszefoglalas.length} mondatban`, `<ul class="f-pts ln-pts hlx">${l.osszefoglalas.map(x => `<li>${inline(x)}</li>`).join('')}</ul>`) : '') +
     F.deep('Kötelező nevek és adatok', F.dl([!line && ev.length && { k: 'Évszámok', v: ev.map(e => `${esc(e.ev)}: ${inline(e.mi)}`).join('<br>') }, names('szemelyek') && { k: 'Személyek', v: names('szemelyek') }, names('fogalmak') && { k: 'Fogalmak', v: names('fogalmak') }].filter(Boolean))) +
@@ -662,7 +662,7 @@ function lxPoints(pts) {
   const r = F.kv(pts); return r ? F.table(null, r.map(x => [inline(x[0]), inline(x[1])])) : lxUl(pts);
 }
 /* 2–6. Téma: kiemelt mondat, a téma vázlata (történet, két oldal vagy részek), ábra, térkép, „Ezt fejből tudd”, „Megy már?”, a végén csukva a részletek */
-function lxTopic(l, c, im) {
+function lxTopic(l, c) {
   const x = c.topic, j = String(l.jellemzes || '').split(/\n\s*\n/), T = lxTopics(l), last = c.i === T.length - 1, z = l.osszefuggesek || {};
   const maps = x.tk ? lessonMaps(l) : [], at = x.tk ? l.atlasz || [] : [];
   /* ami a vázlat mellett is mond valami újat, az elöl marad; a folyamatábra a történet mellett ismétlés, az a részletekhez kerül */
@@ -688,10 +688,10 @@ function lxTopic(l, c, im) {
   mn += lxAside(l, x);
   if (qs.length) mn += F.quiz('Megy már?', qs.map(q => quizHTML(l, q)));
   if (de) mn += F.deep('Részletesen', de);
-  return F.sec({ id: c.id, i: c.i, n: x.n, t: esc(x.c), k: esc(x.k || ''), img: x.im || im, pos: x.pos, kov: (x.kov || []).map(esc).concat((x.em || []).map(e => esc(e) + ' (emelt szint)')), mn, wide: 1 });
+  return F.sec({ id: c.id, i: c.i, n: x.n, t: esc(x.c), k: esc(x.k || ''), kov: (x.kov || []).map(esc).concat((x.em || []).map(e => esc(e) + ' (emelt szint)')), mn, wide: 1 });
 }
 /* Gyakorlás: évszámok fejből, gyors kérdések, a módszer és a kidolgozott példák, saját feladatok; oldalt a gyakori hibák. A mentési kulcsok a régiek. */
-function lxPract(l, im) {
+function lxPract(l) {
   const o = l.onellenorzes || {}, g = o.gyors || [], fs = o.feladatok || [], m = l.modszer || {}, gy = (D.gyakorlas && D.gyakorlas.tipusok || []).find(t => t.id === m.tipus), hb = l.hibak || [];
   const ke = [...lxKeyDates(l)].sort((a, b) => (lxYearT(l.evszamok[a].ev) ?? 1e9) - (lxYearT(l.evszamok[b].ev) ?? 1e9));
   const pl = (p) => `<div class="f-ex"><div class="prose">${md(p.feladat)}</div>
@@ -710,16 +710,16 @@ function lxPract(l, im) {
     <div data-sol hidden><div class="notice ok"><b>Megoldás:</b>${md(f.megoldas)}</div><div class="row"><span>Sikerült?</span><button class="btn small" data-self="ok">Igen</button><button class="btn small" data-self="bad">Nem egészen</button></div></div>
   </div>`; }).join('')) : '') +
     (hb.length ? F.b('Gyakori hibák', F.wrong(hb.map(x => [inline(x.hiba), inline(x.helyesen)]))) : '');
-  return F.sec({ id: 'ellenorizd', i: 4, n: 'Gyakorlás', t: 'Gyakorlás', k: 'Mondd fel fejből, aztán oldj meg egy feladatot segítség nélkül.', img: im, mn, wide: 1 });
+  return F.sec({ id: 'ellenorizd', i: 4, n: 'Gyakorlás', t: 'Gyakorlás', k: 'Mondd fel fejből, aztán oldj meg egy feladatot segítség nélkül.', mn, wide: 1 });
 }
 /* Érettségi: a lecke hivatalos feladatai, az Ismétlés PDF, a szóbeli tétel és a kapcsolódó leckék */
-function lxExam(l, im) {
+function lxExam(l) {
   const off = tasksForLesson(l.id), tkN = tasksForTk(l.temakor).length, own = off.some(t => t.temakor === l.temakor), rel = LESSONS.filter(x => ((x.attekintes || {}).elofeltetelek || []).includes(l.id)), tt = ((D.szobeli || {}).tetelek || []).filter(t => (t.leckek || []).includes(l.id));
   const mn = F.b('', (off.length ? `<ul class="rows">${off.map(t => taskRow(t, t.idoszak)).join('')}</ul>` : '<p>Ehhez a leckéhez 2020 és 2026 között nem volt feladat.</p>') +
     `<p class="lx-note"><a href="#/tananyag/tema/${l.temakor}">A témakör összes feladata (${tkN})</a>${SHARED_REVIEW() && tkN ? `; <a href="${esc(reviewHref(l.temakor, own ? l.id : ''))}">Ismétlés PDF ${own ? 'ebből a leckéből' : 'a témakörből'}</a>` : ''}.</p>`);
   const as = (tt.length ? F.box('Szóbeli tétel', `<ul>${tt.map(t => `<li><a href="#/szobeli/${t.id}">${esc(t.cim)}</a></li>`).join('')}</ul>`) : '') + (rel.length ? F.box('Erre épül', `<ul>${rel.map(x => `<li>${lessonLink(x.id)}</li>`).join('')}</ul>`) : '') +
     F.box('Még gyakorolnál?', `<ul><li><a href="#/gyakorlas/evszam">Évszám-gyakorló</a></li><li><a href="#/idovonal?temakor=${l.temakor}">A korszak idővonala</a></li><li><a href="#/szemelyek?temakor=${l.temakor}">A korszak személyei</a></li></ul>`);
-  return F.sec({ id: 'feladatok', i: 5, n: 'Érettségi', t: 'Érettségi feladatok', k: off.length ? `${off.length} hivatalos feladat volt ebből 2020 és 2026 között.` : '', img: im, mn, as, wide: 1 });
+  return F.sec({ id: 'feladatok', i: 5, n: 'Érettségi', t: 'Érettségi feladatok', k: off.length ? `${off.length} hivatalos feladat volt ebből 2020 és 2026 között.` : '', mn, as, wide: 1 });
 }
 function viewLesson(main, id, slug) {
   const l = L[id]; if (!l) throw new NotFound();
@@ -730,12 +730,12 @@ function viewLesson(main, id, slug) {
   const tk = TK[l.temakor], seen = lxSeen(lessonState(id), l).filter(x => ids.includes(x)), left = lessonMinutesLeft(l), next = LESSONS[LESSONS.indexOf(l) + 1], sets = setsForLesson(id);
   const done = lessonDone(id);
   const fe = l.tem || {}, im = V.key(id, TIMG[l.temakor]);
-  main.innerHTML = `<div class="lx wide" data-lid="${esc(id)}"><header class="lx-head eg-dk">${V.pic(im, '(max-width:1000px) 100vw,1074px', 1)}
+  main.innerHTML = `<div class="lx wide" data-lid="${esc(id)}"><header class="lx-head">${V.pic(im, '(max-width:1000px) 100vw,440px', 1)}
   <nav class="crumbs" aria-label="Morzsamenü"><a href="#/tananyag">Tananyag</a> <span>›</span> <a href="#/tananyag/tema/${l.temakor}">${esc(tk ? tk.sorszam + '. ' + tk.cim : '')}</a></nav>
   <h1 class="lesson-h1">${esc(l.cim)}</h1>${fe.k ? `<p class="standfirst">${esc(fe.k)}</p>` : ''}</header>
   <nav class="lx-map" aria-label="A lecke részei"><div class="lx-ml" id="lx-ml">
   <ol>${C.map(c => `<li><a href="#/tananyag/${id}/${c.id}" data-scroll="sec-${c.id}" data-sec="${c.id}"${seen.includes(c.id) ? ' class="seen"' : ''}><span class="lx-t">${esc(c.t)}</span><span class="lx-ck" aria-hidden="true">${SV('tick')}</span>${seen.includes(c.id) ? '<span class="sr-only"> (kész)</span>' : ''}</a></li>`).join('')}</ol></div></nav>
-  <div class="lx-main">${hlBarHTML(HL_LAB)}${C.map(c => c.id === 'lenyeg' ? lxOver(l, C, { left, sets, done }) : c.topic ? lxTopic(l, c, ERS.view.tp(l.id, c.i, im)) : c.id === 'ellenorizd' ? lxPract(l, im) : lxExam(l, im)).join('')}
+  <div class="lx-main">${hlBarHTML(HL_LAB)}${C.map(c => c.id === 'lenyeg' ? lxOver(l, C, { left, sets, done }) : c.topic ? lxTopic(l, c) : c.id === 'ellenorizd' ? lxPract(l) : lxExam(l)).join('')}
   <section class="lx-end" aria-labelledby="end-h"><h3 id="end-h">${done ? 'Ez a lecke kész' : 'Végeztél a leckével?'}</h3><div class="btnrow">${!done ? `<button class="btn primary" id="lesson-done">${next ? 'Kész, tovább: ' + esc(next.cim) : 'Kész'}</button>` : next ? `<a class="btn primary" href="#/tananyag/${next.id}">Tovább: ${esc(next.cim)}</a>` : ''}<button class="btn ghost" id="lesson-learn">Még tanulom</button></div></section></div></div>`;
   const ld = $('#lesson-done', main), setSteps = a => save('lessons', Object.assign({}, S.lessons, { [id]: Object.assign({}, S.lessons[id], { steps: a, last: Date.now() }) }));
   if (ld) ld.onclick = () => { setSteps([0, 1, 2, 3, 4, 5, 6]); toast('A lecke kész'); location.hash = next ? '#/tananyag/' + next.id : '#/tananyag'; };
