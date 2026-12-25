@@ -540,9 +540,21 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 .lx>.lx-map.lx-map{grid-column:1;grid-row:1/3;position:sticky;top:calc(var(--top) + 16px);margin:16px 0 0;padding:0;border:0;background:none;z-index:1;font-size:var(--t-b)}
 .lx>.lx-main.lx-main{grid-column:2;grid-row:2;min-width:0;max-width:none;margin:0;padding:0 0 72px}
 /* a rész címe és kérdése */
-.f-op{padding:12px 0 0}
-.f-op h2{margin:0;font-size:2rem;line-height:1.15}
+/* a téma nyitó sávja: sorszám, cím, kérdés, jobbra a téma képe; alacsony, hogy a tananyag rögtön alatta látszódjon */
+.f-op{position:relative;display:grid;grid-template-columns:72px minmax(0,1fr) 36%;align-content:center;align-items:center;min-height:228px;margin:12px 0 0;padding:24px 0 24px 32px;background:var(--raised)}
+.f-op.np{min-height:0;grid-template-columns:72px minmax(0,1fr)}
+.f-op::before{content:attr(data-no);grid-row:1/3;font:500 var(--t-xl)/1 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}
+.f-op>:is(div,.f-oc){grid-column:2;padding-right:32px}
+.f-op h2{margin:0;font-size:2rem;line-height:1.15;text-wrap:balance}
 .f-op p{margin:8px 0 0;max-width:44em;color:var(--ink-2);line-height:1.45}
+.f-op .f-oc{margin-top:16px;color:var(--ink-3);font-size:var(--t-s)}
+.f-op .f-oc b{font-weight:600}
+.f-op>.eg-im{position:absolute;inset:0 0 0 auto;width:36%;overflow:hidden;background:none}
+.ers-ch-all .lxc+.lxc>.f-op{margin-top:72px}
+.f-op>.eg-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.f-op>[data-de] img{object-position:50% 50%!important;scale:1.6;transform-origin:12% 20%}
+.f-op>[data-de="2"] img{transform-origin:88% 80%}.f-op>[data-de="3"] img{transform-origin:85% 15%}.f-op>[data-de="4"] img{transform-origin:15% 85%}.f-op>[data-de="0"] img{transform-origin:50% 50%}
+@media (prefers-reduced-motion:no-preference){.f-op>.eg-im img{animation:f-be .5s cubic-bezier(.2,.7,.2,1)}@keyframes f-be{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}}
 .f-rq{margin:16px 0 0;max-width:none!important;color:var(--ink-3);font-size:var(--t-s);line-height:1.5}
 .f-rq b{margin-right:12px;color:var(--ink)}
 .f-co{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:0 48px;align-items:start;margin-top:24px}
@@ -606,7 +618,14 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
   .f-as{margin-top:36px}
 }
 @media (max-width:760px){
-  .f-op h2{font-size:1.75rem}
+  .f-op{grid-template-columns:minmax(0,1fr) 36%;align-content:start;align-items:start;min-height:0;margin:0 calc(-1*var(--g));padding:0 0 0 var(--g)}
+  .f-op::before{grid-area:1/1;padding:16px 0 0;font-size:2rem}
+  .f-op.f-op>div{grid-area:2/1;padding:4px 16px 20px 0}
+  .f-op.np{grid-template-columns:minmax(0,1fr)}
+  .ers-ch-all .lxc+.lxc>.f-op{margin-top:56px}
+  .f-op>.eg-im{grid-area:1/2/3/3;position:relative;inset:auto;width:auto;height:100%;min-height:148px}
+  .f-op.f-op>.f-oc{grid-area:3/1/4/3;margin:0;padding:12px var(--g) 12px 0}
+  .f-op h2{font-size:1.5rem}
   .f-key p{font-size:1.5rem;line-height:1.4}
   .f-map>li{grid-template-columns:minmax(0,1fr)}
   .f-fl{grid-auto-flow:row;gap:12px;margin-left:5px;border-top:0;border-left:2px solid var(--ink)}
@@ -864,7 +883,7 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
   .f-qn{gap:12px;justify-content:space-between}
 }
 @media print{.f-qi[hidden]{display:block!important}.f-qn{display:none}}
-@media print{.f-op{padding:0}.f-op h2,.f-op p{color:#000}}
+@media print{.f-op{display:block;min-height:0;padding:0;background:none}.f-op::before,.f-op>.eg-im{display:none}.f-op h2,.f-op p{color:#000}}
 .lx-ml.lx-ml{display:block;margin:0;padding:0;max-height:none;overflow:visible;border:0;background:none;box-shadow:none}
 .lx-ml.lx-ml ol{list-style:none;margin:0;padding:0;display:block;border:0}
 .lx-ml.lx-ml li{margin:0;padding:0;border:0}
@@ -897,6 +916,8 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 .ers-ch-all .lxc+.lxc{margin-top:64px}
 .ers-chn{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 16px;margin:40px 0 0;padding:18px 0 0;border-top:1px solid var(--line)}
 .ers-chn .primary{margin-left:auto;font-weight:600}
+.ers-chn .primary:has(img){gap:20px;padding:0 24px 0 0;text-align:left}
+.ers-chn .primary img{width:112px;height:72px;object-fit:cover}
 .ers-chn .f-pv{padding:0;border-color:transparent;color:var(--ink-3)}
 .ers-ch-all .ers-chn{display:none}
 .lxc h3{margin:42px 0 12px;font:500 var(--t-m)/1.3 var(--disp)}

@@ -668,7 +668,9 @@ function lxTopic(l, c) {
   /* ami a vázlat mellett is mond valami újat, az elöl marad; a folyamatábra a történet mellett ismétlés, az a részletekhez kerül */
   const va = x.va || {}, ab = (x.ab || []).map(k => (l.abrak || []).find(a => a.id === k)).filter(Boolean), dbl = (a) => (va.s && a.tipus === 'folyamat') || (va.r && a.tipus === 'osszevetes');
   const plan = F.plan(va, inline), out = va.a ? ab.slice(0, 1) : [], up = ab.filter(a => !out.includes(a) && !dbl(a)), down = ab.filter(dbl);
-  let mn = F.key(x.l0 ? esc(x.l0) : '', inline(x.l || '')) + (plan ? F.b('', plan, 'f-full f-out hlx') : '') + abrakHTML(l, out.map(a => a.id), F.text(va.d, inline)) + F.pics(abKepek(l, c, out), inline) + abrakHTML(l, up.map(a => a.id));
+  /* a nyitó sáv képe a csempéé; ha a fogalomképek közt is szerepel, a mondata a sávba kerül, hogy ne álljon kétszer egymás alatt */
+  const im = V.tp(l.id, c.i, V.key(l.id, TIMG[l.temakor])), kep = abKepek(l, c, out), hi = kep.length < 4 ? kep.find(q => q[0] === im && !q[3]) : null;
+  let mn = F.key(x.l0 ? esc(x.l0) : '', inline(x.l || '')) + (plan ? F.b('', plan, 'f-full f-out hlx') : '') + abrakHTML(l, out.map(a => a.id), F.text(va.d, inline)) + F.pics(kep.filter(q => q !== hi), inline) + abrakHTML(l, up.map(a => a.id));
   const atl = at.length ? `<p class="lx-note">${maps.length ? 'Az atlaszban' : 'Az érettségin használható atlaszban'}: ${at.map(x => `${esc(x.cim)} (${esc(x.oldal)})`).join(', ')}.</p>` : '';
   if (maps.length) mn += F.b('Térkép', maps.map(m => mapFigureHTML(m, true)).join('') + atl);
   /* „Részletesen”: a teljes magyarázat egy csukott sorban a téma végén */
@@ -688,7 +690,7 @@ function lxTopic(l, c) {
   mn += lxAside(l, x);
   if (qs.length) mn += F.quiz('Megy már?', qs.map(q => quizHTML(l, q)));
   if (de) mn += F.deep('Részletesen', de);
-  return F.sec({ id: c.id, i: c.i, n: x.n, t: esc(x.c), k: esc(x.k || ''), kov: (x.kov || []).map(esc).concat((x.em || []).map(e => esc(e) + ' (emelt szint)')), mn, wide: 1 });
+  return F.sec({ id: c.id, i: c.i, n: x.n, t: esc(x.c), k: esc(x.k || ''), im, cap: hi && `<b>${esc(hi[1].replace(/\.$/, ''))}.</b> ${inline(hi[2])}`, kov: (x.kov || []).map(esc).concat((x.em || []).map(e => esc(e) + ' (emelt szint)')), mn, wide: 1 });
 }
 /* Gyakorlás: évszámok fejből, gyors kérdések, a módszer és a kidolgozott példák, saját feladatok; oldalt a gyakori hibák. A mentési kulcsok a régiek. */
 function lxPract(l) {
