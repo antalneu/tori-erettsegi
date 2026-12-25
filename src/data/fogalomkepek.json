@@ -1,0 +1,1750 @@
+{
+ "okor-athen-demokracia": {
+  "t": {
+   "1": [
+    [
+     "f-osztrakon",
+     "Osztrakon",
+     "Kimón neve egy cserépre karcolva. Ezzel lehetett száműzetésre szavazni ellene."
+    ],
+    [
+     "f-ekklesia",
+     "A Pnüx dombja",
+     "A népgyűlés helye. A sziklába vágott emelvényről szóltak a polgárokhoz."
+    ],
+    [
+     "f-periklesz",
+     "Periklész",
+     "Római másolat görög szobor után. A sisak a hadvezérre utal: sztratégoszként vezette Athént."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "fej",
+    "k": [
+     "okor-athen-demokracia"
+    ]
+   },
+   "a2": {
+    "f": "vonal"
+   }
+  }
+ },
+ "okor-gorog-romai-epiteszet": {
+  "t": {
+   "0": [
+    [
+     "f-dor",
+     "Dór oszlop",
+     "Vaskos törzs, lábazat nélkül, az oszlopfő sima párna. Agrigentum, Szicília."
+    ],
+    [
+     "f-ion",
+     "Ión oszlop",
+     "Két csigavonalról ismered fel. Az Erekhtheion oszlopai az Akropoliszon.",
+     [
+      [
+       19,
+       55,
+       "csiga"
+      ]
+     ]
+    ],
+    [
+     "f-korinth",
+     "Korinthoszi oszlop",
+     "Magas, karcsú, a tetején leveles oszlopfő. Az olümpiai Zeusz temploma Athénban."
+    ],
+    [
+     "f-templom",
+     "A templom részei",
+     "Oszlopsor veszi körbe az egész épületet. A háromszögű rész a timpanon, alatta fut a párkány. Paestum.",
+     [
+      [
+       40,
+       25,
+       "timpanon",
+       "b"
+      ],
+      [
+       31,
+       38,
+       "párkány",
+       "b"
+      ],
+      [
+       52,
+       50,
+       "oszlop"
+      ],
+      [
+       36,
+       64,
+       "talapzat",
+       "b"
+      ]
+     ]
+    ],
+    [
+     "f-parthenon",
+     "Parthenón",
+     "Athéné temploma, dór oszlopokkal. Vízszintes gerendák nyugszanak az oszlopokon, boltív nincs rajta."
+    ],
+    [
+     "f-akropolisz",
+     "Akropolisz",
+     "Fellegvár a város fölött, a tetején templomokkal. A legnagyobb közülük a Parthenón."
+    ]
+   ],
+   "1": [
+    [
+     "f-boltivf",
+     "Boltív",
+     "A kövek egymásnak feszülnek, a súlyt a pillérek viszik le a földbe. Vízvezeték Segoviában.",
+     [
+      [
+       38,
+       16,
+       "zárókő"
+      ],
+      [
+       33,
+       78,
+       "pillér"
+      ]
+     ]
+    ],
+    [
+     "f-kupola",
+     "Kupola",
+     "A római Pantheon belseje. Fény csak a tetőn hagyott kerek nyíláson jön be."
+    ],
+    [
+     "f-vizvezetek",
+     "Vízvezeték",
+     "A Pont du Gard három emeletnyi boltívén folyt a víz a város felé."
+    ],
+    [
+     "f-diadaliv",
+     "Diadalív",
+     "Constantinus győzelmének állít emléket. Három kapu, fölöttük domborművek és felirat."
+    ],
+    [
+     "f-furdo",
+     "Közfürdő",
+     "Caracalla termáinak romjai. Fürdeni, sportolni és beszélgetni jártak ide."
+    ],
+    [
+     "f-bazilika",
+     "Bazilika",
+     "Maxentius csarnokának maradványa. Az embereken látod, mekkora teret fedtek le a boltozatok."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "k": [
+     "f-gszinhaz",
+     "f-colosseum"
+    ]
+   }
+  }
+ },
+ "okor-zsido-vallas-keresztenyseg": {
+  "t": {
+   "0": [
+    [
+     "f-mozes",
+     "Mózes a kőtáblákkal",
+     "Rembrandt festménye. A táblákon a Tízparancsolat áll héber betűkkel."
+    ],
+    [
+     "f-tora",
+     "Tóratekercs",
+     "Mózes öt könyve kézzel írva, két rúdra tekerve. Ebből olvasnak fel a zsinagógában."
+    ],
+    [
+     "f-siratofal",
+     "A Siratófal",
+     "A jeruzsálemi templom körzetének megmaradt nyugati támfala, ma is imahely."
+    ]
+   ],
+   "1": [
+    [
+     "f-hegyibeszed",
+     "A hegyi beszéd",
+     "Carl Bloch képén Jézus egyszerű embereknek beszél a szeretetről és a megbocsátásról."
+    ],
+    [
+     "f-szentharomsag",
+     "Szentháromság",
+     "Rubljov ikonján három angyal ül egy asztalnál. Az Atyát, a Fiút és a Szentlelket jelképezik."
+    ]
+   ],
+   "2": [
+    [
+     "f-pal",
+     "Szent Pál",
+     "Falkép Epheszoszból. Pál nemcsak a zsidóknak, hanem minden népnek hirdette a tanítást."
+    ],
+    [
+     "f-vertanu",
+     "Keresztényüldözés",
+     "Gérôme 19. századi festménye: imádkozó keresztények az arénában, előttük az oroszlán."
+    ],
+    [
+     "f-constantinus",
+     "Constantinus",
+     "313-ban engedélyezte a kereszténységet, 325-ben összehívta a niceai zsinatot."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "mellett",
+    "k": [
+     "f-constantinus"
+    ]
+   }
+  }
+ },
+ "kozepkor-iszlam-arab-hoditas": {
+  "t": {
+   "0": [
+    [
+     "f-kaba",
+     "A Kába szentély",
+     "A mekkai nagymecset udvarán áll. A zarándokok körbejárják, és felé fordulva imádkoznak a muszlimok."
+    ],
+    [
+     "f-koran",
+     "A Korán",
+     "Az egyik legrégibb fennmaradt kézirat két lapja, ma Birminghamben őrzik."
+    ],
+    [
+     "f-mecset",
+     "Mecset és minaret",
+     "A kairuáni nagymecset. A toronyból hívják imára a híveket."
+    ]
+   ],
+   "1": [
+    [
+     "f-minaret",
+     "Minaret Egerben",
+     "A hódítók nyomában járt az imahely is. Ezt az egri minaretet már a törökök emelték a 17. században."
+    ]
+   ],
+   "2": [
+    [
+     "f-hagia",
+     "Hagia Szophia",
+     "Justinianus temploma Konstantinápolyban. A minareteket az oszmán hódítás után építették mellé."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "vonal",
+    "o": 3
+   }
+  }
+ },
+ "kozepkor-uradalom-es-varos": {
+  "t": {
+   "1": [
+    [
+     "f-huberesku",
+     "Hűbéri eskü",
+     "A hűbéres letérdel, és összetett kezét a hűbérúr kezébe teszi. Középkori kódexkép."
+    ]
+   ],
+   "2": [
+    [
+     "f-ceh",
+     "A posztósok céhe",
+     "Rembrandt a posztó minőségét ellenőrző mestereket festette meg. A céh így védte a jó hírét."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "kep",
+    "fr": 1,
+    "k": [
+     "f-marcius"
+    ],
+    "j": [
+     [
+      56,
+      28,
+      "a földesúr vára"
+     ],
+     [
+      80,
+      80,
+      "szántó jobbágy",
+      "b"
+     ]
+    ]
+   }
+  }
+ },
+ "kozepkor-egyhaz-szerzetesseg": {
+  "t": {
+   "1": [
+    [
+     "f-kodex",
+     "Kódexmásoló",
+     "A szerzetes kézzel írja a könyvet. A lap szélét festett indák és címerek díszítik."
+    ],
+    [
+     "f-ferenc",
+     "Assisi Szent Ferenc",
+     "Egyszerű csuha, a derekán kötél. A ferencesek szegénységben, az emberek között éltek."
+    ]
+   ],
+   "2": [
+    [
+     "f-pannonhalma",
+     "Pannonhalma",
+     "996-ban alapított bencés apátság. A dombtetőn ma is szerzetesek élnek."
+    ]
+   ],
+   "3": [
+    [
+     "f-invesztitura",
+     "Invesztitúra",
+     "A király adja át a püspöknek a pásztorbotot. Éppen erről vitatkozott a pápa és a császár."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "beagy",
+    "le": [
+     0,
+     1
+    ]
+   },
+   "a2": {
+    "f": "mellett",
+    "k": [
+     "f-ferenc"
+    ],
+    "fr": 1
+   }
+  }
+ },
+ "kozepkor-epiteszeti-stilusok": {
+  "t": {
+   "0": [
+    [
+     "f-donga",
+     "Dongaboltozat",
+     "Félhenger alakú mennyezet. Nehéz, ezért vastag fal és kis ablak kell alá. Split, ókori templom."
+    ],
+    [
+     "f-bordas",
+     "Bordás keresztboltozat",
+     "A súlyt a bordák vezetik a pillérekre, így a fal vékonyabb lehet. Peterborough.",
+     [
+      [
+       53,
+       17,
+       "borda"
+      ]
+     ]
+    ],
+    [
+     "f-tamiv",
+     "Támív",
+     "A templomon kívül futó ív kitámasztja a falat. Lübeck, Mária-templom.",
+     [
+      [
+       49,
+       53,
+       "támív"
+      ],
+      [
+       57,
+       80,
+       "támpillér"
+      ]
+     ]
+    ],
+    [
+     "f-rozsa",
+     "Rózsaablak",
+     "Kerek, kőcsipkés ablak a kapu fölött. Strasbourg, székesegyház."
+    ]
+   ],
+   "1": [
+    [
+     "f-masaccio",
+     "Perspektíva",
+     "Masaccio freskóján a festett boltozat mélynek látszik, pedig a fal sík."
+    ],
+    [
+     "f-vitruvius",
+     "Az ember a mérték",
+     "Leonardo rajza az emberi test arányairól, körbe és négyzetbe illesztve."
+    ],
+    [
+     "f-david",
+     "Dávid",
+     "Michelangelo szobra az ókori görög szobrok testábrázolását folytatja."
+    ]
+   ],
+   "2": [
+    [
+     "f-jak",
+     "Ják",
+     "Román stílus: vastag falak, kis félköríves ablakok, két torony."
+    ],
+    [
+     "f-kassa",
+     "Kassa",
+     "Gótikus székesegyház: csúcsíves ablakok, támpillérek, csipkés tornyok."
+    ],
+    [
+     "f-matyastemplom",
+     "Budavári Mátyás-templom",
+     "Középkori gótikus alapok, a mai külsejét a 19. században kapta."
+    ],
+    [
+     "f-bakocz",
+     "Bakócz-kápolna",
+     "Reneszánsz: félköríves fülkék, szabályos rend, vörös márvány. Esztergom."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "k": [
+     "f-speyer",
+     "f-notredame",
+     "f-firenze"
+    ]
+   }
+  }
+ },
+ "kozepkor-honfoglalas-kalandozasok": {
+  "t": {
+   "1": [
+    [
+     "f-verszerzodes",
+     "Vérszerződés",
+     "Székely Bertalan falképe Kecskeméten. A hét vezér vérét egy edénybe csorgatja, így pecsételi meg a szövetséget."
+    ]
+   ],
+   "2": [
+    [
+     "f-kalandozas",
+     "A Lech-mezei csata",
+     "15. századi kép a 955-ös vereségről. Utána megszűntek a nyugati hadjáratok."
+    ]
+   ]
+  }
+ },
+ "kozepkor-allamalapitas": {
+  "t": {
+   "0": [
+    [
+     "f-koppany",
+     "Koppány legyőzése",
+     "A Képes krónikában Istváné a győzelem, Koppány holtan fekszik."
+    ],
+    [
+     "f-istvan",
+     "István király",
+     "Az egyetlen kép, amely még az életében készült róla. A koronázási paláston látható."
+    ]
+   ],
+   "1": [
+    [
+     "f-korona",
+     "A Szent Korona",
+     "Mai formáját István kora után kapta. Az Országház kupolatermében őrzik."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "fej",
+    "k": [
+     "f-palast"
+    ]
+   },
+   "a2": {
+    "f": "mellett",
+    "k": [
+     "f-koppany"
+    ]
+   }
+  }
+ },
+ "kozepkor-aranybulla-tatarjaras": {
+  "t": {
+   "2": [
+    [
+     "f-tatarok",
+     "A muhi csata",
+     "Középkori kódexkép az 1241-es csatáról: a folyó és a híd körül dőlt el a harc."
+    ]
+   ],
+   "3": [
+    [
+     "f-visegradvar",
+     "Kővár Visegrádon",
+     "A tatárok után IV. Béla kővárakat építtetett. Magas hegy, erős fal, belátható folyó."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "fej",
+    "k": [
+     "f-aranybulla"
+    ]
+   }
+  }
+ },
+ "kozepkor-anjou-karoly": {
+  "t": {
+   "1": [
+    [
+     "f-aranyforint",
+     "Aranyforint",
+     "A firenzei liliomos pénz 1347-ből. Károly király 1325-ben ennek mintájára veretett magyar aranyforintot."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "kep",
+    "fel": [
+     0
+    ],
+    "k": [
+     "arany-szazalek"
+    ]
+   }
+  }
+ },
+ "kozepkor-hunyadiak-torokellenes-harcok": {
+  "t": {
+   "0": [
+    [
+     "f-szendro",
+     "Szendrő vára",
+     "A Duna menti végvár 1439-ben esett el. Vele a déli védelmi vonal egyik legerősebb pontja veszett oda."
+    ]
+   ],
+   "1": [
+    [
+     "f-janicsar",
+     "Janicsárok",
+     "Zsoldos gyalogság, a szultán legütőképesebb serege."
+    ],
+    [
+     "f-szpahi",
+     "Szpáhik",
+     "Lovasok, akik a szolgálatukért birtok jövedelmét kapták. Oszmán miniatúra."
+    ],
+    [
+     "f-szekervar",
+     "Szekérvár",
+     "Láncra kapcsolt szekerek, mögülük lőttek a gyalogosok. Hunyadi is használta a huszitáktól átvett módszert."
+    ]
+   ],
+   "2": [
+    [
+     "f-corvina",
+     "Corvina",
+     "Mátyás arcképe egyik könyvéből. A budai könyvtár kódexei az egész országban és azon túl is híresek voltak."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "k": [
+     "f-zsigmond",
+     "f-hunyadi",
+     "f-matyas"
+    ]
+   }
+  }
+ },
+ "koraujkor-felfedezesek-korai-kapitalizmus": {
+  "t": {
+   "0": [
+    [
+     "f-kolumbusz",
+     "A Santa María",
+     "Kolumbusz zászlóshajójának korhű másolata 1892-ből. Ekkora hajóval kelt át az Atlanti-óceánon."
+    ],
+    [
+     "f-cantino",
+     "Világtérkép 1502-ből",
+     "Afrika partja már pontos, Amerikának csak a széle látszik: addig jutottak el."
+    ]
+   ],
+   "1": [
+    [
+     "f-konkvisztador",
+     "Tenochtitlan ostroma",
+     "Cortés serege elfoglalja az azték fővárost 1521-ben."
+    ],
+    [
+     "f-rabszolga",
+     "Rabszolgahajó",
+     "Angol plakát 1788-ból. Az emberek egymás mellett fekve, mozdulni sem tudva keltek át az óceánon."
+    ]
+   ]
+  }
+ },
+ "koraujkor-reformacio-katolikus-megujulas": {
+  "t": {
+   "0": [
+    [
+     "f-tetelek",
+     "A 95 tétel",
+     "Luther latinul írta, nyomtatásban terjedt. A könyvnyomtatás nélkül nem jutott volna el ilyen gyorsan mindenhová."
+    ]
+   ],
+   "1": [
+    [
+     "f-trident",
+     "A tridenti zsinat",
+     "Püspökök félkörben, 1545 és 1563 között több ülésszakon. Itt döntöttek a megújulásról."
+    ],
+    [
+     "f-index",
+     "Index",
+     "A tiltott könyvek jegyzékének 1564-es címlapja."
+    ]
+   ],
+   "2": [
+    [
+     "f-reftemplom",
+     "Református templom Tákoson",
+     "Egyszerű, fehér falú templom, külön álló fa harangtoronnyal. Díszítés alig van rajta."
+    ]
+   ],
+   "3": [
+    [
+     "f-gesu",
+     "Il Gesù",
+     "A jezsuiták római temploma, sok barokk templom mintája."
+    ],
+    [
+     "f-karlskirche",
+     "Karlskirche",
+     "Bécs. Hatalmas kupola, csavart díszű oszlopok, mozgalmas homlokzat."
+    ],
+    [
+     "f-baldachin",
+     "Bernini baldachinja",
+     "Csavart bronzoszlopok a római Szent Péter-bazilikában. A pompa hatni akart a hívőre."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "k": [
+     "f-pazmany",
+     "f-luther",
+     "f-kalvin"
+    ]
+   },
+   "a2": {
+    "f": "mellett",
+    "k": [
+     "f-trident"
+    ],
+    "fr": 1
+   }
+  }
+ },
+ "koraujkor-mohacs-harom-reszre-szakadas": {
+  "t": {
+   "1": [
+    [
+     "f-szulejman",
+     "I. Szulejmán",
+     "A szultán, aki 1526-ban Mohácsnál győzött, 1541-ben pedig elfoglalta Budát."
+    ],
+    [
+     "f-mohacs",
+     "A mohácsi csata",
+     "Német nyomtatvány a csata évéből. Így értesült a hírről Európa."
+    ]
+   ],
+   "2": [
+    [
+     "f-buda1541",
+     "Buda, 1541",
+     "A török ostrom és a főváros elvesztése metszeten. Ettől kezdve három részből állt az ország."
+    ]
+   ],
+   "3": [
+    [
+     "f-egrinok",
+     "Az egri nők",
+     "Székely Bertalan festménye az 1552-es ostromról."
+    ],
+    [
+     "f-szigetvar",
+     "Zrínyi kirohanása",
+     "Szigetvár, 1566. Zrínyi Miklós a maradék védőkkel kitör az égő várból."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "mellett",
+    "k": [
+     "f-mohacs"
+    ]
+   },
+   "a2": {
+    "f": "mellett",
+    "k": [
+     "f-szigetvar"
+    ],
+    "fr": 1
+   }
+  }
+ },
+ "koraujkor-erdely": {
+  "t": {
+   "1": [
+    [
+     "f-berethalom",
+     "Erődtemplom Berethalmon",
+     "A szászok fallal és tornyokkal vették körbe a templomukat, hogy támadáskor oda meneküljenek."
+    ],
+    [
+     "f-gyulafehervar",
+     "Gyulafehérvár",
+     "A román stílusú székesegyház a fejedelmi székhelyen áll. Fejedelmek nyugszanak benne."
+    ]
+   ],
+   "2": [
+    [
+     "f-bocskai",
+     "Bocskai István",
+     "Korabeli metszet a fejedelemről, aki a bécsi békével védte meg a rendek jogait."
+    ],
+    [
+     "f-hajdu",
+     "Hajdú",
+     "Fegyveres gyalogos, metszet 1703-ból. Bocskai hajdúkkal győzött, és földet adott nekik."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "kep",
+    "k": [
+     "f-bethlen"
+    ]
+   }
+  }
+ },
+ "koraujkor-rakoczi-ujranepesules": {
+  "t": {
+   "0": [
+    [
+     "f-buda1686",
+     "Buda visszavétele",
+     "Benczúr Gyula festménye. 1686-ban a Szent Liga serege foglalta vissza a várat."
+    ]
+   ],
+   "2": [
+    [
+     "f-kuruc",
+     "Kuruc és labanc",
+     "Madarász Viktor képén két testvér áll szemben egymással: a háború családokat is kettévágott."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "sor"
+   }
+  }
+ },
+ "koraujkor-alkotmanyos-allamok-felvilagosodas": {
+  "t": {
+   "0": [
+    [
+     "f-napkiraly",
+     "XIV. Lajos",
+     "Az abszolút uralkodó: palást, jogar, kard, minden rajta a hatalmat mutatja."
+    ],
+    [
+     "f-karoly1",
+     "I. Károly kivégzése",
+     "1649-ben a parlament ítélte halálra a királyt. Metszet a londoni kivégzésről."
+    ]
+   ],
+   "1": [
+    [
+     "f-fuggetlensegi",
+     "A Függetlenségi nyilatkozat",
+     "1776. július 4. Alul az aláírások, középen a legnagyobb John Hancocké."
+    ]
+   ],
+   "2": [
+    [
+     "f-enciklopedia",
+     "Enciklopédia",
+     "Diderot és d’Alembert művének címlapja. A kor egész tudását egy könyvsorozatba gyűjtötték."
+    ]
+   ],
+   "3": [
+    [
+     "f-bastille",
+     "A Bastille ostroma",
+     "1789. július 14. A királyi börtön elfoglalása a forradalom jelképe lett."
+    ],
+    [
+     "f-jognyilatkozat",
+     "Emberi és polgári jogok",
+     "Kőtáblák, mint a Tízparancsolaté: a szabadság és az egyenlőség lett az új törvény."
+    ],
+    [
+     "f-guillotine",
+     "A guillotine",
+     "XVI. Lajos kivégzése 1793-ban, tömeg előtt."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "tabla",
+    "k": [
+     "f-gyorgy3",
+     "f-walpole",
+     "f-commons",
+     "f-valasztas"
+    ]
+   },
+   "a2": {
+    "k": [
+     "f-locke",
+     "f-montesquieu",
+     "f-rousseau"
+    ]
+   }
+  }
+ },
+ "ujkor-uj-eszmek": {
+  "t": {
+   "3": [
+    [
+     "f-barikad",
+     "Barikád Párizsban",
+     "1848 júniusa. Horace Vernet az utcai harcot örökítette meg."
+    ],
+    [
+     "f-lamartine",
+     "A két zászló",
+     "Lamartine a trikolórt választja a vörös zászló helyett a párizsi városházánál, 1848-ban."
+    ]
+   ]
+  }
+ },
+ "ujkor-ipari-forradalom": {
+  "t": {
+   "0": [
+    [
+     "f-jenny",
+     "Fonó Jenny",
+     "Egy ember egyszerre sok orsót hajtott vele. A textiliparban kezdődött a gépesítés."
+    ],
+    [
+     "f-gozgep",
+     "Gőzgép",
+     "Watt gépe: a dugattyú a gerendát, az pedig a nagy lendkereket mozgatja."
+    ],
+    [
+     "f-vasut",
+     "Vasút",
+     "A Liverpool–Manchester vonal megnyitása 1830-ban."
+    ]
+   ],
+   "1": [
+    [
+     "f-futoszalag",
+     "Futószalag",
+     "A Ford-gyár 1913-ban. A munkás áll, a termék halad előtte."
+    ],
+    [
+     "f-izzo",
+     "Villanykörte",
+     "Az izzószál árammal világít. Este is lehetett dolgozni és olvasni."
+    ],
+    [
+     "f-wright",
+     "Az első repülés",
+     "A Wright fivérek gépe 1903-ban 12 másodpercig maradt a levegőben."
+    ]
+   ],
+   "3": [
+    [
+     "f-gyerekek",
+     "Gyermekmunka",
+     "Fonógyár 1909-ből. A gyerekek a gépre másztak fel, hogy elérjék az orsókat."
+    ],
+    [
+     "f-luddita",
+     "Géprombolók",
+     "Angol karikatúra 1812-ből a ludditák kitalált vezéréről, Ned Luddról."
+    ]
+   ]
+  }
+ },
+ "ujkor-reformkor": {
+  "t": {
+   "0": [
+    [
+     "f-pozsony",
+     "A pozsonyi országgyűlés",
+     "Az alsótábla ülése 1830 körül. Itt vitatkoztak a megyei követek."
+    ]
+   ],
+   "2": [
+    [
+     "f-lanchid",
+     "Lánchíd",
+     "Az első állandó híd Pest és Buda között. A nemesek is fizettek hídvámot rajta."
+    ],
+    [
+     "f-mta",
+     "A Tudományos Akadémia",
+     "Széchenyi 1825-ben egyévi jövedelmét ajánlotta fel az alapítására."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "lepcso"
+   },
+   "a2": {
+    "k": [
+     "f-szechenyi",
+     "f-kossuth"
+    ]
+   }
+  }
+ },
+ "ujkor-1848-forradalom-aprilisi-torvenyek": {
+  "t": {
+   "0": [
+    [
+     "f-pilvax",
+     "A Pilvax kávéház",
+     "Innen indultak el a fiatalok március 15-én."
+    ],
+    [
+     "f-tizenket",
+     "A 12 pont",
+     "Az első szabadon kinyomtatott lap. Az első követelés a sajtó szabadsága volt."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "tabla",
+    "k": [
+     "f-ferdinand5",
+     "f-batthyany",
+     "ujkor-1848-forradalom-aprilisi-torvenyek",
+     null
+    ],
+    "szaz": [
+     5,
+     10
+    ]
+   }
+  }
+ },
+ "ujkor-szabadsagharc": {
+  "t": {
+   "0": [
+    [
+     "f-jelacic",
+     "Jellasics",
+     "Horvát bán, 1848 szeptemberében támadta meg az országot."
+    ]
+   ],
+   "1": [
+    [
+     "f-gorgei",
+     "Görgei Artúr",
+     "A honvédsereg fővezére a tavaszi hadjáratban. Barabás Miklós képe."
+    ],
+    [
+     "f-budavara",
+     "Buda bevétele",
+     "1849. május 21-én a honvédek visszafoglalják a várat."
+    ]
+   ],
+   "2": [
+    [
+     "f-vilagos",
+     "A világosi fegyverletétel",
+     "1849. augusztus 13. Görgei az oroszok előtt teszi le a fegyvert."
+    ],
+    [
+     "f-arad",
+     "Arad, október 6.",
+     "Thorma János festménye. Tizenhárom honvédtisztet végeztek ki."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "mellett",
+    "k": [
+     "f-arad"
+    ],
+    "fr": 1
+   }
+  }
+ },
+ "ujkor-polgari-nemzetallam-marxizmus": {
+  "t": {
+   "1": [
+    [
+     "f-versailles71",
+     "A német császárság kikiáltása",
+     "1871, Versailles. Középen, fehérben Bismarck, az emelvényen I. Vilmos."
+    ]
+   ],
+   "2": [
+    [
+     "f-lincoln",
+     "Abraham Lincoln",
+     "Az északi államok elnöke, aki eltörölte a rabszolgaságot."
+    ],
+    [
+     "f-gettysburg",
+     "Gettysburg",
+     "1863, a polgárháború fordulópontja."
+    ],
+    [
+     "f-szegregacio",
+     "Szegregáció",
+     "„Színes” váróterem felé mutató tábla 1943-ból. A felszabadítás után is maradt az elkülönítés."
+    ]
+   ],
+   "3": [
+    [
+     "f-marx",
+     "Karl Marx",
+     "A kapitalizmust bíráló gondolkodó 1875-ben."
+    ],
+    [
+     "f-kialtvany",
+     "A kommunista kiáltvány",
+     "Az 1848-as első kiadás borítója."
+    ],
+    [
+     "f-sztrajk",
+     "Sztrájk",
+     "Munkácsy Mihály festménye 1895-ből: a munkások bért és jogokat követelnek."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "k": [
+     "f-garibaldi",
+     "f-bismarck"
+    ]
+   },
+   "a2": {
+    "f": "lepcso"
+   }
+  }
+ },
+ "ujkor-kiegyezes-dualista-allam": {
+  "t": {
+   "1": [
+    [
+     "f-deak",
+     "Deák Ferenc",
+     "A „haza bölcse”, a kiegyezés magyar előkészítője."
+    ],
+    [
+     "f-andrassy",
+     "Andrássy Gyula",
+     "A kiegyezés utáni első magyar miniszterelnök, később közös külügyminiszter."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "tukor",
+    "k": [
+     "jelenkor-alaptorveny-europai-unio",
+     "ujkor-kiegyezes-dualista-allam",
+     "f-becsparl"
+    ]
+   }
+  }
+ },
+ "ujkor-dualizmus-gazdasag-tarsadalom": {
+  "t": {
+   "1": [
+    [
+     "f-ellis",
+     "Kivándorlók New Yorkban",
+     "Partraszállás Ellis Islanden, csomagokkal. Magyarországról több mint egymillió ember ment Amerikába."
+    ]
+   ],
+   "3": [
+    [
+     "f-zsinagoga",
+     "A Dohány utcai zsinagóga",
+     "1859-ben készült el. Mérete a pesti zsidóság súlyát mutatja."
+    ]
+   ]
+  }
+ },
+ "vilaghaboruk-elso-vilaghaboru": {
+  "t": {
+   "0": [
+    [
+     "f-ferencferd",
+     "A szarajevói merénylet",
+     "Olasz újságrajz 1914 júliusából: Gavrilo Princip lelövi Ferenc Ferdinándot és feleségét."
+    ]
+   ],
+   "1": [
+    [
+     "f-arokleg",
+     "Állóháború",
+     "Lövészárkok a levegőből 1917-ben. A cikcakk vonalak az árkok, a pöttyök gránáttölcsérek."
+    ],
+    [
+     "f-gaz",
+     "Gáztámadás",
+     "A szél viszi a mérges gázt az ellenség árkai felé."
+    ],
+    [
+     "f-tank",
+     "Harckocsi",
+     "Brit tank 1916-ban. Az árkokon akartak átjutni vele."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "vonal"
+   }
+  }
+ },
+ "vilaghaboruk-forradalmak-1918-1920": {
+  "t": {
+   "0": [
+    [
+     "f-oszirozsa",
+     "Őszirózsás katonák",
+     "Budapest, 1918. október 31. A sapkarózsa helyére virágot tűztek."
+    ],
+    [
+     "f-karolyi",
+     "Károlyi Mihály",
+     "Az első köztársasági elnök 1919-ben."
+    ]
+   ],
+   "1": [
+    [
+     "f-fegyverbe",
+     "„Fegyverbe!”",
+     "Berény Róbert plakátja 1919-ből. A Tanácsköztársaság katonákat toboroz a Vörös Hadseregbe."
+    ]
+   ],
+   "2": [
+    [
+     "f-horthy20",
+     "Horthy Budapesten",
+     "1920. március 1.: Horthy a parlamentbe érkezik, ahol kormányzóvá választják."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "hatter",
+    "le": [
+     1
+    ],
+    "k": [
+     "f-kikialtas"
+    ]
+   }
+  }
+ },
+ "vilaghaboruk-trianon": {
+  "t": {
+   "0": [
+    [
+     "f-negyek",
+     "A négy nagy",
+     "Lloyd George, Orlando, Clemenceau és Wilson. Ők döntöttek, a vesztesek nem ülhettek az asztalhoz."
+    ],
+    [
+     "f-trianonal",
+     "A magyar küldöttség",
+     "1920. június 4. Benárd Ágost az aláírásra érkezik a trianoni palotába."
+    ]
+   ],
+   "2": [
+    [
+     "f-hiszekegy",
+     "Magyar Hiszekegy",
+     "Irredenta képeslap 1922-ből: iskolákban is mondták, a határok visszaállítását kérte."
+    ]
+   ]
+  }
+ },
+ "vilaghaboruk-totalis-diktaturak": {
+  "t": {
+   "1": [
+    [
+     "f-konyvegetes",
+     "Könyvégetés Berlinben",
+     "1933. május. A nemkívánatosnak bélyegzett szerzők műveit máglyára dobták."
+    ]
+   ],
+   "2": [
+    [
+     "f-kolhoz",
+     "Kolhozplakát",
+     "Üzbegisztán, 1933: a párt fegyelmet követel a közös gazdaságokban."
+    ],
+    [
+     "f-holodomor",
+     "Éhínség Harkivban",
+     "1933. Alexander Wienerberger titokban készített fényképe."
+    ],
+    [
+     "f-gulag2",
+     "Kényszermunka",
+     "Jagoda, a politikai rendőrség vezetője a Moszkva–Volga-csatornánál. Rabok ásták."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "hatter",
+    "k": [
+     "f-nurnberg"
+    ]
+   },
+   "a1": {
+    "k": [
+     "f-hitler",
+     "f-sztalin"
+    ]
+   }
+  }
+ },
+ "vilaghaboruk-konszolidacio-kulturpolitika": {
+  "t": {
+   "1": [
+    [
+     "f-pengo",
+     "Pengő",
+     "1927-től ez volt a pénz. Az értékálló pengő zárta le az inflációt."
+    ]
+   ],
+   "2": [
+    [
+     "f-klebelsberg",
+     "Klebelsberg Kuno",
+     "Kultuszminiszterként több ezer népiskolai tantermet építtetett."
+    ]
+   ],
+   "3": [
+    [
+     "f-valsag",
+     "Sorban állás ételért",
+     "Munkanélküliek egy chicagói ingyenkonyha előtt 1931-ben. A válság Amerikából terjedt tovább."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "kep",
+    "fr": 1,
+    "k": [
+     "f-bethleni"
+    ]
+   },
+   "a2": {
+    "k": [
+     "f-bethleni",
+     "f-gombos"
+    ]
+   }
+  }
+ },
+ "vilaghaboruk-masodik-vilaghaboru": {
+  "t": {
+   "0": [
+    [
+     "f-munchen",
+     "A müncheni egyezmény",
+     "1938. Chamberlain, Daladier, Hitler és Mussolini. Csehszlovákiáról nélküle döntöttek."
+    ]
+   ],
+   "1": [
+    [
+     "f-london",
+     "Bombázó London fölött",
+     "Német gép 1940. szeptember 7-én. Az angol légierő mégis kitartott."
+    ],
+    [
+     "f-pearl",
+     "Pearl Harbor",
+     "1941. december 7., japán gépről fényképezve. Másnap az USA hadba lépett."
+    ],
+    [
+     "f-sztalingrad",
+     "Sztálingrád",
+     "Szovjet ágyú a romok között 1942 novemberében, a fordulat idején."
+    ]
+   ],
+   "2": [
+    [
+     "f-hirosima",
+     "Atombomba",
+     "1945. augusztus: Hirosima és Nagaszaki. Egyetlen bomba egy várost pusztított el."
+    ]
+   ],
+   "3": [
+    [
+     "f-teheran",
+     "Teherán, 1943",
+     "Sztálin, Roosevelt, Churchill megállapodik a második frontról."
+    ],
+    [
+     "f-jalta",
+     "Jalta, 1945 február",
+     "A három nagy a háború utáni rendről tárgyal."
+    ],
+    [
+     "f-potsdam",
+     "Potsdam, 1945 nyara",
+     "Már Attlee, Truman és Sztálin ül itt: Németország sorsáról döntenek."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "mellett",
+    "k": [
+     "f-sztalingrad"
+    ]
+   }
+  }
+ },
+ "vilaghaboruk-magyarorszag-haboruban": {
+  "t": {
+   "0": [
+    [
+     "f-bevonulas",
+     "Bevonulás Székelyföldön",
+     "1940, a második bécsi döntés után. A magyar csapatokat ünneplő tömeg fogadta."
+    ]
+   ],
+   "1": [
+    [
+     "f-don",
+     "A 2. magyar hadsereg",
+     "Vontatók és teherautók a keleti fronton 1942-ben. A következő télen a Donnál összeomlott az arcvonal."
+    ]
+   ],
+   "2": [
+    [
+     "f-szalasi",
+     "Szálasi Ferenc",
+     "1944. október: a nyilasok vezetője német segítséggel vette át a hatalmat."
+    ]
+   ],
+   "3": [
+    [
+     "f-szovjetbp",
+     "Utcai harc Budapesten",
+     "Szovjet katonák 1945-ben. Az ostrom hetekig tartott, a lakosok a pincékben éltek."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "vonal"
+   },
+   "a2": {
+    "k": [
+     "f-teleki",
+     "f-bardossy",
+     "f-kallay"
+    ]
+   }
+  }
+ },
+ "vilaghaboruk-holokauszt": {
+  "t": {
+   "0": [
+    [
+     "f-kristaly",
+     "Kristályéjszaka",
+     "A berlini Fasanenstrasse zsinagógája az 1938. novemberi pogrom után."
+    ],
+    [
+     "f-gettofal",
+     "A varsói gettó fala",
+     "1941. A falon túl éheztették, onnan szállították el az embereket."
+    ]
+   ],
+   "1": [
+    [
+     "f-csillag",
+     "Sárga csillag",
+     "1944 áprilisától a magyar zsidóknak is viselniük kellett. A képen egy francia példány."
+    ],
+    [
+     "f-munkaszolg",
+     "Munkaszolgálatosok",
+     "1941. Fegyver nélkül, kényszermunkára vitték a zsidó férfiakat."
+    ]
+   ],
+   "2": [
+    [
+     "f-auschwitz",
+     "Auschwitz",
+     "A tábor kerítése. 1944 tavaszán és nyarán ide deportálták a vidéki magyar zsidóságot."
+    ],
+    [
+     "f-bpgetto",
+     "A pesti gettó fala",
+     "A budapesti gettó falának egy megmaradt szakasza."
+    ]
+   ],
+   "3": [
+    [
+     "f-wallenberg",
+     "Raoul Wallenberg",
+     "Svéd diplomata, védőútlevelekkel és védett házakkal mentett életeket."
+    ],
+    [
+     "f-cipok",
+     "Cipők a Duna-parton",
+     "Emlékmű a nyilasok által a folyóba lőtt emberekért, Budapest."
+    ]
+   ]
+  }
+ },
+ "hideghaboru-ketpolusu-vilag": {
+  "t": {
+   "0": [
+    [
+     "f-vasfuggony",
+     "A vasfüggöny",
+     "Megőrzött határzár Csehországban: szögesdrót és őrtorony vágta ketté Európát."
+    ],
+    [
+     "f-marshall",
+     "Marshall-terv",
+     "Plakát 1950-ből: a nyugat-európai zászlók lapátjait amerikai segítség hajtja."
+    ]
+   ],
+   "1": [
+    [
+     "f-legihid",
+     "A berlini légihíd",
+     "1948. A gyerekek a segélyt hozó amerikai gépet nézik."
+    ],
+    [
+     "f-berlinfal",
+     "A berlini fal",
+     "1961 novembere: munkások építik a falat."
+    ]
+   ],
+   "3": [
+    [
+     "f-koreai",
+     "Koreai háború",
+     "Kislány a testvérével a hátán, mögöttük harckocsi. 1951."
+    ],
+    [
+     "f-szuez",
+     "Szuezi válság",
+     "1956 novembere, füst Port Szaíd fölött a brit–francia támadás után."
+    ],
+    [
+     "f-kuba",
+     "Kubai rakétaválság",
+     "Amerikai kémrepülő képe 1962 októberéből a szovjet rakétákról."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "tanacs",
+    "k": [
+     "f-bt"
+    ],
+    "u": [
+     [
+      "USA",
+      "Szovjetunió",
+      "Nagy-Britannia",
+      "Franciaország",
+      "Kína"
+     ],
+     6
+    ]
+   }
+  }
+ },
+ "hideghaboru-rakosi-diktatura": {
+  "t": {
+   "1": [
+    [
+     "f-recsk",
+     "A recski tábor",
+     "Újraépített őrtorony. Per és ítélet nélkül tartottak itt fogva embereket."
+    ],
+    [
+     "f-rajk",
+     "Rajk László",
+     "Kommunista belügyminiszter volt, 1949-ben koholt vádakkal végezték ki."
+    ]
+   ],
+   "2": [
+    [
+     "f-sztahanov",
+     "Sztahanov",
+     "A szovjet bányász, akinek a teljesítményét minden munkás elé példának állították."
+    ]
+   ],
+   "3": [
+    [
+     "f-sztalinszobor",
+     "A Sztálin-szobor",
+     "Budapest, 1953. Mögötte tribün, előtte vonultak fel az ünnepeken."
+    ],
+    [
+     "f-partvar",
+     "„A párt a mi várunk”",
+     "Felirat 1950-ből. A jelszavak mindenhol ott voltak."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "hatter",
+    "k": [
+     "f-majus"
+    ]
+   },
+   "a1": {
+    "f": "vonal"
+   }
+  }
+ },
+ "hideghaboru-1956": {
+  "t": {
+   "1": [
+    [
+     "f-nagyimre",
+     "Nagy Imre",
+     "A forradalom miniszterelnöke. 1958-ban kivégezték."
+    ],
+    [
+     "f-corvin",
+     "A Corvin köz",
+     "1956. október 30. Az egyik legfontosabb ellenálló csoport itt harcolt."
+    ]
+   ],
+   "2": [
+    [
+     "f-korut",
+     "A Ferenc körút",
+     "1956 őszén. A harcok nyomai a házakon és az úttesten."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "mellett",
+    "k": [
+     "f-corvin"
+    ]
+   }
+  }
+ },
+ "hideghaboru-ketpolusu-vilag-felbomlasa": {
+  "t": {
+   "1": [
+    [
+     "f-barsonyos",
+     "Bársonyos forradalom",
+     "Prága, 1989. november 25. Több százezer ember tüntetett békésen."
+    ],
+    [
+     "f-bukarest",
+     "Bukarest",
+     "Kiégett épületek 1990-ben. Romániában fegyveres harc volt a fordulat."
+    ]
+   ],
+   "2": [
+    [
+     "f-fal89",
+     "A fal tetején",
+     "1989 novembere, a Brandenburgi kapu előtt."
+    ]
+   ],
+   "3": [
+    [
+     "f-gorbacsov",
+     "Mihail Gorbacsov",
+     "1985-től szovjet pártfőtitkár. Reformokat indított, de a birodalom felbomlott."
+    ]
+   ],
+   "4": [
+    [
+     "f-olaj",
+     "„Nincs benzin”",
+     "Benzinkút az USA-ban 1974-ben. Az olajválság idején elfogyott az üzemanyag."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "k": [
+     "hideghaboru-1956",
+     "f-praga68",
+     "f-gdansk"
+    ]
+   }
+  }
+ },
+ "hideghaboru-rendszervaltoztatas": {
+  "t": {
+   "3": [
+    [
+     "f-parl90",
+     "Az új Országgyűlés",
+     "1990. A szabad választás után a pártok képviselői ülnek a padsorokban."
+    ],
+    [
+     "f-antall",
+     "Antall József",
+     "A szabad választás utáni első miniszterelnök."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "sor",
+    "le": [
+     1
+    ]
+   }
+  }
+ },
+ "jelenkor-alaptorveny-europai-unio": {
+  "t": {
+   "3": [
+    [
+     "f-euro",
+     "Euró",
+     "Közös pénz. Magyarország uniós tag, de az euróövezetnek nem tagja."
+    ]
+   ]
+  },
+  "ab": {
+   "a1": {
+    "f": "patko",
+    "u": [
+     [
+      106,
+      "egyéni mandátum"
+     ],
+     [
+      93,
+      "listás mandátum"
+     ]
+    ]
+   },
+   "a2": {
+    "f": "kartya",
+    "le": [
+     1
+    ],
+    "k": [
+     "f-eutanacs",
+     "f-miniszterek",
+     "f-euparl",
+     "f-berlaymont",
+     "f-eubirosag"
+    ]
+   }
+  }
+ },
+ "jelenkor-hataron-tuli-magyarok-nemzetisegek": {
+  "t": {
+   "0": [
+    [
+     "f-svabok",
+     "Kitelepített németek",
+     "Kitelepítettek egy berlini teherpályaudvaron 1946-ban. Magyarországról is vagonokban vitték el a németeket."
+    ]
+   ],
+   "1": [
+    [
+     "f-szekelykapu",
+     "Székelykapu",
+     "Faragott, festett kapuk Szejkefürdőn. A közösség így is őrzi a hagyományát."
+    ]
+   ]
+  },
+  "ab": {
+   "a2": {
+    "f": "piramis"
+   }
+  }
+ },
+ "hideghaboru-kadar-korszak": {
+  "ab": {
+   "a2": {
+    "f": "csere",
+    "k": [
+     "hideghaboru-kadar-korszak",
+     "t-trabant"
+    ]
+   }
+  }
+ },
+ "koraujkor-maria-terezia-ii-jozsef": {
+  "ab": {
+   "a2": {
+    "f": "vam"
+   },
+   "a1": {
+    "k": [
+     "f-mterezia",
+     "f-jozsef2"
+    ]
+   }
+  }
+ }
+}

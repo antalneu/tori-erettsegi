@@ -704,6 +704,32 @@ main:has(>.eg-sp,>.eg-an){min-height:0!important}
 .f-vp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px 28px}
 .f-vp>li{padding-top:16px;border-top:2px solid var(--ink)}
 .f-vp.n4{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* „Képekben”: fényképek a fogalmakhoz; a megnevezett részlet pontja sárga, a felirata fekete csíkon áll */
+.f-kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px;margin:0;padding:0;list-style:none}
+.f-kp.p{grid-template-columns:repeat(2,minmax(0,1fr))}
+.f-kp.f-kp>li{margin:0}
+.f-kf{position:relative;display:block;overflow:hidden;background:var(--raised)}
+.f-kf img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.lxc .f-kp h4{margin:14px 0 0;font:600 1.125rem/1.35 var(--sans);color:var(--ink)}
+.f-kp p{margin:4px 0 0;color:var(--ink-2);line-height:1.5;text-wrap:pretty}
+.f-kj{position:absolute;width:0;height:0}
+.f-kj::before{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:#e9c84a;box-shadow:0 0 0 2px #000}
+.f-kj>span{position:absolute;left:12px;top:-14px;padding:3px 8px;background:#000;color:#fff;font:500 var(--t-s)/1.4 var(--sans);white-space:nowrap}
+.f-kj.b>span{left:auto;right:12px}
+.f-kp.n1{grid-template-columns:minmax(0,1fr)}
+@media (min-width:761px){.f-kp.n1>li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;align-items:center}.lxc .f-kp.n1 h4{margin-top:0;font-size:var(--t-m)}}
+@media (max-width:760px){
+  .f-kp.p{grid-template-columns:minmax(0,1fr)}
+  .f-kp:not(.n1,.n2){display:flex;gap:16px;margin-inline:calc(-1*var(--g));padding:0 var(--g) 12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--g)}
+  .f-kp:not(.n1,.n2)>li{flex:0 0 82%;scroll-snap-align:start}
+}
+/* összevetés fejlécképe */
+.abra thead .f-kf{margin-bottom:14px}
+.abra thead .f-kf img{aspect-ratio:3/2}
+.abra table:has(thead .f-kf){table-layout:fixed}
+.abra table:has(thead .f-kf) th{vertical-align:top}
+.lxc .abra .f-t.f-t:has(thead .f-kf) :is(th,td):last-child{padding-right:24px}
+@media (max-width:760px){.lxc .abra .f-t.f-t:has(thead .f-kf) :is(th,td):last-child{padding-right:12px}}
 /* példa feliratokkal: a szó vagy mondat részei, alattuk, hogy mi a szerepük */
 .f-ve{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:40px 28px}
 .f-va .f-sg{display:flex;flex-wrap:wrap;gap:24px 16px;margin:0;color:var(--ink)}

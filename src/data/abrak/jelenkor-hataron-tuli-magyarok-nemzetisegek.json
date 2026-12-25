@@ -13,7 +13,8 @@
       "adatok": [
         {
           "nev": "Erdély",
-          "ertek": 2000000
+          "ertek": 2000000,
+          "kiemel": true
         },
         {
           "nev": "Felvidék",

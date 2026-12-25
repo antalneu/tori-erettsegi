@@ -21,7 +21,8 @@
         },
         {
           "nev": "Trianon után",
-          "ertek": 93
+          "ertek": 93,
+          "kiemel": true
         }
       ]
     },

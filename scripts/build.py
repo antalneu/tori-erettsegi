@@ -86,7 +86,7 @@ def collect():
         'szemelyek': jload('szemelyek.json', []), 'terkepek': terkepek,
         'szobeli': jload('szobeli.json', {'megjegyzes': '', 'tetelek': []}),
         'gyakorlas': jload('gyakorlas.json', {'tipusok': [], 'diagnozis': []}),
-        'strategia': jload('strategia.json', {}), 'vizsga': jload('vizsga.json'), 'rovidites': jload('rovidites.json', {'lista': {}}), 'mintaesszek': jload('mintaesszek.json', []),
+        'strategia': jload('strategia.json', {}), 'vizsga': jload('vizsga.json'), 'rovidites': jload('rovidites.json', {'lista': {}}), 'mintaesszek': jload('mintaesszek.json', []), 'fogalomkepek': jload('fogalomkepek.json', {}),
     }
 
 
@@ -96,13 +96,13 @@ ORAL_LITE = ('id', 'sorszam', 'cim', 'magyar', 'kiegeszito', 'leckek', 'terulet'
 
 
 def split(data):
-    core = {k: v for k, v in data.items() if k not in ('leckek', 'fogalomtar', 'szemelyek', 'idovonal', 'feladatok', 'terkepek', 'szobeli')}
+    core = {k: v for k, v in data.items() if k not in ('fogalomkepek', 'leckek', 'fogalomtar', 'szemelyek', 'idovonal', 'feladatok', 'terkepek', 'szobeli')}
     core['feladatok'] = [{k: v for k, v in t.items() if k not in TASK_HEAVY} for t in data['feladatok']]
     core['terkepek'] = [{k: v for k, v in m.items() if k != 'svg_tartalom'} for m in data['terkepek']]
     sz = data['szobeli']
     core['szobeli'] = dict(sz, tetelek=[{k: v for k, v in t.items() if k in ORAL_LITE} for t in sz.get('tetelek', [])])
     chunks = {
-        'tanulas': {k: data[k] for k in ('leckek', 'fogalomtar', 'szemelyek', 'idovonal')},
+        'tanulas': {k: data[k] for k in ('leckek', 'fogalomtar', 'szemelyek', 'idovonal', 'fogalomkepek')},
         'feladatok': {t['id']: {k: t[k] for k in TASK_HEAVY if k in t} for t in data['feladatok']},
         'szobeli': {t['id']: {k: v for k, v in t.items() if k not in ORAL_LITE} for t in sz.get('tetelek', [])},
     }

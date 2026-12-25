@@ -10,21 +10,57 @@
       "kerdes": "Miért volt fontos, hogy az ellenzéki pártok egységesen, közösen tárgyaljanak?",
       "forras": "OH-TOR12TB, 106–108. o. (PDF-oldal)",
       "szintek": [
-        {"elemek": [
-          {"nev": "MSZMP", "leiras": "az állampárt"},
-          {"nev": "Ellenzéki Kerekasztal (EKA)", "leiras": "pl. MDF, SZDSZ, Fidesz, FKgP, KDNP, SZDP", "kiemel": true},
-          {"nev": "Társadalmi szervezetek", "leiras": "a háromoldalú tárgyalások harmadik résztvevői"}
-        ]},
-        {"elemek": [
-          {"nev": "Sarkalatos törvények", "leiras": "az átmenet legfontosabb jogszabályai"},
-          {"nev": "Alkotmánymódosítás", "leiras": "1989. október 23.: megszűnik a népköztársaság, kikiáltják a köztársaságot"},
-          {"nev": "Szabad választás feltételei", "leiras": "többpártrendszer, választási szabályok, a pártok támogatása"}
-        ]},
-        {"elemek": [{"nev": "Első szabad választás (1990)", "leiras": "az MDF győz; Antall József MDF–FKgP–KDNP-kormánya"}]}
+        {
+          "elemek": [
+            {
+              "nev": "MSZMP",
+              "leiras": "az állampárt"
+            },
+            {
+              "nev": "Ellenzéki Kerekasztal (EKA)",
+              "leiras": "pl. MDF, SZDSZ, Fidesz, FKgP, KDNP, SZDP",
+              "kiemel": true
+            },
+            {
+              "nev": "Társadalmi szervezetek",
+              "leiras": "a háromoldalú tárgyalások harmadik résztvevői"
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Sarkalatos törvények",
+              "leiras": "az átmenet legfontosabb jogszabályai"
+            },
+            {
+              "nev": "Alkotmánymódosítás",
+              "leiras": "1989. október 23.: megszűnik a népköztársaság, kikiáltják a köztársaságot"
+            },
+            {
+              "nev": "Szabad választás feltételei",
+              "leiras": "többpártrendszer, választási szabályok, a pártok támogatása"
+            }
+          ]
+        },
+        {
+          "elemek": [
+            {
+              "nev": "Első szabad választás (1990)",
+              "leiras": "az MDF győz; Antall József MDF–FKgP–KDNP-kormánya"
+            }
+          ]
+        }
       ],
       "kotok": [
-        {"felirat": "megállapodnak (1989. szeptember)", "irany": "le"},
-        {"felirat": "ezek alapján", "irany": "le"}
+        {
+          "felirat": "megállapodnak (1989. szeptember)",
+          "irany": "le"
+        },
+        {
+          "felirat": "ezek alapján",
+          "irany": "le"
+        }
       ]
     },
     {
@@ -37,11 +73,24 @@
       "forras": "OH-TOR12TB, 120. o. (PDF-oldal)",
       "egyseg": "%",
       "adatok": [
-        {"nev": "Állami vállalatok, 1989", "ertek": 80},
-        {"nev": "Magánvállalatok, 1989", "ertek": 20},
-        {"nev": "Állami vállalatok, 1998", "ertek": 30},
-        {"nev": "Magánvállalatok, 1998", "ertek": 70}
-      ]
+        {
+          "nev": "Állami vállalatok, 1989",
+          "ertek": 80
+        },
+        {
+          "nev": "Magánvállalatok, 1989",
+          "ertek": 20
+        },
+        {
+          "nev": "Állami vállalatok, 1998",
+          "ertek": 30
+        },
+        {
+          "nev": "Magánvállalatok, 1998",
+          "ertek": 70
+        }
+      ],
+      "osztott": 2
     }
   ]
 }

@@ -532,6 +532,12 @@
       if (used.indexOf(k) < 0) used.push(k);
       return '<span class="eg-im' + (q[2] ? ' po' : '') + '"><img' + (pos || q[1] ? ' style="object-position:' + (pos || q[1]) + '"' : '') + ' src="' + b + k + '-800.webp" srcset="' + b + k + '-800.webp 800w,' + b + k + '-1600.webp 1600w" sizes="' + (q[2] && !(sizes && sizes !== '100vw') ? '(max-width:760px) 78vw,600px' : sizes || '100vw') + '" alt="" decoding="async"' + (eager ? '' : ' loading="lazy"') + '></span>';
     }
+    /* fogalomkép: egy méret (800×600), a szövegben; jel: [[x%, y%, felirat, 'b': a felirat a ponttól balra]] */
+    function fig(k, alt, jel) {
+      var b = base(), q = P(k); if (!b || !q) return '';
+      if (used.indexOf(k) < 0) used.push(k);
+      return '<span class="f-kf"><img src="' + b + k + '-800.webp" width="800" height="600" alt="' + E(alt || '') + '" loading="lazy" decoding="async">' + (jel || []).map(function (j) { return '<span class="f-kj' + (j[3] ? ' ' + j[3] : '') + '" style="left:' + j[0] + '%;top:' + j[1] + '%"><span>' + E(j[2]) + '</span></span>'; }).join('') + '</span>';
+    }
     function credits() { var u = used; used = []; return u.length ? '<p class="eg-cr">' + (u.length > 1 ? 'Képek: ' : 'Kép: ') + u.map(function (k) { return E(P(k)[0]); }).filter(function (x, i, a) { return a.indexOf(x) === i; }).join('; ')
       .replace(/CC (BY(?:-SA)?) (\d\.\d)/g, function (m, t, v) { return '<a href="https://creativecommons.org/licenses/' + t.toLowerCase() + '/' + v + '/" rel="license noopener" target="_blank">' + m + '</a>'; }) + '.</p>' : ''; }
     function hero(o) { return '<div class="eg-he eg-dk' + (o.big ? ' eg-big' : '') + '">' + pic(o.img, '100vw', 1) + '<div class="eg-tx"><h1>' + o.h + '</h1>' + (o.p ? '<p>' + o.p + '</p>' : '') + (o.acts ? '<div class="eg-bb">' + o.acts + '</div>' : '') + '</div></div>'; }
@@ -595,7 +601,7 @@
         setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, 600);
       }, true);
     }
-    return { pic: pic, key: key, tp: tp, own: function (k) { var p = P(k); return p && (p[2] || /^t-/.test(k)) ? p[3] || p[1] : ''; }, credits: credits, hero: hero, bt: bt, band: band, bar: bar, tiles: tiles, row: row, rows: rows, fold: fold, stats: stats, segs: segs, prog: prog, bol: bol, legend: legend, time: time, topics: topics, wrap: wrap };
+    return { pic: pic, fig: fig, key: key, tp: tp, own: function (k) { var p = P(k); return p && (p[2] || /^t-/.test(k)) ? p[3] || p[1] : ''; }, credits: credits, hero: hero, bt: bt, band: band, bar: bar, tiles: tiles, row: row, rows: rows, fold: fold, stats: stats, segs: segs, prog: prog, bol: bol, legend: legend, time: time, topics: topics, wrap: wrap };
   })();
 
   /* ================= film: a leckék közös részei (DESIGN.md „Film”) ================= */
@@ -636,6 +642,12 @@
     }
     /* a táblázat vagy az ábra alatti rövid szöveg */
     function text(d, T) { return d && d.length ? '<div class="f-vt">' + d.map(function (x) { return '<p>' + T(x) + '</p>'; }).join('') + '</div>' : ''; }
+    /* „Képekben”: a téma fogalmai fényképen, festményen: [[képkulcs, cím, egy mondat arról, mit nézz meg rajta, jelölések?]] */
+    function pics(xs, T) {
+      xs = xs.map(function (x) { return [V.fig(x[0], x[1], x[3]), x]; }).filter(function (x) { return x[0]; }); if (!xs.length) return '';
+      var n = xs.length;
+      return b('Képekben', '<ul class="f-kp n' + n + (n % 3 ? ' p' : '') + '"' + (n > 2 ? ' tabindex="0" aria-label="Képek, oldalra görgethető"' : '') + '>' + xs.map(function (x) { return '<li>' + x[0] + '<div><h4>' + E(x[1][1]) + '</h4><p>' + T(x[1][2]) + '</p></div></li>'; }).join('') + '</ul>', 'f-full');
+    }
     function deep(t, html) { return ERS.more(t, html).replace('class="ers-more"', 'class="ers-more f-de"'); }
     /* az okok és a hatásuk mondatonként, felirat nélkül: a második bekezdés abból következik, ami előtte áll */
     function why(xs) { return '<ol class="f-cau">' + xs.map(function (x) { return '<li><p class="f-ok">' + x[0] + '</p><p class="f-ef"><span class="ers-sr">Ezért: </span>' + x[1] + '</p></li>'; }).join('') + '</ol>'; }
@@ -710,7 +722,7 @@
         });
       });
     }
-    return { sec: sec, air: air, b: b, box: box, key: key, map: map, flow: flow, table: table, dl: dl, more: more, two: two, rec: rec, kv: kv, tiles: tiles, memo: memo, wrong: wrong, quiz: quiz, plan: plan, text: text, why: why, deep: deep };
+    return { sec: sec, air: air, b: b, box: box, key: key, map: map, flow: flow, table: table, dl: dl, more: more, two: two, rec: rec, kv: kv, tiles: tiles, memo: memo, wrong: wrong, quiz: quiz, plan: plan, pics: pics, text: text, why: why, deep: deep };
   })();
 
   /* ================= chapters: fejezetenkénti leckenézet ================= */

@@ -668,7 +668,7 @@ function lxTopic(l, c, im) {
   /* ami a vázlat mellett is mond valami újat, az elöl marad; a folyamatábra a történet mellett ismétlés, az a részletekhez kerül */
   const va = x.va || {}, ab = (x.ab || []).map(k => (l.abrak || []).find(a => a.id === k)).filter(Boolean), dbl = (a) => (va.s && a.tipus === 'folyamat') || (va.r && a.tipus === 'osszevetes');
   const plan = F.plan(va, inline), out = va.a ? ab.slice(0, 1) : [], up = ab.filter(a => !out.includes(a) && !dbl(a)), down = ab.filter(dbl);
-  let mn = F.key(x.l0 ? esc(x.l0) : '', inline(x.l || '')) + (plan ? F.b('', plan, 'f-full f-out hlx') : '') + abrakHTML(l, out.map(a => a.id), F.text(va.d, inline)) + abrakHTML(l, up.map(a => a.id));
+  let mn = F.key(x.l0 ? esc(x.l0) : '', inline(x.l || '')) + (plan ? F.b('', plan, 'f-full f-out hlx') : '') + abrakHTML(l, out.map(a => a.id), F.text(va.d, inline)) + F.pics(abKepek(l, c, out), inline) + abrakHTML(l, up.map(a => a.id));
   const atl = at.length ? `<p class="lx-note">${maps.length ? 'Az atlaszban' : 'Az érettségin használható atlaszban'}: ${at.map(x => `${esc(x.cim)} (${esc(x.oldal)})`).join(', ')}.</p>` : '';
   if (maps.length) mn += F.b('Térkép', maps.map(m => mapFigureHTML(m, true)).join('') + atl);
   /* „Részletesen”: a teljes magyarázat egy csukott sorban a téma végén */
@@ -924,41 +924,101 @@ let fitT = 0; window.addEventListener('resize', () => { clearTimeout(fitT); fitT
    Fajtánként saját jel és kiemelő szín; a szerkezeti ábrán valódi összekötők (szár + gyűjtővonal), az összevetés oszlopai
    színkódot kapnak (a szín mellett mindig ott a név is), a folyamat idősávon halad. */
 const AB_KIND = { szerkezet: 'Szerkezeti ábra', piramis: 'Társadalmi szerkezet', folyamat: 'Folyamatábra', osszevetes: 'Összevetés', adat: 'Adatok' };
-const AB_AH = (pos) => `<svg class="ab-ah ab-ah-${pos}" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="${pos === 'b' ? 'M1 1l5 6 5-6' : 'M1 7l5-6 5 6'}"/></svg>`;
-function abraBody(a) {
+/* A szerkezeti ábra formája ábránként más: fogalomkepek.json → ab → { f: forma, k: [képkulcsok], j: [jelölések a képen], u: ülések, le: [azok a kapcsolatok, amelyek mondata az alsó szinté] }.
+   Nyíl sehol nincs: a kapcsolat annak a szereplőnek a saját mondata, aki cselekszik (a szöveg az abrak/*.json „kotok” mezőjéből jön, szó szerint). */
+const abKep = (l, id) => (((D.fogalomkepek || {})[l.id] || {}).ab || {})[id] || {};
+/* a szinthez tartozó mondatok: fent = a szint elemei előtt, lent = utánuk */
+const abTett = (a, f, i) => {
+  const alul = (j) => a.kotok[j] && (a.kotok[j].irany === 'fel' ? !(f.fel || []).includes(j) : (f.le || []).includes(j)), p = (j) => `<p class="ab-tt">${inline(a.kotok[j].felirat)}</p>`;
+  return { fent: i && alul(i - 1) ? p(i - 1) : '', lent: a.kotok[i] && !alul(i) ? p(i) : '' };
+};
+const abEl = (e, nl, t) => `<div class="ab-el${e.kiemel ? ' ab-hl' : ''}">${nl(e)}${t || ''}</div>`;
+const abSzint = (a, f, nl, from) => a.szintek.map((sz, i) => {
+  if (i < (from || 0)) return '';
+  const t = abTett(a, f, i), n = sz.elemek.length;
+  return n === 1 ? `<div class="ab-row ab-n1">${abEl(sz.elemek[0], nl, t.fent + t.lent)}</div>` : `${t.fent}<div class="ab-row ab-n${n}">${sz.elemek.map(e => abEl(e, nl)).join('')}</div>${t.lent}`;
+}).join('');
+/* ülések félkörben: xs = [darab, …], az első csoport sárga; soronként a sugárral arányos számú pont */
+function abPatko(xs) {
+  const n = xs.reduce((p, q) => p + q, 0), R = 6, rs = Array.from({ length: R }, (_, i) => 62 + i * 17), t = rs.reduce((p, q) => p + q, 0), P = [];
+  let left = n; rs.forEach((r, i) => { const c = i === R - 1 ? left : Math.round(n * r / t); left -= c; for (let j = 0; j < c; j++) P.push([Math.PI * j / (c - 1), r]); });
+  P.sort((p, q) => p[0] - q[0] || p[1] - q[1]);
+  return `<svg class="ab-ul" viewBox="0 0 320 172" aria-hidden="true" focusable="false">${P.map((p, i) => `<circle class="${i < xs[0] ? 'k' : ''}" cx="${(160 - p[1] * Math.cos(p[0])).toFixed(1)}" cy="${(160 - p[1] * Math.sin(p[0])).toFixed(1)}" r="5.4"/>`).join('')}</svg>`;
+}
+/* száz emberből ennyi: teli pont biztosan, karika a felső becslésig */
+const abSzaz = ([a, b]) => `<svg class="ab-sz" viewBox="0 0 120 160" aria-hidden="true">${Array.from({ length: 100 }, (_, i) => `<circle cx="${15 + i % 10 * 10}" cy="${15 + Math.floor(i / 10) * 10}" r="3.2"${i < b ? ` class="${i < a ? 'a' : 'b'}"` : ''}/>`).join('')}</svg>`;
+const abForma = {
+  /* nagybetűs sorok */
+  szint: (a, f, nl) => `<div class="ab-szerk">${abSzint(a, f, nl)}</div>`,
+  /* fénykép vagy festmény az egyik oldalon, a szereplők a másikon; fr: a kép jobbra */
+  kep: (a, f, nl) => `<div class="ab-ket${f.fr ? ' fr' : ''}"><div class="ab-kk">${V.fig(f.k[0], '', f.j)}</div><div class="ab-ls">${a.szintek.map((sz, i) => { const t = abTett(a, f, i); return sz.elemek.length === 1 ? abEl(sz.elemek[0], nl, t.fent + t.lent) : `<div class="ab-lg">${t.fent}${sz.elemek.map(e => abEl(e, nl)).join('')}${t.lent}</div>`; }).join('')}</div></div>`,
+  /* széles fejkép, rajta a legfőbb elem; alatta a többi szint */
+  fej: (a, f, nl) => { const i = a.szintek.findIndex(s => s.elemek.some(e => e.kiemel)), t = abTett(a, f, i); return `<div class="ab-szerk"><div class="ab-fej eg-dk">${V.fig(f.k[0], '', f.j)}<div>${nl(a.szintek[i].elemek[0])}${t.fent}${t.lent}</div></div>${i ? `<div class="ab-row ab-n1">${abEl(a.szintek[0].elemek[0], nl, abTett(a, f, 0).lent)}</div>` : ''}${abSzint(a, f, nl, i + 1)}</div>`; },
+  /* a hatalom lánca egy sötétített fénykép előtt */
+  hatter: (a, f, nl) => `<div class="ab-hat eg-dk">${V.fig(f.k[0], '')}<div>${abSzint(a, f, nl)}</div></div>`,
+  /* álló képtáblák egymás mellett, rajtuk a szereplő és az, amit tesz */
+  tabla: (a, f, nl) => { let n = 0; return `<div class="ab-tb">${a.szintek.map((sz, i) => { const t = abTett(a, f, i); return sz.elemek.map(e => { const k = f.k[n++]; return `<div class="ab-tk"><div class="ab-tf eg-dk">${k ? V.fig(k, '') : abSzaz(f.szaz)}<b>${inline(e.nev)}</b></div><p>${inline(e.leiras)}</p>${t.fent}${t.lent}</div>`; }).join(''); }).join('')}</div>`; },
+  /* képkártyák */
+  kartya: (a, f, nl) => { let n = 0; return `<div class="ab-ka">${a.szintek.map((sz, i) => { const t = abTett(a, f, i); return sz.elemek.map((e, j) => { const k = f.k[n++]; return `<div class="ab-kc${e.kiemel ? ' n' : ''}">${k ? V.fig(k, '') : ''}<div>${nl(e)}${j ? '' : t.fent + t.lent}</div></div>`; }).join(''); }).join('')}</div>`; },
+  /* két fél alkuja: ki mit ad */
+  csere: (a, f, nl) => `<div class="ab-cs">${[0, 2].map(i => { const e = a.szintek[i].elemek[0]; return `<div>${V.fig(f.k[i ? 1 : 0], '')}<div class="ab-cn">${nl(i ? { nev: e.nev } : e)}</div><div class="ab-ad"><p class="ab-tt">${inline(a.kotok[i ? 1 : 0].felirat)}</p>${i ? `<p>${inline(e.leiras)}</p>` : a.szintek[1].elemek.map(x => `<div>${nl(x)}</div>`).join('')}</div></div>`; }).join('')}</div>`,
+  /* egymásba foglalt területek: minden szint a felette állón belül van */
+  beagy: (a, f, nl) => { const w = (i) => { const s = a.szintek[i]; if (!s) return ''; const t = abTett(a, f, i), [e, ...o] = s.elemek; return `<div class="ab-be"><div class="ab-bs"><div>${nl(e)}${t.fent}${t.lent}</div>${o.map(x => `<div>${nl(x)}</div>`).join('')}</div>${w(i + 1)}</div>`; }; return w(0); },
+  /* a birodalmat körülvevő külső és a kettéosztó belső vámhatár; a felirat magán a határvonalon ül */
+  vam: (a, f, nl) => { const [k, o, m] = a.szintek.map(s => s.elemek[0]); return `<div class="ab-va"><p class="ab-vk"><b>${inline(k.nev)}</b></p><div class="ab-vb"><p class="ab-vf ki"><span>${inline(a.kotok[0].felirat)}</span></p><div>${nl(o)}</div><p class="ab-vf be"><span>${inline(a.kotok[1].felirat)}</span></p><div>${nl(m)}</div></div></div>`; },
+  /* ülések: a pontok száma a valódi létszám */
+  patko: (a, f, nl) => `<div class="ab-szerk"><div class="ab-pk">${abPatko(f.u.map(x => x[0]))}<div>${abEl(a.szintek[0].elemek[0], nl)}<ul class="ab-jm">${f.u.map((x, i) => `<li${i ? '' : ' class="k"'}>${x[0]} ${esc(x[1])}</li>`).join('')}</ul></div></div>${abTett(a, f, 0).lent}<div class="ab-row ab-n4">${a.szintek[1].elemek.map(e => abEl(e, nl)).join('')}</div><div class="ab-row ab-n1">${abEl(a.szintek[2].elemek[0], nl, abTett(a, f, 2).fent)}</div></div>`,
+  /* a tanács tagjai egy sorban: a vétójogos ülések nagyok és névvel ellátottak */
+  tanacs: (a, f, nl) => { const [k, b] = a.szintek[0].elemek, [x, y] = a.szintek[1].elemek; return `<div class="ab-szerk"><div class="ab-fej eg-dk">${V.fig(f.k[0], '')}<div>${nl(b)}</div></div><div class="ab-ta"><div class="k"><ul aria-hidden="true">${f.u[0].map(n => `<li>${esc(n)}</li>`).join('')}</ul>${nl(x)}</div><div><ul aria-hidden="true">${'<li></li>'.repeat(f.u[1])}</ul>${nl(y)}</div></div><div class="ab-row ab-n1">${abEl(k, nl)}</div></div>`; },
+  /* egymást követő szakaszok oszlopokban */
+  sor: (a, f, nl) => `<div class="ab-so">${a.szintek.map((s, i) => { const t = abTett(a, f, i); return `<div>${t.fent}${s.elemek.map(e => abEl(e, nl)).join('')}${t.lent}</div>`; }).join('')}</div>`,
+  /* felülről lefelé szélesedő szintek */
+  piramis: (a, f, nl) => { const n = a.szintek.length; return `<ol class="ab-pir">${a.szintek.map((s, i) => `<li style="--w:${40 + 60 * i / (n - 1)}%">${nl(s.elemek[0])}${i ? '' : abTett(a, f, 0).lent}</li>`).join('')}</ol>`; },
+  /* középen a közös, két oldalt a két állam */
+  tukor: (a, f, nl) => { const [u, m, d, o] = a.szintek.map(s => s.elemek), T = abTett, old = (i) => `<div class="ab-tu">${V.fig(f.k[i ? 2 : 0], '')}${abEl(o[i], nl, T(a, f, 3).fent)}${abEl(d[i], nl)}</div>`; return `<div class="ab-tr">${old(0)}<div class="ab-tu k">${V.fig(f.k[1], '')}${abEl(u[0], nl, T(a, f, 0).lent)}${m.map(e => abEl(e, nl)).join('')}${T(a, f, 2).fent.replace('>', '>a delegációk ')}</div>${old(1)}</div>`; }
+};
+/* a téma képei; amelyik már egy kint lévő ábra mellett áll (ki), itt nem ismétlődik */
+const abKepek = (l, c, ki) => { const x = D.fogalomkepek[l.id] || {}, m = ki.flatMap(a => abKep(l, a.id).f === 'mellett' ? abKep(l, a.id).k : []); return ((x.t || {})[c.i] || []).filter(q => !m.includes(q[0])); };
+function abraBody(l, a) {
   const nl = (x) => `<b>${inline(x.nev)}</b>${x.leiras ? `<span>${inline(x.leiras)}</span>` : ''}`;
-  if (a.tipus === 'szerkezet') {
-    /* szintek egymás alatt; a szint dobozai egyenlő oszlopokban. Két szint között szár (a kapcsolat felirata rajta, nyílhegy az irány szerint);
-       több dobozos szintnél gyűjtővonal köti össze a dobozokat a szárral. */
-    const irSzo = { le: 'lefelé', fel: 'felfelé', mindket: 'kölcsönös' }, L = a.szintek.length;
-    return `<div class="ab-szerk">${a.szintek.map((sz, i) => {
-      const k = a.kotok[i - 1] || {}, ir = irSzo[k.irany] ? k.irany : 'le', n = sz.elemek.length;
-      const kot = i ? `<div class="ab-kot">${ir !== 'le' ? AB_AH('t') : ''}<span class="ab-kl"><span class="sr-only">Kapcsolat (${irSzo[ir]}): </span>${inline(k.felirat || '')}</span>${ir !== 'fel' ? AB_AH('b') : ''}</div>` : '';
-      const cls = ['ab-row', n > 1 ? 'ab-multi ab-k' + Math.min(n, 3) + (n > 3 ? ' ab-k4' : '') : '', i ? 'ab-in' : '', i < L - 1 ? 'ab-out' : '', i === 0 ? 'ab-top' : ''].filter(Boolean).join(' ');
-      return `${kot}<div class="${cls}" style="--n:${n}">${sz.elemek.map(e => `<div class="ab-cell">${i && n > 1 ? '<i class="ab-v ab-vt" aria-hidden="true"></i>' : ''}<div class="ab-box${e.kiemel ? ' ab-hl' : ''}">${nl(e)}</div>${i < L - 1 && n > 1 ? '<i class="ab-v ab-vb" aria-hidden="true"></i>' : ''}</div>`).join('')}</div>`;
-    }).join('')}</div>`;
-  }
+  const f = abKep(l, a.id), F1 = abForma[f.f || 'szint'];
+  if (a.tipus === 'szerkezet') return F1(a, f, nl);
   if (a.tipus === 'piramis') {
     const n = a.retegek.length;
     return `<ol class="ab-pir">${a.retegek.map((r, i) => `<li style="--w:${n > 1 ? 46 + 54 * i / (n - 1) : 100}%;--k:${n > 1 ? i / (n - 1) : 0}">${nl(r)}</li>`).join('')}</ol>`;
   }
   if (a.tipus === 'folyamat') {
     const hasY = a.lepesek.some(x => x.ev);
-    return `<ol class="ab-fly${hasY ? ' ab-fly-y' : ''}">${a.lepesek.map((x, i) => `<li>${hasY ? `<span class="ab-fy">${x.ev ? esc(x.ev) : ''}</span>` : ''}<span class="ab-fn" aria-hidden="true">${i + 1}</span><div class="ab-fc">${nl(x)}</div></li>`).join('')}</ol>`;
+    const lista = () => `<ol class="ab-fly${hasY ? ' ab-fly-y' : ''}">${a.lepesek.map((x, i) => `<li><span class="ab-fy"${hasY ? '' : ' aria-hidden="true"'}>${hasY ? (x.ev ? esc(x.ev) : '') : i + 1}</span><div class="ab-fc">${nl(x)}</div></li>`).join('')}</ol>`;
+    /* f: 'vonal' = vízszintes idővonal, 'lepcso' = egyre feljebb jutó lépések */
+    if (f.f === 'vonal') return `<ol class="ab-vo" style="--n:${f.o || a.lepesek.length}">${a.lepesek.map((x, i) => `<li>${f.k && f.k[i] ? V.fig(f.k[i], '') : ''}<span class="ab-fy">${esc(x.ev || '')}</span>${nl(x)}</li>`).join('')}</ol>`;
+    if (f.f === 'mellett') {
+      const x = Object.values((D.fogalomkepek[l.id] || {}).t || {}).flat().find(q => q[0] === f.k[0]);
+      return `<div class="ab-ket ab-me${f.fr ? ' fr' : ''}"><figure class="ab-kk">${V.fig(x[0], '')}<figcaption><b>${esc(x[1])}</b><span>${inline(x[2])}</span></figcaption></figure>${lista()}</div>`;
+    }
+    if (f.f === 'lepcso') return `<ol class="ab-le">${a.lepesek.map((x, i) => `<li style="--i:${i}">${nl(x)}</li>`).join('')}</ol>`;
+    return lista();
   }
   if (a.tipus === 'adat') {
     /* egy adatsor: egy szín, vékony sávok a nullától, az érték a sáv végén szöveges színnel; a leghosszabb felirat helyét (--v) a sáv előre kihagyja, így a szám sosem vágódik le */
+    /* osztott: soronként ennyi egymás utáni adat egy egész két része („név, sor”), egy közös sávban */
+    if (a.osztott) {
+      const sorok = []; for (let i = 0; i < a.adatok.length; i += a.osztott) sorok.push(a.adatok.slice(i, i + a.osztott));
+      return `<ul class="ab-adat">${sorok.map(r => `<li class="ab-bar"><span class="ab-bl">${esc(r[0].nev.split(', ')[1])}</span><span class="ab-osz">${r.map(d => `<span style="flex-grow:${+d.ertek}"><b class="hl-skip">${esc(d.ertek + ' ' + a.egyseg)}</b>${esc(d.nev.split(', ')[0])}</span>`).join('')}</span></li>`).join('')}</ul>`;
+    }
     const max = Math.max(...a.adatok.map(d => +d.ertek || 0)) || 1; const fmt = (v) => String(v).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
     const val = (d) => fmt(d.ertek) + (a.egyseg ? ' ' + a.egyseg : ''), v = Math.max(...a.adatok.map(d => val(d).length));
-    return `<ul class="ab-adat" style="--v:${v}ch">${a.adatok.map(d => `<li class="ab-bar"><span class="ab-bl">${inline(d.nev)}</span><span class="ab-track"><span class="ab-fill" style="--p:${Math.max(.015, (+d.ertek) / max).toFixed(3)}"></span><b class="ab-bv">${esc(val(d))}</b></span></li>`).join('')}</ul>`;
+    return `<ul class="ab-adat" style="--v:${v}ch">${a.adatok.map(d => `<li class="ab-bar${d.kiemel ? ' ab-ki' : ''}"><span class="ab-bl">${inline(d.nev)}</span><span class="ab-track"><span class="ab-fill" style="--p:${Math.max(.015, (+d.ertek) / max).toFixed(3)}"></span><b class="ab-bv hl-skip">${esc(val(d))}</b></span></li>`).join('')}</ul>`;
   }
   return '';
 }
 /* ábrák a témák szövegében: az összevetés táblázat, a többi vonalas ábra; ids: ábraazonosítók a kért sorrendben */
 function abraSec(l, a) { return lxTid(Math.max(0, lxTopics(l).findIndex(t => (t.ab || []).includes(a.id)))); }   /* melyik témában van az ábra */
+/* összevetés: az oszlopok képe a fejléccellába kerül */
+function abFejkep(k, h) { let i = 0; return h && k && k.length ? h.replace(/<th [^>]*scope="col"[^>]*>/g, (m) => { const q = k[i++]; return m + (q ? V.fig(q, '') : ''); }) : h; }
 function abrakHTML(l, ids, ex) {
   return ids.map(id => (l.abrak || []).find(a => a.id === id)).filter(Boolean).map(a => ERS.film.b(inline(a.cim), `<figure class="abra ab-t-${esc(a.tipus)}" id="abra-${esc(a.id)}" tabindex="-1" aria-label="${esc(AB_KIND[a.tipus] || 'Ábra')}">
-    ${a.tipus === 'osszevetes' && a.oszlopok.length === 2 ? ERS.film.plan({ o: a.oszlopok, r: a.sorok.map(r => [r.szempont].concat(r.ertekek)) }, inline) : a.tipus === 'osszevetes' ? ERS.film.table([''].concat(a.oszlopok.map(inline)), a.sorok.map(r => [inline(r.szempont)].concat(r.ertekek.map(inline))), { cap: String(a.cim).replace(/\*/g, '') }) : `<div class="ab-body">${abraBody(a)}</div>`}
+    ${abFejkep(abKep(l, a.id).k, a.tipus === 'osszevetes' && a.oszlopok.length === 2 ? ERS.film.plan({ o: a.oszlopok, r: a.sorok.map(r => [r.szempont].concat(r.ertekek)) }, inline) : a.tipus === 'osszevetes' ? ERS.film.table([''].concat(a.oszlopok.map(inline)), a.sorok.map(r => [inline(r.szempont)].concat(r.ertekek.map(inline))), { cap: String(a.cim).replace(/\*/g, '') }) : '') || `<div class="ab-body">${abraBody(l, a)}</div>`}
     ${a.magyarazat || a.kerdes ? `<figcaption>${a.magyarazat ? `<p class="ab-mag">${inline(a.magyarazat)}</p>` : ''}${a.kerdes ? `<details class="ab-q"><summary>Gondold végig</summary><p>${inline(a.kerdes)}</p></details>` : ''}</figcaption>` : ''}</figure>${ex || ''}`, 'hlx')).join('');
 }
 /* ---- fogalom- és rövidítés-magyarázat koppintásra ---- */
